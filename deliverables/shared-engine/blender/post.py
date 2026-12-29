@@ -62,7 +62,7 @@ def make(name,frames,dur,caps,audio,outdir,y=230,thumb=None):
     os.makedirs(outdir,exist_ok=True); m=Mix(dur); audio(m); wav=f'{outdir}/{name}.wav'; finish(m,wav); srt(caps,f'{outdir}/{name}.srt')
     imgs=[(a,b,cap_img(c[0],c[1] if len(c)>1 else (),y)) for a,b,*c in caps]
     out=f'{outdir}/{name}.mp4'; n=int(dur*24)
-    p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r','24','-i','-','-i',wav,'-af','loudnorm=I=-14:TP=-1.5:LRA=11','-ar','48000','-c:v','libx264','-crf','17','-preset','medium','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',out],stdin=subprocess.PIPE)
+    p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r','24','-i','-','-i',wav,'-af','loudnorm=I=-15:TP=-3:LRA=11','-ar','48000','-c:v','libx264','-crf','17','-preset','medium','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',out],stdin=subprocess.PIPE)
     for i in range(n):
         t=i/24; im=Image.open(f'{frames}/{i:05d}.png').convert('RGB').resize((1080,1920),Image.LANCZOS)
         for a,b,c in imgs:

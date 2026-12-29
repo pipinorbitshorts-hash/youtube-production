@@ -152,7 +152,7 @@ def run(dur,setup,pose):
     """film.py [--prev N] [--range a b] [--t t1 t2 ..] [--out dir]"""
     a=sys.argv; out=a[a.index('--out')+1] if '--out' in a else 'frames'; os.makedirs(out,exist_ok=True)
     prev='--prev' in a
-    s=reset(*( (270,480,3) if prev else (720,1280,8) )); 
+    s=reset(*( (270,480,3) if prev else (720,1280,4) )); 
     setup(); s.render.resolution_percentage=100
     n=int(dur*FPS)
     if '--t' in a: fr=[int(float(x)*FPS) for x in a[a.index('--t')+1:] if not x.startswith('-') and x.replace('.','').isdigit()]

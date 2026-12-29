@@ -1,7 +1,7 @@
 """Mr. Odd: reusable stylised character for Odd Scene Studio. Front = -Y at yaw 0."""
 from lib import *
-def make_man(coat='#e0a020',skin='#f0b890',tie='#c62f2f'):
-    g={}; sk=mat('skin',skin,.5,sss=.15); ct=mat('coat',coat,.8,bump=(60,.15)); sh=mat('shirt','#f4f1ea',.7); tr=mat('trs','#28324a',.8); bl=mat('shoe','#3a1d12',.25,coat=.7); hr=mat('hair','#2a1a14',.6); wh=mat('ew','#ffffff',.15,coat=1); bk=mat('eb','#0a0a0c',.1,coat=1); tm=mat('tie',tie,.5); mo=mat('mouth','#4a1518',.6)
+def make_man(coat='#e0a020',skin='#f0b890',tie='#c62f2f',hair='#2a1a14',glasses=True,stache=True,cap=None,bun=False):
+    g={}; sk=mat('skin',skin,.5,sss=.15); ct=mat('coat',coat,.8,bump=(60,.15)); sh=mat('shirt','#f4f1ea',.7); tr=mat('trs','#28324a',.8); bl=mat('shoe','#3a1d12',.25,coat=.7); hr=mat('hair',hair,.6); wh=mat('ew','#ffffff',.15,coat=1); bk=mat('eb','#0a0a0c',.1,coat=1); tm=mat('tie',tie,.5); mo=mat('mouth','#4a1518',.6)
     r=g['root']=empty('man'); b=g['body']=empty('body',(0,0,.74),r)
     lathe([(0,-.12),(.2,-.12),(.27,-.06),(.29,.06),(.27,.26),(.22,.42),(.13,.52),(0,.54)],(0,0,0),ct,b); lathe([(.0,-.16),(.2,-.15),(.255,-.06),(.26,.0)],(0,0,-.03),tr,b)
     sph(.13,(0,-.12,.40),sh,b,scale=(.8,.85,1.1)); box((.07,.03,.26),(0,-.245,.27),tm,b,bev=.015,rot=(-.2,0,0)); sph(.045,(0,-.225,.42),tm,b)
@@ -13,19 +13,23 @@ def make_man(coat='#e0a020',skin='#f0b890',tie='#c62f2f'):
     hc=sph(.285,(0,.035,.305),hr,h,scale=(1.0,.95,1.0)); bpy.ops.object.select_all(action='DESELECT')
     me=hc.data; import bmesh; bm=bmesh.new(); bm.from_mesh(me); bmesh.ops.delete(bm,geom=[v for v in bm.verts if v.co.y<-.05 and v.co.z<.16 or v.co.z<-.08],context='VERTS'); bm.to_mesh(me); bm.free(); q=hc.modifiers.new('s','SOLIDIFY'); q.thickness=.03; q.offset=1
     for i in range(5): sph(.09,(-.13+i*.07,-.13+.01*i,.52-.012*i*i*.5),hr,h,scale=(1,1.1,.55),rot=(.4,0,.3))
-    for s in (-1,1): sph(.075,(s*.06,-.275,.155),hr,h,scale=(1,.4,.42),rot=(0,s*.35,0))
+    for s in ((-1,1) if stache else ()): sph(.075,(s*.06,-.275,.155),hr,h,scale=(1,.4,.42),rot=(0,s*.35,0))
     g['eye']=[];g['pup']=[];g['brow']=[]; g['lid']=[]
     for s in (-1,1):
         e=empty('eye',(s*.095,-.225,.33),h); sph(.075,(0,0,0),wh,e,scale=(1,.55,1.12)); p=empty('p',(0,0,0),e); sph(.036,(0,-.034,0),bk,p,scale=(1,.4,1)); g['eye'].append(e); g['pup'].append(p)
-        tor(.095,.011,(s*.1,-.262,.33),bk,h,rot=(1.57,0,0))
+        if glasses: tor(.095,.011,(s*.1,-.262,.33),bk,h,rot=(1.57,0,0))
         b2=box((.12,.035,.03),(s*.1,-.255,.46),hr,h,bev=.012); g['brow'].append(b2)
-    cyl(.009,.05,(0,-.275,.34),bk,h,rot=(0,1.57,0),bev=0)
+    if bun: sph(.13,(0,.12,.62),hr,h); tor(.05,.02,(0,-.22,.0),wh,h)
+    if cap: cm=mat('cap',cap,.6); cyl(.29,.13,(0,.02,.50),cm,h,bev=.04); cyl(.2,.03,(0,-.2,.45),bk,h,bev=.01)
+    if glasses: cyl(.009,.05,(0,-.275,.34),bk,h,rot=(0,1.57,0),bev=0)
     g['mouth']=sph(.05,(0,-.245,.09),mo,h,scale=(1,.4,.3))
     g['arm']=[tube([(0,0,0)]*4,.062,ct,name='arm') for _ in range(2)]; g['leg']=[tube([(0,0,0)]*4,.075,tr,name='leg') for _ in range(2)]; g['hand']=[]; g['foot']=[]
     for i in range(2):
         s=-1 if i==0 else 1
         e=empty('hand'); sph(.075,(0,0,0),sk,e,scale=(.8,1,1.1)); cyl(.066,.05,(0,.06,0),sh,e,rot=(1.57,0,0)); sph(.03,(-s*.05,-.03,.05),sk,e,scale=(1,1.5,1)); g['hand'].append(e)
         f=empty('foot'); sph(.1,(0,-.06,.05),bl,f,scale=(.85,1.6,.62)); g['foot'].append(f)
+    S=g['S']=empty('S')
+    for o in [g['root']]+g['arm']+g['leg']+g['hand']+g['foot']: o.parent=S
     return g
 def pose_man(g,loc,yaw=0,lean=0,crouch=0,hy=0,hp=0,ht=0,hands=((-.36,-.12,.72),(.36,-.12,.72)),feet=((-.12,0,0),(.12,0,0)),eye=1.,look_=(0,0),brow=0,mouth=(1,.3),t=0,bob=0):
     """hands / feet in root-local space; crouch lowers body."""
