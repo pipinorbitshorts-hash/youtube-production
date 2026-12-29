@@ -130,6 +130,10 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Cookie Is Not Ready for the Milk | Snack Shift | Short | Claude | Claimed | | |
 | Marshmallow Sat Too Close to the Campfire | Snack Shift | Short | Claude | Claimed | | |
 | Popcorn Picked the Wrong Movie | Snack Shift | Short | Claude | Claimed | | |
+| The Star That Wouldn't Stay Hung | Pip in Orbit | Short | Claude | Claimed | | |
+| Something Keeps Photobombing Pip | Pip in Orbit | Short | Claude | Claimed | | |
+| Pip Went Fishing in a Black Hole | Pip in Orbit | Short | Claude | Claimed | | |
+| Pip's Vacuum Cleaned Up Too Much | Pip in Orbit | Short | Claude | Claimed | | |
 
 ### Statuses
 
