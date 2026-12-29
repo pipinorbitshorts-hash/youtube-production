@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:37:53Z",
+  "updated_at": "2026-12-29T13:38:21Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4701,6 +4701,36 @@
       "sha256": "56125613a0ba0f278e52b14ca2b06615662c857b1e75c725d6553bb92a19150a",
       "metadata_path": "deliverables/pocket-paws-cinema/dog-versus-robot-vacuum/metadata.md",
       "ready_at": "2026-12-29T13:37:52Z"
+    },
+    {
+      "id": "snack-shift/nobody-beats-this-can-at-staring",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Nobody Beats This Can at Staring 👀 #Shorts",
+      "description": "Cookie has never lost a staring contest. Keep watching to the very end.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "staring contest",
+        "cookie",
+        "twist ending",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "nobody-beats-this-can-at-staring.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/nobody-beats-this-can-at-staring-ce730294.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/nobody-beats-this-can-at-staring-thumbnail-124436d3.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 7484626,
+      "sha256": "ce73029443e5fdd4c5235412b2dfb1ba8a7c00029b8b1140da12d342b49e8330",
+      "metadata_path": "deliverables/snack-shift/nobody-beats-this-can-at-staring/metadata.md",
+      "ready_at": "2026-12-29T13:38:21Z"
     }
   ],
   "uploaded": [],
