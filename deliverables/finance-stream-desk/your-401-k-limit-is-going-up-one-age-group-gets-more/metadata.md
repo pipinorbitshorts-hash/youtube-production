@@ -6,7 +6,7 @@
 - Duration: 38.8 seconds
 - File name: retire_final.mp4
 - MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/finance-stream-desk/your-401-k-limit-is-going-up-one-age-group-gets-more-731f49c8.mp4
-- Thumbnail: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/finance-stream-desk/your-401-k-limit-is-going-up-one-age-group-gets-more-thumbnail-829f455e.jpg
+- Thumbnail: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/finance-stream-desk/your-401-k-limit-is-going-up-one-age-group-gets-more-thumbnail-152d8e6a.jpg
 - Tags: 401k, retirement, irs, 2027, saving
 
 ## Description
