@@ -236,7 +236,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | He Was Banned From His Own Tournament | Stream After Hours | Short | Claude | Claimed | | |
 | One Phone Notification Beat a Las Vegas Arena | Stream After Hours | Short | Claude | Claimed | | |
 | Nobody Knows Who Really Won This Twitch Record | Stream After Hours | Short | Claude | Claimed | | |
-| Pip Pulled the Plug on a Planet | Pip in Orbit | Short | Claude | Claimed | | |
+| Pip Pulled the Plug on a Planet | Pip in Orbit | Short | Claude | In production | | |
 
 ### Statuses
 
