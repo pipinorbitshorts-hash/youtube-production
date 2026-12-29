@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:04:15Z",
+  "updated_at": "2026-12-29T09:04:23Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -973,6 +973,34 @@
       "sha256": "df5cc3729eadc59a6bcb5591604fffd781369f8738371dc37c8f9cf606b2bb7e",
       "metadata_path": "deliverables/the-minute-brief/this-star-is-stealing-a-planets-air/metadata.md",
       "ready_at": "2026-12-29T09:04:15Z"
+    },
+    {
+      "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
+      "channel": "The Minute Brief",
+      "handle": "@TheMinuteBriefShorts",
+      "format": "Short",
+      "title": "How a Bill Becomes Law With No Signature",
+      "description": "President Trump said he won't sign or veto the Export Controls Modernization Act (S. 6088). Here's what happens next and what the bill does. Facts as of December 28, 2026.\n\nSources:\nPBS News, December 27, 2026\nCovington: https://www.globalpolicywatch.com/2026/12/congress-passes-tighter-chip-export-controls-in-final-hours-of-119th-congress/\nGruenstein: https://www.gruensteinlaw.com/news-memos/ai-chip-export-controls\n\nOriginal illustrations, not to scale. Narration is a synthetic voice.\n#news #congress #ai",
+      "tags": [
+        "congress",
+        "ai chips",
+        "export controls",
+        "news",
+        "civics"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "chips_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/how-a-bill-becomes-law-with-no-signature-f2a852b3.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/how-a-bill-becomes-law-with-no-signature-thumbnail-e979db8a.jpg",
+      "duration_seconds": 40.8,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 5575738,
+      "sha256": "f2a852b338c0f98da7400c9c794cccace550a951790d166370ccb8a4a71f0beb",
+      "metadata_path": "deliverables/the-minute-brief/how-a-bill-becomes-law-with-no-signature/metadata.md",
+      "ready_at": "2026-12-29T09:04:23Z"
     }
   ],
   "uploaded": []
