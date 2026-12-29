@@ -150,6 +150,9 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Dog Versus the Robot Vacuum | Pocket Paws Cinema | Short | Claude | Claimed | | The kitten learns to drive it. |
 | Count the Crabs Before They Hide | Reef Riddles | Short | Claude | Claimed | | Counting puzzle with a trick in round three. |
 | Who Ate the Octopus's Lunch? | Reef Riddles | Short | Claude | Claimed | | Three suspects, three clues. |
+| Pancake Is Stuck to the Ceiling | Snack Shift | Short | Claude | Claimed | | |
+| Pretzel Wants to Be Straight | Snack Shift | Short | Claude | Claimed | | |
+| Three Peas, One Very Small Pod | Snack Shift | Short | Claude | Claimed | | |
 
 ### Statuses
 
