@@ -1,0 +1,47 @@
+{
+ "voice": 5,
+ "speed": 1.08,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "j1",
+   "text": "Goal, or no goal? You're the judge.",
+   "gap": 0.26
+  },
+  {
+   "id": "j2",
+   "text": "Exhibit A. From this camera, the ball looks like it's in.",
+   "gap": 0.3
+  },
+  {
+   "id": "j3",
+   "text": "Lock in your verdict.",
+   "gap": 2.3
+  },
+  {
+   "id": "j4",
+   "text": "Here's the law. The whole ball has to cross the whole line. Not most of it. All of it.",
+   "gap": 0.26
+  },
+  {
+   "id": "j5",
+   "text": "Exhibit B. Same moment, from a camera looking straight along the line. Part of the ball is still over it.",
+   "gap": 0.3
+  },
+  {
+   "id": "j6",
+   "text": "So why did it look in? The ball is in the air. And from an angle, height looks like distance.",
+   "gap": 0.26
+  },
+  {
+   "id": "j7",
+   "text": "Watch the camera move. The ball never does.",
+   "gap": 1.2
+  },
+  {
+   "id": "j8",
+   "text": "Verdict: no goal. The ball was innocent. The camera wasn't.",
+   "gap": 0.6
+  }
+ ]
+}
