@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:29:21Z",
+  "updated_at": "2026-12-29T13:30:15Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4369,6 +4369,36 @@
       "sha256": "540af1addeaec301ef998af96b9d2326d3623378a864eaed95f5110b26e87406",
       "metadata_path": "deliverables/argument-clinic/the-average-person-here-is-a-millionaire/metadata.md",
       "ready_at": "2026-12-29T13:29:20Z"
+    },
+    {
+      "id": "snack-shift/cookie-has-a-very-late-reflection",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Cookie Has a Very Late Reflection 🍪🪞 #Shorts",
+      "description": "The mirror copies everything Cookie does. Eventually.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "cookie",
+        "mirror",
+        "twin",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cookie-has-a-very-late-reflection.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-has-a-very-late-reflection-a3926813.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-has-a-very-late-reflection-thumbnail-5c0358a0.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 7618315,
+      "sha256": "a392681322815682b69138251da23544adeb2eabd6a6443ff1bdff7f053f756a",
+      "metadata_path": "deliverables/snack-shift/cookie-has-a-very-late-reflection/metadata.md",
+      "ready_at": "2026-12-29T13:30:15Z"
     }
   ],
   "uploaded": [],
