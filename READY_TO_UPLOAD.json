@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:32:11Z",
+  "updated_at": "2026-12-29T13:32:19Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4519,6 +4519,36 @@
       "sha256": "eda0ecba471e2ca339517508b0a92bed64d50ce1c818d28dbad5a477518a20fc",
       "metadata_path": "deliverables/snack-shift/fridge-magnets/metadata.md",
       "ready_at": "2026-12-29T13:32:11Z"
+    },
+    {
+      "id": "pocket-paws-cinema/cat-keeps-pushing-things-off-table",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "Everything This Cat Pushes Off The Table COMES BACK 😳",
+      "description": "Cup goes off the table. Cup comes back. So where do they go?\n\nWait until the tablecloth lifts.\n\nOriginal 3D animation with original music and sound effects.\n\n#cat #kitten #funnycat #animation #shorts",
+      "tags": [
+        "cat pushing things off table",
+        "funny cat",
+        "kitten",
+        "trampoline",
+        "cute cats",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cat-keeps-pushing-things-off-table.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/cat-keeps-pushing-things-off-table-fe5e96c5.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/cat-keeps-pushing-things-off-table-thumbnail-5725ad00.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 16362144,
+      "sha256": "fe5e96c5b3ff713ba85dd65f543c7c40539b6b9b1c34ea36d2fba30c1ce8fc78",
+      "metadata_path": "deliverables/pocket-paws-cinema/cat-keeps-pushing-things-off-table/metadata.md",
+      "ready_at": "2026-12-29T13:32:15Z"
     }
   ],
   "uploaded": [],
