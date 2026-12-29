@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:19:07Z",
+  "updated_at": "2026-12-29T09:19:17Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1683,6 +1683,36 @@
       "sha256": "f868c083b4562202af549920c0bf94ca137d0c43b48fdea86a264bd9760b7073",
       "metadata_path": "deliverables/checkpoint-chaos/the-slow-route-wins-this-race/metadata.md",
       "ready_at": "2026-12-29T09:19:07Z"
+    },
+    {
+      "id": "pocket-paws-cinema/parrot-learned-the-doorbell",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "The Parrot Learned The DOORBELL 🦜🔔",
+      "description": "One of them learned a new sound. The other one learned faster.\n\nListen closely: which doorbell was real?\n\nOriginal 3D animation with original music and sound effects.\n\n#parrot #dog #animation #shorts",
+      "tags": [
+        "parrot",
+        "funny parrot",
+        "dog",
+        "doorbell",
+        "cute animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "parrot-learned-the-doorbell.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/parrot-learned-the-doorbell-3391c80b.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/parrot-learned-the-doorbell-thumbnail-c32c84b1.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 20559682,
+      "sha256": "3391c80b784d45ded5588ffe1e1429295de6e94b91f7e0f1328c5349ad0084b6",
+      "metadata_path": "deliverables/pocket-paws-cinema/parrot-learned-the-doorbell/metadata.md",
+      "ready_at": "2026-12-29T09:19:16Z"
     }
   ],
   "uploaded": [],
