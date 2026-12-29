@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:06:42Z",
+  "updated_at": "2026-12-29T13:06:58Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -3270,6 +3270,35 @@
       "sha256": "1efdf9bf65aa169bc84cd9a16d68b16662ffc02df82ab663127d9e4ff5243a77",
       "metadata_path": "deliverables/snack-shift/popcorn-picked-the-wrong-movie/metadata.md",
       "ready_at": "2026-12-29T13:06:41Z"
+    },
+    {
+      "id": "snack-shift/they-used-pretzel-for-tug-of-war",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "They Used Pretzel for Tug of War 🥨 #Shorts",
+      "description": "They had two teams and no rope. Then they found Pretzel.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "pretzel",
+        "tug of war",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "they-used-pretzel-for-tug-of-war.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/they-used-pretzel-for-tug-of-war-7c96cb89.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/they-used-pretzel-for-tug-of-war-thumbnail-1143fbdc.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 9689112,
+      "sha256": "7c96cb8924be6b7d267e5e32b2a0652601139cdbeda4de17789fbdbedc3af9b3",
+      "metadata_path": "deliverables/snack-shift/they-used-pretzel-for-tug-of-war/metadata.md",
+      "ready_at": "2026-12-29T13:06:58Z"
     }
   ],
   "uploaded": [],
