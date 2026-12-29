@@ -1,0 +1,44 @@
+{
+ "voice": 5,
+ "speed": 1.06,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A court ordered every copy of this movie destroyed. You can watch it tonight.",
+   "gap": 0.26
+  },
+  {
+   "id": "n2",
+   "text": "Berlin, 1922. A small studio films Dracula without asking. They change the names, and call it Nosferatu.",
+   "gap": 0.26,
+   "say": "Berlin, nineteen twenty-two. A small studio films Dracula without asking. They change the names, and call it Nosferahtoo."
+  },
+  {
+   "id": "n3",
+   "text": "Bram Stoker's widow, Florence, sues, and wins. But the studio is already bankrupt. So in 1925, the court orders the film itself destroyed.",
+   "gap": 0.26,
+   "say": "Bram Stoker's widow, Florence, sues, and wins. But the studio is already bankrupt. So in nineteen twenty-five, the court orders the film itself destroyed."
+  },
+  {
+   "id": "n4",
+   "text": "Too late. Copies had already slipped out of Germany. She hunted them for years.",
+   "gap": 0.26
+  },
+  {
+   "id": "n5",
+   "text": "She never got them all. The version we have was pieced together from the survivors.",
+   "gap": 0.26
+  },
+  {
+   "id": "n6",
+   "text": "And here's why it still works. The scariest shot isn't the monster. It's just his shadow, climbing the stairs. You fill in the rest.",
+   "gap": 0.26
+  },
+  {
+   "id": "n7",
+   "text": "Worth a watch? Yes. Maybe leave a light on.",
+   "gap": 0.5
+  }
+ ]
+}

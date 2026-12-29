@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:10:05Z",
+  "updated_at": "2026-12-29T13:10:19Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -3472,6 +3472,34 @@
       "sha256": "35b5366790fbd48194b47cf9e814793eb8bfd74997515b9e204e8b05370ea3ee",
       "metadata_path": "deliverables/stream-after-hours/a-million-people-shared-one-controller-heres-what-happened/metadata.md",
       "ready_at": "2026-12-29T13:10:05Z"
+    },
+    {
+      "id": "worth-a-watch/a-court-ordered-this-movie-destroyed-you-can-still-watch-it",
+      "channel": "Worth a Watch",
+      "handle": "@WorthAWatchReviews-p1j",
+      "format": "Short",
+      "title": "A Court Ordered This Movie Destroyed. You Can Still Watch It.",
+      "description": "Nosferatu (1922) was an unlicensed Dracula. Bram Stoker's widow sued and won, and in 1925 a German court ordered the film destroyed. It was already too late.\n\nSources:\nMental Floss: https://www.mentalfloss.com/entertainment/movies/how-nosferatu-vampire-movie-went-worldwide\nWikipedia: https://en.wikipedia.org/wiki/Nosferatu\n\nAll pictures are original drawings, not film stills. Narration is a synthetic voice.\n#movies #nosferatu #horror",
+      "tags": [
+        "nosferatu",
+        "dracula",
+        "silent film",
+        "horror movies",
+        "movie history"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "nosf_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/a-court-ordered-this-movie-destroyed-you-can-still-watch-it-b6560a5e.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/a-court-ordered-this-movie-destroyed-you-can-still-watch-it-thumbnail-db989677.jpg",
+      "duration_seconds": 39.4,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 8153871,
+      "sha256": "b6560a5e3a706427987010c44b330529211044f46a6f0cb1127d41d9d372903c",
+      "metadata_path": "deliverables/worth-a-watch/a-court-ordered-this-movie-destroyed-you-can-still-watch-it/metadata.md",
+      "ready_at": "2026-12-29T13:10:19Z"
     }
   ],
   "uploaded": [],
