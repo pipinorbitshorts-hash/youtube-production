@@ -20,7 +20,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Why Milk Changes Coffee | Snack Shift | Short | ChatGPT | Claimed | | |
 | Pip Caught the Falling Pod | Pip in Orbit | Short | ChatGPT | Claimed | | Channel assumed from the title. |
 | Pip's tether snaps, and a shaken soda can is the only way home | Pip in Orbit | Short | Claude | In production | | Working title. |
-| A chip bag gets stuck in the vending machine, and the other snacks break it free | Snack Shift | Short | Claude | Ready to upload | | chips-got-stuck.mp4 in Google Drive, YouTube Production/Ready to Upload/Snack Shift. Upload copy: deliverables/snack-shift/chips-got-stuck/metadata.md |
+| The Chips Got Stuck, So the Night Shift Took Over 🍩 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/chips-got-stuck-db721627.mp4), [details](deliverables/snack-shift/chips-got-stuck/metadata.md) |
 | Four foods race down a ramp, and the least likely one wins | Kitchen Physics | Short | Claude | Ready to upload | | broth-wins-ramp-race.mp4 in Google Drive, YouTube Production/Ready to Upload/Kitchen Physics. Upload copy: deliverables/kitchen-physics/broth-wins-ramp-race/metadata.md |
 | The Elevator Puzzle | Vertical Replay | Short | ChatGPT | Claimed | | Working title. |
 | Pip's Footprints Keep Going Without Him | Pip in Orbit | Short | Claude | Claimed | | |

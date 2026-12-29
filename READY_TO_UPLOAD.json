@@ -1,6 +1,33 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": null,
-  "ready": [],
+  "updated_at": "2026-12-29T08:36:25Z",
+  "ready": [
+    {
+      "id": "snack-shift/chips-got-stuck",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "The Chips Got Stuck, So the Night Shift Took Over 🍩 #Shorts",
+      "description": "One bag of chips gets stuck in the vending machine. The customer gives up. The snacks do not.\n\nPlan A: candy. Plan B: donut. Plan C: everybody.\n\nWhich snack would you send in first?\n\n#SnackShift #Animation #VendingMachine #Shorts",
+      "tags": [
+        "Snack Shift",
+        "animation",
+        "vending machine"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "chips-got-stuck.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/chips-got-stuck-db721627.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Snack Shift/chips-got-stuck.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/chips-got-stuck-thumbnail-141cd91f.jpg",
+      "duration_seconds": 22.8,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6643770,
+      "sha256": "db7216275282a696ef582d8870d9acadeaff2ab96381dfdc8f78a6b4d6d431e2",
+      "metadata_path": "deliverables/snack-shift/chips-got-stuck/metadata.md",
+      "ready_at": "2026-12-29T08:36:25Z"
+    }
+  ],
   "uploaded": []
 }
