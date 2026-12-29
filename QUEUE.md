@@ -208,6 +208,9 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Cookie Has a Very Late Reflection | Snack Shift | Short | Claude | Claimed | | |
 | The Fridge Magnets Are Writing Back | Snack Shift | Short | Claude | In production | | |
 | Pip Bought a Planet. Some Assembly Required | Pip in Orbit | Short | Claude | In production | | |
+| Grape Wants to Ride the Seesaw | Snack Shift | Short | Claude | Claimed | | |
+| The Elevator Is Too Heavy | Snack Shift | Short | Claude | Claimed | | |
+| Nobody Beats This Can at Staring | Snack Shift | Short | Claude | Claimed | | |
 
 ### Statuses
 
