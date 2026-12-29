@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:32:32Z",
+  "updated_at": "2026-12-29T13:33:04Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4580,6 +4580,36 @@
       "sha256": "28227fb47823d07681bd4c2b53e743e23b24a00afe2e6af46bb77cb3093d8a03",
       "metadata_path": "deliverables/stream-after-hours/one-million-players-one-controller/metadata.md",
       "ready_at": "2026-12-29T13:32:32Z"
+    },
+    {
+      "id": "snack-shift/the-elevator-is-too-heavy",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "The Elevator Is Too Heavy 🛗🥜 #Shorts",
+      "description": "They got out one by one. It kept beeping.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "elevator",
+        "anvil",
+        "moon",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-elevator-is-too-heavy.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-elevator-is-too-heavy-b4387b29.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-elevator-is-too-heavy-thumbnail-9c174b5d.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 10480217,
+      "sha256": "b4387b296025220687715124b589ef9bda325a378197bec52fadaa6f70e30281",
+      "metadata_path": "deliverables/snack-shift/the-elevator-is-too-heavy/metadata.md",
+      "ready_at": "2026-12-29T13:33:03Z"
     }
   ],
   "uploaded": [],
