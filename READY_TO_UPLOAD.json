@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:18:08Z",
+  "updated_at": "2026-12-29T13:18:36Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -3915,6 +3915,35 @@
       "sha256": "63ea8637bd847a92e576a6c62ee2aa4901b80597fa356cf78e707d3a572ba7e4",
       "metadata_path": "deliverables/snack-shift/snacks-in-the-box/metadata.md",
       "ready_at": "2026-12-29T13:18:08Z"
+    },
+    {
+      "id": "snack-shift/ketchup-has-the-hiccups",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Ketchup Has the Hiccups 🍅 #Shorts",
+      "description": "Ketchup only wanted to look at the clean white painting.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "ketchup",
+        "hiccups",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "ketchup-has-the-hiccups.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/ketchup-has-the-hiccups-be111966.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/ketchup-has-the-hiccups-thumbnail-d5a7e478.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 10188806,
+      "sha256": "be1119666abc67c8ffa9d587319e6a95c75e8a51fc675dd52290d1eb77a005c4",
+      "metadata_path": "deliverables/snack-shift/ketchup-has-the-hiccups/metadata.md",
+      "ready_at": "2026-12-29T13:18:35Z"
     }
   ],
   "uploaded": [],

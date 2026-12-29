@@ -187,7 +187,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | This Door Runs Away From You | Checkpoint Chaos | Short | Claude | Claimed | | |
 | Your Light Is Green. Don't Go Yet. | Bend Review | Short | Claude | Claimed | | |
 | Sandwich Cannot Agree on the Order | Snack Shift | Short | Claude | Claimed | | |
-| Ketchup Has the Hiccups | Snack Shift | Short | Claude | Claimed | | |
+| Ketchup Has the Hiccups 🍅 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/ketchup-has-the-hiccups-be111966.mp4), [details](deliverables/snack-shift/ketchup-has-the-hiccups/metadata.md). Sound checked by levels and timing, not by ear |
 | Donut Joined the Wheel Race | Snack Shift | Short | Claude | Claimed | | |
 | Every Time Twitch's Live Viewer Record Broke: 382,000 to 7.7 Million | Stream After Hours | Long, 15+ min | Claude | Claimed | | |
 | Pip Ordered a Planet by Mail | Pip in Orbit | Short | Claude | Claimed | | |
