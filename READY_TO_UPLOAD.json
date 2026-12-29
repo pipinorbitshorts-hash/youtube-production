@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T08:58:37Z",
+  "updated_at": "2026-12-29T08:58:42Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -745,6 +745,34 @@
       "sha256": "e2b69399827b2671b85c5500d56fe40087328fb7994edbaba676e1c2230ea29f",
       "metadata_path": "deliverables/snack-shift/nobody-stand-near-the-shaken-soda/metadata.md",
       "ready_at": "2026-12-29T08:58:36Z"
+    },
+    {
+      "id": "snack-shift/cookie-rolls-up",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "This Cookie Rolls UP the Ramp 🍪 #Shorts",
+      "description": "Cookies roll down ramps. This one keeps rolling back up.\n\nIt isn't haunted. It's the night shift, and they have a good reason. Then Popcorn decides to help.\n\nWould you jump in too?\n\n#SnackShift #Animation #Cookie #Shorts",
+      "tags": [
+        "snack shift",
+        "cookie",
+        "animation",
+        "food",
+        "funny"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cookie-rolls-up.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-rolls-up-aed077fa.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Snack Shift/cookie-rolls-up.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-rolls-up-thumbnail-eb8b8ecd.jpg",
+      "duration_seconds": 31.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6656407,
+      "sha256": "aed077fa18b13067101c40dd58c04110372a5023d0b62065193c68023bce6f72",
+      "metadata_path": "deliverables/snack-shift/cookie-rolls-up/metadata.md",
+      "ready_at": "2026-12-29T08:58:41Z"
     }
   ],
   "uploaded": []
