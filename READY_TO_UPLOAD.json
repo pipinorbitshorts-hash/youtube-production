@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:32:03Z",
+  "updated_at": "2026-12-29T09:33:34Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2259,6 +2259,36 @@
       "sha256": "d06b41c0c30d28f1f4e62ee8f1d7354e01421a2688ca063e2f36fea0fcd35986",
       "metadata_path": "deliverables/snack-shift/fridge-light/metadata.md",
       "ready_at": "2026-12-29T09:32:02Z"
+    },
+    {
+      "id": "snack-shift/fry-asked-for-a-small-trim",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Fry Asked for a Small Trim ✂️🍟 #Shorts",
+      "description": "Fry asked for a small trim. Toast had other ideas.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "french fries",
+        "haircut",
+        "barber",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "fry-asked-for-a-small-trim.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/fry-asked-for-a-small-trim-e9cf722f.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/fry-asked-for-a-small-trim-thumbnail-177f79f9.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11663658,
+      "sha256": "e9cf722f09d5fcadf721590e3f57a72aea06538008ed26d472d5c40e82c3e36f",
+      "metadata_path": "deliverables/snack-shift/fry-asked-for-a-small-trim/metadata.md",
+      "ready_at": "2026-12-29T09:33:33Z"
     }
   ],
   "uploaded": [],
