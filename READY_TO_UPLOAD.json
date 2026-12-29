@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:07:03Z",
+  "updated_at": "2026-12-29T09:07:24Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1236,6 +1236,35 @@
       "sha256": "174b705b0bc0735fb4f62db29f2f491023d443cf22c7d1e12eccbc7da2b624ea",
       "metadata_path": "deliverables/snack-shift/choco-sat-in-the-sun-too-long/metadata.md",
       "ready_at": "2026-12-29T09:06:52Z"
+    },
+    {
+      "id": "reef-riddles/keep-your-eye-on-the-pearl",
+      "channel": "Reef Riddles",
+      "handle": "@ReefRiddlesShorts",
+      "format": "Short",
+      "title": "Keep Your Eye on the PEARL 👀🐙 (Round 2 Is Brutal)",
+      "description": "Three shells, one pearl and an octopus with fast arms. Round one is easy. Round two has eleven moves.\n\nHow many did you get? Tell us in the comments.\n\nOriginal 3D animation, music and sound effects. Narration is a computer voice.\n\n#puzzle #octopus #braintest #shorts",
+      "tags": [
+        "shell game",
+        "puzzle",
+        "octopus",
+        "brain test",
+        "observation test",
+        "reef riddles"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "keep-your-eye-on-the-pearl.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/keep-your-eye-on-the-pearl-4f25a3c0.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/keep-your-eye-on-the-pearl-thumbnail-a42c20af.jpg",
+      "duration_seconds": 36.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 31894700,
+      "sha256": "4f25a3c09409e0c01bbbef17ea09fc804478d23051c29dea5a0880f133d9f779",
+      "metadata_path": "deliverables/reef-riddles/keep-your-eye-on-the-pearl/metadata.md",
+      "ready_at": "2026-12-29T09:07:23Z"
     }
   ],
   "uploaded": [],
