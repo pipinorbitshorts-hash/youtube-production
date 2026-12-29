@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:15:23Z",
+  "updated_at": "2026-12-29T13:15:48Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -3766,6 +3766,37 @@
       "sha256": "14ec8e634148fd8ac2af0fbbf3f2317b09d2048a5c58f660d759e8e58a701875",
       "metadata_path": "deliverables/pip-in-orbit/pip-stuck-countdown/metadata.md",
       "ready_at": "2026-12-29T13:15:23Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-got-stuck-behind-a-space-turtle",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Got Stuck Behind a Space Turtle",
+      "description": "Pip is in a hurry. The turtle in front is not.\nSometimes slow is exactly the right speed.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "space turtle",
+        "traffic",
+        "robot",
+        "space",
+        "animation",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "stuck-behind-a-space-turtle.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-got-stuck-behind-a-space-turtle-49e73de3.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/stuck-behind-a-space-turtle.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-got-stuck-behind-a-space-turtle-thumbnail-8b174039.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 23151649,
+      "sha256": "49e73de37e9ddec20f5a4ee4d2c7ec32de8fc4e7d14e6a52f0923d8b551c8b10",
+      "metadata_path": "deliverables/pip-in-orbit/pip-got-stuck-behind-a-space-turtle/metadata.md",
+      "ready_at": "2026-12-29T13:15:48Z"
     }
   ],
   "uploaded": [],
