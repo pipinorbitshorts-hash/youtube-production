@@ -1,6 +1,6 @@
 # Shared Shorts engine
 
-**New videos: use the story toolkit in [STORY.md](STORY.md).** It has 30 characters, 11 sets, automatic sound effects, narration, music, thumbnails, checks and batch rendering. The older scene files below still work the same way.
+**New videos: use the story toolkit in [STORY.md](STORY.md).** It has 27 characters, 20 props, 11 sets, automatic sound effects, narration, music, thumbnails, checks and batch rendering. The older scene files below still work the same way.
 
 Free, original 3D scenes drawn with three.js in headless Chromium, plus sound made in Python.
 
