@@ -266,7 +266,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | This Tent Has Other Plans ⛺👀 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/this-tent-has-other-plans-3a1bbd25.mp4), [details](deliverables/snack-shift/this-tent-has-other-plans/metadata.md). Sound checked by levels and timing, not by ear |
 | The Alarm Goes Off If Anyone Moves 🚨🧁 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-alarm-goes-off-if-anyone-moves-fa3680e4.mp4), [details](deliverables/snack-shift/the-alarm-goes-off-if-anyone-moves/metadata.md). Sound checked by levels and timing, not by ear |
 | She Told Him She Would Steal | Game Show Blueprint | Short | Claude | Idea | | Not rendered. Script and scene saved in deliverables/puzzle-kit/unfinished; free to pick up |
-| One Hamster, Then a Zoo? | Argument Clinic | Short | Claude | Claimed | | |
+| One Hamster, Then a Zoo? | Argument Clinic | Short | Claude | Idea | | Not rendered. Script and scene saved in deliverables/puzzle-kit/unfinished; free to pick up |
 | Say the Color, Not the Word. Max Can't. | Reaction Room Shorts | Short | Claude | Claimed | | |
 | Nine Coins, One Fake, Two Weighings | Vertical Replay | Short | Claude | Claimed | | |
 | Run Toward the Giant Ball | Checkpoint Chaos | Short | Claude | Claimed | | |
