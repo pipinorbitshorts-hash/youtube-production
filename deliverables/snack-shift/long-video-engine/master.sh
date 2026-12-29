@@ -1,6 +1,6 @@
 # master.sh <mod> : full quality mp4 + a 2-pass copy under 95 MB
 M=$1;cd /home/user/w/out
-[ -f $M.m4a.ok ] || ffmpeg -y -loglevel error -i $M.wav -af loudnorm=I=-14:TP=-1.5:LRA=9 -ar 48000 -c:a aac -b:a 160k $M.m4a &
+[ -f $M.m4a.ok ] || ffmpeg -y -loglevel error -i $M.wav -af loudnorm=I=-14:TP=-1.5:LRA=9,alimiter=limit=0.8:level=false -ar 48000 -c:a aac -b:a 160k $M.m4a &
 D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $M.wav);BR=$(python3 -c "print(int(91e6*8/$D/1000-165))")
 ffmpeg -y -loglevel error -f concat -i $M.txt -c:v libx264 -preset fast -b:v ${BR}k -pass 1 -passlogfile $M -an -f null /dev/null
 ffmpeg -y -loglevel error -f concat -i $M.txt -c:v libx264 -preset fast -b:v ${BR}k -pass 2 -passlogfile $M -pix_fmt yuv420p -an $M.v.mp4
