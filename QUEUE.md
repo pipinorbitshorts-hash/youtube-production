@@ -118,7 +118,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Something Is in Every One of Pip's Selfies 📸🌙 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-selfie-rock-8ace9196.mp4), [details](deliverables/pip-in-orbit/pip-selfie-rock/metadata.md). Sound checked by levels and timing, not by ear. |
 | The Hermit Crab Needs a Bigger Shell | Reef Riddles | Short | Claude | Claimed | | Which home fits? Guess before it moves in. |
 | One Fish in This School Is Fake | Reef Riddles | Short | Claude | Claimed | | Spot the odd fish in three rounds. |
-| Name the Sea Animal From One Tiny Clue | Reef Riddles | Short | Claude | Claimed | | Close-up zoom-out guessing game. |
+| Name The Sea Animal From ONE Clue 🐢🐡 (4 Is Hard) | Reef Riddles | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/name-the-sea-animal-from-one-clue-b69aaa9d.mp4), [details](deliverables/reef-riddles/name-the-sea-animal-from-one-clue/metadata.md) |
 | The Raccoon Keeps Washing Its Biscuit | Pocket Paws Cinema | Short | Claude | Claimed | | |
 | The Penguin Wants That Exact Pebble | Pocket Paws Cinema | Short | Claude | Claimed | | Pebble theft goes around in a circle. |
 | Pip Runs the Lighthouse for One Night | Pip in Orbit | Long, 15+ min | Claude | Claimed | | |

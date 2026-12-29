@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:33:52Z",
+  "updated_at": "2026-12-29T09:35:04Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2318,6 +2318,37 @@
       "sha256": "0a7fd978ba4d6d709a1043cf05c02bda6368ea74eac1802a75e4e4fcdd81b32a",
       "metadata_path": "deliverables/game-show-blueprint/waiting-pays-double-so-why-did-everyone-lose/metadata.md",
       "ready_at": "2026-12-29T09:33:51Z"
+    },
+    {
+      "id": "reef-riddles/name-the-sea-animal-from-one-clue",
+      "channel": "Reef Riddles",
+      "handle": "@ReefRiddlesShorts",
+      "format": "Short",
+      "title": "Name The Sea Animal From ONE Clue 🐢🐡 (4 Is Hard)",
+      "description": "Four close-ups. Four sea animals. How many can you name before the timer runs out?\n\nTell us your score out of four.\n\nOriginal 3D animation with original music and sound effects.\n\n#ocean #quiz #seaanimals #shorts",
+      "tags": [
+        "guess the animal",
+        "ocean quiz",
+        "sea animals",
+        "octopus",
+        "pufferfish",
+        "sea turtle",
+        "sea star",
+        "reef riddles"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "name-the-sea-animal-from-one-clue.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/name-the-sea-animal-from-one-clue-b69aaa9d.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/name-the-sea-animal-from-one-clue-thumbnail-4b5399c4.jpg",
+      "duration_seconds": 36.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 27876587,
+      "sha256": "b69aaa9d1e9583ec9e3feae7f68215ccd505d1f03f7370d11a0709519f758600",
+      "metadata_path": "deliverables/reef-riddles/name-the-sea-animal-from-one-clue/metadata.md",
+      "ready_at": "2026-12-29T09:35:03Z"
     }
   ],
   "uploaded": [],
