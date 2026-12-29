@@ -134,6 +134,32 @@ Fan review, not affiliated with or endorsed by any streamer or by Twitch. All vi
 #twitch #subathon #ludwig""","subathon,twitch,ludwig,kai cenat,ironmouse,emilycc,ninja,mafiathon,streaming,documentary",_S.split('\n')+["Per-day figures, the 10-second arithmetic and the percentage steps are our own calculations"],"Sources disagree on some totals: Ludwig's charity amount ($365,000 or $449,000), Ironmouse's peak (320,478 to 327,519). The video uses rounded wording. The tax slice in chapter 5 is what remains after the published slices.")
 V['subathon']['qnote']='Horizontal, 15 minutes. Chapters are in the description.'
 
+_S2="""Tubefilter and PC Gamer, February 2017 (Faker's first stream)
+Kotaku on the Tyler1 and Dr Disrespect dispute: https://kotaku.com/two-of-twitchs-biggest-streamers-are-fighting-over-a-vi-1822851806
+Engadget on Ninja and Drake: https://www.engadget.com/2018-03-15-ninja-drake-twitch.html
+PC Gamer, April 2018 (Ninja Vegas and the ESPN interview)
+TechCrunch, October 2020 (Alexandria Ocasio-Cortez stream)
+PC Gamer on TheGrefg: https://www.pcgamer.com/fortnite-grefg-twitch-record
+Guinness World Records (TheGrefg 2021, Ibai 2024)
+Wikipedia on Ibai: https://en.wikipedia.org/wiki/Ibai_Llanos
+Wikipedia on Tyler1: https://en.wikipedia.org/wiki/Tyler1
+Streams Charts, 2025 edition: https://streamscharts.com/news/la-velada-del-ano-v-ibai-records
+Streams Charts, 2026 edition: https://streamscharts.com/news/la-velada-del-ano-vi-viewership"""
+_T2=['The number','One second','The champion (Faker)','The banned player (Tyler1)','The argument (Dr Disrespect)','Two crowds (Ninja and Drake)','On purpose (Ninja Vegas)','One door (Fortnite)','The wait (TheGrefg)','The evening (Ibai)','The number shrinks','What it measures']
+_c2='\n'.join('%d:%02d %s'%(a//60,a%60,s) for a,s in zip(_j.load(open('out/record.ch.json')),_T2)) if _o.path.exists('out/record.ch.json') else ''
+v('record',"Every Time Twitch's Live Viewer Record Broke: 382,000 to 7.7 Million","Stream After Hours","@StreamAfterHoursRecaps","Every Time Twitch's Live Viewer Record Broke: 245,000 to 7.7 Million","""
+A champion, a banned player, a rapper and a boxing night between friends. This is the story of the most people ever watching one Twitch channel at the same moment, how each record was broken, and why the biggest number was later revised down.
+
+Chapters:
+"""+_c2+"""
+
+Sources:
+"""+_S2+"""
+
+Fan review, not affiliated with or endorsed by any streamer or by Twitch. All visuals are original drawings, with no stream footage. Chat messages and screenshots on screen are dramatized. Narration is a synthetic voice. The scorecard is opinion.
+#twitch #ibai #ninja""","twitch,viewer record,ibai,la velada,ninja,drake,thegrefg,tyler1,faker,dr disrespect,streaming,documentary",_S2.split('\n')+["Percentage steps are our own calculations"],"Trackers disagree on the 2025 peak: Streams Charts lists 7,675,621 after a 2026 revision; other places still say over 9 million. The video says so. It covers individual channels, not tournaments.")
+V['record']['qnote']='Horizontal, 15 minutes. Chapters are in the description.'
+
 LX="https://lexfridman.com/ben-shapiro-destiny-debate-transcript/"
 v('agree',"Destiny and Shapiro Agreed 3 Times. Did You Catch It?","Destiny Debate Fan Review","@DestinyDebateFanReview","Destiny and Shapiro Agreed 3 Times. Did You Catch It?","""
 Two men who are famous for disagreeing sat down in January 2024 and agreed on schools, politicians and taxes. The split came afterwards, on what to do about it. Which agreement surprised you?
@@ -142,15 +168,18 @@ Source: Lex Fridman Podcast #410, agreements around 10:02, 21:10 and 39:09.
 """+LX+"""
 
 Lines marked as paraphrase are our short versions; the lines in quotation marks are from the transcript. """+FAN.format("Destiny, Ben Shapiro or Lex Fridman")+"\n#debate #politics #destiny","destiny,ben shapiro,lex fridman,debate,politics",["Transcript (published January 22, 2024), 00:10:02, 00:21:10 to 00:21:54 and 00:39:09 to 00:39:19: "+LX],"The three topics are short extracts from a long conversation. The transcript is human-made and may contain small errors.")
-v('velada',"9.3 Million People Watched One Twitch Stream","Stream After Hours","@StreamAfterHoursRecaps","9.3 Million People Watched One Twitch Stream","""
-On July 26, 2025, more than nine million people watched one Twitch channel at the same time: Ibai's La Velada del Ano, where streamers box each other in a stadium. Here's how the record climbed from a Fortnite skin reveal to that.
+v('velada',"9.3 Million People Watched One Twitch Stream","Stream After Hours","@StreamAfterHoursRecaps","7.7 Million People Watched One Twitch Stream","""
+On July 26, 2025, about 7.7 million people watched one Twitch channel at the same time: Ibai's La Velada del Ano, where streamers box each other in a stadium. Here's how the record climbed from a Fortnite skin reveal to that.
+
+You may have seen 9.3 million reported that night. Streams Charts, the tracker behind that figure, revised it in 2026 to 7,675,621.
 
 Sources:
-Tubefilter: https://www.tubefilter.com/2025/07/28/ibai-llanos-la-velada-del-ano-v-twitch-record-influencer-boxing/
+Streams Charts: https://streamscharts.com/news/la-velada-del-ano-v-ibai-records
+Streams Charts, 2026 edition: https://streamscharts.com/news/la-velada-del-ano-vi-viewership
 Wikipedia: https://en.wikipedia.org/wiki/La_Velada_del_A%C3%B1o
 Wikipedia: https://en.wikipedia.org/wiki/TheGrefg
 
-Peak figures differ between trackers, so treat them as approximate. """+FAN.format("Ibai, TheGrefg or Twitch")+"\n#twitch #ibai #streamer","ibai,la velada,twitch record,thegrefg,streaming",["Tubefilter, July 28, 2025: 9.3 million peak viewers, about 80,000 people at La Cartuja, Seville, July 26, 2025","Wikipedia, La Velada del Ano: peaks of 3.3M (2022), 3.4M (2023), 3.8M (2024)","Wikipedia, TheGrefg: 2,468,668 on January 11, 2021, revealing a Fortnite skin","Our arithmetic: 9.3 million / 80,000 = about 116; 9.3 / 3.8 = about 2.4"],"Sources disagree on the 2024 edition: Wikipedia lists 3.8 million, Tubefilter gives a higher figure. The bar chart uses the Wikipedia series for 2022 to 2024.")
+"""+FAN.format("Ibai, TheGrefg or Twitch")+"\n#twitch #ibai #streamer","ibai,la velada,twitch record,thegrefg,streaming",["Streams Charts: 7,675,621 peak viewers on Ibai's channel for the 2025 edition; page updated after Ibai's clarification in late July 2026 (first reported as 9.3 million): https://streamscharts.com/news/la-velada-del-ano-v-ibai-records","Tubefilter, July 28, 2025: about 80,000 people at La Cartuja, Seville: https://www.tubefilter.com/2025/07/28/ibai-llanos-la-velada-del-ano-v-twitch-record-influencer-boxing/","Wikipedia, La Velada del Ano: 3.3M (2022), 3.4M (2023), 3.8M (2024)","Wikipedia, TheGrefg: 2,468,668 on January 11, 2021","Our arithmetic: 7.68 million / 80,000 = about 96; 7.68 / 3.85 = about 2"],"This replaces a first version that used the 9.3 million figure.")
 v('emily',"This Streamer Went Live in 2021 and Never Hung Up","Stream After Hours","@StreamAfterHoursRecaps","This Streamer Went Live in 2021 and Never Hung Up","""
 In November 2021, emilycc started a countdown clock that viewers can add time to. It still hasn't hit zero. Most loyal audience on the internet, or the hardest job to quit?
 

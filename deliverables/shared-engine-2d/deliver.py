@@ -17,6 +17,9 @@ for k in sys.argv[1:]:
     if k=='subathon':
         import glob
         for f in ['subscript.py','longmix.py','longjoin.py','longqc.py','shrink.py']+glob.glob('src2d/sub*.js')+glob.glob('scripts/sub*.json'):shutil.copy(f,d)
+    if k=='record':
+        import glob
+        for f in ['recscript.py','longmix.py','longjoin.py','longqc.py','shrink.py','src2d/subkit.js']+glob.glob('src2d/rec*.js')+glob.glob('scripts/rec*.json'):shutil.copy(f,d)
     open(f'pkg/{k}.txt','w').write(m['desc'])
     n=['--notes',m['qnote']] if m.get('qnote') else (['--notes','Check NASA for the Dec 29 result before uploading; facts are as of Dec 28.'] if k=='brief' else [])
     r=sp.run(['python3','/home/user/youtube-production/tools/video_queue.py','ready',m['queue'],'--channel',m['channel'],'--mp4',f'out/{k}_final.mp4','--thumbnail',f'out/{k}_thumb.jpg','--description-file',f'pkg/{k}.txt','--tags',m['tags'],'--final-title',m['title'],'--source',d,'--watched',*n],capture_output=True,text=True);print(k,r.returncode,(r.stdout+r.stderr).strip()[-300:])

@@ -16,3 +16,7 @@ Each scene's own files are in its `deliverables/<channel>/<video>/` folder. Voic
 3. `WIDE=1 CRF=20 node render2d.mjs subNN` for each chapter, `vsheet.py` for contact sheets, `longmix.py` for sound.
 4. `shrink.py 26`, then `longjoin.py`, then `longqc.py <name>`. A 15-minute video comes out near 80 MB.
 5. `deliver.py <name>` hands it over through the shared queue tool.
+
+## Second long video (rec01 to rec12)
+
+`PRE=rec` switches rl.sh, longmix.py, shrink.py and longjoin.py from the subathon chapters to the viewer-record chapters. `recscript.py` writes the scripts, `src2d/recmap.js` holds one drawing per spoken line, and `chkr.py` lists any cue word that isn't in the narration.

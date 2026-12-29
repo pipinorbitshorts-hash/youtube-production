@@ -1,0 +1,68 @@
+{
+ "voice": 6,
+ "speed": 1.0,
+ "tail": 1.1,
+ "lead": 1.6,
+ "lines": [
+  {
+   "id": "i1",
+   "text": "Epic, the company behind Fortnite, is making a character that looks like him. At that point, only a handful of creators have one.",
+   "say": "Epic, the company behind Fortnite, is making a character that looks like him. At that point, only a handful of creators have one.",
+   "gap": 0.32
+  },
+  {
+   "id": "i2",
+   "text": "He says he'll show it live, on January 11th, with a countdown.",
+   "say": "He says he'll show it live, on January eleventh, with a countdown.",
+   "gap": 0.32
+  },
+  {
+   "id": "i3",
+   "text": "At first it's a normal big stream. Then it passes the old record. And that's when something new happens.",
+   "say": "At first it's a normal big stream. Then it passes the old record. And that's when something new happens.",
+   "gap": 0.32
+  },
+  {
+   "id": "i4",
+   "text": "The number becomes the show. People post that it just passed a million. So more people click, to see the number. Which pushes the number up.",
+   "say": "The number becomes the show. People post that it just passed a million. So more people click, to see the number. Which pushes the number up.",
+   "gap": 0.32
+  },
+  {
+   "id": "i5",
+   "text": "Two million. And he still hasn't shown the character. He's waiting for Epic to send the images.",
+   "say": "Two million. And he still hasn't shown the character. He's waiting for Epic to send the images.",
+   "gap": 0.32
+  },
+  {
+   "id": "i6",
+   "text": "When it finally peaks, the count is 2,468,668. Guinness World Records puts it in the book.",
+   "say": "When it finally peaks, the count is two million, four hundred and sixty-eight thousand, six hundred and sixty-eight. Guinness World Records puts it in the book.",
+   "gap": 0.32
+  },
+  {
+   "id": "i7",
+   "text": "Ninja's record hadn't been beaten by six percent. It had been multiplied by almost four.",
+   "say": "Ninja's record hadn't been beaten by six percent. It had been multiplied by almost four.",
+   "gap": 0.32
+  },
+  {
+   "id": "i8",
+   "text": "And here's what I love about this one. Showing the character takes a moment. The waiting is what broke the record.",
+   "say": "And here's what I love about this one. Showing the character takes a moment. The waiting is what broke the record.",
+   "gap": 0.32
+  },
+  {
+   "id": "i9",
+   "text": "Nobody was afraid of missing the picture. You can look up a picture. They were afraid of missing the moment when everybody saw it.",
+   "say": "Nobody was afraid of missing the picture. You can look up a picture. They were afraid of missing the moment when everybody saw it.",
+   "gap": 0.32
+  },
+  {
+   "id": "i10",
+   "text": "So how do you beat that? You can't wait harder. You need something that people will still want to watch after the reveal.",
+   "say": "So how do you beat that? You can't wait harder. You need something that people will still want to watch after the reveal.",
+   "gap": 0.32
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "voice": 6,
+ "speed": 1.0,
+ "tail": 1.1,
+ "lead": 1.6,
+ "lines": [
+  {
+   "id": "d1",
+   "text": "The second way is stranger. Be so badly behaved that nobody is allowed to see you.",
+   "say": "The second way is stranger. Be so badly behaved that nobody is allowed to see you.",
+   "gap": 0.32
+  },
+  {
+   "id": "d2",
+   "text": "Tyler1 was a League of Legends streamer known for one thing. He was called the most toxic player in North America.",
+   "say": "Tyler One was a League of Legends streamer known for one thing. He was called the most toxic player in North America.",
+   "gap": 0.32
+  },
+  {
+   "id": "d3",
+   "text": "In April 2016, the publisher bans him. Not one account. Him. Any account he touches gets banned. Over the years, that adds up to 22.",
+   "say": "In April twenty sixteen, the publisher bans him. Not one account. Him. Any account he touches gets banned. Over the years, that adds up to twenty-two.",
+   "gap": 0.32
+  },
+  {
+   "id": "d4",
+   "text": "Here's the thing. Getting banned makes him famous. In that same month, his following goes from about 5,700 to more than 92,000.",
+   "say": "Here's the thing. Getting banned makes him famous. In that same month, his following goes from about five thousand, seven hundred to more than ninety-two thousand.",
+   "gap": 0.32
+  },
+  {
+   "id": "d5",
+   "text": "And he keeps streaming other things. In November 2017, he runs his own tournament, for a game he isn't allowed to play. More than 200,000 people watch.",
+   "say": "And he keeps streaming other things. In November twenty seventeen, he runs his own tournament, for a game he isn't allowed to play. More than two hundred thousand people watch.",
+   "gap": 0.32
+  },
+  {
+   "id": "d6",
+   "text": "Then, in January 2018, the ban is lifted. On January 8th he comes back, dressed as his favorite character.",
+   "say": "Then, in January twenty eighteen, the ban is lifted. On January eighth he comes back, dressed as his favorite character.",
+   "gap": 0.32
+  },
+  {
+   "id": "d7",
+   "text": "The other team recognizes him, and blocks that character. So he can't even play it.",
+   "say": "The other team recognizes him, and blocks that character. So he can't even play it.",
+   "gap": 0.32
+  },
+  {
+   "id": "d8",
+   "text": "It doesn't matter. More than 382,000 people are watching. Faker's record is gone.",
+   "say": "It doesn't matter. More than three hundred and eighty-two thousand people are watching. Faker's record is gone.",
+   "gap": 0.32
+  },
+  {
+   "id": "d9",
+   "text": "Same ingredient as before. A closed door, and a crowd that has been told no for a very long time.",
+   "say": "Same ingredient as before. A closed door, and a crowd that has been told no for a very long time.",
+   "gap": 0.32
+  },
+  {
+   "id": "d10",
+   "text": "But this record lasted four weeks. And what happened next is where it gets messy.",
+   "say": "But this record lasted four weeks. And what happened next is where it gets messy.",
+   "gap": 0.32
+  }
+ ]
+}

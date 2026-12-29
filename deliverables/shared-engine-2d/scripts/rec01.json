@@ -1,0 +1,50 @@
+{
+ "voice": 6,
+ "speed": 1.0,
+ "tail": 1.1,
+ "lead": 0.3,
+ "lines": [
+  {
+   "id": "a1",
+   "text": "January 11th, 2021. More than two million people are watching a man wait.",
+   "say": "January eleventh, twenty twenty-one. More than two million people are watching a man wait.",
+   "gap": 0.32
+  },
+  {
+   "id": "a2",
+   "text": "He's not fighting anyone. He's not winning anything. He's waiting for a company to send him a picture.",
+   "say": "He's not fighting anyone. He's not winning anything. He's waiting for a company to send him a picture.",
+   "gap": 0.32
+  },
+  {
+   "id": "a3",
+   "text": "And in that moment, he has already broken the biggest record on Twitch: the most people ever watching one channel at the same time.",
+   "say": "And in that moment, he has already broken the biggest record on Twitch: the most people ever watching one channel at the same time.",
+   "gap": 0.32
+  },
+  {
+   "id": "a4",
+   "text": "This is the story of that number. It starts at 245,000. It ends somewhere above seven and a half million.",
+   "say": "This is the story of that number. It starts at two hundred and forty-five thousand. It ends somewhere above seven and a half million.",
+   "gap": 0.32
+  },
+  {
+   "id": "a5",
+   "text": "Along the way it gets broken by a world champion, a banned player, a rapper, and a boxing match between friends.",
+   "say": "Along the way it gets broken by a world champion, a banned player, a rapper, and a boxing match between friends.",
+   "gap": 0.32
+  },
+  {
+   "id": "a6",
+   "text": "Twice, people argue about whether it was broken at all. And once, a year later, the number itself gets smaller.",
+   "say": "Twice, people argue about whether it was broken at all. And once, a year later, the number itself gets smaller.",
+   "gap": 0.32
+  },
+  {
+   "id": "a7",
+   "text": "So let's ask two questions. What makes millions of strangers show up at the same second? And how much can you trust the count?",
+   "say": "So let's ask two questions. What makes millions of strangers show up at the same second? And how much can you trust the count?",
+   "gap": 0.32
+  }
+ ]
+}

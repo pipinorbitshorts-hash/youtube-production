@@ -1,0 +1,80 @@
+{
+ "voice": 6,
+ "speed": 1.0,
+ "tail": 1.1,
+ "lead": 1.6,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "One more twist. In July 2026, Ibai does it again. Same stadium. And for the first time in years, the Twitch record survives. Easily.",
+   "say": "One more twist. In July twenty twenty-six, Eebye does it again. Same stadium. And for the first time in years, the Twitch record survives. Easily.",
+   "gap": 0.32
+  },
+  {
+   "id": "l2",
+   "text": "On Twitch, he peaks at about 2.1 million. That looks like a collapse, until you see where everybody went.",
+   "say": "On Twitch, he peaks at about two point one million. That looks like a collapse, until you see where everybody went.",
+   "gap": 0.32
+  },
+  {
+   "id": "l3",
+   "text": "This time he showed it on several platforms at once, not just one.",
+   "say": "This time he showed it on several platforms at once, not just one.",
+   "gap": 0.32
+  },
+  {
+   "id": "l4",
+   "text": "On YouTube, the same show, at the same time, passes five million. Add every platform and every partner, and that tracker puts it at 8.7 million. The biggest one yet.",
+   "say": "On You Tube, the same show, at the same time, passes five million. Add every platform and every partner, and that tracker puts it at eight point seven million. The biggest one yet.",
+   "gap": 0.32
+  },
+  {
+   "id": "l5",
+   "text": "The show got bigger, and the record got further away. Because the room had more than one door.",
+   "say": "The show got bigger, and the record got further away. Because the room had more than one door.",
+   "gap": 0.32
+  },
+  {
+   "id": "l6",
+   "text": "And the next three editions are moving to Netflix. So the Twitch record might be safe for a very long time. Not because nobody can beat it. Because the crowd is moving out.",
+   "say": "And the next three editions are moving to Netflix. So the Twitch record might be safe for a very long time. Not because nobody can beat it. Because the crowd is moving out.",
+   "gap": 0.32
+  },
+  {
+   "id": "l7",
+   "text": "So, what does this number measure? Not skill. Faker had the most of that, and he's at the bottom of the list. Not effort. An arena bought six percent.",
+   "say": "So, what does this number measure? Not skill. Faker had the most of that, and he's at the bottom of the list. Not effort. An arena bought six percent.",
+   "gap": 0.32
+  },
+  {
+   "id": "l8",
+   "text": "I think it measures agreement. For one second, millions of people agreed on what mattered.",
+   "say": "I think it measures agreement. For one second, millions of people agreed on what mattered.",
+   "gap": 0.32
+  },
+  {
+   "id": "l9",
+   "text": "Here's my scorecard, so argue with me. Best surprise: Ninja and Drake. Best use of nothing at all: TheGrefg, waiting for a picture.",
+   "say": "Here's my scorecard, so argue with me. Best surprise: Ninja and Drake. Best use of nothing at all: The Gref G, waiting for a picture.",
+   "gap": 0.32
+  },
+  {
+   "id": "l10",
+   "text": "Best argument: Tyler1 and the Doc. Best manners: TheGrefg, handing it over. And best show, no contest: Ibai.",
+   "say": "Best argument: Tyler One and the Doc. Best manners: The Gref G, handing it over. And best show, no contest: Eebye.",
+   "gap": 0.32
+  },
+  {
+   "id": "l11",
+   "text": "Which leaves one question. If somebody breaks this record next year, what will it be? A fight? A reveal? Or something that sounds as silly as a balloon?",
+   "say": "Which leaves one question. If somebody breaks this record next year, what will it be? A fight? A reveal? Or something that sounds as silly as a balloon?",
+   "gap": 0.32
+  },
+  {
+   "id": "l12",
+   "text": "Tell me your guess. The people who laughed at the last few ideas were off by several million.",
+   "say": "Tell me your guess. The people who laughed at the last few ideas were off by several million.",
+   "gap": 0.32
+  }
+ ]
+}

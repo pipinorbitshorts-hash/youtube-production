@@ -1,0 +1,62 @@
+{
+ "voice": 6,
+ "speed": 1.0,
+ "tail": 1.1,
+ "lead": 1.6,
+ "lines": [
+  {
+   "id": "c1",
+   "text": "February 6th, 2017. A brand new channel goes live. There's no intro, no gimmick, and almost no talking in English.",
+   "say": "February sixth, twenty seventeen. A brand new channel goes live. There's no intro, no gimmick, and almost no talking in English.",
+   "gap": 0.32
+  },
+  {
+   "id": "c2",
+   "text": "It's Lee Sang-hyeok. You may know him as Faker. He's twenty years old, and he's already won three world championships in League of Legends.",
+   "say": "It's Lee Sang-hyeok. You may know him as Faker. He's twenty years old, and he's already won three world championships in League of Legends.",
+   "gap": 0.32
+  },
+  {
+   "id": "c3",
+   "text": "He plays for two or three hours, in Korean. And about 245,000 people watch at once.",
+   "say": "He plays for two or three hours, in Korean. And about two hundred and forty-five thousand people watch at once.",
+   "gap": 0.32
+  },
+  {
+   "id": "c4",
+   "text": "That's reported as the most any single streamer has ever had. On his first day.",
+   "say": "That's reported as the most any single streamer has ever had. On his first day.",
+   "gap": 0.32
+  },
+  {
+   "id": "c5",
+   "text": "Why so many? Because people had been trying to watch him for years, and it was hard to do.",
+   "say": "Why so many? Because people had been trying to watch him for years, and it was hard to do.",
+   "gap": 0.32
+  },
+  {
+   "id": "c6",
+   "text": "Back in 2015, somebody even built a channel that just followed his games around. It was so popular, and so disputed, that the game's own publisher had it taken down.",
+   "say": "Back in twenty fifteen, somebody even built a channel that just followed his games around. It was so popular, and so disputed, that the game's own publisher had it taken down.",
+   "gap": 0.32
+  },
+  {
+   "id": "c7",
+   "text": "So when the real one finally opened the door, there was already a line outside.",
+   "say": "So when the real one finally opened the door, there was already a line outside.",
+   "gap": 0.32
+  },
+  {
+   "id": "c8",
+   "text": "And notice what he didn't need. No countdown, no guest, no prize. The event was simply that you could finally see him, live, from his own seat.",
+   "say": "And notice what he didn't need. No countdown, no guest, no prize. The event was simply that you could finally see him, live, from his own seat.",
+   "gap": 0.32
+  },
+  {
+   "id": "c9",
+   "text": "That's the first way to break this record. Be the best in the world, and make people wait.",
+   "say": "That's the first way to break this record. Be the best in the world, and make people wait.",
+   "gap": 0.32
+  }
+ ]
+}

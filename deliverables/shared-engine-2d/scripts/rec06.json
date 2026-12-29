@@ -1,0 +1,68 @@
+{
+ "voice": 6,
+ "speed": 1.0,
+ "tail": 1.1,
+ "lead": 1.6,
+ "lines": [
+  {
+   "id": "f1",
+   "text": "Tyler Blevins, known as Ninja, is live, playing Fortnite, when his chat starts telling him something ridiculous.",
+   "say": "Tyler Blevvins, known as Ninja, is live, playing Fortnite, when his chat starts telling him something ridiculous.",
+   "gap": 0.32
+  },
+  {
+   "id": "f2",
+   "text": "Drake is following you on Instagram. He doesn't believe them. He searches for Drake, and finds nothing.",
+   "say": "Drake is following you on Instagram. He doesn't believe them. He searches for Drake, and finds nothing.",
+   "gap": 0.32
+  },
+  {
+   "id": "f3",
+   "text": "Then he finds out Drake's account is called Champagne Papi. And it's true. So he follows back.",
+   "say": "Then he finds out Drake's account is called Champagne Papi. And it's true. So he follows back.",
+   "gap": 0.32
+  },
+  {
+   "id": "f4",
+   "text": "About a week later, in the middle of March 2018, at around one in the morning on the East Coast, the two of them go live together.",
+   "say": "About a week later, in the middle of March twenty eighteen, at around one in the morning on the East Coast, the two of them go live together.",
+   "gap": 0.32
+  },
+  {
+   "id": "f5",
+   "text": "No big announcement. No poster. Drake just posts that he's playing Fortnite with Ninja, and drops the link.",
+   "say": "No big announcement. No poster. Drake just posts that he's playing Fortnite with Ninja, and drops the link.",
+   "gap": 0.32
+  },
+  {
+   "id": "f6",
+   "text": "Later the rapper Travis Scott joins, and the football player JuJu Smith-Schuster.",
+   "say": "Later the rapper Travis Scott joins, and the football player JuJu Smith-Schuster.",
+   "gap": 0.32
+  },
+  {
+   "id": "f7",
+   "text": "The counter passes 600,000. Twitch later confirms a peak of 628,000. That's about sixty percent more than any streamer before.",
+   "say": "The counter passes six hundred thousand. Twitch later confirms a peak of six hundred and twenty-eight thousand. That's about sixty percent more than any streamer before.",
+   "gap": 0.32
+  },
+  {
+   "id": "f8",
+   "text": "Look at what's different here. Faker brought his own fans. Tyler1 brought his own fans. This time, four crowds landed in one room.",
+   "say": "Look at what's different here. Faker brought his own fans. Tyler One brought his own fans. This time, four crowds landed in one room.",
+   "gap": 0.32
+  },
+  {
+   "id": "f9",
+   "text": "Gamers came to see a rapper play. Music fans came to find out what Fortnite was. And you can picture the messages going out. Turn this on. It's happening right now.",
+   "say": "Gamers came to see a rapper play. Music fans came to find out what Fortnite was. And you can picture the messages going out. Turn this on. It's happening right now.",
+   "gap": 0.32
+  },
+  {
+   "id": "f10",
+   "text": "That's the third way. Don't build a bigger crowd. Introduce two crowds to each other.",
+   "say": "That's the third way. Don't build a bigger crowd. Introduce two crowds to each other.",
+   "gap": 0.32
+  }
+ ]
+}

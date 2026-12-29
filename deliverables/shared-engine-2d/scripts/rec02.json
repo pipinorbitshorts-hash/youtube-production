@@ -1,0 +1,50 @@
+{
+ "voice": 6,
+ "speed": 1.0,
+ "tail": 1.1,
+ "lead": 1.6,
+ "lines": [
+  {
+   "id": "b1",
+   "text": "First, what are we counting? Not views. Views add up all day. A small channel can collect a million views in a year.",
+   "say": "First, what are we counting? Not views. Views add up all day. A small channel can collect a million views in a year.",
+   "gap": 0.32
+  },
+  {
+   "id": "b2",
+   "text": "This record counts people who are there at the same moment. Think of a room. Everybody walks in and out, and you write down the single fullest second.",
+   "say": "This record counts people who are there at the same moment. Think of a room. Everybody walks in and out, and you write down the single fullest second.",
+   "gap": 0.32
+  },
+  {
+   "id": "b3",
+   "text": "That's called peak concurrent viewers. It's one instant. If you blink, you miss it.",
+   "say": "That's called peak concurrent viewers. It's one instant. If you blink, you miss it.",
+   "gap": 0.32
+  },
+  {
+   "id": "b4",
+   "text": "Picture a train station with a counter on every door. Thousands of people pass through all day. But at 8:15 in the morning, for one second, it's as full as it will ever get. That second is the record.",
+   "say": "Picture a train station with a counter on every door. Thousands of people pass through all day. But at eight fifteen in the morning, for one second, it's as full as it will ever get. That second is the record.",
+   "gap": 0.32
+  },
+  {
+   "id": "b5",
+   "text": "Which means the show doesn't have to be good for five hours. It has to have one minute that nobody wants to hear about later.",
+   "say": "Which means the show doesn't have to be good for five hours. It has to have one minute that nobody wants to hear about later.",
+   "gap": 0.32
+  },
+  {
+   "id": "b6",
+   "text": "Keep that in mind, because every record holder in this story found a different way to build that minute.",
+   "say": "Keep that in mind, because every record holder in this story found a different way to build that minute.",
+   "gap": 0.32
+  },
+  {
+   "id": "b7",
+   "text": "Also, a quick rule for this video. We're counting one person's channel. Big tournaments had already passed a million, and that's a different race.",
+   "say": "Also, a quick rule for this video. We're counting one person's channel. Big tournaments had already passed a million, and that's a different race.",
+   "gap": 0.32
+  }
+ ]
+}

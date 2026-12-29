@@ -1,0 +1,68 @@
+{
+ "voice": 6,
+ "speed": 1.0,
+ "tail": 1.1,
+ "lead": 1.6,
+ "lines": [
+  {
+   "id": "k1",
+   "text": "After that, he only has himself to beat. In 2023 he fills a football stadium in Madrid. About 3.4 million.",
+   "say": "After that, he only has himself to beat. In twenty twenty-three he fills a football stadium in Madrid. About three point four million.",
+   "gap": 0.32
+  },
+  {
+   "id": "k2",
+   "text": "Twitch has problems in the middle of the show, and he complains about it, live, to all of them.",
+   "say": "Twitch has problems in the middle of the show, and he complains about it, live, to all of them.",
+   "gap": 0.32
+  },
+  {
+   "id": "k3",
+   "text": "In 2024 he moves to an even more famous stadium, the Bernabéu. Guinness writes down 3,846,256.",
+   "say": "In twenty twenty-four he moves to an even more famous stadium, the Bernabayoo. Guinness writes down three million, eight hundred and forty-six thousand, two hundred and fifty-six.",
+   "gap": 0.32
+  },
+  {
+   "id": "k4",
+   "text": "Then comes July 26th, 2025, in Seville. Eighty thousand people in the seats. And the counter goes somewhere it has never been.",
+   "say": "Then comes July twenty-sixth, twenty twenty-five, in Seville. Eighty thousand people in the seats. And the counter goes somewhere it has never been.",
+   "gap": 0.32
+  },
+  {
+   "id": "k5",
+   "text": "Across all of Twitch, 14 million people are watching something. On Ibai's channel alone, trackers report 9.3 million.",
+   "say": "Across all of Twitch, fourteen million people are watching something. On Eebye's channel alone, trackers report nine point three million.",
+   "gap": 0.32
+  },
+  {
+   "id": "k6",
+   "text": "That number goes around the world. You can still find it everywhere. I used it myself, in a first version of a short video.",
+   "say": "That number goes around the world. You can still find it everywhere. I used it myself, in a first version of a short video.",
+   "gap": 0.32
+  },
+  {
+   "id": "k7",
+   "text": "But remember what we learned about counting. In the summer of 2026, a year later, one of the main trackers changed it.",
+   "say": "But remember what we learned about counting. In the summer of twenty twenty-six, a year later, one of the main trackers changed it.",
+   "gap": 0.32
+  },
+  {
+   "id": "k8",
+   "text": "Streams Charts says that, after a clarification from Ibai, it updated the final figures. His channel's peak is now listed as 7,675,621.",
+   "say": "Streams Charts says that, after a clarification from Eebye, it updated the final figures. His channel's peak is now listed as seven million, six hundred and seventy-five thousand, six hundred and twenty-one.",
+   "gap": 0.32
+  },
+  {
+   "id": "k9",
+   "text": "I couldn't find a public explanation of exactly what was wrong. Other places still say more than nine million. So the honest answer is: somewhere between seven and a half, and a bit over nine.",
+   "say": "I couldn't find a public explanation of exactly what was wrong. Other places still say more than nine million. So the honest answer is: somewhere between seven and a half, and a bit over nine.",
+   "gap": 0.32
+  },
+  {
+   "id": "k10",
+   "text": "Either way, it's the record. It's about twice the old one. But a million and a half people appeared, and disappeared, inside a spreadsheet.",
+   "say": "Either way, it's the record. It's about twice the old one. But a million and a half people appeared, and disappeared, inside a spreadsheet.",
+   "gap": 0.32
+  }
+ ]
+}

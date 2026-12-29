@@ -155,7 +155,7 @@ def velada():
     k=t0('v3')+.3
     while k<t0('v4')-.2:S(thud(.12,190),k,.7);k+=.52
     for i,f in enumerate((.02,.36,.69)):S(sweep(200,380+80*i,.5)*env(.5,.02,1),t0('v4')+(t1('v4')-t0('v4'))*f,.25)
-    f=at('v5','93')-.2;S(sweep(200,1100,.7)*env(.7,.03,.8),f,.3);ding(f+.6,.35,(784,988,1175,1568));S(swell(noise(3),.3)*.6,f,.3);M.song(132,P2,f+.1,D,pb,g=.9,hatg=.08);stampfx(t0('v6')+.3)
+    f=at('v5','77')-.2;S(sweep(200,1100,.7)*env(.7,.03,.8),f,.3);ding(f+.6,.35,(784,988,1175,1568));S(swell(noise(3),.3)*.6,f,.3);M.song(132,P2,f+.1,D,pb,g=.9,hatg=.08);stampfx(t0('v6')+.3)
     for a,b in(('v6','movie'),('v6','TV')):S(snap(.2),at(a,b),.4)
     for i in(0,1):S(pop(),t0('v7')+.3+i*.7,.4)
     ding(at('v7','Which')-.1,.25)
@@ -258,7 +258,13 @@ def fx(k,t):
         for i in range(2):S((np.sin(2*np.pi*440*T(.4))+np.sin(2*np.pi*480*T(.4)))*env(.4,.01,.6),t+.4+i*.8,.09)
     elif k=='buzz':S(filt(np.sign(sweep(118,122,1.6)),80,2500)*env(1.6,.05,.4),t-.3,.12)
 SONG=[(84,P3,pc),(92,P2,pc),(88,P1,pc),(96,P2,pb),(80,P3,pc),(98,P1,pa),(86,P2,pc),(102,P1,pb),(76,P3,pc),(104,P2,pa),(90,P3,pb),(94,P1,pc)]
-def subch(n):
+EVR={'a':[('a1','two','riser'),('a3','broken','win'),('a4','245000','count'),('a5','boxing','stamp'),('a6','smaller','fall')],'b':[('b1','Not','stamp'),('b2','fullest','bell'),('b4','record','stamp'),('b5','one','bell')],
+'c':[('c3','245000','count'),('c4','most','stamp'),('c6','taken','stamp'),('c7','opened','creak'),('c9','Be','bell')],'d':[('d1','Be','bell'),('d4','92000','count'),('d5',"isn't",'stamp'),('d6','lifted','creak'),('d7','blocks','buzz'),('d8','382000','win'),('d10','messy','stamp')],
+'e':[('e2','388000','count'),('e3','prove','stamp'),('e6','between','pop'),('e7','window','splash'),('e9','arm','stamp'),('e11','Instagram','ring')],'f':[('f2',"doesn't",'pop'),('f3','true','stamp'),('f6','Travis','pop'),('f6','JuJu','pop'),('f7','628000','win'),('f8','four','bell'),('f10',"Don't",'bell')],
+'g':[('g1','purpose','stamp'),('g3','667000','win'),('g4','one','pop'),('g4','two','pop'),('g4','three','pop'),('g7','surprise','bell'),('g9','435000','count')],'h':[('h2','gone','fall'),('h4','23','count'),('h6','door','stamp'),('h7','650000','count'),('h9','door','creak')],
+'i':[('i3','passes','win'),('i5','waiting','buzz'),('i6','2468668','win'),('i10','still','bell')],'j':[('j2','silly','pop'),('j3','World','win'),('j4','boxed','stamp'),('j5','15','count'),('j7','33','win'),('j8','hand','bell'),('j10',"Don't",'bell')],
+'k':[('k1','34','count'),('k2','live','buzz'),('k3','3846256','win'),('k5','93','count'),('k7','changed','stamp'),('k8','7675621','fall'),('k10','disappeared','fall')],'l':[('l1','survives','stamp'),('l4','87','win'),('l8','agreement','bell'),('l9','surprise','bell'),('l10','manners','bell'),('l10','show','bell'),('l12','million','win')]}
+def subch(n,EV=EV):
     b,q,pt=SONG[n-1];c=chr(96+n);sh=[(r+[0,2,-2,3,0,-3,1,2,-2,0,3,0][n-1],h) for r,h in q];ids=list(Ln);h=t0(ids[len(ids)//2])
     M.song(b,sh,0 if n==1 else 1.3,h,pt,seed=n,g=.55,hatg=.04,drums=n not in(9,3));M.song(b,sh[2:]+sh[:2],h,D,pc if pt is pa else pa,seed=n+20,g=.5,hatg=.035,drums=n not in(9,));drone(0,D,33+n%5,.05)
     if n>1:S(whoosh(.8),0,.5);S(thud(),.25,.5);S(bell(660,1.2),.3,.14)
@@ -266,6 +272,10 @@ def subch(n):
     for i,w,k in EV[c]:fx(k,at(i,w))
     if n==1:
         for k in range(8):S(np.sin(2*np.pi*880*T(.09))*env(.09,.004,2),t0('a2')+k*.45,.07)
+def recch(n):
+    global SONG;o=SONG;SONG=o[7:]+o[:7]
+    try:subch(n,EVR)
+    finally:SONG=o
 for _n in range(1,13):globals()[f'sub{_n:02d}']=lambda _n=_n:subch(_n)
 if __name__=='__main__':
     for n in sys.argv[1:]:start(n);globals()[n]();M.out(n,f'out/{n}_video.mp4',f'out/{n}_final.mp4',duck=.5,mg=.5);print(n,'mixed')
