@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:27:11Z",
+  "updated_at": "2026-12-29T18:28:49Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5686,6 +5686,35 @@
       "sha256": "4ff08609b22e6449b23ed266da04ed2a456823b39b965ca249ddc07ea6b08a7b",
       "metadata_path": "deliverables/reef-riddles/one-thing-changes-every-time/metadata.md",
       "ready_at": "2026-12-29T18:27:11Z"
+    },
+    {
+      "id": "snack-shift/the-robot-vacuum-wants-every-crumb",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "The Robot Vacuum Wants Every Crumb 🤖🍪 #Shorts",
+      "description": "It loves crumbs. Cookie is, technically, one very big crumb.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "robot vacuum",
+        "funny animation",
+        "snacks",
+        "cookie",
+        "donut",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-robot-vacuum-wants-every-crumb.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-robot-vacuum-wants-every-crumb-be6c7194.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-robot-vacuum-wants-every-crumb-thumbnail-03b632f3.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 9088909,
+      "sha256": "be6c7194c1d8bb058c301ca0c91b4ff473ddfd6f2129d4d388e01904e49b276e",
+      "metadata_path": "deliverables/snack-shift/the-robot-vacuum-wants-every-crumb/metadata.md",
+      "ready_at": "2026-12-29T18:28:48Z"
     }
   ],
   "uploaded": [
