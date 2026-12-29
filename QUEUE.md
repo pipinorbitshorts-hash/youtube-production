@@ -160,7 +160,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Built a Snowman on a Hot Planet | Pip in Orbit | Short | Claude | Claimed | | |
 | Gravity Kept Changing Its Mind | Pip in Orbit | Short | Claude | Claimed | | |
 | The Tiny Cloud That Followed Pip Home | Pip in Orbit | Short | Claude | Claimed | | |
-| The Claw Keeps Missing Pip | Pip in Orbit | Short | Claude | Claimed | | |
+| Pip Found Two Doors and One Bad Idea | Pip in Orbit | Short | Claude | In production | | |
 | The Snacks Found Themselves in the Box | Snack Shift | Short | Claude | Claimed | | |
 | Cookie Hired a Bodyguard | Snack Shift | Short | Claude | Claimed | | |
 | Gum Blew a Bubble Too Big | Snack Shift | Short | Claude | Claimed | | |
