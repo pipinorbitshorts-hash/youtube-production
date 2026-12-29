@@ -1,0 +1,28 @@
+# Runs inside deliverables/shared-engine/sfx.py
+def hedgehog():
+    M=Mix(36);S=M.s
+    M.song(112,SUN,0,1.1,P3,g=.8);M.song(96,SNK,3.0,5.9,P1,g=.7,hatg=.03);M.song(104,SNK,6.9,8.2,P1,g=.7,hatg=.03);M.song(138,CAL,13.6,16.6,P2,g=.8);M.song(124,SUN,18.7,21.6,P2,g=.95);M.song(116,SNK,22.2,26.4,P1,g=.85,hatg=.06);M.song(108,SUN,32.4,36,P3,g=1.0)
+    for a in(1.15,5.95,9.55,29.0):S(bpop(),a,.95);S(squeak(.3,900,350),a+.08,.12)
+    S(squeak(.18,700,820),.1,.12);S(womp(),1.9,.2);S(womp(),6.2,.16);S(womp(),10.1,.18)
+    for a in(3.2,4.0,17.0,17.5):S(squeak(.14,620,760),a,.1)
+    for a in(4.8,5.1,5.4,5.65):S(tick(),a,.3)
+    for i in range(5):S(step(.7),6.95+i*.14,.22,.6-.1*i)
+    n=T(.7);S(filt(noise(.7),900,4000)*np.linspace(0,1,len(n))**2,8.15,.3,-.3);S(filt(noise(.35),700,6000)*np.exp(-T(.35)*12),9.0,1.0,-.3);S(voice([420,300],.18,[(900,600,200,1)],.4),9.0,.5,-.3);S(whoosh(.35,3200),9.08,.4)
+    S(meow(.3,1.35),9.9,.35,.3);S(ding(.8),11.4,.35)
+    for i in range(5):S(step(.7),11.4+i*.14,.22,.7-.1*i)
+    S(thud(.12,180),12.4,.35,.4)
+    for i in range(14):S(whoosh(.16,2600),13.75+i*.17,.16,.3);S(thud(.09,300+18*i),14.03+i*.17,.4);S(pluck(hz(60+[0,2,4,5,7,9,11,12,14,16,17,19,21,24][i]),.25),14.03+i*.17,.3)
+    S(pluck(hz(48),.6),18.1,.4)
+    for a in(18.7,19.57,20.45,21.3):S(squeak(.1,420,560),a,.12);S(thud(.08,260),a,.25)
+    [S(bell(hz(m),.9),18.95+.08*i,.24) for i,m in enumerate((72,76,79,84,88))]
+    for i in range(4):S(step(.5),21.65+i*.15,.18,.7);S(quack(.12,1.7),21.8+i*.18,.2,.6)
+    for k in range(13):S(squeak(.06,800,1200),22.6+k*.3,.12,.7-.11*k);S(filt(noise(.08),900,4000)*np.exp(-T(.08)*40),22.65+k*.3,.4,.7-.11*k)
+    S(quack(.18,1.6),26.7,.35,-.4)
+    for a in(27.0,27.25,27.5):S(filt(noise(.06),900,4000)*np.exp(-T(.06)*50),a,.3,-.4)
+    S(boing(.3,320),27.9,.3,-.4);S(squeak(.08,800,1300),28.18,.18);S(squeak(.5,500,260),28.48,.12)
+    S(quack(.2,1.7),29.5,.4,-.4)
+    for i in range(7):S(step(.5),29.65+i*.1,.16,-.7)
+    for i in range(5):S(step(.7),29.95+i*.14,.22,.7-.1*i)
+    S(thud(.3,85),31.0,.9,.3);S(clop(.5),31.0,.4,.3);S(meow(.25,1.3),31.7,.35,.4)
+    S(squeak(.12,700,950),33.1,.15);[S(bell(hz(m),1.2),33.2+.1*i,.22) for i,m in enumerate((72,76,79,84,91))];S(ding(.8),35.1,.25)
+    M.out('hedgehog','out/hedgehog_video.mp4','out/hedgehog_final.mp4')

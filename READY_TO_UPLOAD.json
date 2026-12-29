@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:41:38Z",
+  "updated_at": "2026-12-29T13:42:29Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4825,6 +4825,37 @@
       "sha256": "b3a7cdc681d570fe713bcd3fabd0ea1cbeeee47995b3e35f2ee65790f7d6e781",
       "metadata_path": "deliverables/pip-in-orbit/pip-ordered-a-planet-by-mail/metadata.md",
       "ready_at": "2026-12-29T13:41:37Z"
+    },
+    {
+      "id": "pocket-paws-cinema/hedgehog-just-wants-a-balloon",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "This Hedgehog Just Wants ONE Balloon 🎈🦔",
+      "description": "Three balloons. Three pops. Then his friend had an idea with marshmallows.\n\nWait for the one that cannot pop.\n\nOriginal 3D animation with original music and sound effects.\n\n#hedgehog #kitten #duckling #cuteanimals #shorts",
+      "tags": [
+        "hedgehog",
+        "balloon",
+        "marshmallow",
+        "duckling",
+        "kitten",
+        "cute animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "hedgehog-just-wants-a-balloon.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/hedgehog-just-wants-a-balloon-95de9528.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/hedgehog-just-wants-a-balloon-thumbnail-8c739b07.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 23610245,
+      "sha256": "95de9528d9925760eb7873cd932e2903779d38649e7641fb8e1973439b595381",
+      "metadata_path": "deliverables/pocket-paws-cinema/hedgehog-just-wants-a-balloon/metadata.md",
+      "ready_at": "2026-12-29T13:42:28Z"
     }
   ],
   "uploaded": [],
