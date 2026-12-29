@@ -115,6 +115,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Baguette Won't Fit in the Photo | Snack Shift | Short | Claude | Claimed | | |
 | Everyone Makes a Face at Lemon | Snack Shift | Short | Claude | Claimed | | |
 | Does the Fridge Light Really Turn Off? | Snack Shift | Short | Claude | Claimed | | |
+| Something Is in Every One of Pip's Selfies | Pip in Orbit | Short | Claude | Claimed | | |
 
 ### Statuses
 
