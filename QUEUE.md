@@ -171,6 +171,12 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Cow Thinks It Is a Lap Cat | Pocket Paws Cinema | Short | Claude | Claimed | | A cow copies the cat all day. |
 | Which Arm Is Holding the Treasure? | Reef Riddles | Short | Claude | Claimed | | Trace the tangled octopus arm. |
 | One Thing Changes Every Time a Bubble Passes | Reef Riddles | Short | Claude | Claimed | | Spot-the-change riddle, three rounds. |
+| xQc Lost This Chess Game in 6 Moves. Can You Save It? | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
+| A Million People Shared One Controller. Here's What Happened. | Stream After Hours | Short | Claude | Claimed | | |
+| A Court Ordered This Movie Destroyed. You Can Still Watch It. | Worth a Watch | Short | Claude | Claimed | | |
+| He Broke His Neck on This Stunt and Finished the Scene | Worth a Watch | Short | Claude | Claimed | | |
+| 435,000 People Watched This Stream. The Number Is Missing Something. | The Context Cut | Short | Claude | Claimed | | |
+| Goal or No Goal? The Camera Is Lying to You. | Clip Court | Short | Claude | Claimed | | |
 
 ### Statuses
 
