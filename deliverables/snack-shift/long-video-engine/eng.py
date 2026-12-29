@@ -13,7 +13,7 @@ def _bot():
         a=skia.Image.open(SP+'p_'+n+'.png').toarray()[...,3];r=np.where(a.max(1)>40)[0];o[n]=(r[-1]/a.shape[0]-.5)*h
     json.dump(o,open(f,'w'));return o
 BOT=_bot()
-COL=dict(chips='#ffd23f',cookie='#ffc27a',pop='#6cc0ff',pat='#ffee9a',dill='#b9e66a',icy='#ff9db4',egg='#fff1de',marge='#ff9a5c',mic='#7dffcf',dusty='#8fe3ff',toast='#f0c27c',donut='#ff9ccc',candy='#dba0ff',gummy='#8cf08c',corn='#ffb0a8',choco='#c9a4ff',juice='#ffb066',human='#ffffff')
+COL=dict(chips='#ffd23f',cookie='#ffc27a',pop='#6cc0ff',pat='#ffee9a',dill='#b9e66a',icy='#ff9db4',egg='#fff1de',marge='#ff9a5c',mic='#7dffcf',dusty='#8fe3ff',nova='#9fd4ff',kid='#ffd9a0',toast='#f0c27c',donut='#ff9ccc',candy='#dba0ff',gummy='#8cf08c',corn='#ffb0a8',choco='#c9a4ff',juice='#ffb066',human='#ffffff')
 #       open browY ang curve width o pupil
 EM=dict(neutral=(1,0,0,.35,1,0,1),happy=(1,.12,.05,1,1.35,.12,1.05),joy=(1.08,.3,.1,1.2,1.6,.55,1.1),worry=(1.08,.12,.6,-.5,1,.0,.85),angry=(.85,-.12,-.65,-.5,1.1,0,.95),
  shock=(1.35,.42,.25,-.1,.75,.75,.7),sleepy=(.42,-.02,.1,.2,.8,0,1),sad=(.8,.08,.75,-.9,1,0,1.1),smug=(.62,.1,-.2,.75,1.2,0,1),effort=(.5,-.15,-.55,-.7,1.4,.15,.9),calm=(.55,.08,.1,.6,1,0,1),dead=(.3,.0,.0,-.1,.8,0,1),plead=(1.2,.2,.8,-.35,.7,0,1.35),closed=(.06,.05,.1,.5,1,0,1))
@@ -145,7 +145,7 @@ class Stage:
     def frame(s,ns,m=1.,d=0,zmax=1.75,dy=0,dx=0,dt=0):
         X=[];Y=[]
         for n in ns.split():
-            a=s.A[n];x,y=s.fpt(a,s.t+dt);sc=a.sc.at(s.t);w=(PR[a.kind][0] if a.prop else 250 if a.kind!='dusty' else 460)*.5*sc;X+=[x-w,x+w];Y+=[y-2*a.hh*sc,y]
+            a=s.A[n];x,y=s.fpt(a,s.t+dt);sc=a.sc.at(s.t);w=(PR[a.kind][0] if a.prop else 250 if a.kind not in('dusty','nova') else 520)*.5*sc;X+=[x-w,x+w];Y+=[y-2*a.hh*sc,y]
         w,h=max(X)-min(X),max(Y)-min(Y);z=min(1650/(w+120),760/(h+130),zmax)*m
         return s.camto((max(X)+min(X))/2+dx,(max(Y)+min(Y))/2+45/z+dy,z,d)
     def cu(s,n,z=1.,d=0):
@@ -186,7 +186,7 @@ class Stage:
 # ---- speech
 VO={ # voice, speed, pitch
  'chips':('am_puck',1.12,1.10),'cookie':('am_liam',1.08,1.16),'pop':('am_fenrir',1.24,1.26),'popflat':('am_fenrir',.88,1.0),'pat':('am_onyx',.92,.94),'dill':('bm_lewis',.98,.90),'icy':('af_heart',1.03,1.17),'egg':('af_sky',1.2,1.24),'marge':('bf_emma',1.04,1.05),
- 'mic':('bm_george',.98,1.0),'dusty':('af_kore',.92,.86),'toast':('am_michael',.85,.92),'donut':('af_bella',1.08,1.12),'candy':('af_nicole',1.1,1.2),'gummy':('am_echo',1.05,1.2),'corn':('af_nova',1.15,1.15),'choco':('am_michael',1.0,.96),'juice':('af_river',1.1,1.1),'human':('am_eric',.95,.95)}
+ 'mic':('bm_george',.98,1.0),'dusty':('af_kore',.92,.86),'nova':('af_nicole',1.0,1.0),'toast':('am_michael',.85,.92),'donut':('af_bella',1.08,1.12),'candy':('af_nicole',1.1,1.2),'gummy':('am_echo',1.05,1.2),'corn':('af_nova',1.15,1.15),'choco':('am_michael',1.0,.96),'juice':('af_river',1.1,1.1),'human':('am_eric',.95,.95)}
 VOX=D+'/out/vo/';os.makedirs(VOX,exist_ok=True);NEED={}
 def tts(n,text,sp=1.):
     v,s,p=VO[n];key=hashlib.md5(f'{v}{s*sp:.3f}{p}{text}'.encode()).hexdigest()[:14];f=VOX+key+'.wav'
@@ -247,6 +247,10 @@ def face(c,m,yaw,lk,e,amp,t,seed,led=None,kind=''):
     op,by,ang,cv,mw,o,pu=e;s=m['s']*160;yw=math.radians(yaw);z=m['z']*160;cy=-(m['y']*158-z*.14);sy,cyw=math.sin(yw),math.cos(yw)
     b=(t+seed*.37)%3.7
     if b<.13 and op>.1:op=min(op,.08+abs(b-.065)*4)
+    if led and kind=='nova':
+        X=z*sy;gl=skia.MaskFilter.MakeBlur(skia.kSolid_BlurStyle,8)
+        for k in(-1,1):hh=max(5,58*op);c.drawRoundRect(skia.Rect.MakeXYWH(X+k*58*cyw-18+lk[0]*12,cy-22-hh/2+lk[1]*8,36,hh),18,18,P(led,1,MaskFilter=gl))
+        oo=amp*32;cc=cv*14;w=36*cyw;p=skia.Path();p.moveTo(X-w,cy+38-cc*.4);p.quadTo(X,cy+38+cc,X+w,cy+38-cc*.4);p.quadTo(X,cy+38+cc+oo*1.7,X-w,cy+38-cc*.4);c.drawPath(p,P(led,1,Style=skia.Paint.kStrokeAndFill_Style,StrokeWidth=7,StrokeJoin=skia.Paint.kRound_Join,MaskFilter=gl));return
     if led:
         for k in(-1,1):
             x=k*m['gap']*s*cyw+z*sy;hh=max(3,16*op)
@@ -277,7 +281,7 @@ def draw_actor(c,a,t,cf,S):
         if q<=t<q+d:x+=math.sin(t*95)*m;r+=math.sin(t*83)*m*.25
     sq*=1+.028*amp+(.008*math.sin(t*2.6+a.seed) if not a.prop else 0);sx,sy=a.sx.at(t)/math.sqrt(sq),a.sy.at(t)*sq;h=a.hh*sc
     if a.kind!='mic' and y in(FL,CT,TOP,*SH) and not a.pin.at(t):
-        w=(PR[a.kind][0]*.42 if a.prop else 78 if a.kind!='dusty' else 210)*sc*max(.4,1-lf/500);c.drawOval(skia.Rect.MakeLTRB(x-w,y-9,x+w,y+13),P('#0a0c20',.42*max(.25,1-lf/400),MaskFilter=SHB))
+        w=(PR[a.kind][0]*.42 if a.prop else 78 if a.kind not in('dusty','nova') else 240)*sc*max(.4,1-lf/500);c.drawOval(skia.Rect.MakeLTRB(x-w,y-9,x+w,y+13),P('#0a0c20',.42*max(.25,1-lf/400),MaskFilter=SHB))
     c.save()
     if a.clip is not None:c.clipRect(skia.Rect.MakeLTRB(-9999,-9999,9999,a.clip))
     kd=a.kind
@@ -296,7 +300,7 @@ def draw_actor(c,a,t,cf,S):
         lean=0
         c.translate(x,y-lf);c.rotate(r) if abs(r)<60 else (c.translate(0,-h),c.rotate(r),c.translate(0,h));c.scale(sc*sx,sc*sy);c.translate(0,-a.hh)
     yaw=a.yaw.at(t);k=int(round(yaw/15)*15);spr(c,f'c_{a.kind}_{k}',skia.Rect.MakeXYWH(-R/2,-R/2,R,R),cf)
-    f=dict(m['f']);f['gap']*=1;face(c,f,yaw,a.lk.at(t),a.face.at(t),amp,t,a.seed,a.led.at(t) if a.kind=='dusty' else None,a.kind);c.restore()
+    f=dict(m['f']);f['gap']*=1;face(c,f,yaw,a.lk.at(t),a.face.at(t),amp,t,a.seed,a.led.at(t) if a.kind=='dusty' else '#8fd0ff' if a.kind=='nova' else None,a.kind);c.restore()
 CER=['#e8344e','#2378ff','#4fbf4a','#b04dff','#ffcf3f']
 def particles(c,S,t,layer):
     for t0,k,x,y,d,n,o in S.part:
@@ -414,6 +418,7 @@ def filmlook(c,S,t):
         for i in range(7):
             a,b=rnd(int(t*12),i),rnd(int(t*12),i+20);c.drawCircle(a*W,128+b*(H-256),1.5+2.5*rnd(int(t*12),i+40),P('#fff',.35))
 def micro(c,S,t,a):
+    if getattr(S,'micoff',None) and S.micoff.at(t):return
     c.save();c.translate(2680,-1158);amp=a.amp(t) if a else 0;e=a.face.at(t) if a else EM['sleepy'];lk=a.lk.at(t) if a else (0,0);G='#7dffcf';op=max(.06,e[0]*.9)
     b=(t+1.3)%4.1;op=op if b>.13 else .08;gl=skia.MaskFilter.MakeBlur(skia.kSolid_BlurStyle,8)
     if a:
