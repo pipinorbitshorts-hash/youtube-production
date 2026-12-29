@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:15:09Z",
+  "updated_at": "2026-12-29T18:15:25Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5175,6 +5175,35 @@
       "sha256": "3f986c29257bca4a93707318af82b06274860935e57d5bd853becfbe3f018283",
       "metadata_path": "deliverables/snack-shift/the-magic-trick-worked-too-well/metadata.md",
       "ready_at": "2026-12-29T18:15:08Z"
+    },
+    {
+      "id": "snack-shift/nobody-touch-the-wet-paint",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Nobody Touch the Wet Paint 🎨🍪 #Shorts",
+      "description": "The sign was very clear. Cookie had one question.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "wet paint",
+        "funny animation",
+        "snacks",
+        "cookie",
+        "donut",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "nobody-touch-the-wet-paint.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/nobody-touch-the-wet-paint-4d654c63.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/nobody-touch-the-wet-paint-thumbnail-2ee7de9e.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 7070535,
+      "sha256": "4d654c63a4ce8d6774f5f8833ba710dfb951a879a1c91f34381fe0f81b2940cc",
+      "metadata_path": "deliverables/snack-shift/nobody-touch-the-wet-paint/metadata.md",
+      "ready_at": "2026-12-29T18:15:25Z"
     }
   ],
   "uploaded": [
