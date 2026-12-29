@@ -164,7 +164,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Snacks Found Themselves in the Box | Snack Shift | Short | Claude | In production | | |
 | Cookie Hired a Bodyguard 🕶️🍪 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-hired-a-bodyguard-b9305281.mp4), [details](deliverables/snack-shift/cookie-hired-a-bodyguard/metadata.md). Sound checked by levels and timing, not by ear |
 | Gum Blew a Bubble Too Big 🎈 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/gum-blew-a-bubble-too-big-6ed1e60b.mp4), [details](deliverables/snack-shift/gum-blew-a-bubble-too-big/metadata.md). Sound checked by levels and timing, not by ear |
-| This Candle Will Not Go Out | Snack Shift | Short | Claude | Claimed | | |
+| This Candle Will Not Go Out 🕯️🧁 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/this-candle-will-not-go-out-862fd324.mp4), [details](deliverables/snack-shift/this-candle-will-not-go-out/metadata.md). Sound checked by levels and timing, not by ear |
 | The Hedgehog Just Wants a Balloon | Pocket Paws Cinema | Short | Claude | Claimed | | Marshmallows on the spines, then a duckling gets hungry. |
 | Which Puppy Is Real? | Pocket Paws Cinema | Short | Claude | Claimed | | Spot the real puppy among the plush toys. |
 | Five Penguins, One Umbrella | Pocket Paws Cinema | Short | Claude | Claimed | | Squeezing in from the rain. |
