@@ -25,7 +25,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Elevator Puzzle | Vertical Replay | Short | ChatGPT | Claimed | | Working title. |
 | Pip Stopped. His Footprints Didn't 👣🌙 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-footprints-db97173d.mp4), [details](deliverables/pip-in-orbit/pip-footprints/metadata.md). Sound checked by levels and timing, not by ear. |
 | The Moon Fox Brought Back the Wrong Helmet | Pip in Orbit | Short | Claude | Claimed | | |
-| The Cookie Rolls Back Up the Ramp | Snack Shift | Short | Claude | Claimed | | |
+| The Cookie Rolls Back Up the Ramp | Snack Shift | Short | Claude | In production | | |
 | The Last Fry Won't Fit in the Box 🍟 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/last-fry-wont-fit-71cae11f.mp4), [details](deliverables/snack-shift/last-fry-wont-fit/metadata.md). Sound checked by levels and timing, not by ear. |
 | The Final Round That Rewards Second Place | Game Show Blueprint | Short | Claude | Claimed | | |
 | Destiny and Ben Shapiro Got the Same Question. Here's the Split. | Destiny Debate Fan Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/destiny-debate-fan-review/destiny-and-ben-shapiro-got-the-same-question-heres-the-split-7216c198.mp4), [details](deliverables/destiny-debate-fan-review/destiny-and-ben-shapiro-got-the-same-question-heres-the-split/metadata.md) |
