@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:38:41Z",
+  "updated_at": "2026-12-29T09:39:45Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2610,6 +2610,35 @@
       "sha256": "1e661726127e159774fb1413f288f1bd9e1f831370f1915c5eb16a39736c201e",
       "metadata_path": "deliverables/pip-in-orbit/pips-tiny-neighbor-baked-a-pie/metadata.md",
       "ready_at": "2026-12-29T09:38:41Z"
+    },
+    {
+      "id": "snack-shift/eat-me-first-note",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "The Note Says EAT ME FIRST 🍪📝 #Shorts",
+      "description": "One sticky note says EAT ME FIRST, and nobody on this counter wants to be holding it when the sun comes up.\n\nSnack Shift: what the snacks get up to when the kitchen closes. Original animation, music and sound effects.\n\n#animation #funny #shorts",
+      "tags": [
+        "snack shift",
+        "animation",
+        "funny",
+        "cookie",
+        "cartoon",
+        "snacks"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "eat-me-first-note.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/eat-me-first-note-299e37bc.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Snack Shift/eat-me-first-note.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/eat-me-first-note-thumbnail-ed9a6d9a.jpg",
+      "duration_seconds": 33.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6650172,
+      "sha256": "299e37bc4a65ce4cfb0a48a760beee983aef745235d450a71a16bb2a9efbe65d",
+      "metadata_path": "deliverables/snack-shift/eat-me-first-note/metadata.md",
+      "ready_at": "2026-12-29T09:39:44Z"
     }
   ],
   "uploaded": [],
