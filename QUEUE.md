@@ -36,7 +36,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | What Changed Just Before the Clip? | Clip Court | Short | Claude | In production | | |
 | Two Reactions to the Same Reveal | Reaction Room Shorts | Short | Claude | Claimed | | |
 | What Makes an Opening Scene Worth Watching? | Worth a Watch | Short | Claude | In production | | |
-| Which Door Opens First? | Vertical Replay | Short | Claude | Claimed | | |
+| Which Door Opens First? 🚪 Only One Pipe Works | Vertical Replay | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/which-door-opens-first-only-one-pipe-works-aad5025d.mp4), [details](deliverables/vertical-replay/which-door-opens-first-only-one-pipe-works/metadata.md) |
 | The Shortcut That Skips the Checkpoint | Checkpoint Chaos | Short | Claude | Claimed | | |
 | Find the Fish Before It Moves | Reef Riddles | Short | Claude | Claimed | | |
 | The Antenna That Only Works in Shadow | Orbit Repair Live | Short | Claude | In production | | |

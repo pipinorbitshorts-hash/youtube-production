@@ -1,0 +1,63 @@
+1
+00:00:00,080 --> 00:00:02,357
+Which door
+opens first?
+
+2
+00:00:02,477 --> 00:00:03,951
+Red: shortest pipe
+
+3
+00:00:04,051 --> 00:00:05,404
+Yellow: longest pipe
+
+4
+00:00:05,504 --> 00:00:07,050
+Green: up and over
+
+5
+00:00:07,170 --> 00:00:09,138
+Tank full =
+door opens
+
+6
+00:00:09,238 --> 00:00:10,103
+Lock it in!
+
+7
+00:00:13,303 --> 00:00:14,031
+WATER ON!
+
+8
+00:00:14,781 --> 00:00:16,023
+Red is
+already stuck
+
+9
+00:00:16,373 --> 00:00:17,909
+Green climbs…
+and stops
+
+10
+00:00:19,409 --> 00:00:20,282
+YELLOW WINS!
+
+11
+00:00:21,382 --> 00:00:24,927
+Water won't climb
+above its own tank
+
+12
+00:00:25,047 --> 00:00:26,810
+Green's pipe goes
+over the line
+
+13
+00:00:26,960 --> 00:00:29,679
+Handle crossways
+means shut
+
+14
+00:00:29,829 --> 00:00:32,074
+Longest pipe.
+Only open road.
