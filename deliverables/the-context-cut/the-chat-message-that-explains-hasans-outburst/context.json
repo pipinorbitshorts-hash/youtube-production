@@ -1,0 +1,46 @@
+{
+ "voice": 3,
+ "lines": [
+  {
+   "id": "c1",
+   "text": "A streamer snaps at a viewer. Looks bad, right? Now rewind.",
+   "gap": 0.6
+  },
+  {
+   "id": "c2",
+   "text": "July 27th, 2022. Hasan Piker is live, watching C-SPAN coverage of gun violence, with about 36,000 people in the room.",
+   "say": "July twenty-seventh, twenty twenty-two. Hassahn Piker is live, watching C-SPAN coverage of gun violence, with about thirty-six thousand people in the room."
+  },
+  {
+   "id": "c3",
+   "text": "One viewer keeps sending the same question. Do you own guns?",
+   "gap": 0.5
+  },
+  {
+   "id": "c4",
+   "text": "He calls it spam, and then he gives a reason."
+  },
+  {
+   "id": "c5",
+   "text": "A responsible owner, he argues, wouldn't tell 36,000 people whether they have a gun, or how it's stored.",
+   "say": "A responsible owner, he argues, wouldn't tell thirty-six thousand people whether they have a gun, or how it's stored.",
+   "gap": 0.4
+  },
+  {
+   "id": "c6",
+   "text": "So what did the chat message change?",
+   "gap": 0.25
+  },
+  {
+   "id": "c7",
+   "text": "Without it, he's yelling at a fan. With it, he's refusing a personal security question he'd been asked again and again.",
+   "gap": 0.35
+  },
+  {
+   "id": "c8",
+   "text": "You can still think he was too harsh. But now you're judging the whole exchange."
+  }
+ ],
+ "speed": 1.12,
+ "tail": 1.0
+}
