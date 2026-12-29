@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:20:15Z",
+  "updated_at": "2026-12-29T09:21:08Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1742,6 +1742,38 @@
       "sha256": "c9d692eb447624dbc9828304a218002eeb5eca6d687e986e65a99e853d4ce57a",
       "metadata_path": "deliverables/snack-shift/butter-both-sides/metadata.md",
       "ready_at": "2026-12-29T09:20:14Z"
+    },
+    {
+      "id": "snack-shift/something-huge-is-in-the-kitchen",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Something Huge Is in the Kitchen 👹 #Shorts",
+      "description": "The shadow had claws. Then it had a second head.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "shadow",
+        "monster",
+        "cat",
+        "funny animation",
+        "snacks",
+        "3d animation",
+        "cartoon",
+        "snack shift",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "something-huge-is-in-the-kitchen.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/something-huge-is-in-the-kitchen-6893ca89.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/something-huge-is-in-the-kitchen-thumbnail-a300c8f1.jpg",
+      "duration_seconds": 35.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 16473416,
+      "sha256": "6893ca89fc5fd871f96d5b0def47ec6c352cb57cc339cd81fe0689232ec56e75",
+      "metadata_path": "deliverables/snack-shift/something-huge-is-in-the-kitchen/metadata.md",
+      "ready_at": "2026-12-29T09:21:07Z"
     }
   ],
   "uploaded": [],
