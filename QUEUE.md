@@ -197,6 +197,12 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Babysat the Wrong Egg | Pip in Orbit | Short | Claude | Claimed | | |
 | Moon Fox Does Not Understand Fetch | Pip in Orbit | Short | Claude | In production | | |
 | Pantry vs. Fridge: The Midnight Games | Snack Shift | Long, 15+ min | Claude | Claimed | | Long story 5: a snack sports night, a golden cup, and the juice box on neither team. |
+| The Stick Does Not Fit Through the Door | Pocket Paws Cinema | Short | Claude | Claimed | | A dog, a very long stick, and a kitten with a better idea. |
+| The Goldfish Goes for a Walk | Pocket Paws Cinema | Short | Claude | Claimed | | A bowl on wheels and a helpful cat. |
+| The Duckling Picked the Wrong Mom | Pocket Paws Cinema | Short | Claude | Claimed | | A duckling follows a dog everywhere. |
+| The Kitten Disappears in the Snow | Pocket Paws Cinema | Short | Claude | Claimed | | First snow day, only the ears show. |
+| Whose Shadow Is This? | Reef Riddles | Short | Claude | Claimed | | Four shadows, with a trick at the end. |
+| One Turtle Taxi, Three Bad Passengers | Reef Riddles | Short | Claude | Claimed | | A crossing puzzle: who can be left alone with whom? |
 
 ### Statuses
 
