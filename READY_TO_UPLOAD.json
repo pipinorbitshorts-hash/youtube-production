@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:46:47Z",
+  "updated_at": "2026-12-29T13:03:48Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2968,6 +2968,35 @@
       "sha256": "c276fed4794476ec311ef284ed84868c682f70faf6e11502c19abced0203f8d6",
       "metadata_path": "deliverables/snack-shift/cookie-five-seconds/metadata.md",
       "ready_at": "2026-12-29T09:46:46Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-one-bar-signal",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Needs One Bar of Signal 📶🌙 #Shorts",
+      "description": "Pip only needs one bar of signal. It is a little higher up. So is the next one.\n\nPip in Orbit: small astronaut, big ideas. Original animation, music and sound effects.\n\n#animation #space #shorts",
+      "tags": [
+        "pip in orbit",
+        "animation",
+        "funny",
+        "space",
+        "astronaut",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-one-bar-signal.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-one-bar-signal-00326014.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-one-bar-signal.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-one-bar-signal-thumbnail-480ba27a.jpg",
+      "duration_seconds": 33.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6702855,
+      "sha256": "003260140f37b2d5ad0be173ac3880139beb238701eb3070b22b114269f080ab",
+      "metadata_path": "deliverables/pip-in-orbit/pip-one-bar-signal/metadata.md",
+      "ready_at": "2026-12-29T13:03:47Z"
     }
   ],
   "uploaded": [],
