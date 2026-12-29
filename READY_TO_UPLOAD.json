@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:39:32Z",
+  "updated_at": "2026-12-29T13:41:38Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4793,6 +4793,38 @@
       "sha256": "5a68e384fd4d9e5d4e41dbc99ffc1b682c2cd62c603c931bbe882cd4d2cabdd8",
       "metadata_path": "deliverables/pip-in-orbit/pip-slipped-and-never-landed/metadata.md",
       "ready_at": "2026-12-29T13:39:32Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-ordered-a-planet-by-mail",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Ordered a Planet by Mail",
+      "description": "Pip ordered a planet, and a pebble showed up.\nThe instructions only say: just add water.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "planet",
+        "mail order",
+        "just add water",
+        "robot",
+        "space",
+        "animation",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "ordered-a-planet-by-mail.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-ordered-a-planet-by-mail-b3a7cdc6.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/ordered-a-planet-by-mail.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-ordered-a-planet-by-mail-thumbnail-2e118632.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14448551,
+      "sha256": "b3a7cdc681d570fe713bcd3fabd0ea1cbeeee47995b3e35f2ee65790f7d6e781",
+      "metadata_path": "deliverables/pip-in-orbit/pip-ordered-a-planet-by-mail/metadata.md",
+      "ready_at": "2026-12-29T13:41:37Z"
     }
   ],
   "uploaded": [],
