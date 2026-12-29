@@ -211,6 +211,10 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Grape Wants to Ride the Seesaw 🍇🍉 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/grape-wants-to-ride-the-seesaw-276081d9.mp4), [details](deliverables/snack-shift/grape-wants-to-ride-the-seesaw/metadata.md). Sound checked by levels and timing, not by ear |
 | The Elevator Is Too Heavy | Snack Shift | Short | Claude | Claimed | | |
 | Nobody Beats This Can at Staring | Snack Shift | Short | Claude | Claimed | | |
+| Pip Gave a Planet a Haircut | Pip in Orbit | Short | Claude | Claimed | | |
+| The Quietest Planet in Space | Pip in Orbit | Short | Claude | Claimed | | |
+| Pip Got the Wrong Legs | Pip in Orbit | Short | Claude | Claimed | | |
+| Everyone Came Dressed as Pip | Pip in Orbit | Short | Claude | Claimed | | |
 
 ### Statuses
 
