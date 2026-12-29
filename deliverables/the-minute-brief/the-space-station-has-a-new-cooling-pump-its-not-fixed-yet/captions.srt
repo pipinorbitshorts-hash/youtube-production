@@ -1,0 +1,75 @@
+1
+00:00:00,120 --> 00:00:01,640
+The space station just got a new
+
+2
+00:00:01,640 --> 00:00:03,976
+cooling pump. But the repair isn't finished.
+
+3
+00:00:04,326 --> 00:00:06,166
+On December 21st, one of its two
+
+4
+00:00:06,166 --> 00:00:08,609
+outside cooling loops shut down without warning.
+
+5
+00:00:08,829 --> 00:00:10,349
+NASA says the crew is safe, and
+
+6
+00:00:10,349 --> 00:00:11,891
+the other loop is working normally.
+
+7
+00:00:12,241 --> 00:00:14,321
+On Christmas Eve, a stuck clamp blocked
+
+8
+00:00:14,321 --> 00:00:15,475
+the first repair attempt.
+
+9
+00:00:15,695 --> 00:00:18,495
+On Sunday, December 27th, two astronauts freed
+
+10
+00:00:18,495 --> 00:00:19,935
+it, pulled out the failed pump, and
+
+11
+00:00:19,935 --> 00:00:22,015
+installed a spare. That took six hours
+
+12
+00:00:22,015 --> 00:00:22,886
+and nine minutes.
+
+13
+00:00:23,236 --> 00:00:25,556
+Still to do: connect four fluid lines.
+
+14
+00:00:25,556 --> 00:00:27,636
+NASA set the third spacewalk for no
+
+15
+00:00:27,636 --> 00:00:29,759
+earlier than Tuesday, December 29th.
+
+16
+00:00:29,979 --> 00:00:31,499
+And the open question: when does the
+
+17
+00:00:31,499 --> 00:00:33,819
+loop come back? As of December 28th,
+
+18
+00:00:33,819 --> 00:00:35,419
+NASA had not reported it back in
+
+19
+00:00:35,419 --> 00:00:35,949
+service.
