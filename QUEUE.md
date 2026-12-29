@@ -63,6 +63,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Donut Went Looking for Its Middle | Snack Shift | Short | Claude | Claimed | | |
 | Choco Sat in the Sun Too Long | Snack Shift | Short | Claude | Claimed | | |
 | Six Faults on Station Nine | Orbit Repair Live | Long, 15+ min | Claude | Claimed | | |
+| The Dog Taught Him to Fetch | Pocket Paws Cinema | Short | Claude | Claimed | | |
 
 ### Statuses
 
