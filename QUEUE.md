@@ -250,6 +250,11 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Flood Is the Elevator | Checkpoint Chaos | Short | Claude | Claimed | | |
 | The Mirror Is Empty. Don't Move Over Yet. | Bend Review | Short | Claude | Claimed | | |
 | The Pixel War: When Streamers Fought Over One Canvas | Stream After Hours | Long, 15+ min | Claude | Claimed | | r/place 2022, streamers and their crowds against small communities. Own pixel simulation, everything redrawn. |
+| The Hamster Hid Everything in His Cheeks | Pocket Paws Cinema | Short | Claude | Claimed | | Peanut, carrot, ball, teapot. Then a sneeze. |
+| The Bee Keeps Picking the Wrong Flower | Pocket Paws Cinema | Short | Claude | Claimed | | None of these are flowers. |
+| The Dog Met the Dog in the Mirror | Pocket Paws Cinema | Short | Claude | Claimed | | The reflection stops copying. |
+| There Is an Octopus in This Picture | Reef Riddles | Short | Claude | Claimed | | Camouflage hunt, three rounds. |
+| Guess Which Turtle Wins the Race | Reef Riddles | Short | Claude | Claimed | | Three lanes, three problems, pick before the finish. |
 
 ### Statuses
 
