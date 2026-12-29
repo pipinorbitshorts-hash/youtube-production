@@ -1,0 +1,47 @@
+1
+00:00:00,500 --> 00:00:02,246
+That parked car
+told you
+
+2
+00:00:02,746 --> 00:00:05,032
+Four parked cars.
+One will pull out
+
+3
+00:00:05,432 --> 00:00:07,165
+Same view
+the driver had
+
+4
+00:00:08,365 --> 00:00:09,239
+Which one moves?
+
+5
+00:00:12,839 --> 00:00:13,590
+Car 3
+
+6
+00:00:13,990 --> 00:00:16,394
+2 is blinking, but
+nobody's inside
+
+7
+00:00:16,694 --> 00:00:19,042
+3: wheels turned,
+driver inside
+
+8
+00:00:19,392 --> 00:00:21,805
+Same street.
+Ease off, leave room
+
+9
+00:00:24,205 --> 00:00:25,228
+You even get
+a wave
+
+10
+00:00:25,528 --> 00:00:26,648
+Look at the
+wheels first
