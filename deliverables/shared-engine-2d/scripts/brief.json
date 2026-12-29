@@ -1,42 +1,45 @@
 {
  "voice": 3,
+ "speed": 1.14,
+ "tail": 0.9,
  "lines": [
   {
    "id": "b1",
-   "text": "The space station just got a new cooling pump. But the repair isn't finished.",
+   "text": "The space station's cooling is fixed. It took three spacewalks.",
    "gap": 0.35
   },
   {
    "id": "b2",
    "text": "On December 21st, one of its two outside cooling loops shut down without warning.",
+   "gap": 0.26,
    "say": "On December twenty-first, one of its two outside cooling loops shut down without warning."
   },
   {
    "id": "b3",
-   "text": "NASA says the crew is safe, and the other loop is working normally.",
+   "text": "NASA said the crew was safe, and the station kept running on the other loop.",
    "gap": 0.35
   },
   {
    "id": "b4",
-   "text": "On Christmas Eve, a stuck clamp blocked the first repair attempt."
+   "text": "On Christmas Eve, a stuck clamp blocked the first repair attempt.",
+   "gap": 0.26
   },
   {
    "id": "b5",
-   "text": "On Sunday, December 27th, two astronauts freed it, pulled out the failed pump, and installed a spare. That took six hours and nine minutes.",
-   "say": "On Sunday, December twenty-seventh, two astronauts freed it, pulled out the failed pump, and installed a spare. That took six hours and nine minutes.",
-   "gap": 0.35
+   "text": "On December 27th, two astronauts freed it, pulled out the failed pump, and installed a spare.",
+   "gap": 0.35,
+   "say": "On December twenty-seventh, two astronauts freed it, pulled out the failed pump, and installed a spare."
   },
   {
    "id": "b6",
-   "text": "Still to do: connect four fluid lines. NASA set the third spacewalk for no earlier than Tuesday, December 29th.",
-   "say": "Still to do: connect four fluid lines. NASA set the third spacewalk for no earlier than Tuesday, December twenty-ninth."
+   "text": "On Tuesday, December 29th, they went back out and connected four coolant lines. Then Mission Control started the new pump.",
+   "gap": 0.3,
+   "say": "On Tuesday, December twenty-ninth, they went back out and connected four coolant lines. Then Mission Control started the new pump."
   },
   {
    "id": "b7",
-   "text": "And the open question: when does the loop come back? As of December 28th, NASA had not reported it back in service.",
-   "say": "And the open question: when does the loop come back? As of December twenty-eighth, NASA had not reported it back in service."
+   "text": "Three minutes later, the loop was back in service. Still an open question: why the old pump's circuit breaker tripped in the first place.",
+   "gap": 0.26
   }
- ],
- "speed": 1.14,
- "tail": 0.9
+ ]
 }

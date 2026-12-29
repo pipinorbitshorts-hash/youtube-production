@@ -18,16 +18,16 @@ def rewind(t,d=.5):S(sweep(1800,200,d)*env(d,.02,1.5),t,.25);S(whoosh(d),t,.6)
 P1=[(57,MIN),(53,MAJ),(48,MAJ),(55,MAJ)];P2=[(60,MAJ),(57,MIN),(53,MAJ),(55,MAJ)];P3=[(50,MIN),(46,MAJ),(53,MAJ),(48,MAJ)]
 pa=[[0,None,1,2,None,1,3,None],[2,None,1,0,None,2,1,None]];pb=[[0,2,None,1,3,None,2,1],[1,None,2,3,None,2,0,None]];pc=[[0,None,None,2,None,None,1,None]]
 def brief():
-    M.song(112,P1,0,D,pa,g=.7,hatg=.07);S(whoosh(.7),0,.7);S(thud(),.72,1);S(bell(880,.6),.75,.25);stampfx(at('b1',"isn't")-.15)
+    M.song(112,P1,0,D,pa,g=.7,hatg=.07);S(whoosh(.7),0,.7);S(thud(),.72,1);S(bell(880,.6),.75,.25);stampfx(at('b1','fixed')-.1)
     S(whoosh(.4),t0('b2')-.1,.5);S(sweep(420,60,.9)*env(.9,.02,2),at('b2','shut')-.05,.5)
     for i in range(2):S(np.sin(2*np.pi*660*T(.16))*env(.16,.01,2),at('b2','shut')+.35+i*.3,.16)
     S(bell(1046,.7),at('b3','safe'),.22);S(whoosh(.35),t0('b4')-.1,.5)
     for i in range(4):S(squeak(.1,300,420),at('b4','stuck')+i*.11,.2)
     stampfx(at('b4','blocked')-.1);S(whoosh(.35),t0('b5')-.1,.5);S(squeak(.2,500,1100),at('b5','freed'),.25);S(whoosh(.9),at('b5','pulled')-.1,.7);S(whoosh(.5),at('b5','installed')-.4,.5);S(thud(),at('b5','installed')+.25,.9);S(bell(880,.6),at('b5','installed')+.3,.25)
-    for i in range(12):tick(at('b5','six')-.1+i*.09,.18)
-    for i in range(4):S(pop(.1,360+i*60),at('b6','four')-.1+i*.16,.4,-.5+.33*i)
+    for i in range(4):S(pop(.1,360+i*60),at('b6','connected')+.2+i*.28,.4,-.5+.33*i)
+    S(whoosh(.6),at('b6','started')-.2,.5);S(bell(880,.8),at('b6','started'),.25)
     S(whoosh(.35),t0('b7')-.1,.5)
-    for i,x in enumerate((0,.25,.6,.95)):S(pop(.09,480 if i<2 else 340),t0('b7')+x,.35)
+    for i,x in enumerate((t0('b7'),t0('b7')+.25,at('b7','back')-.1,at('b7','question')-.2)):S(pop(.09,480 if i<3 else 340),x,.35)
 def xqc():
     M.song(96,P1,0,t0('x3'),pc,g=.8,hatg=.06);M.song(128,P1,t0('x4'),t0('x6')-.05,pa,g=.75,hatg=.06);M.song(110,P2,t0('x6')+.5,D,pb,g=.8,hatg=.07)
     mv=lambda t,g=.6:(S(thud(.12,260),t+.2,g),S(click(),t+.2,g*.8))

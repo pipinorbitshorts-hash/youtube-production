@@ -1,23 +1,21 @@
 V={}
 def v(k,queue,channel,handle,title,desc,tags,sources,notes):V[k]=dict(queue=queue,channel=channel,handle=handle,title=title,desc=desc.strip(),tags=tags,sources=sources,notes=notes)
 FAN="Fan commentary. Not affiliated with or endorsed by {}. All visuals are original drawings, with no stream footage. Narration is a synthetic voice."
-v('brief',"Sourced news update, 30 to 45 seconds","The Minute Brief","@TheMinuteBriefShorts","The Space Station Has a New Cooling Pump. It's Not Fixed Yet.","""
-Information as of December 28, 2026. One of the International Space Station's two external cooling loops shut down on December 21. Astronauts installed a spare pump on December 27. Four fluid lines still had to be connected on a third spacewalk, planned for no earlier than December 29.
+v('brief',"The Space Station Has a New Cooling Pump. It's Not Fixed Yet.","The Minute Brief","@TheMinuteBriefShorts","It Took 3 Spacewalks to Fix the Space Station's Cooling","""
+Information as of December 29, 2026. One of the International Space Station's two external cooling loops shut down on December 21. Astronauts installed a spare pump on December 27 and connected its four coolant lines on December 29. Mission Control then started the pump, and the loop is back in service.
 
-Confirmed: the spare pump is installed, the crew is safe and Loop A is working.
-Still open: when Loop B returns to service.
+Still open: why the old pump's circuit breaker tripped.
 
 Sources:
-NASA, spacewalk coverage: https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/
-NASA, second spacewalk: https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/
-CBS News: https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/
+NASA, December 29: https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/
+SpaceQ, December 29: https://spaceq.ca/kutryk-fifth-spacewalk-iss-cooling-pump/
+NASA, December 27: https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/
 
 Illustration is original and not to scale. Narration is a synthetic voice.
 #space #nasa #news""","space station,NASA,ISS,spacewalk,news",[
-"NASA advisory M26-098 (updated Dec 27): loop shut down Dec 21, crew safe, Loop A normal, third spacewalk no earlier than Dec 29",
-"NASA station blog, Dec 27: stuck clamp on Dec 24, freed Dec 27, spare installed, 6 h 9 min",
-"CBS News and NASA Watch: four fluid lines remain for the third spacewalk"],
-"TIME SENSITIVE: accurate as of Dec 28. The third spacewalk was planned for Dec 29, 7:30 a.m. EST. If it has finished, check NASA's station blog before uploading and add the result as the first line of the description, or ask Claude for an updated version.")
+"SpaceQ, Dec 29: spacewalk 104 ran 7:06 a.m. to 1:33 p.m. EST; four lines connected; pump started 12:27 p.m.; Loop B in service three minutes later; NASA says it is operating normally; cause of the breaker trip not determined",
+"NASA station blog, Dec 27: stuck clamp on Dec 24, freed Dec 27, spare installed"],
+"Replaces the Dec 28 version, which was never uploaded.")
 v('xqc',"The Move That Saved the Endgame","xQc Game Tape Fan Review","@xQcGameTapeFanReview","Four Moves Lose. xQc Found the One That Wins.","""
 King and pawn against king and pawn, White to move, five legal moves. Running the pawn loses. xQc's quiet king step wins. Can you see why before the answer?
 
