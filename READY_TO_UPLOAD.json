@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T08:52:34Z",
+  "updated_at": "2026-12-29T08:52:44Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -540,6 +540,36 @@
       "sha256": "71cae11f6f81d393ca274ad943b6d0fd1a86852d3a8e9fbf0ae75d5d7a3bb062",
       "metadata_path": "deliverables/snack-shift/last-fry-wont-fit/metadata.md",
       "ready_at": "2026-12-29T08:52:33Z"
+    },
+    {
+      "id": "pocket-paws-cinema/mama-duck-counted-one-too-many",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "Mama Duck Counted SIX Ducklings... She Has Five 🦆",
+      "description": "Mama has five ducklings. So why does she keep counting six?\n\nStay for the second count at the pond.\n\nOriginal 3D animation with original music and sound effects.\n\n#duckling #kitten #animation #shorts",
+      "tags": [
+        "duckling",
+        "kitten",
+        "mama duck",
+        "cute animals",
+        "funny animation",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "mama-duck-counted-one-too-many.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/mama-duck-counted-one-too-many-5c2243a9.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/mama-duck-counted-one-too-many-thumbnail-d3ee7b69.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 29775166,
+      "sha256": "5c2243a9b1f2335b4867d026f600c2302f399102274a179d54e85e589e99e30f",
+      "metadata_path": "deliverables/pocket-paws-cinema/mama-duck-counted-one-too-many/metadata.md",
+      "ready_at": "2026-12-29T08:52:40Z"
     }
   ],
   "uploaded": []

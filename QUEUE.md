@@ -48,7 +48,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Fridge Won't Close (four kitchen stories, one overnight problem) | Snack Shift | Long, 15+ min | Claude | In production | | |
 | Five Links: a full mock tournament with one sealed rule | Game Show Blueprint | Long, 15+ min | Claude | In production | | Working title. The best worst round wins, not second place. |
 | Who Keeps Pointing The Red Dot? 🔴🐱 | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/red-dot-had-an-owner-b1a6d5f9.mp4), [details](deliverables/pocket-paws-cinema/red-dot-had-an-owner/metadata.md) |
-| Mama Duck Counted One Too Many | Pocket Paws Cinema | Short | Claude | Claimed | | A kitten has joined the line of ducklings. |
+| Mama Duck Counted SIX Ducklings... She Has Five 🦆 | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/mama-duck-counted-one-too-many-5c2243a9.mp4), [details](deliverables/pocket-paws-cinema/mama-duck-counted-one-too-many/metadata.md) |
 | Something Dug Back | Pocket Paws Cinema | Short | Claude | Claimed | | A dog digs for its bone and a mole digs the other way. |
 | Keep Your Eye on the Pearl | Reef Riddles | Short | Claude | Claimed | | Octopus shell shuffle with a guess pause. |
 | Which Crab Is Lying? | Reef Riddles | Short | Claude | Claimed | | Three statements, one lie. |
