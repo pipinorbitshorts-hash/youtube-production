@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T23:03:10Z",
+  "updated_at": "2026-12-29T23:03:17Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -6073,6 +6073,36 @@
       "sha256": "2fc75e25e11a5a806c66b5b2e90e1449f4ad35f3b23b1fa9059c54f2dbae663e",
       "metadata_path": "deliverables/snack-shift/the-paper-plane-is-fully-booked/metadata.md",
       "ready_at": "2026-12-29T23:03:10Z"
+    },
+    {
+      "id": "odd-scene-studio/the-painting-had-one-empty-chair",
+      "channel": "Odd Scene Studio",
+      "handle": "@OddSceneStudioShorts",
+      "format": "Short",
+      "title": "The Painting Had One Empty Chair",
+      "description": "Six guests. Seven chairs. And someone who forgot to eat.\n\nOriginal 3D animation, music and sound.\n\n#animation #mystery #shortfilm #shorts",
+      "tags": [
+        "mystery",
+        "short film",
+        "animation",
+        "painting",
+        "museum",
+        "3d animation",
+        "surreal"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "odd-scene-painting-empty-chair.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/the-painting-had-one-empty-chair-7e1cb56d.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/the-painting-had-one-empty-chair-thumbnail-08374bc2.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 21587956,
+      "sha256": "7e1cb56dd14ef45ef73a045660fc92c9ef89be826236ef8ea8f2c5b4367c8791",
+      "metadata_path": "deliverables/odd-scene-studio/the-painting-had-one-empty-chair/metadata.md",
+      "ready_at": "2026-12-29T23:03:16Z"
     }
   ],
   "uploaded": [
