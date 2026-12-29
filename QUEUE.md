@@ -145,6 +145,11 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Floor Lies Every Third Step | Checkpoint Chaos | Short | Claude | Claimed | | |
 | First the Ball, Then What? | Bend Review | Short | Claude | Claimed | | |
 | Who Bit the Birthday Cake? | Snack Shift | Long, 15+ min | Claude | Claimed | | Long story 3: a pickle detective and a missing bite of cake. |
+| Sheep Number Four Refuses to Jump | Pocket Paws Cinema | Short | Claude | Claimed | | A dog tries counting sheep to fall asleep. |
+| The Cat Keeps Pushing Things Off the Table | Pocket Paws Cinema | Short | Claude | Claimed | | Everything keeps coming back. |
+| The Dog Versus the Robot Vacuum | Pocket Paws Cinema | Short | Claude | Claimed | | The kitten learns to drive it. |
+| Count the Crabs Before They Hide | Reef Riddles | Short | Claude | Claimed | | Counting puzzle with a trick in round three. |
+| Who Ate the Octopus's Lunch? | Reef Riddles | Short | Claude | Claimed | | Three suspects, three clues. |
 
 ### Statuses
 
