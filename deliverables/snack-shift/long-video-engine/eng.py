@@ -482,6 +482,9 @@ def draw(S,t,surf):
     fd=S.fade.at(t)
     if fd>0:c.drawRect(skia.Rect.MakeWH(W,H),P('#0b0e24',fd))
 def hud(c,S,t):
+    sc=getattr(S,'score',None)
+    if sc and S.hud.at(t) and not any(k[0]<=t<k[0]+k[1] for k in S.cards):
+        p,f=sc.at(t);tb=max([-9]+[x for x in sc.t if x<=t]);k=1+.18*max(0,1-(t-tb)/.6);c.save();c.translate(330,73);c.scale(k,k);c.drawRoundRect(skia.Rect.MakeXYWH(-290,-39,290,78),39,39,P('#d8323f',.92));c.drawRoundRect(skia.Rect.MakeXYWH(10,-39,290,78),39,39,P('#2467d6',.92));text(c,'PANTRY',-262,15,40,'#fff',0,0);text(c,str(p),-36,17,50,'#ffd23f',.5,0);text(c,str(f),46,17,50,'#ffd23f',.5,0);text(c,'FRIDGE',82,15,40,'#fff',0,0);c.restore()
     card=next((k for k in S.cards if k[0]<=t<k[0]+k[1]),None)
     if S.hud.at(t) and not card and S.batt.at(t) is not None and S.film.at(t)!='film':
         b=S.batt.at(t);k='#6cffb0' if b>40 else '#ffd23f' if b>15 else '#ff5a4a';c.drawRoundRect(skia.Rect.MakeXYWH(W-440,34,400,78),39,39,P('#14182f',.82));text(c,S.clock.at(t),W-412,90,46,'#fff',0,0);c.drawRoundRect(skia.Rect.MakeXYWH(W-262,56,84,34),7,7,P('#fff',1,Style=skia.Paint.kStroke_Style,StrokeWidth=5));c.drawRect(skia.Rect.MakeXYWH(W-176,66,7,14),P('#fff'));c.drawRect(skia.Rect.MakeXYWH(W-257,61,max(4,74*b/100),24),P(k));text(c,f'{b}%',W-155,88,40,k,0,0)
