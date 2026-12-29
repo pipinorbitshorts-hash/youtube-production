@@ -34,7 +34,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Last 30 Seconds That Changed the Result | Stream After Hours | Short | Claude | In production | | |
 | One Argument, Two Definitions of "Fair" | Argument Clinic | Short | Claude | Claimed | | |
 | What Changed Just Before the Clip? | Clip Court | Short | Claude | In production | | |
-| Two Reactions to the Same Reveal | Reaction Room Shorts | Short | Claude | Claimed | | |
+| It's a Ball. No, It's a Box. Who's Right? | Reaction Room Shorts | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/its-a-ball-no-its-a-box-whos-right-0cc34672.mp4), [details](deliverables/reaction-room-shorts/its-a-ball-no-its-a-box-whos-right/metadata.md) |
 | What Makes an Opening Scene Worth Watching? | Worth a Watch | Short | Claude | In production | | |
 | Which Door Opens First? 🚪 Only One Pipe Works | Vertical Replay | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/which-door-opens-first-only-one-pipe-works-aad5025d.mp4), [details](deliverables/vertical-replay/which-door-opens-first-only-one-pipe-works/metadata.md) |
 | The Shortcut That Skips the Checkpoint | Checkpoint Chaos | Short | Claude | Claimed | | |

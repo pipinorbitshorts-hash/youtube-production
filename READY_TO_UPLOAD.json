@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T08:42:32Z",
+  "updated_at": "2026-12-29T08:42:57Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -110,6 +110,35 @@
       "sha256": "aad5025de8a4fa9951f3825da8b7983789d180ac3d039eed3509910c0eb762db",
       "metadata_path": "deliverables/vertical-replay/which-door-opens-first-only-one-pipe-works/metadata.md",
       "ready_at": "2026-12-29T08:42:32Z"
+    },
+    {
+      "id": "reaction-room-shorts/its-a-ball-no-its-a-box-whos-right",
+      "channel": "Reaction Room Shorts",
+      "handle": "@ReactionRoomShortsTV",
+      "format": "Short",
+      "title": "It's a Ball. No, It's a Box. Who's Right?",
+      "description": "Zip sees a ball. Nova sees a box. Nobody swapped the object. Guess what it is before the screen lifts.\n\nZip and Nova are fictional characters. The shape is a real solid: a cylinder cut by two slanted planes.\n\n#illusion #puzzle #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "optical illusion",
+        "puzzle",
+        "shape puzzle",
+        "reaction",
+        "brain teaser",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "react_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/its-a-ball-no-its-a-box-whos-right-0cc34672.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/its-a-ball-no-its-a-box-whos-right-thumbnail-f3cceff7.jpg",
+      "duration_seconds": 29.3,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 15488836,
+      "sha256": "0cc34672d0c1895a5919300383855c7922bcc827a2aeb72d3a25a53a3d6fd599",
+      "metadata_path": "deliverables/reaction-room-shorts/its-a-ball-no-its-a-box-whos-right/metadata.md",
+      "ready_at": "2026-12-29T08:42:57Z"
     }
   ],
   "uploaded": []
