@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:04:07Z",
+  "updated_at": "2026-12-29T09:04:15Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -945,6 +945,34 @@
       "sha256": "e6a780fa137cdcf33d299cc7c2853ac58ecb1a4fd2396c0d23dda2b04a689f48",
       "metadata_path": "deliverables/the-minute-brief/this-rocket-took-10-hours-to-go-4-miles/metadata.md",
       "ready_at": "2026-12-29T09:04:06Z"
+    },
+    {
+      "id": "the-minute-brief/this-star-is-stealing-a-planets-air",
+      "channel": "The Minute Brief",
+      "handle": "@TheMinuteBriefShorts",
+      "format": "Short",
+      "title": "This Star Is Stealing a Planet's Air",
+      "description": "Hubble saw a planet's atmosphere flowing toward its star instead of being blown away. The best explanation so far is magnetic. Planet: DS Tucanae A b, about 140 light-years away.\n\nSources:\nNASA: https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/\n\nOriginal illustrations, not to scale. Narration is a synthetic voice.\n#hubble #space #astronomy",
+      "tags": [
+        "hubble",
+        "exoplanet",
+        "nasa",
+        "space",
+        "astronomy"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "hubble_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/this-star-is-stealing-a-planets-air-df5cc372.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/this-star-is-stealing-a-planets-air-thumbnail-9f78f8b1.jpg",
+      "duration_seconds": 39.2,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14091467,
+      "sha256": "df5cc3729eadc59a6bcb5591604fffd781369f8738371dc37c8f9cf606b2bb7e",
+      "metadata_path": "deliverables/the-minute-brief/this-star-is-stealing-a-planets-air/metadata.md",
+      "ready_at": "2026-12-29T09:04:15Z"
     }
   ],
   "uploaded": []
