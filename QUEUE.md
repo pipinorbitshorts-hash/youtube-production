@@ -23,7 +23,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Chips Got Stuck, So the Night Shift Took Over 🍩 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/chips-got-stuck-db721627.mp4), [details](deliverables/snack-shift/chips-got-stuck/metadata.md) |
 | Which Food Rolls Fastest? Nobody Picks the Winner 🥫 #Shorts | Kitchen Physics | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/broth-wins-ramp-race-cb5c23d7.mp4), [details](deliverables/kitchen-physics/broth-wins-ramp-race/metadata.md) |
 | The Elevator Puzzle | Vertical Replay | Short | ChatGPT | Claimed | | Working title. |
-| Pip's Footprints Keep Going Without Him | Pip in Orbit | Short | Claude | Claimed | | |
+| Pip's Footprints Keep Going Without Him | Pip in Orbit | Short | Claude | In production | | |
 | The Moon Fox Brought Back the Wrong Helmet | Pip in Orbit | Short | Claude | Claimed | | |
 | The Cookie Rolls Back Up the Ramp | Snack Shift | Short | Claude | Claimed | | |
 | The Last Fry Won't Fit in the Box | Snack Shift | Short | Claude | Claimed | | |
