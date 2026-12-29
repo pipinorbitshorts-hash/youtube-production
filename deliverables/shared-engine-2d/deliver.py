@@ -14,6 +14,9 @@ for k in sys.argv[1:]:
     open(f'{d}/sources.md','w').write('# Sources\n\n'+'\n'.join('- '+s for s in m['sources'])+f"\n\nNotes: {m['notes']}\n\nMusic and sound effects are synthesized by our own code. Narration: Kokoro (Apache 2.0). Fonts: OFL.\n")
     for f in(f'src2d/{k}.js',f'scripts/{k}.json',f'out/{k}.tl.json'):
         if os.path.exists(f):shutil.copy(f,d)
+    if k=='subathon':
+        import glob
+        for f in ['subscript.py','longmix.py','longjoin.py','longqc.py','shrink.py']+glob.glob('src2d/sub*.js')+glob.glob('scripts/sub*.json'):shutil.copy(f,d)
     open(f'pkg/{k}.txt','w').write(m['desc'])
     n=['--notes',m['qnote']] if m.get('qnote') else (['--notes','Check NASA for the Dec 29 result before uploading; facts are as of Dec 28.'] if k=='brief' else [])
     r=sp.run(['python3','/home/user/youtube-production/tools/video_queue.py','ready',m['queue'],'--channel',m['channel'],'--mp4',f'out/{k}_final.mp4','--thumbnail',f'out/{k}_thumb.jpg','--description-file',f'pkg/{k}.txt','--tags',m['tags'],'--final-title',m['title'],'--source',d,'--watched',*n],capture_output=True,text=True);print(k,r.returncode,(r.stdout+r.stderr).strip()[-300:])

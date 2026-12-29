@@ -1,0 +1,46 @@
+{
+ "voice": 9,
+ "speed": 1.12,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "c1",
+   "text": "435,000 people watched this stream. But that number is missing something.",
+   "gap": 0.26,
+   "say": "Four hundred and thirty-five thousand people watched this stream. But that number is missing something."
+  },
+  {
+   "id": "c2",
+   "text": "October 19th, 2020. Congresswoman Alexandria Ocasio-Cortez asks if anyone wants to play Among Us on Twitch, to get out the vote. She's never played.",
+   "gap": 0.26,
+   "say": "October nineteenth, twenty twenty. Congresswoman Alexandria Oh-cassio Cortez asks if anyone wants to play Among Us on Twitch, to get out the vote. She's never played."
+  },
+  {
+   "id": "c3",
+   "text": "Streamers say yes. Pokimane. DrLupo. HasanAbi.",
+   "gap": 0.26,
+   "say": "Streamers say yes. Pokey main. Doctor Loopo. Hassan Ah-bee."
+  },
+  {
+   "id": "c4",
+   "text": "One day later, she's live. More than 435,000 people are watching at once.",
+   "gap": 0.26,
+   "say": "One day later, she's live. More than four hundred and thirty-five thousand people are watching at once."
+  },
+  {
+   "id": "c5",
+   "text": "Here's the context. That count is her channel only. It's one game, but every streamer in it has their own channel, with their own viewers.",
+   "gap": 0.26
+  },
+  {
+   "id": "c6",
+   "text": "So the full crowd was bigger. How much bigger? The reports I read don't say. And adding the channels up could count some people twice.",
+   "gap": 0.26
+  },
+  {
+   "id": "c7",
+   "text": "So when you see one big number, ask what it left out.",
+   "gap": 0.5
+  }
+ ]
+}

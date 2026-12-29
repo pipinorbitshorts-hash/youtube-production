@@ -1,0 +1,64 @@
+{
+ "voice": 9,
+ "speed": 1.02,
+ "lead": 1.6,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "k1",
+   "text": "There's one more name on the list, and it's the strangest one.",
+   "gap": 0.42
+  },
+  {
+   "id": "k2",
+   "text": "In January 2026, the third most-subscribed channel in Twitch history belonged to a programmer called Vedal.",
+   "gap": 0.42,
+   "say": "In January twenty twenty-six, the third most-subscribed channel in Twitch history belonged to a programmer called Vee-dull."
+  },
+  {
+   "id": "k3",
+   "text": "But he isn't really the star. The star is Neuro-sama, an AI character he built. She talks, she sings, she argues with chat.",
+   "gap": 0.42,
+   "say": "But he isn't really the star. The star is Neuro-sahma, an A I character he built. She talks, she sings, she argues with chat."
+  },
+  {
+   "id": "k4",
+   "text": "Her birthday subathon started on December 19th, 2025, and ran into January. The channel peaked at about 343,000.",
+   "gap": 0.42,
+   "say": "Her birthday subathon started on December nineteenth, twenty twenty-five, and ran into January. The channel peaked at about three hundred and forty-three thousand."
+  },
+  {
+   "id": "k5",
+   "text": "That's more than Ludwig ever had. More than Ninja. More than Cenat's first record.",
+   "gap": 0.42,
+   "say": "That's more than Ludwig ever had. More than Ninja. More than Sennat's first record."
+  },
+  {
+   "id": "k6",
+   "text": "On one night, her chat pushed a single Twitch hype train to level 126, a record at the time. Her creator wasn't even there.",
+   "gap": 0.42,
+   "say": "On one night, her chat pushed a single Twitch hype train to level one hundred and twenty-six, a record at the time. Her creator wasn't even there."
+  },
+  {
+   "id": "k7",
+   "text": "Think about what that does to our clock. Every subathon so far had one hard limit: a human being, who needs to sleep.",
+   "gap": 0.42
+  },
+  {
+   "id": "k8",
+   "text": "Ludwig's answer was to let you watch him sleep. An AI doesn't need an answer.",
+   "gap": 0.42,
+   "say": "Ludwig's answer was to let you watch him sleep. An A I doesn't need an answer."
+  },
+  {
+   "id": "k9",
+   "text": "And yet I don't think sleeping was ever the weak spot. The nights were when the chat and the moderators became friends.",
+   "gap": 0.42
+  },
+  {
+   "id": "k10",
+   "text": "Take the tired human away, and you fix the problem. You might also remove the reason people brought a cup.",
+   "gap": 0.42
+  }
+ ]
+}

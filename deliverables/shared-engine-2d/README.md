@@ -9,3 +9,10 @@ Narrated 2D Shorts for the commentary, news, chess and review channels. Free too
 5. `python3 deliver.py <scene>` packages the upload copy from `meta.py` and runs `tools/video_queue.py ready`.
 
 Each scene's own files are in its `deliverables/<channel>/<video>/` folder. Voice and speech models are the `tts-models` and `asr-models` releases of k2-fsa/sherpa-onnx (use sherpa-onnx 1.12.26 for this Kokoro model).
+
+## Long videos (15 minutes, horizontal)
+1. Write one script per chapter (`scripts/subNN.json`, see `subscript.py`) and narrate with `vo.py`.
+2. Draw the chapters: `src2d/submap.js` holds one picture per line id, `src2d/subkit.js` the reusable drawings.
+3. `WIDE=1 CRF=20 node render2d.mjs subNN` for each chapter, `vsheet.py` for contact sheets, `longmix.py` for sound.
+4. `shrink.py 26`, then `longjoin.py`, then `longqc.py <name>`. A 15-minute video comes out near 80 MB.
+5. `deliver.py <name>` hands it over through the shared queue tool.

@@ -1,0 +1,16 @@
+import {W,H,TL,c,L,at,clamp,lerp,io,outq,p,pop,G,rr,circ,line,txt,bg,stamp,captions,tag,expose,rng,PI} from './lib.js';
+const F='Archivo',V='#a78bfa',Y='#ffd23f',K='#4db8ff',O='#ff8a5c',R=rng(9),D=[...Array(420)].map(()=>[R(),R(),R()]);
+const dots=(x,y,w,h,n,col,t,a=1)=>{for(let i=0;i<n;i++){const q=D[i%420];circ(x+(q[0]-.5)*w,y+(q[1]-.5)*h+Math.sin(t*4+i)*4,8,col)}};
+const scr=(x,y,w,col,s,t,on=1)=>G(()=>{rr(-w/2,-w*.31,w,w*.62,22,'#120f24',col,8);circ(0,-w*.04,w*.09,'#f3e6d6');rr(-w*.13,w*.07,w*.26,w*.2,w*.08,col);if(on){rr(-w/2+18,-w*.31+16,84,38,8,'#ff3b4e');txt('LIVE',-w/2+60,-w*.31+36,26,{font:'InterB'})}},{x,y,s});
+const N=Math.round;
+expose(t=>{bg('#1b1433','#0b0818');for(let i=0;i<9;i++)circ((i*271+t*12)%1300-100,200+(i*331)%1100,120+i*14,'rgba(167,139,250,.05)');
+ if(t<L.c2.t0){const m=at('c1','missing')-.1;txt(N(435000*p(t,0,.7,outq)).toLocaleString('en-US')+'+',W/2,470,160,{font:F,color:'#fff'});txt('watching at once',W/2,590,60,{font:'InterB',color:V});dots(540,960,860,460,N(380*p(t,0,.9)),V,t);if(t>=m)stamp('MISSING SOMETHING',W/2,960,80,t,m,Y,-.06,F)}
+ else if(t<L.c3.t0){txt('OCTOBER 19, 2020',W/2,330,70,{font:F,color:V});G(()=>{rr(-440,-230,880,460,34,'#fff');circ(-350,-140,48,K);txt('Rep. Ocasio-Cortez',-280,-140,46,{font:'InterB',color:'#15131f',align:'left'});txt('“Anyone want to play\nAmong Us with me on Twitch\nto get out the vote?”',0,60,56,{font:'InterB',color:'#15131f',lh:1.3})},{x:W/2,y:690,s:pop(t,at('c2','Congresswoman')-.2)});const n=at('c2',"She's")-.1;if(t>n)stamp('NEVER PLAYED',W/2,1100,110,t,n,O,-.05,F)}
+ else if(t<L.c4.t0){txt('"YES"',W/2,360,170,{font:F,color:Y,s:1});[['Pokimane',O,'Pokimane'],['DrLupo',K,'DrLupo'],['HasanAbi','#5dd39e','HasanAbi']].forEach(([s,col,w],i)=>{const k=pop(t,at('c3',w)-.12);if(k>0){scr(220+i*320,720,290,col,k,t,0);G(()=>txt(s,0,0,50,{font:'InterB',color:col}),{x:220+i*320,y:870,s:k})}})}
+ else if(t<L.c5.t0){const a=at('c4','435000')-.3;scr(540,560,640,V,pop(t,L.c4.t0),t);txt('OCTOBER 20, 2020',W/2,310,60,{font:F,color:V});if(t>a){txt(N(435000*p(t,a,.9,outq)).toLocaleString('en-US')+'+',W/2,870,140,{font:F});dots(540,1130,860,280,N(320*p(t,a,1.1)),V,t)}}
+ else if(t<L.c7.t0){const e=at('c5','every')-.2,z=p(t,e,.9),x=lerp(540,250,z),y=lerp(640,470,z);scr(x,y,lerp(640,400,z),V,1,t);dots(x,lerp(1040,720,z),lerp(860,400,z),lerp(360,190,z),lerp(380,150,z)|0,V,t);txt('435,000+',x,lerp(330,305,z),lerp(110,70,z),{font:F});
+  if(z<.2)txt('ONE CHANNEL',W/2,1290,70,{font:F,color:V,a:p(t,at('c5','her')-.2,.3)});
+  [[800,470,O],[250,985,K],[800,985,'#5dd39e']].forEach(([u,v,col],i)=>{const k=pop(t,e+.4+i*.25);if(k<=0)return;scr(u,v,400,col,k,t);if(k>.8){dots(u,v+230,400,150,110,col,t);txt('?',u,v-165,90,{font:F,color:col})}});
+  const m=at('c6','much')-.4;if(t>m&&t<at('c6','And')-.1)stamp('TOTAL: NOT REPORTED',W/2,760,70,t,m,Y,-.05,F);const tw=at('c6','twice')-.9;if(t>tw)stamp('SAME PERSON, 2 TABS',W/2,760,70,t,tw,O,.04,F)}
+ else{G(()=>{rr(-430,-130,860,260,34,'#120f24',V,8);txt('435,000+',0,4,150,{font:F})},{x:W/2,y:620});dots(540,1130,860,280,240,V,t);const k=pop(t,at('c7','ask')-.1);if(k>0)G(()=>txt('COUNTED WHERE?',0,0,88,{font:F,color:Y}),{x:W/2,y:900,s:k})}
+ captions(t,{font:'InterB',size:80,y:1440,hi:Y});tag('Fan review, not affiliated · TechCrunch, Know Your Meme',{y:1630})});

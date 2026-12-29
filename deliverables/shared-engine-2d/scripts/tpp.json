@@ -1,0 +1,45 @@
+{
+ "voice": 7,
+ "speed": 1.1,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "p1",
+   "text": "What happens when a million people hold one controller?",
+   "gap": 0.26
+  },
+  {
+   "id": "p2",
+   "text": "February 2014. A Twitch channel starts playing Pokémon Red, and the chat presses the buttons. Type up, and he goes up. Everyone types at once.",
+   "gap": 0.26,
+   "say": "February, twenty fourteen. A Twitch channel starts playing Pokemon Red, and the chat presses the buttons. Type up, and he goes up. Everyone types at once."
+  },
+  {
+   "id": "p3",
+   "text": "So he walks in circles. He opens the menu for no reason. And he keeps jumping off the same ledge, for hours.",
+   "gap": 0.26
+  },
+  {
+   "id": "p4",
+   "text": "Six days in, the creator adds voting. Part of chat revolts, by pausing the game over and over.",
+   "gap": 0.26
+  },
+  {
+   "id": "p5",
+   "text": "Then, disaster. They try to fetch one good Pokémon, and accidentally let twelve go.",
+   "gap": 0.26,
+   "say": "Then, disaster. They try to fetch one good Pokemon, and accidentally let twelve go."
+  },
+  {
+   "id": "p6",
+   "text": "But 16 days after it started, chat beats the game. More than 1.1 million people took part.",
+   "gap": 0.26,
+   "say": "But sixteen days after it started, chat beats the game. More than one point one million people took part."
+  },
+  {
+   "id": "p7",
+   "text": "So, was that teamwork? Or just what happens if you press enough buttons?",
+   "gap": 0.5
+  }
+ ]
+}

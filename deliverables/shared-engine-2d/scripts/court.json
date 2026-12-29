@@ -1,0 +1,50 @@
+{
+ "voice": 5,
+ "lines": [
+  {
+   "id": "j1",
+   "text": "Is this robot guilty of littering in space?",
+   "gap": 0.25
+  },
+  {
+   "id": "j2",
+   "text": "It opens a shaken soda, and sprays foam everywhere.",
+   "gap": 0.3
+  },
+  {
+   "id": "j3",
+   "text": "Lock in your verdict.",
+   "gap": 2.2
+  },
+  {
+   "id": "j4",
+   "text": "Now, what happened just before the clip? The tether snapped, and the ship drifted out of reach."
+  },
+  {
+   "id": "j5",
+   "text": "Air was running low. Throwing a wrench barely moved it.",
+   "gap": 0.35
+  },
+  {
+   "id": "j6",
+   "text": "One soda left.",
+   "gap": 0.5
+  },
+  {
+   "id": "j7",
+   "text": "Same clip again. This time, watch which way the robot goes.",
+   "gap": 1.4
+  },
+  {
+   "id": "j8",
+   "text": "That's not litter. That's a rocket.",
+   "gap": 0.5
+  },
+  {
+   "id": "j9",
+   "text": "Not guilty. The clip was real. It just started too late."
+  }
+ ],
+ "speed": 1.1,
+ "tail": 1.2
+}

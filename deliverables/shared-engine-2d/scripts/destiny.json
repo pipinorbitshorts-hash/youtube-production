@@ -1,0 +1,48 @@
+{
+ "voice": 9,
+ "lines": [
+  {
+   "id": "d1",
+   "text": "Same question. Two answers. The split comes down to one job: government's.",
+   "gap": 0.3
+  },
+  {
+   "id": "d2",
+   "text": "In 2024, Lex Fridman asked Destiny and Ben Shapiro which values sit under their politics.",
+   "say": "In twenty twenty-four, Lex Fridman asked Destiny and Ben Shapiro which values sit under their politics."
+  },
+  {
+   "id": "d3",
+   "text": "Destiny said the goal of government should be to try to ensure that everybody is able to achieve as much as possible."
+  },
+  {
+   "id": "d4",
+   "text": "Picture a ladder. Government helps build the steps.",
+   "gap": 0.35
+  },
+  {
+   "id": "d5",
+   "text": "Shapiro said government is basically there to preserve certain key liberties."
+  },
+  {
+   "id": "d6",
+   "text": "Picture a fence. Government guards the space. People build inside it.",
+   "gap": 0.35
+  },
+  {
+   "id": "d7",
+   "text": "Here's the twist. Shapiro began by saying they share a lot, like the idea that people ought to have as much opportunity as possible."
+  },
+  {
+   "id": "d8",
+   "text": "Same hope. Different job description. So one policy can look like help to one of them, and overreach to the other.",
+   "gap": 0.3
+  },
+  {
+   "id": "d9",
+   "text": "Which picture do you start from? Ladder, or fence?"
+  }
+ ],
+ "speed": 1.16,
+ "tail": 1.0
+}

@@ -1,0 +1,46 @@
+{
+ "voice": 3,
+ "lines": [
+  {
+   "id": "a1",
+   "text": "This Moon rocket took ten hours to go four miles.",
+   "gap": 0.3
+  },
+  {
+   "id": "a2",
+   "text": "On December 28th, NASA rolled the first big pieces of Artemis 3 to its launch pad in Florida.",
+   "say": "On December twenty-eighth, NASA rolled the first big pieces of Artemis three to its launch pad in Florida."
+  },
+  {
+   "id": "a3",
+   "text": "Top speed: 0.82 miles per hour. You walk about three times faster.",
+   "say": "Top speed: zero point eight two miles per hour. You walk about three times faster.",
+   "gap": 0.35
+  },
+  {
+   "id": "a4",
+   "text": "But look closer. There's no upper stage, and no crew capsule. This isn't a launch."
+  },
+  {
+   "id": "a5",
+   "text": "It's a leak test. The hydrogen fuel line leaked on Artemis 1, and again on Artemis 2.",
+   "say": "It's a leak test. The hydrogen fuel line leaked on Artemis one, and again on Artemis two."
+  },
+  {
+   "id": "a6",
+   "text": "So NASA redesigned the connection. Now it needs to fill the rocket and see if it holds.",
+   "gap": 0.35
+  },
+  {
+   "id": "a7",
+   "text": "NASA says that practice comes in the coming days. As of December 28th, we don't know the result.",
+   "say": "NASA says that practice comes in the coming days. As of December twenty-eighth, we don't know the result."
+  },
+  {
+   "id": "a8",
+   "text": "Ten hours on the road, for one question. Does it leak?"
+  }
+ ],
+ "speed": 1.12,
+ "tail": 0.9
+}

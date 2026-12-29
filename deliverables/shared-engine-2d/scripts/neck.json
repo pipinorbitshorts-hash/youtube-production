@@ -1,0 +1,45 @@
+{
+ "voice": 5,
+ "speed": 1.08,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "k1",
+   "text": "Buster Keaton breaks his neck filming this stunt. He won't find out for 11 years.",
+   "gap": 0.26,
+   "say": "Buster Keaton breaks his neck filming this stunt. He won't find out for eleven years."
+  },
+  {
+   "id": "k2",
+   "text": "It's 1924. The movie is Sherlock Jr. He runs along the top of a moving train, and grabs a water spout to swing down.",
+   "gap": 0.26,
+   "say": "It's nineteen twenty-four. The movie is Sherlock Junior. He runs along the top of a moving train, and grabs a water spout to swing down."
+  },
+  {
+   "id": "k3",
+   "text": "The spout opens. The water hits much harder than he expected. He loses his grip, and his head hits the steel rail.",
+   "gap": 0.4
+  },
+  {
+   "id": "k4",
+   "text": "Then he gets up. And he finishes the scene.",
+   "gap": 0.4
+  },
+  {
+   "id": "k5",
+   "text": "Eleven years later, he goes in for a routine exam. The X-ray shows an old fracture in his neck.",
+   "gap": 0.26
+  },
+  {
+   "id": "k6",
+   "text": "The whole movie is 45 minutes long. And that isn't even its best trick.",
+   "gap": 0.26,
+   "say": "The whole movie is forty-five minutes long. And that isn't even its best trick."
+  },
+  {
+   "id": "k7",
+   "text": "Worth a watch? Yes. Worth a try? No.",
+   "gap": 0.5
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "voice": 1,
+ "lines": [
+  {
+   "id": "g1",
+   "text": "Gas prices fell 8.6% in one month. And gas is still 22% more expensive.",
+   "say": "Gas prices fell eight point six percent in one month. And gas is still twenty-two percent more expensive.",
+   "gap": 0.35
+  },
+  {
+   "id": "g2",
+   "text": "Both numbers are true. They come from the same government report, for November 2026.",
+   "say": "Both numbers are true. They come from the same government report, for November twenty twenty-six."
+  },
+  {
+   "id": "g3",
+   "text": "Picture a hill. Over 12 months, gas climbed a long way up.",
+   "say": "Picture a hill. Over twelve months, gas climbed a long way up."
+  },
+  {
+   "id": "g4",
+   "text": "In November, it slid part of the way back. It's lower than October. It's nowhere near last year.",
+   "gap": 0.35
+  },
+  {
+   "id": "g5",
+   "text": "Now watch groceries. Up 0.6% in the month, and 3.1% over the year. No slide at all.",
+   "say": "Now watch groceries. Up zero point six percent in the month, and three point one percent over the year. No slide at all.",
+   "gap": 0.3
+  },
+  {
+   "id": "g6",
+   "text": "Put everything together, and prices dipped 0.1% in November. Over the year, they rose 3.7%.",
+   "say": "Put everything together, and prices dipped zero point one percent in November. Over the year, they rose three point seven percent.",
+   "gap": 0.35
+  },
+  {
+   "id": "g7",
+   "text": "So when you see a price headline, ask one thing. Since when?"
+  }
+ ],
+ "speed": 1.12,
+ "tail": 1.0
+}

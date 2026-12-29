@@ -4,8 +4,8 @@ from scipy.signal import resample_poly
 D = os.environ.get('KOKORO', '/tmp/tts/kokoro-en-v0_19/')
 A = os.environ.get('ASR', '/tmp/tts/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8/')
 tts = sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(
-    kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(model=D+'model.onnx', voices=D+'voices.bin', tokens=D+'tokens.txt', data_dir=D+'espeak-ng-data'), num_threads=4)))
-asr = sherpa_onnx.OfflineRecognizer.from_transducer(encoder=A+'encoder.int8.onnx', decoder=A+'decoder.int8.onnx', joiner=A+'joiner.int8.onnx', tokens=A+'tokens.txt', num_threads=4, model_type='nemo_transducer')
+    kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(model=D+'model.onnx', voices=D+'voices.bin', tokens=D+'tokens.txt', data_dir=D+'espeak-ng-data'), num_threads=int(os.environ.get("THR","4")))))
+asr = sherpa_onnx.OfflineRecognizer.from_transducer(encoder=A+'encoder.int8.onnx', decoder=A+'decoder.int8.onnx', joiner=A+'joiner.int8.onnx', tokens=A+'tokens.txt', num_threads=int(os.environ.get("THR","4")), model_type='nemo_transducer')
 norm = lambda w: re.sub(r'[^a-z0-9]', '', w.lower())
 
 def words(a, sr):

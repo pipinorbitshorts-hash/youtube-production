@@ -1,0 +1,49 @@
+{
+ "voice": 1,
+ "lines": [
+  {
+   "id": "f1",
+   "text": "Why would anyone make loans cost more on purpose?",
+   "gap": 0.35
+  },
+  {
+   "id": "f2",
+   "text": "On December 9th, the Federal Reserve did. It raised its key rate to a range of 4 to 4.25%. The vote was 12 to nothing.",
+   "say": "On December ninth, the Federal Reserve did. It raised its key rate to a range of four to four and a quarter percent. The vote was twelve to nothing."
+  },
+  {
+   "id": "f3",
+   "text": "Here's the idea. Watch the dominoes.",
+   "gap": 0.4
+  },
+  {
+   "id": "f4",
+   "text": "The Fed's rate goes up. Borrowing usually costs more."
+  },
+  {
+   "id": "f5",
+   "text": "People and businesses borrow less, and spend less."
+  },
+  {
+   "id": "f6",
+   "text": "Sellers find it harder to raise prices. And inflation cools.",
+   "gap": 0.5
+  },
+  {
+   "id": "f7",
+   "text": "The Fed's target is 2%. In November, consumer prices were up 3.7%.",
+   "say": "The Fed's target is two percent. In November, consumer prices were up three point seven percent."
+  },
+  {
+   "id": "f8",
+   "text": "The catch? The first domino falls today. The last one can take a long time. And it doesn't always fall.",
+   "gap": 0.3
+  },
+  {
+   "id": "f9",
+   "text": "The cost comes first. The relief comes later, if it works."
+  }
+ ],
+ "speed": 1.12,
+ "tail": 1.0
+}

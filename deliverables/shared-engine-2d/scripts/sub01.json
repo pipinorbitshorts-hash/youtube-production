@@ -1,0 +1,56 @@
+{
+ "voice": 9,
+ "speed": 1.02,
+ "lead": 0.3,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "a1",
+   "text": "April 10th, 2021. A Twitch stream has been live for twenty-seven days, and the clock on the screen says one second.",
+   "gap": 0.42,
+   "say": "April tenth, twenty twenty-one. A Twitch stream has been live for twenty-seven days, and the clock on the screen says one second."
+  },
+  {
+   "id": "a2",
+   "text": "Not one minute. One second. If it hits zero, the show is over.",
+   "gap": 0.42
+  },
+  {
+   "id": "a3",
+   "text": "The person whose show it is isn't even in the room.",
+   "gap": 0.42
+  },
+  {
+   "id": "a4",
+   "text": "Then somebody buys five gift subscriptions. The clock jumps. And three days later, that stream breaks a record that had stood for three years.",
+   "gap": 0.42
+  },
+  {
+   "id": "a5",
+   "text": "This is the story of that record: the most subscribers any Twitch channel has ever had at one time.",
+   "gap": 0.42
+  },
+  {
+   "id": "a6",
+   "text": "It changes hands four times. It goes from 269,000 to more than 1.1 million.",
+   "gap": 0.42,
+   "say": "It changes hands four times. It goes from two hundred sixty-nine thousand, to more than one point one million."
+  },
+  {
+   "id": "a7",
+   "text": "And the thing that breaks it, over and over, is the same simple idea. A countdown clock that strangers can keep alive.",
+   "gap": 0.42
+  },
+  {
+   "id": "a8",
+   "text": "We'll look at how it works, who held the record, what it cost them, and what the number really measures.",
+   "gap": 0.42
+  },
+  {
+   "id": "a9",
+   "text": "And near the end, you'll meet somebody whose clock started in 2021, and still hasn't reached zero.",
+   "gap": 0.42,
+   "say": "And near the end, you'll meet somebody whose clock started in twenty twenty-one, and still hasn't reached zero."
+  }
+ ]
+}

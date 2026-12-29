@@ -1,0 +1,55 @@
+{
+ "voice": 9,
+ "speed": 1.02,
+ "lead": 1.6,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "b1",
+   "text": "First, the machine. It's called a subathon: subscription, plus marathon.",
+   "gap": 0.42
+  },
+  {
+   "id": "b2",
+   "text": "You start a countdown. Every time somebody subscribes, the clock gains a little time. When it hits zero, you go home.",
+   "gap": 0.42
+  },
+  {
+   "id": "b3",
+   "text": "That's the whole rule. But put some numbers in it, and it turns strange.",
+   "gap": 0.42
+  },
+  {
+   "id": "b4",
+   "text": "Say each subscription adds ten seconds. One sub is nothing. You couldn't tie your shoes.",
+   "gap": 0.42
+  },
+  {
+   "id": "b5",
+   "text": "But the clock loses an hour every hour. To win that hour back, you need 360 subs.",
+   "gap": 0.42,
+   "say": "But the clock loses an hour every hour. To win that hour back, you need three hundred sixty subs."
+  },
+  {
+   "id": "b6",
+   "text": "To stand still for one full day, you need 8,640. Every day. Including the hours when you're asleep.",
+   "gap": 0.42,
+   "say": "To stand still for one full day, you need eight thousand, six hundred and forty. Every day. Including the hours when you're asleep."
+  },
+  {
+   "id": "b7",
+   "text": "So a subathon isn't really a race. It's a bathtub with the plug pulled out, and a crowd holding cups.",
+   "gap": 0.42
+  },
+  {
+   "id": "b8",
+   "text": "And here's the clever part. In a normal stream, nothing happens if you leave. In a subathon, if enough people leave, it ends.",
+   "gap": 0.42
+  },
+  {
+   "id": "b9",
+   "text": "The audience isn't just watching the show. The audience is holding it up.",
+   "gap": 0.42
+  }
+ ]
+}

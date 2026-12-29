@@ -1,0 +1,73 @@
+{
+ "voice": 9,
+ "speed": 1.02,
+ "lead": 1.6,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "e1",
+   "text": "So how much money does one month of being awake, and asleep, bring in?",
+   "gap": 0.42
+  },
+  {
+   "id": "e2",
+   "text": "Ludwig published his numbers. Viewers spent about 1.43 million dollars.",
+   "gap": 0.42,
+   "say": "Ludwig published his numbers. Viewers spent about one point four three million dollars."
+  },
+  {
+   "id": "e3",
+   "text": "Then the slices start coming off. About 442,000 goes to Twitch.",
+   "gap": 0.42,
+   "say": "Then the slices start coming off. About four hundred and forty-two thousand goes to Twitch."
+  },
+  {
+   "id": "e4",
+   "text": "About 177,000 goes to moderators and running costs.",
+   "gap": 0.42,
+   "say": "About a hundred and seventy-seven thousand goes to moderators, and running costs."
+  },
+  {
+   "id": "e5",
+   "text": "Hundreds of thousands go to charity. On the last day, every new sub meant five dollars each for the Humane Society and St. Jude.",
+   "gap": 0.42,
+   "say": "Hundreds of thousands go to charity. On the last day, every new sub meant five dollars each for the Humane Society and Saint Jude."
+  },
+  {
+   "id": "e6",
+   "text": "Then taxes. What's left is around 200,000 dollars, not counting sponsors.",
+   "gap": 0.42,
+   "say": "Then taxes. What's left is around two hundred thousand dollars, not counting sponsors."
+  },
+  {
+   "id": "e7",
+   "text": "That's a lot of money. It's also about one seventh of the number in the headlines.",
+   "gap": 0.42
+  },
+  {
+   "id": "e8",
+   "text": "Not everyone clapped. A writer at Kotaku argued that a wealthy streamer was taking money from people with less than him.",
+   "gap": 0.42
+  },
+  {
+   "id": "e9",
+   "text": "Another streamer pointed out that when women sleep on stream, the reaction has been a lot less friendly.",
+   "gap": 0.42
+  },
+  {
+   "id": "e10",
+   "text": "Others asked what a month without an off switch does to a person's health. Those are fair questions, and every version after this one has to answer them.",
+   "gap": 0.42
+  },
+  {
+   "id": "e11",
+   "text": "Ludwig's own answer was simple. He said he wouldn't do another one.",
+   "gap": 0.42
+  },
+  {
+   "id": "e12",
+   "text": "But he had shown everybody the machine. And somebody was already taking notes.",
+   "gap": 0.42
+  }
+ ]
+}

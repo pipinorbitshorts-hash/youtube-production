@@ -1,0 +1,90 @@
+{
+ "voice": 9,
+ "speed": 1.02,
+ "lead": 1.6,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "d1",
+   "text": "March 2021. Ludwig Ahgren has just had his appendix out. He had planned a 24-hour stream, and he had to postpone it.",
+   "gap": 0.42,
+   "say": "March twenty twenty-one. Ludwig Awgren has just had his appendix out. He had planned a twenty-four hour stream, and he had to postpone it."
+  },
+  {
+   "id": "d2",
+   "text": "When he comes back on March 14th, he adds a twist. Every sub adds time to the clock. He expects it to last a day, maybe two.",
+   "gap": 0.42,
+   "say": "When he comes back on March fourteenth, he adds a twist. Every sub adds time to the clock. He expects it to last a day, maybe two."
+  },
+  {
+   "id": "d3",
+   "text": "At first, each sub is worth twenty seconds. That turns out to be far too generous.",
+   "gap": 0.42
+  },
+  {
+   "id": "d4",
+   "text": "By day five, there are more than 72 hours on the clock. He cuts the price to ten seconds.",
+   "gap": 0.42,
+   "say": "By day five, there are more than seventy-two hours on the clock. Within days, he cuts it to ten seconds a sub."
+  },
+  {
+   "id": "d5",
+   "text": "He also limits gifts to one hundred per person. So no single fan can keep this alive alone. It has to be a crowd.",
+   "gap": 0.42
+  },
+  {
+   "id": "d6",
+   "text": "And because the stream can't stop, everything becomes the stream. Cooking. The gym in his garage. Movies with the chat.",
+   "gap": 0.42
+  },
+  {
+   "id": "d7",
+   "text": "He even sleeps on camera, in a bed shaped like a race car.",
+   "gap": 0.42
+  },
+  {
+   "id": "d8",
+   "text": "He spent about 216 hours of that month asleep, live. That's nine full days.",
+   "gap": 0.42,
+   "say": "He spent about two hundred and sixteen hours of that month asleep, live. That's nine full days."
+  },
+  {
+   "id": "d9",
+   "text": "And people watched. About a quarter of all the hours viewed were hours of a man sleeping.",
+   "gap": 0.42
+  },
+  {
+   "id": "d10",
+   "text": "While he slept, his moderators ran the show. They talked, played videos, and watched the clock. And he paid them, which many streamers don't.",
+   "gap": 0.42
+  },
+  {
+   "id": "d11",
+   "text": "At one point he even leaves on a trip, and his roommate hosts the show without him. The clock doesn't care who's in the chair.",
+   "gap": 0.42
+  },
+  {
+   "id": "d12",
+   "text": "It was the moderators who were watching on April 10th, when it fell to one second. A viewer's five gift subs saved it.",
+   "gap": 0.42,
+   "say": "It was the moderators who were watching on April tenth, when it fell to one second. A viewer's five gift subs saved it."
+  },
+  {
+   "id": "d13",
+   "text": "On April 13th, he passed Ninja. The final peak was a little over 283,000.",
+   "gap": 0.42,
+   "say": "On April thirteenth, he passed Ninja. The final peak was a little over two hundred eighty-three thousand."
+  },
+  {
+   "id": "d14",
+   "text": "Ninja's answer was short. \"Records are meant to be broken.\" He admitted he was a little sad, and he said congrats.",
+   "gap": 0.42,
+   "say": "Ninja's answer was short. Records are meant to be broken. He admitted he was a little sad, and he said congrats."
+  },
+  {
+   "id": "d15",
+   "text": "Remember that sentence. You're going to hear it again.",
+   "gap": 0.42
+  }
+ ]
+}

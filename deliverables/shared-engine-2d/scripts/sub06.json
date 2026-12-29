@@ -1,0 +1,63 @@
+{
+ "voice": 9,
+ "speed": 1.02,
+ "lead": 1.6,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "f1",
+   "text": "Kai Cenat did it the other way around. Ludwig stumbled into a month. Cenat planned one.",
+   "gap": 0.42,
+   "say": "Kai Sennat did it the other way around. Ludwig stumbled into a month. Sennat planned one."
+  },
+  {
+   "id": "f2",
+   "text": "In 2022, he ran a subathon that lasted a single day, and it came close to 100,000 subs.",
+   "gap": 0.42,
+   "say": "In twenty twenty-two, he ran a subathon that lasted a single day, and it came close to a hundred thousand subs."
+  },
+  {
+   "id": "f3",
+   "text": "Most people would call that a finish line. He later said he saw it as only the beginning.",
+   "gap": 0.42
+  },
+  {
+   "id": "f4",
+   "text": "So he bought a big whiteboard, and spent about six months filling it with ideas.",
+   "gap": 0.42
+  },
+  {
+   "id": "f5",
+   "text": "His month begins at the end of January, 2023. It has a plan, a production team, and guests like KSI and NLE Choppa.",
+   "gap": 0.42,
+   "say": "His month begins at the end of January, twenty twenty-three. It has a plan, a production team, and guests like K S I and N L E Choppa."
+  },
+  {
+   "id": "f6",
+   "text": "That changes what the audience is paying for. With Ludwig, you subscribed so the stream wouldn't end.",
+   "gap": 0.42
+  },
+  {
+   "id": "f7",
+   "text": "With Cenat, you tuned in because something might happen tonight, and you didn't want to be the one who missed it.",
+   "gap": 0.42,
+   "say": "With Sennat, you tuned in because something might happen tonight, and you didn't want to be the one who missed it."
+  },
+  {
+   "id": "f8",
+   "text": "One is suspense about the clock. The other is suspense about the door. Who's going to walk through it next?",
+   "gap": 0.42
+  },
+  {
+   "id": "f9",
+   "text": "On the last day of February, he passes Ludwig. The new mark is 306,621.",
+   "gap": 0.42,
+   "say": "On the last day of February, he passes Ludwig. The new mark is three hundred and six thousand, six hundred and twenty-one."
+  },
+  {
+   "id": "f10",
+   "text": "It's only about eight percent higher than the old one. But the lesson is bigger than the number. You can write this format in advance.",
+   "gap": 0.42
+  }
+ ]
+}

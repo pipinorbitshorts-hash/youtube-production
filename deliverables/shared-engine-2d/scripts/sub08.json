@@ -1,0 +1,62 @@
+{
+ "voice": 9,
+ "speed": 1.02,
+ "lead": 1.6,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "h1",
+   "text": "Cenat did come back. It took him about a month.",
+   "gap": 0.42,
+   "say": "Sennat did come back. It took him about a month."
+  },
+  {
+   "id": "h2",
+   "text": "Mafiathon 2 starts on November 1st, 2024. Three days in, he's already halfway to the record.",
+   "gap": 0.42,
+   "say": "Mafiathon two starts on November first, twenty twenty-four. Three days in, he's already halfway to the record."
+  },
+  {
+   "id": "h3",
+   "text": "On day eleven, he takes it. And there are nineteen days left on the calendar.",
+   "gap": 0.42
+  },
+  {
+   "id": "h4",
+   "text": "Here's a question to pause on. You've already won. Why would anyone keep subscribing?",
+   "gap": 0.42
+  },
+  {
+   "id": "h5",
+   "text": "Because by now, the show doesn't need the record. Snoop Dogg is on it. Serena Williams is on it. Kevin Hart is on it.",
+   "gap": 0.42
+  },
+  {
+   "id": "h6",
+   "text": "Ironmouse is on it too. The person he had just beaten came by as a guest.",
+   "gap": 0.42
+  },
+  {
+   "id": "h7",
+   "text": "And a share of the money, twenty percent, was promised toward building a school in Nigeria.",
+   "gap": 0.42
+  },
+  {
+   "id": "h8",
+   "text": "He finishes the month at 728,535. More than double the record he broke.",
+   "gap": 0.42,
+   "say": "He finishes the month at seven hundred and twenty-eight thousand, five hundred and thirty-five. More than double the record he broke."
+  },
+  {
+   "id": "h9",
+   "text": "Until then, the record had moved in small steps. Five percent. Eight percent. Six percent.",
+   "gap": 0.42
+  },
+  {
+   "id": "h10",
+   "text": "This was plus 123 percent. The staircase had turned into a cliff.",
+   "gap": 0.42,
+   "say": "This was plus a hundred and twenty-three percent. The staircase had turned into a cliff."
+  }
+ ]
+}

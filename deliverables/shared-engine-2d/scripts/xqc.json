@@ -1,0 +1,58 @@
+{
+ "voice": 6,
+ "lines": [
+  {
+   "id": "x1",
+   "text": "xQc has five legal moves here. Four of them lose.",
+   "say": "X Q C has five legal moves here. Four of them lose.",
+   "gap": 0.3
+  },
+  {
+   "id": "x2",
+   "text": "He's White. One pawn each, and both are racing to become a queen."
+  },
+  {
+   "id": "x3",
+   "text": "Pick your move.",
+   "gap": 3.1
+  },
+  {
+   "id": "x4",
+   "text": "The tempting move is to run. So let's run.",
+   "gap": 3.0
+  },
+  {
+   "id": "x5",
+   "text": "Black queens first, with check. And that queen covers the exact square White's pawn needs. Race over.",
+   "gap": 0.4
+  },
+  {
+   "id": "x6",
+   "text": "Rewind. xQc didn't run. In under a second, he stepped his king one square sideways.",
+   "say": "Rewind. X Q C didn't run. In under a second, he stepped his king one square sideways.",
+   "gap": 0.5
+  },
+  {
+   "id": "x7",
+   "text": "Now the king reaches the corner first, and Black's pawn has nowhere to go.",
+   "gap": 0.9
+  },
+  {
+   "id": "x8",
+   "text": "So White's pawn just walks.",
+   "gap": 1.3
+  },
+  {
+   "id": "x9",
+   "text": "New queen. And on move 63, checkmate.",
+   "say": "New queen. And on move sixty-three, checkmate.",
+   "gap": 0.4
+  },
+  {
+   "id": "x10",
+   "text": "Block first. Then run."
+  }
+ ],
+ "speed": 1.1,
+ "tail": 1.0
+}

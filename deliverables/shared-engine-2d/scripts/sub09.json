@@ -1,0 +1,69 @@
+{
+ "voice": 9,
+ "speed": 1.02,
+ "lead": 1.6,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "i1",
+   "text": "But my favorite moment from that month isn't a record. It's a phone call.",
+   "gap": 0.42
+  },
+  {
+   "id": "i2",
+   "text": "Day twenty-seven. Cenat is browsing Twitch with the producer Benny Blanco, looking for anything interesting.",
+   "gap": 0.42,
+   "say": "Day twenty-seven. Sennat is browsing Twitch with the producer Benny Blanco, looking for anything interesting."
+  },
+  {
+   "id": "i3",
+   "text": "They land on a small channel. A streamer called emilycc. And they find out she's been live for three years.",
+   "gap": 0.42,
+   "say": "They land on a small channel. A streamer called Emily C C. And they find out she's been live for three years."
+  },
+  {
+   "id": "i4",
+   "text": "Not three years of streaming. Three years without ending the stream.",
+   "gap": 0.42
+  },
+  {
+   "id": "i5",
+   "text": "She started a subathon in November 2021, with no end date. People kept adding time. So she kept going.",
+   "gap": 0.42,
+   "say": "She started a subathon in November twenty twenty-one, with no end date. People kept adding time. So she kept going."
+  },
+  {
+   "id": "i6",
+   "text": "When she sleeps, the camera points at the bed, and simple word games keep the chat busy.",
+   "gap": 0.42
+  },
+  {
+   "id": "i7",
+   "text": "On the day he found her, it had been about 1,116 days. The biggest streamer on the platform was only now finding out.",
+   "gap": 0.42,
+   "say": "On the day he found her, it had been about one thousand, one hundred and sixteen days. The biggest streamer on the platform was only now finding out."
+  },
+  {
+   "id": "i8",
+   "text": "They talked on a call while he was live. His viewers poured in. She passed 10,000 subs, the most she'd ever had.",
+   "gap": 0.42,
+   "say": "They talked on a call while he was live. His viewers poured in. She passed ten thousand subs, the most she'd ever had."
+  },
+  {
+   "id": "i9",
+   "text": "And she still didn't stop. By the latest count I could find, the stream has been running for more than 1,850 days.",
+   "gap": 0.42,
+   "say": "And she still didn't stop. By the latest count I could find, the stream has been running for more than one thousand, eight hundred and fifty days."
+  },
+  {
+   "id": "i10",
+   "text": "I don't think that's something to copy. Five years is a long time to never close the door.",
+   "gap": 0.42
+  },
+  {
+   "id": "i11",
+   "text": "But put her next to the record holders, and you see two different sports. They were climbing as high as they could. She was seeing how long the floor would hold.",
+   "gap": 0.42
+  }
+ ]
+}

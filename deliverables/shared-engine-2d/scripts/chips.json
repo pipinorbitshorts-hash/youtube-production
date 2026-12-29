@@ -1,0 +1,42 @@
+{
+ "voice": 3,
+ "lines": [
+  {
+   "id": "p1",
+   "text": "This bill is about to become law. And the president won't sign it.",
+   "gap": 0.35
+  },
+  {
+   "id": "p2",
+   "text": "On December 27th, President Trump said he won't sign the Export Controls Modernization Act. He won't veto it either.",
+   "say": "On December twenty-seventh, President Trump said he won't sign the Export Controls Modernization Act. He won't veto it either."
+  },
+  {
+   "id": "p3",
+   "text": "When a president does neither, a bill can become law on its own. News outlets report that happens January 1st.",
+   "say": "When a president does neither, a bill can become law on its own. News outlets report that happens January first.",
+   "gap": 0.35
+  },
+  {
+   "id": "p4",
+   "text": "It passed the House and the Senate unanimously."
+  },
+  {
+   "id": "p5",
+   "text": "It makes the most powerful AI chips much harder to export to countries of concern, including China. And it raises the penalties for breaking the rules.",
+   "gap": 0.3
+  },
+  {
+   "id": "p6",
+   "text": "Trump says it's unnecessary, and hurts relations with China. Supporters say it keeps advanced technology away from adversaries.",
+   "gap": 0.3
+  },
+  {
+   "id": "p7",
+   "text": "Still open: how China responds, and how strictly it's enforced. This is where it stood on December 28th.",
+   "say": "Still open: how China responds, and how strictly it's enforced. This is where it stood on December twenty-eighth."
+  }
+ ],
+ "speed": 1.15,
+ "tail": 1.0
+}
