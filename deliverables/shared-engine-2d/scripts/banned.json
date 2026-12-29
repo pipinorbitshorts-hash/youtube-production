@@ -1,0 +1,53 @@
+{
+ "voice": 6,
+ "speed": 1.12,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "n1",
+   "text": "This streamer ran his own tournament, and he wasn't allowed to play in it.",
+   "gap": 0.26
+  },
+  {
+   "id": "n2",
+   "text": "Tyler1 had been called the most toxic player in North America. In April 2016, the publisher of League of Legends banned him. Not one account. Him.",
+   "gap": 0.26,
+   "say": "Tyler One had been called the most toxic player in North America. In April twenty sixteen, the publisher of League of Legends banned him. Not one account. Him."
+  },
+  {
+   "id": "n3",
+   "text": "Over the years, 22 accounts went down.",
+   "gap": 0.26,
+   "say": "Over the years, twenty-two accounts went down."
+  },
+  {
+   "id": "n4",
+   "text": "Here's the strange part. That month, his following went from about 5,700 to more than 92,000.",
+   "gap": 0.26,
+   "say": "Here's the strange part. That month, his following went from about fifty-seven hundred to more than ninety-two thousand."
+  },
+  {
+   "id": "n5",
+   "text": "So in 2017 he held his own tournament. More than 200,000 people watched a man host a game he was banned from.",
+   "gap": 0.26,
+   "say": "So in twenty seventeen he held his own tournament. More than two hundred thousand people watched a man host a game he was banned from."
+  },
+  {
+   "id": "n6",
+   "text": "Then the ban was lifted. On January 8th, 2018, he came back dressed as his favorite character. The other team blocked that character.",
+   "gap": 0.26,
+   "say": "Then the ban was lifted. On January eighth, twenty eighteen, he came back dressed as his favorite character. The other team blocked that character."
+  },
+  {
+   "id": "n7",
+   "text": "He still broke Twitch's record. More than 382,000 people, watching him not get to play it.",
+   "gap": 0.26,
+   "say": "He still broke Twitch's record. More than three hundred eighty-two thousand people, watching him not get to play it."
+  },
+  {
+   "id": "n8",
+   "text": "Would he be this famous if they'd never banned him?",
+   "gap": 0.26
+  }
+ ]
+}

@@ -250,3 +250,29 @@ Rule: a goal counts only when the whole of the ball passes over the goal line (I
 
 Original animation, made for this video. No match footage. Narration is a synthetic voice.
 #football #soccer #var""","goal or no goal,soccer,football,var,goal line",["IFAB Laws of the Game, Law 10: the whole of the ball must pass over the goal line, between the goalposts and under the crossbar: https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-10---determining-the-outcome-of-a-match"],"Both camera views are drawn from one 3D scene with the ball in the same place, so the comparison is exact. The ball is drawn larger than life.")
+
+v('banned',"He Was Banned From His Own Tournament","Stream After Hours","@StreamAfterHoursRecaps","He Was Banned From His Own Tournament","""
+Tyler1 was banned from League of Legends in 2016, then hosted a tournament for the game he couldn't play. When the ban ended in January 2018, his comeback broke Twitch's record for one channel.
+
+Sources:
+Kotaku: https://kotaku.com/two-of-twitchs-biggest-streamers-are-fighting-over-a-vi-1822851806
+Wikipedia: https://en.wikipedia.org/wiki/Tyler1
+PC Gamer, January 2018
+
+"""+FAN.format("Tyler1, Riot Games or Twitch")+"\n#tyler1 #twitch #leagueoflegends","tyler1,twitch,league of legends,streamer,twitch record",["Wikipedia, Tyler1: banned April 2016, 22 accounts, 5,700 to 92,000 followers, tournament with 200,000+ viewers, return on January 8, 2018 with 382,000+","Tubefilter and PC Gamer, February 2017: Faker, about 245,100 viewers"],"Some trackers put his peak a little lower or higher; the video says more than 382,000.")
+v('arena',"One Phone Notification Beat a Las Vegas Arena","Stream After Hours","@StreamAfterHoursRecaps","One Phone Notification Did More Than a Las Vegas Arena","""
+Ninja's surprise stream with Drake raised Twitch's viewer record by 62 percent. A month later, a planned night in a new Las Vegas arena raised it by 6 percent.
+
+Sources:
+Engadget: https://www.engadget.com/2018-03-15-ninja-drake-twitch.html
+Tubefilter, March 2018
+PC Gamer, April 2018
+
+"""+FAN.format("Ninja, Drake or Twitch")+"\n#ninja #drake #twitch","ninja,drake,fortnite,twitch,twitch record",["Engadget, March 15, 2018: 628,000 peak confirmed by Twitch","PC Gamer, April 23, 2018: 667,000 at Ninja Vegas","Kotaku, February 2018: over 388,000 for Dr Disrespect, per Twitch","Our arithmetic: 628/388 = up 62%; 667/628 = up 6%"],"The comparison is growth in the record, not total viewers. The arena stream had more viewers.")
+v('checks',"Nobody Knows Who Really Won This Twitch Record","Stream After Hours","@StreamAfterHoursRecaps","Nobody Knows Who Really Won This Twitch Record","""
+In early 2018, Tyler1 and Dr Disrespect both looked like the most-watched streamer ever. One tracking site only checked every ten minutes, and Twitch gave an exact figure for only one of them.
+
+Source:
+Kotaku: https://kotaku.com/two-of-twitchs-biggest-streamers-are-fighting-over-a-vi-1822851806
+
+"""+FAN.format("Tyler1, Dr Disrespect or Twitch")+"\n#tyler1 #drdisrespect #twitch","tyler1,dr disrespect,twitch,twitch record,streamer",["Kotaku, February 2018: over 388,000 per Twitch; tracker figures 365,123 and 379,678; checks every ten minutes; the arm wrestling argument","Engadget, March 15, 2018: Ninja and Drake, 628,000"],"The wave chart is an illustration, not real viewer data.")

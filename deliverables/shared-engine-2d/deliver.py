@@ -17,6 +17,8 @@ for k in sys.argv[1:]:
     if k=='subathon':
         import glob
         for f in ['subscript.py','longmix.py','longjoin.py','longqc.py','shrink.py']+glob.glob('src2d/sub*.js')+glob.glob('scripts/sub*.json'):shutil.copy(f,d)
+    if k in('banned','arena','checks'):
+        for f in('src2d/vkit.js','src2d/subkit.js'):shutil.copy(f,d)
     if k=='record':
         import glob
         for f in ['recscript.py','longmix.py','longjoin.py','longqc.py','shrink.py','src2d/subkit.js']+glob.glob('src2d/rec*.js')+glob.glob('scripts/rec*.json'):shutil.copy(f,d)

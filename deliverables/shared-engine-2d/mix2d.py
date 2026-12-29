@@ -272,6 +272,13 @@ def subch(n,EV=EV):
     for i,w,k in EV[c]:fx(k,at(i,w))
     if n==1:
         for k in range(8):S(np.sin(2*np.pi*880*T(.09))*env(.09,.004,2),t0('a2')+k*.45,.07)
+def vsh(song,evs):
+    M.song(song[0],song[1],0,D,song[2],g=.6,hatg=.05);S(thud(),0,.5)
+    for i in list(Ln)[1:]:S(whoosh(.3,2200),t0(i)-.2,.22)
+    for i,w,k in evs:fx(k,at(i,w))
+def banned():vsh((108,P1,pb),[('n1',"wasn't",'stamp'),('n2','banned','stamp'),('n4','92000','count'),('n5','200000','count'),('n6','lifted','creak'),('n6','blocked','buzz'),('n7','382000','win')])
+def arena():vsh((116,P2,pc),[('r1','phone','pop'),('r2','nothing','fall'),('r3','Champagne','stamp'),('r4','poster','stamp'),('r5','628000','win'),('r6','667000','count'),('r7','up','fall'),('r8','surprise','bell')])
+def checks():vsh((100,P3,pc),[('k2','388000','count'),('k3','other','stamp'),('k5','never','buzz'),('k6','exact','pop'),('k8','Ninja','win'),('k8','Doc','bell')])
 def recch(n):
     global SONG;o=SONG;SONG=o[7:]+o[:7]
     try:subch(n,EVR)

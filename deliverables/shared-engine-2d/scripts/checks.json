@@ -1,0 +1,51 @@
+{
+ "voice": 6,
+ "speed": 1.12,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "k1",
+   "text": "Two streamers. One record. And the numbers disagree about who won.",
+   "gap": 0.26
+  },
+  {
+   "id": "k2",
+   "text": "In February 2018, Dr Disrespect came back to Twitch. Twitch gave his peak as over 388,000, the highest ever for one person.",
+   "gap": 0.26,
+   "say": "In February twenty eighteen, Doctor Disrespect came back to Twitch. Twitch gave his peak as over three hundred eighty-eight thousand, the highest ever for one person."
+  },
+  {
+   "id": "k3",
+   "text": "Then fans found a tracking site. It had him at 365,000, and Tyler1 at almost 380,000. The other way around.",
+   "gap": 0.26,
+   "say": "Then fans found a tracking site. It had him at three hundred sixty-five thousand, and Tyler One at almost three hundred eighty thousand. The other way around."
+  },
+  {
+   "id": "k4",
+   "text": "Here's the catch. That site only checked every ten minutes.",
+   "gap": 0.26
+  },
+  {
+   "id": "k5",
+   "text": "So if the biggest moment happens between two checks, the site never sees it. Like finding the biggest wave of the day with six looks an hour.",
+   "gap": 0.26
+  },
+  {
+   "id": "k6",
+   "text": "And Twitch gave no exact number for Tyler1. So nobody outside could settle it.",
+   "gap": 0.26,
+   "say": "And Twitch gave no exact number for Tyler One. So nobody outside could settle it."
+  },
+  {
+   "id": "k7",
+   "text": "They argued about arm wrestling instead.",
+   "gap": 0.26
+  },
+  {
+   "id": "k8",
+   "text": "Five weeks later, Ninja and Drake passed both of them. So who do you count: Tyler1, or the Doc?",
+   "gap": 0.26,
+   "say": "Five weeks later, Ninja and Drake passed both of them. So who do you count: Tyler One, or the Doc?"
+  }
+ ]
+}
