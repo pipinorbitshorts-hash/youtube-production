@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:18:40Z",
+  "updated_at": "2026-12-29T09:19:07Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1654,6 +1654,35 @@
       "sha256": "b934658bb533a9b1c526c17491e56f90432363fa7193f8261a786c668e70ad1b",
       "metadata_path": "deliverables/pip-in-orbit/pip-parked-on-something-that-blinked/metadata.md",
       "ready_at": "2026-12-29T09:18:39Z"
+    },
+    {
+      "id": "checkpoint-chaos/the-slow-route-wins-this-race",
+      "channel": "Checkpoint Chaos",
+      "handle": "@CheckpointChaosRuns",
+      "format": "Short",
+      "title": "The SLOW Route Wins This Race",
+      "description": "Red takes three fast platforms. Blue takes one slow belt. Watch the clocks: 18 seconds against 14.\n\nThis is an original animated obstacle course. It is not footage of an existing game.\n\n#obby #gaming #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "obby",
+        "obstacle course",
+        "race",
+        "speedrun",
+        "gaming",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "belt_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/the-slow-route-wins-this-race-f868c083.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/the-slow-route-wins-this-race-thumbnail-b93a5de8.jpg",
+      "duration_seconds": 32.7,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 15497881,
+      "sha256": "f868c083b4562202af549920c0bf94ca137d0c43b48fdea86a264bd9760b7073",
+      "metadata_path": "deliverables/checkpoint-chaos/the-slow-route-wins-this-race/metadata.md",
+      "ready_at": "2026-12-29T09:19:07Z"
     }
   ],
   "uploaded": [],

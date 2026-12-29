@@ -1,0 +1,50 @@
+1
+00:00:00,080 --> 00:00:01,775
+Blue took the
+slow way… and won
+
+2
+00:00:02,275 --> 00:00:04,996
+Left: fast platforms
+Right: slow belt
+
+3
+00:00:05,146 --> 00:00:06,400
+Who gets there
+first?
+
+4
+00:00:06,900 --> 00:00:07,484
+GO!
+
+5
+00:00:08,684 --> 00:00:10,969
+Each ride:
+2 seconds
+
+6
+00:00:11,269 --> 00:00:13,228
+Then Red waits
+for the next one
+
+7
+00:00:13,728 --> 00:00:15,701
+The belt is slow, but
+never stops
+
+8
+00:00:18,701 --> 00:00:20,041
+So Blue never waits
+
+9
+00:00:21,241 --> 00:00:23,327
+Blue 14s   Red 18s
+
+10
+00:00:25,927 --> 00:00:28,374
+Fast steps, long waits
+
+11
+00:00:28,674 --> 00:00:30,744
+Red's finish pad
+is a platform too
