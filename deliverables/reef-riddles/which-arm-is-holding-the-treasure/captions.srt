@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:03,000
+Which arm has the treasure?
+
+2
+00:00:03,300 --> 00:00:06,400
+Clue 1 not on an end
+
+3
+00:00:07,000 --> 00:00:10,400
+Clue 2 treasure is heavy
+
+4
+00:00:10,900 --> 00:00:13,200
+3 is too light
+
+5
+00:00:13,700 --> 00:00:16,200
+Clue 3 it does not breathe
+
+6
+00:00:16,500 --> 00:00:19,600
+2 or 4?
+
+7
+00:00:20,000 --> 00:00:22,400
+Somebody lives in 2
+
+8
+00:00:27,200 --> 00:00:29,000
+A rubber duck?
+
+9
+00:00:29,600 --> 00:00:32,000
+Treasure is personal
+
+10
+00:00:32,800 --> 00:00:36,000
+What is in your shell?
