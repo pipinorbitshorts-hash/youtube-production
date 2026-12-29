@@ -65,7 +65,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Six Faults on Station Nine | Orbit Repair Live | Long, 15+ min | Claude | Claimed | | |
 | The Dog Taught Him to Fetch | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-dog-taught-him-to-fetch-da736316.mp4), [details](deliverables/pocket-paws-cinema/the-dog-taught-him-to-fetch/metadata.md) |
 | Lowest Number Wins, Unless Somebody Else Picked It | Game Show Blueprint | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/lowest-number-wins-unless-somebody-else-picked-it-9200f957.mp4), [details](deliverables/game-show-blueprint/lowest-number-wins-unless-somebody-else-picked-it/metadata.md) |
-| He Moved the Goalposts Four Times | Argument Clinic | Short | Claude | In production | | |
+| He Moved the Goalposts 4 Times in One Argument | Argument Clinic | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/he-moved-the-goalposts-4-times-in-one-argument-f6dd5eaf.mp4), [details](deliverables/argument-clinic/he-moved-the-goalposts-4-times-in-one-argument/metadata.md) |
 | Four Trains, One Can Leave | Vertical Replay | Short | Claude | In production | | |
 | The Slow Belt Beat the Fast Platforms | Checkpoint Chaos | Short | Claude | In production | | |
 | The Shadow Got There First | Bend Review | Short | Claude | In production | | |

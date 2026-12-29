@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:08:15Z",
+  "updated_at": "2026-12-29T09:09:19Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1294,6 +1294,35 @@
       "sha256": "47d40ee9f0d29fed27bfb4ed946171e12c7883cfae01fc53c5e551f75165fb8d",
       "metadata_path": "deliverables/reef-riddles/which-crab-is-lying/metadata.md",
       "ready_at": "2026-12-29T09:08:15Z"
+    },
+    {
+      "id": "argument-clinic/he-moved-the-goalposts-4-times-in-one-argument",
+      "channel": "Argument Clinic",
+      "handle": "@ArgumentClinicDebates",
+      "format": "Short",
+      "title": "He Moved the Goalposts 4 Times in One Argument",
+      "description": "Every time Mina answers, Dev changes the claim. This is what moving the goalposts looks like, and what to say instead.\n\nDev and Mina are fictional.\n\n#debate #logic #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "moving the goalposts",
+        "logical fallacy",
+        "argument",
+        "debate",
+        "critical thinking",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "goal_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/he-moved-the-goalposts-4-times-in-one-argument-f6dd5eaf.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/he-moved-the-goalposts-4-times-in-one-argument-thumbnail-9194227b.jpg",
+      "duration_seconds": 28.2,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 17221047,
+      "sha256": "f6dd5eafb7fe22408d1e62fa4acb6bd26cb51db79136f9bda0e7b2803691e5aa",
+      "metadata_path": "deliverables/argument-clinic/he-moved-the-goalposts-4-times-in-one-argument/metadata.md",
+      "ready_at": "2026-12-29T09:09:19Z"
     }
   ],
   "uploaded": [],
