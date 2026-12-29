@@ -155,7 +155,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Three Peas, One Very Small Pod 🫛 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/three-peas-one-very-small-pod-439e2a9e.mp4), [details](deliverables/snack-shift/three-peas-one-very-small-pod/metadata.md). Sound checked by levels and timing, not by ear |
 | 1 Million Players, 1 Controller: How a Crowd Beat a Game | Stream After Hours | Long, 15+ min | Claude | Claimed | | Twitch Plays Pokemon 2014, retold with original crowd simulations. No game art. |
 | The Moon Has a Light Switch 💡🌙 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/moon-light-switch-186a7cb1.mp4), [details](deliverables/pip-in-orbit/moon-light-switch/metadata.md). Sound checked by levels and timing, not by ear. The black screen at the end is intentional. |
-| The Spoon Turned Gummy Upside Down | Snack Shift | Short | Claude | In production | | |
+| The Spoon Turned Gummy Upside Down 🥄🐻 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/gummy-in-the-spoon-17c8c0dd.mp4), [details](deliverables/snack-shift/gummy-in-the-spoon/metadata.md). Sound checked by levels and timing, not by ear. |
 | Pip Got Stuck Behind a Space Turtle | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip Built a Snowman on a Hot Planet | Pip in Orbit | Short | Claude | Claimed | | |
 | Gravity Kept Changing Its Mind | Pip in Orbit | Short | Claude | Claimed | | |

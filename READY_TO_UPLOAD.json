@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:07:33Z",
+  "updated_at": "2026-12-29T13:07:49Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -3357,6 +3357,35 @@
       "sha256": "6ed1e60ba609e677b69c6ccaccdf8b051b4398944c595f36a0d71ccf5a7c23e0",
       "metadata_path": "deliverables/snack-shift/gum-blew-a-bubble-too-big/metadata.md",
       "ready_at": "2026-12-29T13:07:32Z"
+    },
+    {
+      "id": "snack-shift/gummy-in-the-spoon",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "The Spoon Turned Gummy Upside Down 🥄🐻 #Shorts",
+      "description": "Gummy found another Gummy in the spoon. It is upside down, and it copies everything. Almost everything.\n\nSnack Shift: what the snacks get up to when the kitchen closes. Original animation, music and sound effects.\n\n#animation #funny #shorts",
+      "tags": [
+        "snack shift",
+        "animation",
+        "funny",
+        "gummy bear",
+        "reflection",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "gummy-in-the-spoon.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/gummy-in-the-spoon-17c8c0dd.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Snack Shift/gummy-in-the-spoon.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/gummy-in-the-spoon-thumbnail-f0c82c5b.jpg",
+      "duration_seconds": 33.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6698378,
+      "sha256": "17c8c0dd7647d7595e57a92056f02ac107926bc9127261536273113f4b3590e4",
+      "metadata_path": "deliverables/snack-shift/gummy-in-the-spoon/metadata.md",
+      "ready_at": "2026-12-29T13:07:48Z"
     }
   ],
   "uploaded": [],
