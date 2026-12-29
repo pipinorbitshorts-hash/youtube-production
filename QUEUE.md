@@ -99,7 +99,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Will Not Blink First | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip Planted a Ball and Waited | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip Put Up a No Landing Sign | Pip in Orbit | Short | Claude | Claimed | | |
-| Pip Finished Painting the Half Moon | Pip in Orbit | Short | Claude | Claimed | | |
+| Pip Followed a Doorbell Into Space | Pip in Orbit | Short | Claude | Claimed | | |
 | Flat Paper vs. Paper Ball | Kitchen Physics | Short | Claude | In production | | |
 | 8 Moves From xQc's Real Chess Games: Can You Beat Him? | xQc Game Tape Fan Review | Long, 15+ min | Claude | Claimed | | |
 | They Know This Trick. That's the Problem. | Reaction Room Shorts | Short | Claude | Claimed | | |
