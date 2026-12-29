@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:05:19Z",
+  "updated_at": "2026-12-29T09:06:17Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1144,6 +1144,35 @@
       "sha256": "731f49c8342df7c3520d8dda254a5d6407e7ec472b2ab20d5fe226256d3f478c",
       "metadata_path": "deliverables/finance-stream-desk/your-401-k-limit-is-going-up-one-age-group-gets-more/metadata.md",
       "ready_at": "2026-12-29T09:05:18Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-pressed-a-button-that-does-nothing-shorts",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Pressed a Button That Does Nothing 🔴 #Shorts",
+      "description": "The button did nothing. Pip was sure of it, 41 times in a row.\n\nWould you press it?\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "animation",
+        "space",
+        "button",
+        "cartoon",
+        "funny"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "button-does-nothing.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-pressed-a-button-that-does-nothing-shorts-ab2ebb43.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/button-does-nothing.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-pressed-a-button-that-does-nothing-shorts-thumbnail-71459658.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 20143929,
+      "sha256": "ab2ebb43bd90ae167c9bb8109ed427571d49f29c81b338c2bcd7d4bc84f93678",
+      "metadata_path": "deliverables/pip-in-orbit/pip-pressed-a-button-that-does-nothing-shorts/metadata.md",
+      "ready_at": "2026-12-29T09:06:16Z"
     }
   ],
   "uploaded": []
