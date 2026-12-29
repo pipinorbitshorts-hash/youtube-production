@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:04:42Z",
+  "updated_at": "2026-12-29T09:04:48Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1088,6 +1088,34 @@
       "sha256": "f8926e50dff36c67027e4eecaf46915009ded816ced8dab79a99712cff727685",
       "metadata_path": "deliverables/snack-shift/donut-went-looking-for-its-middle/metadata.md",
       "ready_at": "2026-12-29T09:04:42Z"
+    },
+    {
+      "id": "finance-stream-desk/75-more-a-month-social-security-in-2027",
+      "channel": "Finance Stream Desk",
+      "handle": "@FinanceStreamDesk",
+      "format": "Short",
+      "title": "$75 More a Month: Social Security in 2027",
+      "description": "Average checks go up in January 2027. So does the amount of pay that gets taxed. Here's who pays more and who doesn't.\n\nSources:\nSocial Security Administration: https://www.ssa.gov/news/en/cola/factsheets/2027.html\n\nInformation, not financial advice. Original illustrations. Narration is a synthetic voice.\n#socialsecurity #cola #money",
+      "tags": [
+        "social security",
+        "cola",
+        "2027",
+        "payroll tax",
+        "retirement"
+      ],
+      "audience": "general",
+      "upload_allowed": false,
+      "file_name": "social_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/finance-stream-desk/75-more-a-month-social-security-in-2027-1916b702.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/finance-stream-desk/75-more-a-month-social-security-in-2027-thumbnail-31b29cb2.jpg",
+      "duration_seconds": 43.3,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 7384447,
+      "sha256": "1916b702f107c7d3e8e4b77f15df13b010f26f6dfb5895cb230ad35ce236a1e2",
+      "metadata_path": "deliverables/finance-stream-desk/75-more-a-month-social-security-in-2027/metadata.md",
+      "ready_at": "2026-12-29T09:04:47Z"
     }
   ],
   "uploaded": []
