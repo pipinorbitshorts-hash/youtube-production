@@ -65,7 +65,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Six Faults on Station Nine | Orbit Repair Live | Long, 15+ min | Claude | Claimed | | |
 | The Dog Taught Him to Fetch | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-dog-taught-him-to-fetch-da736316.mp4), [details](deliverables/pocket-paws-cinema/the-dog-taught-him-to-fetch/metadata.md) |
 | The Lowest Number Wins, Unless You Share It | Game Show Blueprint | Short | Claude | Claimed | | |
-| He Moved the Goalposts Four Times | Argument Clinic | Short | Claude | Claimed | | |
+| He Moved the Goalposts Four Times | Argument Clinic | Short | Claude | In production | | |
 | Four Trains, One Can Leave | Vertical Replay | Short | Claude | Claimed | | |
 | The Slow Belt Beat the Fast Platforms | Checkpoint Chaos | Short | Claude | Claimed | | |
 | The Shadow Got There First | Bend Review | Short | Claude | Claimed | | |
