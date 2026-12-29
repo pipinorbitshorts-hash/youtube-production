@@ -144,6 +144,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Turn the Crank. Which Way Does the Last Gear Spin? | Vertical Replay | Short | Claude | Claimed | | |
 | The Floor Lies Every Third Step | Checkpoint Chaos | Short | Claude | Claimed | | |
 | First the Ball, Then What? | Bend Review | Short | Claude | Claimed | | |
+| Who Bit the Birthday Cake? | Snack Shift | Long, 15+ min | Claude | Claimed | | Long story 3: a pickle detective and a missing bite of cake. |
 
 ### Statuses
 
