@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:16:53Z",
+  "updated_at": "2026-12-29T18:17:02Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5294,6 +5294,35 @@
       "sha256": "4ff17458f03b90a0f8b618f498d37a359379c4df190d8406d5a05dcd86f752c7",
       "metadata_path": "deliverables/pocket-paws-cinema/cow-thinks-she-is-a-cat/metadata.md",
       "ready_at": "2026-12-29T18:16:49Z"
+    },
+    {
+      "id": "snack-shift/the-box-keeps-getting-smaller",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "The Box Keeps Getting Smaller 📦🍪 #Shorts",
+      "description": "A giant parcel. A box inside. A box inside that. Surely the last one has something in it.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "unboxing",
+        "funny animation",
+        "snacks",
+        "cookie",
+        "gummy bear",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-box-keeps-getting-smaller.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-box-keeps-getting-smaller-d8a26124.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-box-keeps-getting-smaller-thumbnail-bccfafe5.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 10190057,
+      "sha256": "d8a261246f8c1ae44bfb5feea35272c0c5c293d532ec0c3f7e90184c62d38c25",
+      "metadata_path": "deliverables/snack-shift/the-box-keeps-getting-smaller/metadata.md",
+      "ready_at": "2026-12-29T18:16:58Z"
     }
   ],
   "uploaded": [
