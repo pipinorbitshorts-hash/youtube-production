@@ -225,6 +225,9 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Which Fish Is Bigger? | Reef Riddles | Short | Claude | Claimed | | Size illusions, checked with a ruler. |
 | Pip Found a Zipper on the Moon | Pip in Orbit | Short | Claude | In production | | |
 | Gummy Got Stuck to Everything | Snack Shift | Short | Claude | In production | | |
+| Toast Will Not Pop Up | Snack Shift | Short | Claude | Claimed | | |
+| The Vending Machine Dropped the Wrong Snack | Snack Shift | Short | Claude | Claimed | | |
+| Snowman Cookie Took the Hot Chocolate Bath | Snack Shift | Short | Claude | Claimed | | |
 
 ### Statuses
 
