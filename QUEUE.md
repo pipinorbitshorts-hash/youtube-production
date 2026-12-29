@@ -234,6 +234,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Nobody Touch the Wet Paint | Snack Shift | Short | Claude | Claimed | | |
 | The Box Keeps Getting Smaller | Snack Shift | Short | Claude | Claimed | | |
 | He Was Banned From His Own Tournament | Stream After Hours | Short | Claude | Claimed | | |
+| One Phone Notification Beat a Las Vegas Arena | Stream After Hours | Short | Claude | Claimed | | |
 
 ### Statuses
 
