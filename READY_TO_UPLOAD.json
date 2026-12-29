@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T08:52:44Z",
+  "updated_at": "2026-12-29T08:53:13Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -570,6 +570,37 @@
       "sha256": "5c2243a9b1f2335b4867d026f600c2302f399102274a179d54e85e589e99e30f",
       "metadata_path": "deliverables/pocket-paws-cinema/mama-duck-counted-one-too-many/metadata.md",
       "ready_at": "2026-12-29T08:52:40Z"
+    },
+    {
+      "id": "snack-shift/one-kernel-refused-to-pop",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "One Kernel Refused to Pop 🍿 #Shorts",
+      "description": "Everyone else popped. This one needed a minute.\n\nThe cool shades were hiding something. All it took was one friend who popped a little weird.\n\nAre you first in the pan or last one to pop?\n\n#SnackShift #Popcorn #Animation #Shorts",
+      "tags": [
+        "snack shift",
+        "popcorn",
+        "animation",
+        "funny animation",
+        "3d animation",
+        "cute cartoon",
+        "kernel",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "one-kernel-refused-to-pop.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/one-kernel-refused-to-pop-9af56ec9.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/one-kernel-refused-to-pop-thumbnail-c17227fd.jpg",
+      "duration_seconds": 31.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 27212336,
+      "sha256": "9af56ec9efabcdb5bc3f8b2b612665a8b9d5e2533af23d4dfe0fb60abe163a86",
+      "metadata_path": "deliverables/snack-shift/one-kernel-refused-to-pop/metadata.md",
+      "ready_at": "2026-12-29T08:53:13Z"
     }
   ],
   "uploaded": []
