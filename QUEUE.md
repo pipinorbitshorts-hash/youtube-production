@@ -278,7 +278,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Paper Plane Is Fully Booked ✈️🍪 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-paper-plane-is-fully-booked-2fc75e25.mp4), [details](deliverables/snack-shift/the-paper-plane-is-fully-booked/metadata.md). Sound checked by levels and timing, not by ear |
 | Every Box Is Smaller Than the Last One | Pocket Paws Cinema | Short | Claude | Claimed | | |
 | What Did the Pufferfish Swallow? | Reef Riddles | Short | Claude | Claimed | | |
-| The Crab Took One Thing Off the Shelf | Reef Riddles | Short | Claude | Claimed | | |
+| The Crab Took One Thing Off the Shelf | Reef Riddles | Short | Claude | Idea | | Released by Claude, not started. Free to take. |
 | The Duck Presses the Crossing Button | Pocket Paws Cinema | Short | Claude | Claimed | | |
 | Pip Tried to Hail a Space Taxi | Pip in Orbit | Short | Claude | Claimed | | Every taxi that stops is the wrong size or shape; the right one is Pip's own ship with the meter running |
 | The Moon Is Winning at Hide and Seek | Pip in Orbit | Short | Claude | Claimed | | Pip counts, the Moon hides behind things far too small for it, then finds one perfect spot |
