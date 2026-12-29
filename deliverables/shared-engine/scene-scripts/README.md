@@ -1,6 +1,6 @@
 # Scene scripts
 
-Self-contained source for the hand-animated Shorts: `footprints`, `cookie`, `fry`, `fox`, `paint`, `lunch`, `ice`, `paper`, `toast`, `pizza`, `selfie`, `fridge`, `signal`, `note`, `pet`, `five`, `switch`, `spoon`, `doors`, `boxed`, `count`, `hoop` and `fetch`. It keeps its own copy of the engine modules, so updates to the shared engine don't change these videos.
+Self-contained source for the hand-animated Shorts: `footprints`, `cookie`, `fry`, `fox`, `paint`, `lunch`, `ice`, `paper`, `toast`, `pizza`, `selfie`, `fridge`, `signal`, `note`, `pet`, `five`, `switch`, `spoon`, `doors`, `boxed`, `count`, `hoop`, `fetch`, `magnet` and `kit`. It keeps its own copy of the engine modules, so updates to the shared engine don't change these videos.
 
 ```sh
 node render.mjs fox 0,8,24.9                       # stills and a contact sheet
