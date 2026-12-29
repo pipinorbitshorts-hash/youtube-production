@@ -1,0 +1,53 @@
+{
+ "voice": 6,
+ "lines": [
+  {
+   "id": "s1",
+   "text": "One second. That's how close this stream came to ending.",
+   "gap": 0.35
+  },
+  {
+   "id": "s2",
+   "text": "In March 2021, Ludwig went live with a countdown. If it hit zero, the show was over. Every new sub bought more time.",
+   "say": "In March twenty twenty-one, Ludwig went live with a countdown. If it hit zero, the show was over. Every new sub bought more time."
+  },
+  {
+   "id": "s3",
+   "text": "By April 10th, he'd been live for almost a month.",
+   "say": "By April tenth, he'd been live for almost a month.",
+   "gap": 0.35
+  },
+  {
+   "id": "s4",
+   "text": "Then the clock fell below 20 seconds. And Ludwig wasn't in the room.",
+   "say": "Then the clock fell below twenty seconds. And Ludwig wasn't in the room."
+  },
+  {
+   "id": "s5",
+   "text": "His moderators watched it drop.",
+   "gap": 3.6
+  },
+  {
+   "id": "s6",
+   "text": "One second left. Then ten subs landed, and the clock shot back up.",
+   "gap": 0.5
+  },
+  {
+   "id": "s7",
+   "text": "Here's what that second was worth. Three days later, he passed Ninja's Twitch subscriber record of 269,154.",
+   "say": "Here's what that second was worth. Three days later, he passed Ninja's Twitch subscriber record of two hundred sixty-nine thousand, one hundred fifty-four."
+  },
+  {
+   "id": "s8",
+   "text": "If the clock hits zero on April 10th, the show ends three days short.",
+   "say": "If the clock hits zero on April tenth, the show ends three days short.",
+   "gap": 0.3
+  },
+  {
+   "id": "s9",
+   "text": "A month of streaming. Saved with one second left."
+  }
+ ],
+ "speed": 1.13,
+ "tail": 1.0
+}
