@@ -1,0 +1,58 @@
+{
+ "voice": 6,
+ "speed": 1.1,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "x1",
+   "text": "xQc is about to lose a chess game in six moves.",
+   "gap": 0.26,
+   "say": "X Q C is about to lose a chess game in six moves."
+  },
+  {
+   "id": "x2",
+   "text": "June 2020. PogChamps, a tournament for streamers. He's White. MoistCr1TiKaL is Black.",
+   "gap": 0.26,
+   "say": "June, twenty twenty. Pog Champs, a tournament for streamers. He's White. Moist Critical is Black."
+  },
+  {
+   "id": "x3",
+   "text": "Five moves in, it looks calm. Now follow the bishop. And follow the queen. Same square.",
+   "gap": 0.26
+  },
+  {
+   "id": "x4",
+   "text": "White to move. Save the game.",
+   "gap": 3.1
+  },
+  {
+   "id": "x5",
+   "text": "xQc sees a knight he can take. So he takes it.",
+   "gap": 0.35,
+   "say": "X Q C sees a knight he can take. So he takes it."
+  },
+  {
+   "id": "x6",
+   "text": "Queen takes f2. Checkmate. The king can't run. And he can't capture, because the bishop is guarding the queen.",
+   "gap": 0.26,
+   "say": "Queen takes F two. Checkmate. The king can't run. And he can't capture, because the bishop is guarding the queen."
+  },
+  {
+   "id": "x7",
+   "text": "One way out? Bishop to e3, right in the way.",
+   "gap": 0.4,
+   "say": "One way out? Bishop to E three, right in the way."
+  },
+  {
+   "id": "x8",
+   "text": "And this was no accident. Grandmaster Daniel Naroditsky had predicted xQc's opening before the round began.",
+   "gap": 0.26,
+   "say": "And this was no accident. Grandmaster Daniel Naro-ditsky had predicted X Q C's opening before the round began."
+  },
+  {
+   "id": "x9",
+   "text": "So before you take something, look at what they're aiming at.",
+   "gap": 0.5
+  }
+ ]
+}
