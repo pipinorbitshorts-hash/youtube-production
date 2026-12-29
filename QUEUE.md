@@ -263,7 +263,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Baked a Cake in Zero Gravity | Pip in Orbit | Short | Claude | Claimed | | |
 | The Race Nobody Ever Won | Pip in Orbit | Long, 15+ min | Claude | Claimed | | |
 | The Floor Is Lava and Nobody Told Lemon | Snack Shift | Short | Claude | Claimed | | |
-| They Ate the Moon by Accident | Snack Shift | Short | Claude | Claimed | | |
+| This Tent Has Other Plans | Snack Shift | Short | Claude | Claimed | | |
 | The Alarm Goes Off If Anyone Moves | Snack Shift | Short | Claude | Claimed | | |
 
 ### Statuses
