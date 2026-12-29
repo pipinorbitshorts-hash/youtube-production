@@ -265,6 +265,12 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Floor Is Lava and Nobody Told Lemon | Snack Shift | Short | Claude | Claimed | | |
 | This Tent Has Other Plans | Snack Shift | Short | Claude | Claimed | | |
 | The Alarm Goes Off If Anyone Moves | Snack Shift | Short | Claude | Claimed | | |
+| She Told Him She Would Steal | Game Show Blueprint | Short | Claude | Claimed | | |
+| One Hamster, Then a Zoo? | Argument Clinic | Short | Claude | Claimed | | |
+| Say the Color, Not the Word. Max Can't. | Reaction Room Shorts | Short | Claude | Claimed | | |
+| Nine Coins, One Fake, Two Weighings | Vertical Replay | Short | Claude | Claimed | | |
+| Run Toward the Giant Ball | Checkpoint Chaos | Short | Claude | Claimed | | |
+| 30 Stops in Time. 40 Is Still Doing 32. | Bend Review | Short | Claude | Claimed | | |
 
 ### Statuses
 
