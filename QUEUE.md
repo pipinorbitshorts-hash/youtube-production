@@ -53,6 +53,10 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Keep Your Eye on the Pearl | Reef Riddles | Short | Claude | Claimed | | Octopus shell shuffle with a guess pause. |
 | Which Crab Is Lying? | Reef Riddles | Short | Claude | Claimed | | Three statements, one lie. |
 | Which Current Takes the Baby Turtle Home? | Reef Riddles | Short | Claude | Claimed | | Follow-the-path puzzle. |
+| The Bottle Came Back With Pip's Handwriting | Pip in Orbit | Short | Claude | Claimed | | |
+| Pip Pressed the Button 14 Times | Pip in Orbit | Short | Claude | Claimed | | |
+| The Tiny Planet Had the Hiccups | Pip in Orbit | Short | Claude | Claimed | | |
+| Pip's Shadow Waved First | Pip in Orbit | Short | Claude | Claimed | | |
 
 ### Statuses
 
