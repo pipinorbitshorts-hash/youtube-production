@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:45:32Z",
+  "updated_at": "2026-12-29T09:45:41Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2879,6 +2879,36 @@
       "sha256": "d3ff74f7d518c6ac734bde109890de90dddbb927cb641f4163ba76fa4b380b69",
       "metadata_path": "deliverables/snack-shift/pancake-is-stuck-to-the-ceiling/metadata.md",
       "ready_at": "2026-12-29T09:45:32Z"
+    },
+    {
+      "id": "orbit-repair-live/the-antenna-that-only-works-in-shadow",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
+      "format": "Short",
+      "title": "The Antenna That Only Works in Shadow",
+      "description": "Patch swaps a part and the antenna dies again. Then a cargo pod drifts past, and its shadow gives the answer away.\n\nA fictional orbital repair. Original 3D animation, music and sound.\n\n#animation #space #robot #shorts",
+      "tags": [
+        "space",
+        "robot",
+        "animation",
+        "repair",
+        "space station",
+        "short film",
+        "3d animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "orbit-repair-antenna-shadow.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/the-antenna-that-only-works-in-shadow-2c7ce5bb.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/the-antenna-that-only-works-in-shadow-thumbnail-2118c49d.jpg",
+      "duration_seconds": 31.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 21472155,
+      "sha256": "2c7ce5bb8b22a518a680f1bf605babe50e0c9d2e1396850e477cbc6285870f98",
+      "metadata_path": "deliverables/orbit-repair-live/the-antenna-that-only-works-in-shadow/metadata.md",
+      "ready_at": "2026-12-29T09:45:41Z"
     }
   ],
   "uploaded": [],
