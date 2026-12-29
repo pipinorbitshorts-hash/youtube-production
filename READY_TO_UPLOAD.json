@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:16:53Z",
+  "updated_at": "2026-12-29T09:18:40Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1624,6 +1624,36 @@
       "sha256": "66d74d6c55a87f9808735203454e0fd5054e2d5120a9aa17bd89035e62b924a4",
       "metadata_path": "deliverables/pocket-paws-cinema/two-cats-one-sunbeam/metadata.md",
       "ready_at": "2026-12-29T09:16:52Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-parked-on-something-that-blinked",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Parked on Something That Blinked",
+      "description": "Pip claimed an empty rock. The rock opened its eyes.\n\nTurns out it has a flag too.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "Pip in Orbit",
+        "animation",
+        "space",
+        "asteroid",
+        "robot",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "parked-on-something-that-blinked.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-parked-on-something-that-blinked-b934658b.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/parked-on-something-that-blinked.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-parked-on-something-that-blinked-thumbnail-3717d9e8.jpg",
+      "duration_seconds": 33.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 15924609,
+      "sha256": "b934658bb533a9b1c526c17491e56f90432363fa7193f8261a786c668e70ad1b",
+      "metadata_path": "deliverables/pip-in-orbit/pip-parked-on-something-that-blinked/metadata.md",
+      "ready_at": "2026-12-29T09:18:39Z"
     }
   ],
   "uploaded": [],
