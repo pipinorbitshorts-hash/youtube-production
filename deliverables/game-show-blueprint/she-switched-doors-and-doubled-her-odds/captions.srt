@@ -1,0 +1,53 @@
+1
+00:00:00,350 --> 00:00:02,604
+She switched…
+and doubled her odds
+
+2
+00:00:03,004 --> 00:00:05,076
+3 doors. 1 prize.
+2 rubber ducks.
+
+3
+00:00:05,376 --> 00:00:06,471
+MIA picks door 1
+
+4
+00:00:06,821 --> 00:00:10,161
+The host knows.
+He opens 3: a duck
+
+5
+00:00:10,511 --> 00:00:11,985
+Stay with 1,
+or switch to 2?
+
+6
+00:00:15,585 --> 00:00:17,351
+Switch.
+Here's every case
+
+7
+00:00:17,751 --> 00:00:19,606
+Prize behind 1:
+switching loses
+
+8
+00:00:19,956 --> 00:00:22,496
+Behind 2:
+switching wins
+
+9
+00:00:22,846 --> 00:00:25,789
+Behind 3:
+switching wins
+
+10
+00:00:26,189 --> 00:00:29,113
+2 out of 3.
+The host gave it away
+
+11
+00:00:29,613 --> 00:00:30,872
+MIA: Can I also
+keep the duck?

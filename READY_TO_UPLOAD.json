@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:25:15Z",
+  "updated_at": "2026-12-29T18:25:43Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5595,6 +5595,35 @@
       "sha256": "9d564afca367ed1fec3664f43663ce2cddac8cbcb2d4da91d34b1e902f84242c",
       "metadata_path": "deliverables/pip-in-orbit/pip-pulled-the-plug/metadata.md",
       "ready_at": "2026-12-29T18:25:14Z"
+    },
+    {
+      "id": "game-show-blueprint/she-switched-doors-and-doubled-her-odds",
+      "channel": "Game Show Blueprint",
+      "handle": "@LudwigFormatFanReview",
+      "format": "Short",
+      "title": "She SWITCHED Doors and Doubled Her Odds",
+      "description": "Three doors, one prize, two rubber ducks. The host opens a duck door. Stay or switch? Every possible case is shown on screen.\n\nThis is the classic Monty Hall problem, played by original animated characters. It works because the host always knows where the prize is and always opens a losing door.\n\n#math #gameshow #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "monty hall problem",
+        "probability",
+        "game show",
+        "brain teaser",
+        "math",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "doors3_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/she-switched-doors-and-doubled-her-odds-b2c51121.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/she-switched-doors-and-doubled-her-odds-thumbnail-e41ada0d.jpg",
+      "duration_seconds": 33.3,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 15146060,
+      "sha256": "b2c5112191126b11804b56ba8e30621d36072de049bdac89354eacc5c9cca928",
+      "metadata_path": "deliverables/game-show-blueprint/she-switched-doors-and-doubled-her-odds/metadata.md",
+      "ready_at": "2026-12-29T18:25:42Z"
     }
   ],
   "uploaded": [
