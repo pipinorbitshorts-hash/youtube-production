@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:24:29Z",
+  "updated_at": "2026-12-29T09:24:43Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1894,6 +1894,38 @@
       "sha256": "07d738ebb21969a99d10f3cffcbe3c3f670cf515af0568c521256d102aff6f9f",
       "metadata_path": "deliverables/snack-shift/baguette-wont-fit-in-the-photo/metadata.md",
       "ready_at": "2026-12-29T09:24:28Z"
+    },
+    {
+      "id": "snack-shift/juice-is-terrible-at-hide-and-seek",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Juice Is Terrible at Hide and Seek 🧃🙈 #Shorts",
+      "description": "Great hiding spots. Very loud straw.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "hide and seek",
+        "juice box",
+        "slurp",
+        "funny animation",
+        "snacks",
+        "3d animation",
+        "cartoon",
+        "snack shift",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "juice-is-terrible-at-hide-and-seek.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/juice-is-terrible-at-hide-and-seek-04996b2d.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/juice-is-terrible-at-hide-and-seek-thumbnail-360ac337.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 10256927,
+      "sha256": "04996b2de7d87b2d3b5d9f39bf1b59de0b1f40caa7e88ae9e6b6486be2a92557",
+      "metadata_path": "deliverables/snack-shift/juice-is-terrible-at-hide-and-seek/metadata.md",
+      "ready_at": "2026-12-29T09:24:43Z"
     }
   ],
   "uploaded": [],
