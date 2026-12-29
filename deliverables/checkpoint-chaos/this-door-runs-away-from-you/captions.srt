@@ -1,0 +1,49 @@
+1
+00:00:00,350 --> 00:00:02,436
+Run at this door…
+it runs away
+
+2
+00:00:02,836 --> 00:00:04,767
+Red goes faster.
+So does the door.
+
+3
+00:00:05,167 --> 00:00:06,842
+Red sneaks.
+The door sneaks.
+
+4
+00:00:07,242 --> 00:00:09,168
+Red quits.
+The door waits.
+
+5
+00:00:09,518 --> 00:00:11,880
+It copies every step.
+How do you catch it?
+
+6
+00:00:15,580 --> 00:00:17,680
+Blue saw what's behind:
+a wall
+
+7
+00:00:18,030 --> 00:00:19,633
+So Blue just
+keeps walking
+
+8
+00:00:21,433 --> 00:00:23,561
+The door runs
+out of floor
+
+9
+00:00:24,061 --> 00:00:25,873
+Red stopped
+3 steps early
+
+10
+00:00:26,373 --> 00:00:28,603
+Red walks through…
+and meets the next door

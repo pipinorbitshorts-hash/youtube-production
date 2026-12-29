@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:09:49Z",
+  "updated_at": "2026-12-29T18:10:03Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5023,6 +5023,35 @@
       "sha256": "a60763a902cb7a6b16b5ca1fc0da346d1d70c117652aec07cb17518df039d57f",
       "metadata_path": "deliverables/vertical-replay/1-laser-3-bells-which-one-rings/metadata.md",
       "ready_at": "2026-12-29T18:09:48Z"
+    },
+    {
+      "id": "checkpoint-chaos/this-door-runs-away-from-you",
+      "channel": "Checkpoint Chaos",
+      "handle": "@CheckpointChaosRuns",
+      "format": "Short",
+      "title": "This Door RUNS AWAY From You",
+      "description": "The door copies every step you take. Red quit. Blue looked at what was behind it. How would you catch it?\n\nThis is an original animated obstacle course. It is not footage of an existing game.\n\n#obby #gaming #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "obby",
+        "obstacle course",
+        "puzzle game",
+        "gaming",
+        "troll level",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "door_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/this-door-runs-away-from-you-3190036a.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/this-door-runs-away-from-you-thumbnail-b9308018.jpg",
+      "duration_seconds": 31.4,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 17954543,
+      "sha256": "3190036ad9e6ebebfb3b468b3c92e0ef73212b7c9c36e31b67b1739690f08ea6",
+      "metadata_path": "deliverables/checkpoint-chaos/this-door-runs-away-from-you/metadata.md",
+      "ready_at": "2026-12-29T18:10:03Z"
     }
   ],
   "uploaded": [
