@@ -126,6 +126,10 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | 9.3 Million People Watched One Twitch Stream | Stream After Hours | Short | Claude | Claimed | | |
 | This Streamer Went Live in 2021 and Never Hung Up | Stream After Hours | Short | Claude | Claimed | | |
 | This 1926 Train Crash Is Completely Real | Worth a Watch | Short | Claude | Claimed | | |
+| Fry Asked for a Small Trim | Snack Shift | Short | Claude | Claimed | | |
+| Cookie Is Not Ready for the Milk | Snack Shift | Short | Claude | Claimed | | |
+| Marshmallow Sat Too Close to the Campfire | Snack Shift | Short | Claude | Claimed | | |
+| Popcorn Picked the Wrong Movie | Snack Shift | Short | Claude | Claimed | | |
 
 ### Statuses
 
