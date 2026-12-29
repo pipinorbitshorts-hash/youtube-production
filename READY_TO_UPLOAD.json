@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T08:57:52Z",
+  "updated_at": "2026-12-29T08:58:23Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -688,6 +688,32 @@
       "sha256": "6582fa37f2a8966f25e63d4bd3de7be04e5b82950d8ffcc318bc37e6c4154b2d",
       "metadata_path": "deliverables/pip-in-orbit/moon-fox-wrong-helmet/metadata.md",
       "ready_at": "2026-12-29T08:57:52Z"
+    },
+    {
+      "id": "pocket-paws-cinema/the-dog-taught-him-to-fetch",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "The Dog Taught Him to Fetch",
+      "description": "He threw the ball. The dog had a better idea.\n\nOriginal animation, narration, music and sound.",
+      "tags": [
+        "dogs",
+        "animation",
+        "funny animals"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "dog-taught-him-to-fetch.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-dog-taught-him-to-fetch-da736316.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-dog-taught-him-to-fetch-thumbnail-d47497c3.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 8579769,
+      "sha256": "da7363168ddc1eb9331feaeeef1270896c3ede52ebe8b3cb88242840581c2dae",
+      "metadata_path": "deliverables/pocket-paws-cinema/the-dog-taught-him-to-fetch/metadata.md",
+      "ready_at": "2026-12-29T08:58:23Z"
     }
   ],
   "uploaded": []

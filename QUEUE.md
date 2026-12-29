@@ -63,7 +63,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Donut Went Looking for Its Middle | Snack Shift | Short | Claude | Claimed | | |
 | Choco Sat in the Sun Too Long | Snack Shift | Short | Claude | Claimed | | |
 | Six Faults on Station Nine | Orbit Repair Live | Long, 15+ min | Claude | Claimed | | |
-| The Dog Taught Him to Fetch | Pocket Paws Cinema | Short | Claude | Claimed | | |
+| The Dog Taught Him to Fetch | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-dog-taught-him-to-fetch-da736316.mp4), [details](deliverables/pocket-paws-cinema/the-dog-taught-him-to-fetch/metadata.md) |
 | The Lowest Number Wins, Unless You Share It | Game Show Blueprint | Short | Claude | Claimed | | |
 | He Moved the Goalposts Four Times | Argument Clinic | Short | Claude | Claimed | | |
 | Four Trains, One Can Leave | Vertical Replay | Short | Claude | Claimed | | |
