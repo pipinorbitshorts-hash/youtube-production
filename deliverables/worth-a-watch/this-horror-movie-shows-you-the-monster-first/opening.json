@@ -1,0 +1,46 @@
+{
+ "voice": 7,
+ "lines": [
+  {
+   "id": "w1",
+   "text": "The monster is already in this shot. And nobody is worried.",
+   "gap": 0.5
+  },
+  {
+   "id": "w2",
+   "text": "This is our redrawn version of the opening of Night of the Living Dead, from 1968.",
+   "say": "This is our redrawn version of the opening of Night of the Living Dead, from nineteen sixty-eight."
+  },
+  {
+   "id": "w3",
+   "text": "Barbra and Johnny visit their father's grave. She's nervous, so he teases her. They're coming to get you, Barbra.",
+   "say": "Barbara and Johnny visit their father's grave. She's nervous, so he teases her. They're coming to get you, Barbara.",
+   "gap": 0.4
+  },
+  {
+   "id": "w4",
+   "text": "Then he notices a stranger behind them, and makes him part of the joke. There comes one of them now.",
+   "gap": 0.5
+  },
+  {
+   "id": "w5",
+   "text": "That's the choice worth stealing. The film hands you the threat as a punchline."
+  },
+  {
+   "id": "w6",
+   "text": "You see the man. You hear the joke. You relax.",
+   "gap": 1.0
+  },
+  {
+   "id": "w7",
+   "text": "So when he attacks, nothing jumped out of nowhere. You watched him walk up.",
+   "gap": 0.4
+  },
+  {
+   "id": "w8",
+   "text": "Worth a watch? Yes. And keep your eye on the background."
+  }
+ ],
+ "speed": 1.08,
+ "tail": 1.1
+}
