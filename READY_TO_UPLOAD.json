@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T08:48:04Z",
+  "updated_at": "2026-12-29T08:48:12Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -226,6 +226,34 @@
       "sha256": "67ef6acbaa0169dffa3b7b38fbb270d6bb2a410ac11098501a1ee65e55d2aea3",
       "metadata_path": "deliverables/the-minute-brief/the-space-station-has-a-new-cooling-pump-its-not-fixed-yet/metadata.md",
       "ready_at": "2026-12-29T08:48:03Z"
+    },
+    {
+      "id": "xqc-game-tape-fan-review/four-moves-lose-xqc-found-the-one-that-wins",
+      "channel": "xQc Game Tape Fan Review",
+      "handle": "@xQcGameTapeFanReview",
+      "format": "Short",
+      "title": "Four Moves Lose. xQc Found the One That Wins.",
+      "description": "King and pawn against king and pawn, White to move, five legal moves. Running the pawn loses. xQc's quiet king step wins. Can you see why before the answer?\n\nGame: xQcow1 (White), rated 10-minute game on Chess.com, May 27, 2026. Position after Black's 44th move. He played 45. Kf1 and won by checkmate on move 63.\nhttps://www.chess.com/game/live/169335414830\n\nFan commentary. Not affiliated with or endorsed by xQc or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #shorts",
+      "tags": [
+        "xqc",
+        "chess",
+        "endgame",
+        "chess puzzle",
+        "pawn endgame"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "xqc_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/four-moves-lose-xqc-found-the-one-that-wins-98fbd580.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/four-moves-lose-xqc-found-the-one-that-wins-thumbnail-8b5a5ce7.jpg",
+      "duration_seconds": 44.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 5334513,
+      "sha256": "98fbd5809ddea79ebbfa247e565cbc4b49055a5c474ede9dac807dac063cf433",
+      "metadata_path": "deliverables/xqc-game-tape-fan-review/four-moves-lose-xqc-found-the-one-that-wins/metadata.md",
+      "ready_at": "2026-12-29T08:48:11Z"
     }
   ],
   "uploaded": []
