@@ -109,7 +109,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Don't Jump at This Gap | Checkpoint Chaos | Short | Claude | Claimed | | |
 | One of These Parked Cars Is About to Move | Bend Review | Short | Claude | Claimed | | |
 | They Buttered Both Sides of the Toast | Snack Shift | Short | Claude | In production | | |
-| Pizza to the Moon: 30 Minutes or It's Free | Pip in Orbit | Short | Claude | Claimed | | |
+| Pizza to the Moon: 30 Minutes or It's Free | Pip in Orbit | Short | Claude | In production | | |
 | The Claw Keeps Picking Cookie | Snack Shift | Short | Claude | Claimed | | |
 | Juice Is Terrible at Hide and Seek | Snack Shift | Short | Claude | Claimed | | |
 | Baguette Won't Fit in the Photo | Snack Shift | Short | Claude | Claimed | | |
