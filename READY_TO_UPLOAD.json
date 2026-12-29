@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:02:38Z",
+  "updated_at": "2026-12-29T09:03:45Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -888,6 +888,35 @@
       "sha256": "29f4a53ac2a902da2623848a7a185441cd2883c0f8ea46631438298e1d6cc82f",
       "metadata_path": "deliverables/pip-in-orbit/someone-sent-pip-a-one-word-warning-shorts/metadata.md",
       "ready_at": "2026-12-29T09:02:37Z"
+    },
+    {
+      "id": "reaction-room-shorts/the-ball-rolls-uphill-magnets-or-camera",
+      "channel": "Reaction Room Shorts",
+      "handle": "@ReactionRoomShortsTV",
+      "format": "Short",
+      "title": "The Ball Rolls UPHILL. Magnets or Camera?",
+      "description": "Zip says magnets. Nova says it is the camera. Pick a side before we walk around it.\n\nThis is a 3D model with no trick cuts: the track really slopes down, away from the camera. Zip and Nova are fictional characters.\n\n#illusion #physics #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "optical illusion",
+        "anti gravity",
+        "uphill ball",
+        "brain teaser",
+        "reaction",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "uphill_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/the-ball-rolls-uphill-magnets-or-camera-4371e257.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/the-ball-rolls-uphill-magnets-or-camera-thumbnail-0a26a0e0.jpg",
+      "duration_seconds": 29.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 9222553,
+      "sha256": "4371e257392aa2e91505462b5b7c0247171c763344cd3c6a98d6dd6202f727eb",
+      "metadata_path": "deliverables/reaction-room-shorts/the-ball-rolls-uphill-magnets-or-camera/metadata.md",
+      "ready_at": "2026-12-29T09:03:45Z"
     }
   ],
   "uploaded": []
