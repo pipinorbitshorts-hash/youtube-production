@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:04:48Z",
+  "updated_at": "2026-12-29T09:04:57Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1116,6 +1116,34 @@
       "sha256": "1916b702f107c7d3e8e4b77f15df13b010f26f6dfb5895cb230ad35ce236a1e2",
       "metadata_path": "deliverables/finance-stream-desk/75-more-a-month-social-security-in-2027/metadata.md",
       "ready_at": "2026-12-29T09:04:47Z"
+    },
+    {
+      "id": "finance-stream-desk/why-make-loans-cost-more-on-purpose",
+      "channel": "Finance Stream Desk",
+      "handle": "@FinanceStreamDesk",
+      "format": "Short",
+      "title": "Why Make Loans Cost More on Purpose?",
+      "description": "The Federal Reserve raised its key rate on December 9, 2026. Follow the dominoes from borrowing costs to prices, and see why the last one can take a while.\n\nSources:\nFederal Reserve: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\nBureau of Labor Statistics: https://www.bls.gov/news.release/cpi.nr0.htm\n\nInformation, not financial advice. Original illustrations. Narration is a synthetic voice.\n#fed #interestrates #economy",
+      "tags": [
+        "federal reserve",
+        "interest rates",
+        "inflation",
+        "economy",
+        "explained"
+      ],
+      "audience": "general",
+      "upload_allowed": false,
+      "file_name": "fed_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/finance-stream-desk/why-make-loans-cost-more-on-purpose-2c75c36c.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/finance-stream-desk/why-make-loans-cost-more-on-purpose-thumbnail-d605ea0a.jpg",
+      "duration_seconds": 38.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 4515419,
+      "sha256": "2c75c36c634817d8f63dc4ba0b9d340a076cd7a66aeca4063591d0e52228c2ec",
+      "metadata_path": "deliverables/finance-stream-desk/why-make-loans-cost-more-on-purpose/metadata.md",
+      "ready_at": "2026-12-29T09:04:54Z"
     }
   ],
   "uploaded": []
