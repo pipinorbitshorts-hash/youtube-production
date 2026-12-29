@@ -195,7 +195,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Sun Slept In | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip Slipped and Never Landed | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip Babysat the Wrong Egg | Pip in Orbit | Short | Claude | Claimed | | |
-| Moon Fox Does Not Understand Fetch | Pip in Orbit | Short | Claude | Claimed | | |
+| Moon Fox Does Not Understand Fetch | Pip in Orbit | Short | Claude | In production | | |
 
 ### Statuses
 
