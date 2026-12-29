@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:44:16Z",
+  "updated_at": "2026-12-29T09:44:41Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2819,6 +2819,36 @@
       "sha256": "ec3f48b4a79d5240c5cd7e63896679c75bb8203184d9bcd897ce4d8c29190b65",
       "metadata_path": "deliverables/stream-after-hours/the-clock-that-kept-breaking-twitch-every-subathon-record-explained/metadata.md",
       "ready_at": "2026-12-29T09:44:15Z"
+    },
+    {
+      "id": "reef-riddles/hermit-crab-needs-a-bigger-shell",
+      "channel": "Reef Riddles",
+      "handle": "@ReefRiddlesShorts",
+      "format": "Short",
+      "title": "Which Shell Should He Pick? 🐚🦀 Only One Works",
+      "description": "A, B or C? Two of these shells have a problem. Look closely before the timer runs out.\n\nReal hermit crabs do line up by size and trade shells down the line.\n\nOriginal 3D animation with original music and sound effects.\n\n#hermitcrab #riddle #ocean #shorts",
+      "tags": [
+        "hermit crab",
+        "shell",
+        "riddle",
+        "puzzle",
+        "ocean facts",
+        "sea animals",
+        "reef riddles"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "hermit-crab-needs-a-bigger-shell.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/hermit-crab-needs-a-bigger-shell-b0b3efad.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/hermit-crab-needs-a-bigger-shell-thumbnail-25542f0c.jpg",
+      "duration_seconds": 35.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 28648564,
+      "sha256": "b0b3efaddc8d3b7829a98308e6affbe651ffc8a9d38e751593111755489c3a1c",
+      "metadata_path": "deliverables/reef-riddles/hermit-crab-needs-a-bigger-shell/metadata.md",
+      "ready_at": "2026-12-29T09:44:40Z"
     }
   ],
   "uploaded": [],
