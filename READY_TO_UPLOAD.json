@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:14:48Z",
+  "updated_at": "2026-12-29T09:16:03Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1503,6 +1503,36 @@
       "sha256": "1679cd63a91a36d839ef0913b3d9938be6456cefec7baccaef119f3bc4b613c2",
       "metadata_path": "deliverables/snack-shift/egg-read-the-recipe-and-ran/metadata.md",
       "ready_at": "2026-12-29T09:14:48Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-plugged-every-hole-in-the-ship",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Plugged Every Hole in the Ship",
+      "description": "Six leaks. Two hands, two feet, one antenna and one tummy.\n\nPip fixed the whole ship. Now Pip can't reach the switch.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "Pip in Orbit",
+        "animation",
+        "space",
+        "robot",
+        "funny",
+        "spaceship",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "plugged-every-hole.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-plugged-every-hole-in-the-ship-3933aae0.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/plugged-every-hole.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-plugged-every-hole-in-the-ship-thumbnail-d59035f8.jpg",
+      "duration_seconds": 32.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 17996673,
+      "sha256": "3933aae0abbc77ab16502bad5407642f47504159f8a4be3bf920aeccb95fca41",
+      "metadata_path": "deliverables/pip-in-orbit/pip-plugged-every-hole-in-the-ship/metadata.md",
+      "ready_at": "2026-12-29T09:16:02Z"
     }
   ],
   "uploaded": [],
