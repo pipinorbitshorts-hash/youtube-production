@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:41:36Z",
+  "updated_at": "2026-12-29T09:41:53Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2668,6 +2668,36 @@
       "sha256": "2609f1bfc608cfe32bb450779bba2a27cd7dc99abf8ae53a27f3d292642fbd83",
       "metadata_path": "deliverables/pip-in-orbit/pip-pet-black-hole/metadata.md",
       "ready_at": "2026-12-29T09:41:36Z"
+    },
+    {
+      "id": "snack-shift/cookie-is-not-ready-for-the-milk",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Cookie Is Not Ready for the Milk 🍪🥛 #Shorts",
+      "description": "Everyone dives into the milk. Cookie would rather not.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "cookie",
+        "milk",
+        "diving",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cookie-is-not-ready-for-the-milk.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-is-not-ready-for-the-milk-b9b1cf5c.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-is-not-ready-for-the-milk-thumbnail-e924e5bc.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 8126009,
+      "sha256": "b9b1cf5ce06d041720cf8b4e84b2302b11d6428154b3e3cf067d21c42734ab94",
+      "metadata_path": "deliverables/snack-shift/cookie-is-not-ready-for-the-milk/metadata.md",
+      "ready_at": "2026-12-29T09:41:53Z"
     }
   ],
   "uploaded": [],
