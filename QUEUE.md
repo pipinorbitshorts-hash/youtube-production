@@ -276,6 +276,10 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Somebody Found the Remote | Snack Shift | Short | Claude | Claimed | | |
 | Gummy Has One Job in the Band | Snack Shift | Short | Claude | Claimed | | |
 | The Paper Plane Is Fully Booked | Snack Shift | Short | Claude | Claimed | | |
+| Every Box Is Smaller Than the Last One | Pocket Paws Cinema | Short | Claude | Claimed | | |
+| What Did the Pufferfish Swallow? | Reef Riddles | Short | Claude | Claimed | | |
+| The Crab Took One Thing Off the Shelf | Reef Riddles | Short | Claude | Claimed | | |
+| The Duck Presses the Crossing Button | Pocket Paws Cinema | Short | Claude | Claimed | | |
 
 ### Statuses
 
