@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:22:58Z",
+  "updated_at": "2026-12-29T13:23:59Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4064,6 +4064,37 @@
       "sha256": "2f3fbcc6e20eb10a5f85be22cda487ac89ff0b4b44a3073e6557b4042d976e49",
       "metadata_path": "deliverables/snack-shift/sandwich-cannot-agree-on-the-order/metadata.md",
       "ready_at": "2026-12-29T13:22:57Z"
+    },
+    {
+      "id": "pocket-paws-cinema/sheep-number-four-refuses",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "Sheep Number 4 Said NO 🐑 (He Just Wants To Sleep)",
+      "description": "One, two, three... and then sheep number four said no.\n\nHe was so close to falling asleep.\n\nOriginal 3D animation with original music and sound effects.\n\n#sheep #dog #sleepy #animation #shorts",
+      "tags": [
+        "counting sheep",
+        "sheep",
+        "sleepy dog",
+        "funny dog",
+        "bedtime",
+        "cute animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "sheep-number-four-refuses.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/sheep-number-four-refuses-bf2c6a8e.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/sheep-number-four-refuses-thumbnail-2fb17217.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 27030178,
+      "sha256": "bf2c6a8e795fdd7cc8cc8aeceed355c8d8d19ddc7e69cbaf82725c8de982bbf4",
+      "metadata_path": "deliverables/pocket-paws-cinema/sheep-number-four-refuses/metadata.md",
+      "ready_at": "2026-12-29T13:23:58Z"
     }
   ],
   "uploaded": [],
