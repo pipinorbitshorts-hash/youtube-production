@@ -1,0 +1,50 @@
+1
+00:00:00,080 --> 00:00:02,478
+This shortcut
+ruins your run
+
+2
+00:00:02,778 --> 00:00:04,126
+The normal route
+
+3
+00:00:07,726 --> 00:00:08,900
+Checkpoint touched
+
+4
+00:00:09,900 --> 00:00:11,303
+Then the
+spinner gets you
+
+5
+00:00:12,003 --> 00:00:13,974
+Respawn:
+right here
+
+6
+00:00:14,324 --> 00:00:15,500
+Now the shortcut
+
+7
+00:00:17,800 --> 00:00:20,124
+1.7s faster, but
+skipped the pad
+
+8
+00:00:20,724 --> 00:00:22,421
+Same spinner.
+Same mistake.
+
+9
+00:00:23,021 --> 00:00:24,547
+Back to the
+very start
+
+10
+00:00:24,847 --> 00:00:27,529
+The fix: shortcut,
+then touch the pad
+
+11
+00:00:29,429 --> 00:00:30,957
+Fast and safe
