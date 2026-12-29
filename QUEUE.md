@@ -85,7 +85,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | One Spare Fuse, Two Dead Systems | Orbit Repair Live | Short | Claude | Claimed | | |
 | The Painting Had One Empty Chair | Odd Scene Studio | Short | Claude | Claimed | | |
 | Pip Painted the Wrong Half of the Moon 🎨🌕 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-painted-moon-54ed491f.mp4), [details](deliverables/pip-in-orbit/pip-painted-moon/metadata.md). Sound checked by levels and timing, not by ear. |
-| Cookie Got Left Out of the Lunchbox | Snack Shift | Short | Claude | In production | | |
+| Cookie Got Left Out of the Lunchbox 🍪💌 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-left-behind-bed0c3d5.mp4), [details](deliverables/snack-shift/cookie-left-behind/metadata.md). Sound checked by levels and timing, not by ear. |
 | Two Cats, One Sunbeam | Pocket Paws Cinema | Short | Claude | In production | | |
 | The Parrot Learned the Doorbell | Pocket Paws Cinema | Short | Claude | Claimed | | |
 | Someone Keeps Taking One Sock | Pocket Paws Cinema | Short | Claude | Claimed | | |

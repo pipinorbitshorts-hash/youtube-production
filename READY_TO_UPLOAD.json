@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:06:23Z",
+  "updated_at": "2026-12-29T09:06:37Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1202,6 +1202,34 @@
       "sha256": "9200f9573e77efa56259a1a309470810adbbb3b21aa0b3917df2f53fb3d3f93f",
       "metadata_path": "deliverables/game-show-blueprint/lowest-number-wins-unless-somebody-else-picked-it/metadata.md",
       "ready_at": "2026-12-29T09:06:22Z"
+    },
+    {
+      "id": "snack-shift/cookie-left-behind",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Cookie Got Left Out of the Lunchbox 🍪💌 #Shorts",
+      "description": "The lunchbox is full, and Cookie gets left behind. There's a note. Cookie won't look at it.\n\nSo Cookie finds something better to do. Then the others come home, and somebody finally reads the note.\n\nWho do you save for last?\n\n#SnackShift #Cookie #Animation #Food #Shorts",
+      "tags": [
+        "snack shift",
+        "cookie",
+        "animation",
+        "food",
+        "lunchbox"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cookie-left-behind.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-left-behind-bed0c3d5.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Snack Shift/cookie-left-behind.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-left-behind-thumbnail-856492fe.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6571557,
+      "sha256": "bed0c3d58e2d735c46ed365a18004027d9613a56a44fd0b070e91a8f867df3a8",
+      "metadata_path": "deliverables/snack-shift/cookie-left-behind/metadata.md",
+      "ready_at": "2026-12-29T09:06:36Z"
     }
   ],
   "uploaded": []
