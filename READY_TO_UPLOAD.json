@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:27:48Z",
+  "updated_at": "2026-12-29T09:28:03Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2076,6 +2076,39 @@
       "sha256": "8ace919638369affda190bc3b41045015ab7cf0af8a65625d946bc4ae691d488",
       "metadata_path": "deliverables/pip-in-orbit/pip-selfie-rock/metadata.md",
       "ready_at": "2026-12-29T09:27:48Z"
+    },
+    {
+      "id": "game-show-blueprint/five-links",
+      "channel": "Game Show Blueprint",
+      "handle": "@LudwigFormatFanReview",
+      "format": "Long",
+      "title": "6 Players, 5 Rounds, 1 Sealed Rule: Who Really Wins?",
+      "description": "Six players, five rounds, one trophy, and one rule sealed in a box before anyone arrived. The scoreboard is on screen the whole way. Can you work out who really wins before the box opens?\n\nPlay along: pick a number on the Crowded Shelf, count the lamps in the Flash, solve the Honest Vaults, and find the trade that nobody on stage spotted. After each round, Nico shows how the game works underneath and what the best move was.\n\n0:00 One of these chains will snap\n0:17 Meet the players\n1:36 Round 1: The Crowded Shelf\n3:19 Round 2: The Flash\n4:50 Round 3: The Handshake\n6:55 The cut\n7:18 Round 4: The Honest Vaults\n9:20 Round 5: The Fuse\n11:04 The sealed rule\n12:03 The Forge\n13:32 Hanging the trophy\n15:01 What was under the lid\n\nWhat would you put in the box? Tell us in the comments.\n\nAn original, fully scripted mock tournament. The host, the designer and all six players are fictional. Games, animation, music and sound effects were made for this video, and the voices are synthetic.",
+      "tags": [
+        "game show",
+        "mock game show",
+        "tournament",
+        "game design",
+        "logic puzzle",
+        "strategy",
+        "play along",
+        "hidden rule",
+        "scoreboard",
+        "animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "five-links-final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/five-links-d8524d5a.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/five-links-thumbnail-04dd3065.jpg",
+      "duration_seconds": 976.8,
+      "width": 1920,
+      "height": 1080,
+      "size_bytes": 93507752,
+      "sha256": "d8524d5ad3b35bd7aa7b65aed17bb48da3e31d70960cd2cd47bf5e9a8f33bde8",
+      "metadata_path": "deliverables/game-show-blueprint/five-links/metadata.md",
+      "ready_at": "2026-12-29T09:28:02Z"
     }
   ],
   "uploaded": [],
