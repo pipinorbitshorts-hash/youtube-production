@@ -239,7 +239,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Pulled the Plug on a Planet | Pip in Orbit | Short | Claude | In production | | |
 | Candy Found a Magnifying Glass | Snack Shift | Short | Claude | In production | | |
 | Pip Sneezed and Broke the Sky | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-sneezed-and-broke-the-sky-99798bb2.mp4), [details](deliverables/pip-in-orbit/pip-sneezed-and-broke-the-sky/metadata.md) |
-| The Rocket Was Afraid of Heights | Pip in Orbit | Short | Claude | Claimed | | |
+| The Rocket Was Afraid of Heights | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-rocket-was-afraid-of-heights-01e680c8.mp4), [details](deliverables/pip-in-orbit/the-rocket-was-afraid-of-heights/metadata.md) |
 | The Balloon Will Not Let Go of Cookie 🎈🍪 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-balloon-will-not-let-go-of-cookie-809a1ffb.mp4), [details](deliverables/snack-shift/the-balloon-will-not-let-go-of-cookie/metadata.md). Sound checked by levels and timing, not by ear |
 | Everybody Sneezed Except Donut | Snack Shift | Short | Claude | Claimed | | |
 | The Snack Photo Booth Has a Fifth Face | Snack Shift | Short | Claude | Claimed | | |
