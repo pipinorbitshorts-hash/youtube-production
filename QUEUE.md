@@ -62,6 +62,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Nobody Stand Near the Shaken Soda | Snack Shift | Short | Claude | Claimed | | |
 | Donut Went Looking for Its Middle | Snack Shift | Short | Claude | Claimed | | |
 | Choco Sat in the Sun Too Long | Snack Shift | Short | Claude | Claimed | | |
+| Six Faults on Station Nine | Orbit Repair Live | Long, 15+ min | Claude | Claimed | | |
 
 ### Statuses
 
