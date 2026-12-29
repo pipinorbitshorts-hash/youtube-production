@@ -335,7 +335,7 @@ def particles(c,S,t,layer):
                 g=io(min(1,u/d));x1=x+(o['x1']-x)*g;c.drawRoundRect(skia.Rect.MakeLTRB(min(x,x1),y-5,max(x,x1),y+8),6,6,P('#ffe26a',.92));c.drawRoundRect(skia.Rect.MakeLTRB(min(x,x1)+10,y-3,max(x,x1)-10,y),2,2,P('#fff',.6));break
             elif k=='burst':
                 if u>.7:continue
-                an=i/n*6.283+r1*.4;v=(200+420*r2)*o.get('v',1);e=1-(1-u/.7)**2;c.drawCircle(x+math.cos(an)*v*e*.7,y+math.sin(an)*v*e*.5+260*u*u,(6+8*r3)*(1-u/.7),P(o.get('c',['#fff'])[i%len(o.get('c',['#fff']))]))
+                an=i/n*6.283+r1*.4;v=(200+420*r2)*o.get('v',1);e=1-(1-u/.7)**2;c.drawCircle(x+math.cos(an)*v*e*.7,y+math.sin(an)*v*e*.5+260*u*u,(6+8*r3)*(1-u/.7),P((lambda C:C[i%len(C)])([o['c']] if isinstance(o.get('c'),str) else o.get('c',['#fff']))))
             elif k=='crumb':
                 fy=o.get('fy',FL-2);T=math.sqrt(2*max(1,fy-y)/1800);z=min(q,T);c.drawCircle(x+(r1-.5)*60*(1+z),y+900*z*z,4+4*r2,P('#8a5a2e'))
             elif k=='dust':
@@ -376,10 +376,10 @@ def cakelife(c,S,a,t,h):
     if m:
         bl=(t+.7)%3.1<.13 or m=='shut';amp=a.amp(t)
         for sd in(-1,1):
-            x,y=sd*96,-322-amp*8
+            x,y=sd*43,-352-amp*8
             if bl:c.drawArc(skia.Rect.MakeXYWH(x-34,y-22,68,44),20,140,False,P('#7a3050',1,Style=skia.Paint.kStroke_Style,StrokeWidth=8,StrokeCap=skia.Paint.kRound_Cap))
             else:
-                lx,ly=a.lk.at(t);c.drawOval(skia.Rect.MakeXYWH(x-36,y-42,72,84),P('#fff'));c.drawCircle(x+lx*16,y+ly*18+4,20,P('#2a1218'));c.drawCircle(x+lx*16-7,y+ly*18-4,7,P('#fff'))
+                lx,ly=a.lk.at(t);c.drawOval(skia.Rect.MakeXYWH(x-38,y-46,76,92),P('#fff'));c.drawCircle(x+lx*16,y+ly*18+4,20,P('#2a1218'));c.drawCircle(x+lx*16-7,y+ly*18-4,7,P('#fff'))
     c.restore()
 def screen(c,S,t):
     m=S.screen.at(t);r=skia.Rect.MakeXYWH(-186,-87,372,174)
