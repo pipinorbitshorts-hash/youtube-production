@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T23:02:59Z",
+  "updated_at": "2026-12-29T23:03:10Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -6044,6 +6044,35 @@
       "sha256": "a0f37d6afef1bfc244e620ed5d442eb661918e6be409fb01509ade88539ed526",
       "metadata_path": "deliverables/snack-shift/somebody-found-the-remote/metadata.md",
       "ready_at": "2026-12-29T23:02:55Z"
+    },
+    {
+      "id": "snack-shift/the-paper-plane-is-fully-booked",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "The Paper Plane Is Fully Booked ✈️🍪 #Shorts",
+      "description": "Four seats, one paper plane, no refunds.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "shorts",
+        "animation",
+        "paper plane",
+        "funny",
+        "snacks",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-paper-plane-is-fully-booked.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-paper-plane-is-fully-booked-2fc75e25.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-paper-plane-is-fully-booked-thumbnail-663f4913.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14250012,
+      "sha256": "2fc75e25e11a5a806c66b5b2e90e1449f4ad35f3b23b1fa9059c54f2dbae663e",
+      "metadata_path": "deliverables/snack-shift/the-paper-plane-is-fully-booked/metadata.md",
+      "ready_at": "2026-12-29T23:03:10Z"
     }
   ],
   "uploaded": [

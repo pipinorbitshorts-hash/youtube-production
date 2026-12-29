@@ -275,7 +275,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Built a Robot to Do the Chores | Pip in Orbit | Short | Claude | Claimed | | The helper builds its own smaller helper, and so on; the last tiny one hands the broom back to Pip |
 | Somebody Found the Remote ⏯️🍪 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/somebody-found-the-remote-a0f37d6a.mp4), [details](deliverables/snack-shift/somebody-found-the-remote/metadata.md). Sound checked by levels and timing, not by ear |
 | Gummy Has One Job in the Band | Snack Shift | Short | Claude | Claimed | | |
-| The Paper Plane Is Fully Booked | Snack Shift | Short | Claude | Claimed | | |
+| The Paper Plane Is Fully Booked ✈️🍪 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-paper-plane-is-fully-booked-2fc75e25.mp4), [details](deliverables/snack-shift/the-paper-plane-is-fully-booked/metadata.md). Sound checked by levels and timing, not by ear |
 | Every Box Is Smaller Than the Last One | Pocket Paws Cinema | Short | Claude | Claimed | | |
 | What Did the Pufferfish Swallow? | Reef Riddles | Short | Claude | Claimed | | |
 | The Crab Took One Thing Off the Shelf | Reef Riddles | Short | Claude | Claimed | | |
