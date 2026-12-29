@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T23:03:57Z",
+  "updated_at": "2026-12-29T23:04:05Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -6221,6 +6221,37 @@
       "sha256": "708dbb25b1d77d261168ce11dacd7a18e4fd1aef4eeb6062a860b15459b508d0",
       "metadata_path": "deliverables/snack-shift/the-fortune-cookie-is-always-right/metadata.md",
       "ready_at": "2026-12-29T23:03:56Z"
+    },
+    {
+      "id": "pip-in-orbit/this-planet-is-ticklish",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "This Planet Is Ticklish",
+      "description": "Pip planted a flag and the planet giggled.\nThen it was the planet's turn.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "robot",
+        "planet",
+        "laughing",
+        "animation",
+        "space",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "this-planet-is-ticklish.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/this-planet-is-ticklish-8727c755.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/this-planet-is-ticklish.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/this-planet-is-ticklish-thumbnail-61389eb9.jpg",
+      "duration_seconds": 33.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 23470307,
+      "sha256": "8727c755c0ee09993cc7f0260d431adb699dec12feff686d0245bf925de4ecd6",
+      "metadata_path": "deliverables/pip-in-orbit/this-planet-is-ticklish/metadata.md",
+      "ready_at": "2026-12-29T23:04:00Z"
     }
   ],
   "uploaded": [
