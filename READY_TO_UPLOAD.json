@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:05:56Z",
+  "updated_at": "2026-12-29T18:06:12Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -4800,6 +4800,38 @@
       "sha256": "dfbb7c2de05c7f4f6b13d537f6f2d6a17966ac7f87ff3110cd16c59825d98f38",
       "metadata_path": "deliverables/orbit-repair-live/six-faults-on-station-nine/metadata.md",
       "ready_at": "2026-12-29T18:05:55Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-babysat-the-wrong-egg",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Babysat the Wrong Egg",
+      "description": "Pip had one job: watch the egg.\nIt was not the egg Pip thought it was.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "egg",
+        "giant chick",
+        "babysitting",
+        "robot",
+        "space",
+        "animation",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "babysat-the-wrong-egg.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-babysat-the-wrong-egg-6aef428f.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/babysat-the-wrong-egg.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-babysat-the-wrong-egg-thumbnail-f6b40430.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 21710328,
+      "sha256": "6aef428f9c61ea646750af8a6881e9eea294c180e53856ebdafeac0a6ad5936b",
+      "metadata_path": "deliverables/pip-in-orbit/pip-babysat-the-wrong-egg/metadata.md",
+      "ready_at": "2026-12-29T18:06:11Z"
     }
   ],
   "uploaded": [
