@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:07:24Z",
+  "updated_at": "2026-12-29T09:08:15Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1265,6 +1265,35 @@
       "sha256": "4f25a3c09409e0c01bbbef17ea09fc804478d23051c29dea5a0880f133d9f779",
       "metadata_path": "deliverables/reef-riddles/keep-your-eye-on-the-pearl/metadata.md",
       "ready_at": "2026-12-29T09:07:23Z"
+    },
+    {
+      "id": "reef-riddles/which-crab-is-lying",
+      "channel": "Reef Riddles",
+      "handle": "@ReefRiddlesShorts",
+      "format": "Short",
+      "title": "One Crab Is LYING. Can You Tell Which? 🦀",
+      "description": "The pearl is gone, and exactly one of these three crabs is lying. Work it out before the timer ends.\n\nThere is also a visual clue the whole way through. Did you spot it?\n\nOriginal 3D animation, music and sound effects. Narration is a computer voice.\n\n#riddle #logicpuzzle #crab #shorts",
+      "tags": [
+        "riddle",
+        "logic puzzle",
+        "who is lying",
+        "crab",
+        "brain teaser",
+        "reef riddles"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "which-crab-is-lying.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/which-crab-is-lying-47d40ee9.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/which-crab-is-lying-thumbnail-a72ccce8.jpg",
+      "duration_seconds": 34.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 25211210,
+      "sha256": "47d40ee9f0d29fed27bfb4ed946171e12c7883cfae01fc53c5e551f75165fb8d",
+      "metadata_path": "deliverables/reef-riddles/which-crab-is-lying/metadata.md",
+      "ready_at": "2026-12-29T09:08:15Z"
     }
   ],
   "uploaded": [],
