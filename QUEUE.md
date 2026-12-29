@@ -151,7 +151,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Count the Crabs Before They Hide | Reef Riddles | Short | Claude | Claimed | | Counting puzzle with a trick in round three. |
 | Who Ate the Octopus's Lunch? | Reef Riddles | Short | Claude | Claimed | | Three suspects, three clues. |
 | Pancake Is Stuck to the Ceiling | Snack Shift | Short | Claude | Claimed | | |
-| Pretzel Wants to Be Straight | Snack Shift | Short | Claude | Claimed | | |
+| They Used Pretzel for Tug of War | Snack Shift | Short | Claude | Claimed | | |
 | Three Peas, One Very Small Pod | Snack Shift | Short | Claude | Claimed | | |
 | 1 Million Players, 1 Controller: How a Crowd Beat a Game | Stream After Hours | Long, 15+ min | Claude | Claimed | | Twitch Plays Pokemon 2014, retold with original crowd simulations. No game art. |
 | The Moon Has a Light Switch | Pip in Orbit | Short | Claude | Claimed | | |
