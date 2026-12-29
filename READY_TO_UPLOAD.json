@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:25:11Z",
+  "updated_at": "2026-12-29T13:28:53Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4280,6 +4280,36 @@
       "sha256": "01f099610658a101bcc495344a99cf27b870031f698f4b712b0c25899cc7e051",
       "metadata_path": "deliverables/pip-in-orbit/moon-fox-fetch/metadata.md",
       "ready_at": "2026-12-29T13:25:10Z"
+    },
+    {
+      "id": "snack-shift/popsicle-is-waiting-in-line",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Popsicle Is Waiting in Line 🥵 #Shorts",
+      "description": "The line for the freezer is moving. Just not fast enough.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "popsicle",
+        "melting",
+        "freezer",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "popsicle-is-waiting-in-line.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/popsicle-is-waiting-in-line-53f7a1cd.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/popsicle-is-waiting-in-line-thumbnail-bac07da8.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 10473431,
+      "sha256": "53f7a1cdf1ed7b7748d6a60702c7fe9f69d437441ac8b92a2d1c375d02ee4f93",
+      "metadata_path": "deliverables/snack-shift/popsicle-is-waiting-in-line/metadata.md",
+      "ready_at": "2026-12-29T13:28:52Z"
     }
   ],
   "uploaded": [],

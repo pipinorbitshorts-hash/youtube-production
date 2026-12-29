@@ -204,7 +204,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Whose Shadow Is This? | Reef Riddles | Short | Claude | Claimed | | Four shadows, with a trick at the end. |
 | One Turtle Taxi, Three Bad Passengers | Reef Riddles | Short | Claude | Claimed | | A crossing puzzle: who can be left alone with whom? |
 | Chips Went to the Library 🤫📚 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/chips-went-to-the-library-b039f6c0.mp4), [details](deliverables/snack-shift/chips-went-to-the-library/metadata.md). Sound checked by levels and timing, not by ear |
-| Popsicle Is Waiting in Line | Snack Shift | Short | Claude | Claimed | | |
+| Popsicle Is Waiting in Line 🥵 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/popsicle-is-waiting-in-line-53f7a1cd.mp4), [details](deliverables/snack-shift/popsicle-is-waiting-in-line/metadata.md). Sound checked by levels and timing, not by ear |
 | Cookie Has a Very Late Reflection | Snack Shift | Short | Claude | Claimed | | |
 | The Fridge Magnets Are Writing Back | Snack Shift | Short | Claude | In production | | |
 | Pip Bought a Planet. Some Assembly Required | Pip in Orbit | Short | Claude | In production | | |
