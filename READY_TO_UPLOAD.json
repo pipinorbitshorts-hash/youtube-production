@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:29:13Z",
+  "updated_at": "2026-12-29T18:29:22Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5745,6 +5745,37 @@
       "sha256": "9b7a5fae0de70cca723e8739eee29fb6f9e63ab17a724544f46aa5ff4fc3e2c4",
       "metadata_path": "deliverables/pip-in-orbit/pip-shrank-the-spaceship-in-the-wash/metadata.md",
       "ready_at": "2026-12-29T18:29:12Z"
+    },
+    {
+      "id": "pocket-paws-cinema/hamster-hid-everything-in-his-cheeks",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "How Much Can Fit In One HAMSTER? 🐹⏰ (Wait For The Sneeze)",
+      "description": "One peanut. Four peanuts. A carrot. A ball. An alarm clock.\n\nThen his nose started to tickle.\n\nOriginal 3D animation with original music and sound effects.\n\n#hamster #funnyanimals #cuteanimals #cat #shorts",
+      "tags": [
+        "hamster",
+        "hamster cheeks",
+        "funny hamster",
+        "cute animals",
+        "cat",
+        "sneeze",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "hamster-hid-everything-in-his-cheeks.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/hamster-hid-everything-in-his-cheeks-c1250ef6.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/hamster-hid-everything-in-his-cheeks-thumbnail-6991f9ac.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 17263223,
+      "sha256": "c1250ef65e88c445fb9e174e9b204eec461a0d2251f01219934f2f2343179685",
+      "metadata_path": "deliverables/pocket-paws-cinema/hamster-hid-everything-in-his-cheeks/metadata.md",
+      "ready_at": "2026-12-29T18:29:21Z"
     }
   ],
   "uploaded": [
