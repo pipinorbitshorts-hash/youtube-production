@@ -283,7 +283,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Tried to Hail a Space Taxi | Pip in Orbit | Short | Claude | Claimed | | Every taxi that stops is the wrong size or shape; the right one is Pip's own ship with the meter running |
 | The Moon Is Winning at Hide and Seek | Pip in Orbit | Short | Claude | Claimed | | Pip counts, the Moon hides behind things far too small for it, then finds one perfect spot |
 | The Fortune Cookie Is Always Right | Snack Shift | Short | Claude | Claimed | | |
-| They Fished Out the Plug of the Lake | Snack Shift | Short | Claude | Claimed | | |
+| The Sandcastle Already Had a King | Snack Shift | Short | Claude | Claimed | | |
 | The Snowball Picked Up Everyone | Snack Shift | Short | Claude | Claimed | | |
 
 ### Statuses
