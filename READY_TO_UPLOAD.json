@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:12:24Z",
+  "updated_at": "2026-12-29T13:12:35Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -3705,6 +3705,37 @@
       "sha256": "862fd324b192db45c5c346f610a46832b194146f6b0352d76963505cc04686c9",
       "metadata_path": "deliverables/snack-shift/this-candle-will-not-go-out/metadata.md",
       "ready_at": "2026-12-29T13:12:24Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-built-a-snowman-on-a-hot-planet",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Built a Snowman on a Hot Planet",
+      "description": "Pip built a snowman. On the hottest planet.\nShade, a breeze, a fridge... and then the sky helped.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "snowman",
+        "hot planet",
+        "robot",
+        "space",
+        "animation",
+        "cute",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "snowman-on-a-hot-planet.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-built-a-snowman-on-a-hot-planet-d68e8a9e.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/snowman-on-a-hot-planet.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-built-a-snowman-on-a-hot-planet-thumbnail-4976be74.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 17953921,
+      "sha256": "d68e8a9ef9100d7c2a6e88e768bf599189078186d352a95301fac6d584d846ae",
+      "metadata_path": "deliverables/pip-in-orbit/pip-built-a-snowman-on-a-hot-planet/metadata.md",
+      "ready_at": "2026-12-29T13:12:34Z"
     }
   ],
   "uploaded": [],
