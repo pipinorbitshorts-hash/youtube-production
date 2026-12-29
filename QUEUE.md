@@ -243,6 +243,12 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Balloon Will Not Let Go of Cookie | Snack Shift | Short | Claude | Claimed | | |
 | Everybody Sneezed Except Donut | Snack Shift | Short | Claude | Claimed | | |
 | The Snack Photo Booth Has a Fifth Face | Snack Shift | Short | Claude | Claimed | | |
+| She Switched Doors and Doubled Her Odds | Game Show Blueprint | Short | Claude | Claimed | | |
+| The Rooster Who Raises the Sun | Argument Clinic | Short | Claude | Claimed | | |
+| Which Donut Is Bigger? Max Is Sure. | Reaction Room Shorts | Short | Claude | Claimed | | |
+| Fold This Box in Your Head | Vertical Replay | Short | Claude | Claimed | | |
+| The Flood Is the Elevator | Checkpoint Chaos | Short | Claude | Claimed | | |
+| The Mirror Is Empty. Don't Move Over Yet. | Bend Review | Short | Claude | Claimed | | |
 
 ### Statuses
 
