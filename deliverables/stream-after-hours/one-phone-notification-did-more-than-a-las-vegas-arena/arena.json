@@ -1,0 +1,51 @@
+{
+ "voice": 6,
+ "speed": 1.12,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "r1",
+   "text": "One phone notification did more for this record than an entire Las Vegas arena.",
+   "gap": 0.26
+  },
+  {
+   "id": "r2",
+   "text": "Ninja was live, playing Fortnite, when his chat told him Drake was following him on Instagram. He searched for Drake and found nothing.",
+   "gap": 0.26
+  },
+  {
+   "id": "r3",
+   "text": "Wrong name. Drake's account is called Champagne Papi. So Ninja followed back.",
+   "gap": 0.26
+  },
+  {
+   "id": "r4",
+   "text": "In March 2018, at about one in the morning, they went live together. No poster. Drake just posted the link.",
+   "gap": 0.26,
+   "say": "In March twenty eighteen, at about one in the morning, they went live together. No poster. Drake just posted the link."
+  },
+  {
+   "id": "r5",
+   "text": "The record jumped from 388,000 to 628,000. Up 62 percent.",
+   "gap": 0.26,
+   "say": "The record jumped from three hundred eighty-eight thousand to six hundred twenty-eight thousand. Up sixty-two percent."
+  },
+  {
+   "id": "r6",
+   "text": "The next month, Ninja did it on purpose. A new arena in Las Vegas. A crowd. A headline act. 667,000.",
+   "gap": 0.26,
+   "say": "The next month, Ninja did it on purpose. A new arena in Las Vegas. A crowd. A headline act. Six hundred sixty-seven thousand."
+  },
+  {
+   "id": "r7",
+   "text": "A record, again. But only up 6 percent.",
+   "gap": 0.26,
+   "say": "A record, again. But only up six percent."
+  },
+  {
+   "id": "r8",
+   "text": "You can plan a show. Can you plan a surprise?",
+   "gap": 0.26
+  }
+ ]
+}

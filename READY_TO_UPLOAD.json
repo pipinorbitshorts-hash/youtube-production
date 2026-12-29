@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:13:43Z",
+  "updated_at": "2026-12-29T18:13:57Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5024,6 +5024,34 @@
       "sha256": "05583b7b913c743a2b5d205f4e5ed6155b1037a790e7d722fd350812c5c78218",
       "metadata_path": "deliverables/stream-after-hours/he-was-banned-from-his-own-tournament/metadata.md",
       "ready_at": "2026-12-29T18:13:43Z"
+    },
+    {
+      "id": "stream-after-hours/one-phone-notification-did-more-than-a-las-vegas-arena",
+      "channel": "Stream After Hours",
+      "handle": "@StreamAfterHoursRecaps",
+      "format": "Short",
+      "title": "One Phone Notification Did More Than a Las Vegas Arena",
+      "description": "Ninja's surprise stream with Drake raised Twitch's viewer record by 62 percent. A month later, a planned night in a new Las Vegas arena raised it by 6 percent.\n\nSources:\nEngadget: https://www.engadget.com/2018-03-15-ninja-drake-twitch.html\nTubefilter, March 2018\nPC Gamer, April 2018\n\nFan commentary. Not affiliated with or endorsed by Ninja, Drake or Twitch. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#ninja #drake #twitch",
+      "tags": [
+        "ninja",
+        "drake",
+        "fortnite",
+        "twitch",
+        "twitch record"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "arena_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/one-phone-notification-did-more-than-a-las-vegas-arena-2e5c9d79.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/one-phone-notification-did-more-than-a-las-vegas-arena-thumbnail-eecc41d7.jpg",
+      "duration_seconds": 45.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 12871893,
+      "sha256": "2e5c9d79b9fd852649514eca58dfcd8ca091cf41b2ed795a84d4bfaba53a1753",
+      "metadata_path": "deliverables/stream-after-hours/one-phone-notification-did-more-than-a-las-vegas-arena/metadata.md",
+      "ready_at": "2026-12-29T18:13:57Z"
     }
   ],
   "uploaded": [
