@@ -1,35 +1,7 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T23:33:28Z",
+  "updated_at": "2026-12-29T23:59:32Z",
   "ready": [
-    {
-      "id": "pip-in-orbit/pip-soda-rescue",
-      "channel": "Pip in Orbit",
-      "handle": "@pipinorbiit",
-      "format": "Short",
-      "title": "Pip's Only Way Home Is a Soda Can 🥤🚀 #Shorts",
-      "description": "Pip's tether snaps, the air is running low, and there is exactly one soda left. Shake it and hold on!\n\nThrow something one way in space and you drift the other way. A shaken soda does the same thing, only faster.\n\nWhat should Pip try next?\n\n#PipInOrbit #Animation #Space #Shorts",
-      "tags": [
-        "animation",
-        "space",
-        "pip in orbit",
-        "astronaut",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "pip_drive.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-soda-rescue-1939e65a.mp4",
-      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip_drive.mp4",
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-soda-rescue-thumbnail-c3ba4c5f.jpg",
-      "duration_seconds": 22.8,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 6516921,
-      "sha256": "1939e65a239b0eed170d20ab6e71c961d9197a1bfbf8fa63b4355ce618d7b180",
-      "metadata_path": "deliverables/pip-in-orbit/pip-soda-rescue/metadata.md",
-      "ready_at": "2026-12-29T08:40:06Z"
-    },
     {
       "id": "vertical-replay/which-door-opens-first-only-one-pipe-works",
       "channel": "Vertical Replay",
@@ -7077,6 +7049,35 @@
       "metadata_path": "deliverables/game-show-blueprint/she-switched-doors-and-doubled-her-odds/metadata.md",
       "ready_at": "2026-12-29T18:25:42Z",
       "live_url": "https://youtube.com/shorts/fiNr1wIdbI8"
+    },
+    {
+      "id": "pip-in-orbit/pip-soda-rescue",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip's Only Way Home Is a Soda Can 🥤🚀 #Shorts",
+      "description": "Pip's tether snaps, the air is running low, and there is exactly one soda left. Shake it and hold on!\n\nThrow something one way in space and you drift the other way. A shaken soda does the same thing, only faster.\n\nWhat should Pip try next?\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "animation",
+        "space",
+        "pip in orbit",
+        "astronaut",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip_drive.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-soda-rescue-1939e65a.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip_drive.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-soda-rescue-thumbnail-c3ba4c5f.jpg",
+      "duration_seconds": 22.8,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6516921,
+      "sha256": "1939e65a239b0eed170d20ab6e71c961d9197a1bfbf8fa63b4355ce618d7b180",
+      "metadata_path": "deliverables/pip-in-orbit/pip-soda-rescue/metadata.md",
+      "ready_at": "2026-12-29T08:40:06Z",
+      "live_url": "https://www.youtube.com/shorts/RtfkNjn85hQ"
     }
   ],
   "held": []
