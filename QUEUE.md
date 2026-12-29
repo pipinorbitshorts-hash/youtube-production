@@ -256,7 +256,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | There Is an Octopus in This Picture | Reef Riddles | Short | Claude | Claimed | | Camouflage hunt, three rounds. |
 | Guess Which Turtle Wins the Race | Reef Riddles | Short | Claude | Claimed | | Three lanes, three problems, pick before the finish. |
 | The Robot Vacuum Wants Every Crumb | Snack Shift | Short | Claude | Claimed | | |
-| Gummy Lives in a Snow Globe | Snack Shift | Short | Claude | Claimed | | |
+| Cookie Plugged One Tiny Leak | Snack Shift | Short | Claude | Claimed | | |
 | The Shopping Cart Has No Brakes | Snack Shift | Short | Claude | Claimed | | |
 
 ### Statuses
