@@ -261,6 +261,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Woke Up in a Claw Machine | Pip in Orbit | Short | Claude | Claimed | | |
 | The Echo Answered Pip Back | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip Baked a Cake in Zero Gravity | Pip in Orbit | Short | Claude | Claimed | | |
+| The Race Nobody Ever Won | Pip in Orbit | Long, 15+ min | Claude | Claimed | | |
 
 ### Statuses
 
