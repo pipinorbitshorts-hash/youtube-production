@@ -82,6 +82,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | $75 More a Month: Social Security in 2027 | Finance Stream Desk | Short | Claude | Claimed | | |
 | Why Make Loans Cost More on Purpose? | Finance Stream Desk | Short | Claude | Claimed | | |
 | The Snacks Make a Movie Before Sunrise | Snack Shift | Long, 15+ min | Claude | Claimed | | |
+| One Spare Fuse, Two Dead Systems | Orbit Repair Live | Short | Claude | Claimed | | |
 
 ### Statuses
 
