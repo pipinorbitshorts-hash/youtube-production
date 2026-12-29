@@ -115,7 +115,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Baguette Won't Fit in the Photo 🥖📸 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/baguette-wont-fit-in-the-photo-07d738eb.mp4), [details](deliverables/snack-shift/baguette-wont-fit-in-the-photo/metadata.md). Sound checked by levels and timing, not by ear |
 | Everyone Makes a Face at Lemon | Snack Shift | Short | Claude | Claimed | | |
 | Does the Fridge Light Really Turn Off? | Snack Shift | Short | Claude | In production | | |
-| Something Is in Every One of Pip's Selfies | Pip in Orbit | Short | Claude | In production | | |
+| Something Is in Every One of Pip's Selfies 📸🌙 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-selfie-rock-8ace9196.mp4), [details](deliverables/pip-in-orbit/pip-selfie-rock/metadata.md). Sound checked by levels and timing, not by ear. |
 | The Hermit Crab Needs a Bigger Shell | Reef Riddles | Short | Claude | Claimed | | Which home fits? Guess before it moves in. |
 | One Fish in This School Is Fake | Reef Riddles | Short | Claude | Claimed | | Spot the odd fish in three rounds. |
 | Name the Sea Animal From One Tiny Clue | Reef Riddles | Short | Claude | Claimed | | Close-up zoom-out guessing game. |
