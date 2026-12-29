@@ -21,7 +21,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Caught the Falling Pod | Pip in Orbit | Short | ChatGPT | Claimed | | Channel assumed from the title. |
 | Pip's tether snaps, and a shaken soda can is the only way home | Pip in Orbit | Short | Claude | In production | | Working title. |
 | The Chips Got Stuck, So the Night Shift Took Over 🍩 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/chips-got-stuck-db721627.mp4), [details](deliverables/snack-shift/chips-got-stuck/metadata.md) |
-| Four foods race down a ramp, and the least likely one wins | Kitchen Physics | Short | Claude | Ready to upload | | broth-wins-ramp-race.mp4 in Google Drive, YouTube Production/Ready to Upload/Kitchen Physics. Upload copy: deliverables/kitchen-physics/broth-wins-ramp-race/metadata.md |
+| Which Food Rolls Fastest? Nobody Picks the Winner 🥫 #Shorts | Kitchen Physics | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/broth-wins-ramp-race-cb5c23d7.mp4), [details](deliverables/kitchen-physics/broth-wins-ramp-race/metadata.md) |
 | The Elevator Puzzle | Vertical Replay | Short | ChatGPT | Claimed | | Working title. |
 | Pip's Footprints Keep Going Without Him | Pip in Orbit | Short | Claude | Claimed | | |
 | The Moon Fox Brought Back the Wrong Helmet | Pip in Orbit | Short | Claude | Claimed | | |
