@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:33:04Z",
+  "updated_at": "2026-12-29T13:33:40Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4610,6 +4610,38 @@
       "sha256": "b4387b296025220687715124b589ef9bda325a378197bec52fadaa6f70e30281",
       "metadata_path": "deliverables/snack-shift/the-elevator-is-too-heavy/metadata.md",
       "ready_at": "2026-12-29T13:33:03Z"
+    },
+    {
+      "id": "pip-in-orbit/the-moon-rolled-away-from-pip",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "The Moon Rolled Away From Pip",
+      "description": "Pip polished the Moon a little too well, and now it is rolling downhill.\nLaundry, a cliff and a row of bowling pins are in the way.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "moon",
+        "bowling",
+        "chase",
+        "robot",
+        "space",
+        "animation",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-moon-rolled-away.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-moon-rolled-away-from-pip-49007bac.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/the-moon-rolled-away.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-moon-rolled-away-from-pip-thumbnail-bc0e3525.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 17406127,
+      "sha256": "49007bac95f2647a3464d4ffd78ca492b8262e1893fb38ec17ccd26292820030",
+      "metadata_path": "deliverables/pip-in-orbit/the-moon-rolled-away-from-pip/metadata.md",
+      "ready_at": "2026-12-29T13:33:39Z"
     }
   ],
   "uploaded": [],
