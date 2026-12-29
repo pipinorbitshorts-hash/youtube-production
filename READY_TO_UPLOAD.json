@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:23:27Z",
+  "updated_at": "2026-12-29T18:25:15Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5566,6 +5566,35 @@
       "sha256": "3bc17ea07e96730196ab2601d4d5e504719a6fcb46bdc3527cba26548d17cc95",
       "metadata_path": "deliverables/snack-shift/the-snack-photo-booth-has-a-fifth-face/metadata.md",
       "ready_at": "2026-12-29T18:23:26Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-pulled-the-plug",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Pulled the Plug on a Planet 🛁🐳 #Shorts",
+      "description": "Pip found a chain in the ocean and pulled it. It was a plug. Somebody was using that.\n\nPip in Orbit: small astronaut, big ideas. Original animation, music and sound effects.\n\n#animation #space #shorts",
+      "tags": [
+        "pip in orbit",
+        "animation",
+        "funny",
+        "space",
+        "whale",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-pulled-the-plug.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-pulled-the-plug-9d564afc.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-pulled-the-plug.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-pulled-the-plug-thumbnail-73b09377.jpg",
+      "duration_seconds": 33.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6765819,
+      "sha256": "9d564afca367ed1fec3664f43663ce2cddac8cbcb2d4da91d34b1e902f84242c",
+      "metadata_path": "deliverables/pip-in-orbit/pip-pulled-the-plug/metadata.md",
+      "ready_at": "2026-12-29T18:25:14Z"
     }
   ],
   "uploaded": [
