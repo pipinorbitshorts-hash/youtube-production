@@ -52,7 +52,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | He Dug For His Bone... Something Dug BACK 🐶🦴 | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/something-dug-back-080104e1.mp4), [details](deliverables/pocket-paws-cinema/something-dug-back/metadata.md) |
 | Keep Your Eye on the Pearl | Reef Riddles | Short | Claude | In production | | Octopus shell shuffle with a guess pause. |
 | Which Crab Is Lying? | Reef Riddles | Short | Claude | In production | | Three statements, one lie. |
-| Which Current Takes the Baby Turtle Home? | Reef Riddles | Short | Claude | Claimed | | Follow-the-path puzzle. |
+| Which Current Takes the Baby Turtle Home? | Reef Riddles | Short | Claude | In production | | Follow-the-path puzzle. |
 | The Bottle Came Back With Pip's Handwriting | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip Pressed the Button 14 Times | Pip in Orbit | Short | Claude | Claimed | | |
 | This Tiny Planet Has the Hiccups 🪐 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/this-tiny-planet-has-the-hiccups-shorts-54e767f4.mp4), [details](deliverables/pip-in-orbit/this-tiny-planet-has-the-hiccups-shorts/metadata.md) |
