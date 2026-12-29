@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:17:24Z",
+  "updated_at": "2026-12-29T13:18:08Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -3886,6 +3886,35 @@
       "sha256": "5ef3508bd93b355722e48eee556a3b4e39371153bff2297a23c149386e8c102f",
       "metadata_path": "deliverables/bend-review/a-ball-rolls-out-what-comes-next/metadata.md",
       "ready_at": "2026-12-29T13:17:24Z"
+    },
+    {
+      "id": "snack-shift/snacks-in-the-box",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "The Snacks Found Themselves in the Box 📦👀 #Shorts",
+      "description": "The box says DO NOT OPEN. The snacks opened it. Now somebody is looking down at them.\n\nSnack Shift: what the snacks get up to when the kitchen closes. Original animation, music and sound effects.\n\n#animation #funny #shorts",
+      "tags": [
+        "snack shift",
+        "animation",
+        "funny",
+        "snacks",
+        "box",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "snacks-in-the-box.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/snacks-in-the-box-63ea8637.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Snack Shift/snacks-in-the-box.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/snacks-in-the-box-thumbnail-eac92201.jpg",
+      "duration_seconds": 33.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6675165,
+      "sha256": "63ea8637bd847a92e576a6c62ee2aa4901b80597fa356cf78e707d3a572ba7e4",
+      "metadata_path": "deliverables/snack-shift/snacks-in-the-box/metadata.md",
+      "ready_at": "2026-12-29T13:18:08Z"
     }
   ],
   "uploaded": [],
