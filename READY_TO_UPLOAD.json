@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:16:01Z",
+  "updated_at": "2026-12-29T18:16:36Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5235,6 +5235,35 @@
       "sha256": "4e9ab790805fdc0afcff5459e20f03c170c32d2e7559d7cf4a99e1a2970d3db9",
       "metadata_path": "deliverables/pip-in-orbit/pip-runs-the-lighthouse/metadata.md",
       "ready_at": "2026-12-29T18:16:00Z"
+    },
+    {
+      "id": "snack-shift/cookie-limbo",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "How Low Can a Cookie Go? 🍪 #Shorts",
+      "description": "The snacks are playing limbo and the bar keeps dropping. Cookie has a plan. The plan is falling over.\n\nSnack Shift: what the snacks get up to when the kitchen closes. Original animation, music and sound effects.\n\n#animation #funny #shorts",
+      "tags": [
+        "snack shift",
+        "animation",
+        "funny",
+        "limbo",
+        "cookie",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cookie-limbo.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-limbo-61abc2fd.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Snack Shift/cookie-limbo.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-limbo-thumbnail-01c8cc5f.jpg",
+      "duration_seconds": 33.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6805833,
+      "sha256": "61abc2fd9e9a530bc144a2fa40e5c5d013fc1bb13fcc2f1a3449c3093518cbed",
+      "metadata_path": "deliverables/snack-shift/cookie-limbo/metadata.md",
+      "ready_at": "2026-12-29T18:16:35Z"
     }
   ],
   "uploaded": [
