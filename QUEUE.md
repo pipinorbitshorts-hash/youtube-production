@@ -86,6 +86,10 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Painting Had One Empty Chair | Odd Scene Studio | Short | Claude | Claimed | | |
 | Pip Finished Painting the Half Moon | Pip in Orbit | Short | Claude | In production | | |
 | Cookie Got Left Out of the Lunchbox | Snack Shift | Short | Claude | In production | | |
+| Two Cats, One Sunbeam | Pocket Paws Cinema | Short | Claude | Claimed | | |
+| The Parrot Learned the Doorbell | Pocket Paws Cinema | Short | Claude | Claimed | | |
+| Someone Keeps Taking One Sock | Pocket Paws Cinema | Short | Claude | Claimed | | |
+| The Goat Is on the Roof Again | Pocket Paws Cinema | Short | Claude | Claimed | | |
 
 ### Statuses
 
