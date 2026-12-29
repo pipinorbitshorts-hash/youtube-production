@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:16:28Z",
+  "updated_at": "2026-12-29T09:16:32Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1562,6 +1562,38 @@
       "sha256": "8bfc71462ff8106e768dafe8d835ce024de11d631e53e304a127d429c4ab9861",
       "metadata_path": "deliverables/kitchen-physics/flat-paper-vs-ball/metadata.md",
       "ready_at": "2026-12-29T09:16:28Z"
+    },
+    {
+      "id": "snack-shift/the-door-wont-open-for-candy",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "The Door Won't Open for Candy 🍬🚪 #Shorts",
+      "description": "It opens for everyone else.\n\n(Did you spot the other door?)\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "candy",
+        "automatic door",
+        "party",
+        "funny animation",
+        "snacks",
+        "3d animation",
+        "cartoon",
+        "snack shift",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-door-wont-open-for-candy.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-door-wont-open-for-candy-4ee829ee.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-door-wont-open-for-candy-thumbnail-7607e172.jpg",
+      "duration_seconds": 33.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 12543002,
+      "sha256": "4ee829ee11347ef14ecf4444fdbb64338ad5be4e07d41a6c8b89822cf6b4f471",
+      "metadata_path": "deliverables/snack-shift/the-door-wont-open-for-candy/metadata.md",
+      "ready_at": "2026-12-29T09:16:32Z"
     }
   ],
   "uploaded": [],
