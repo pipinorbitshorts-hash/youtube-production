@@ -1,0 +1,1731 @@
+1
+00:00:01,400 --> 00:00:02,222
+Nine: Good morning.
+
+2
+00:00:02,222 --> 00:00:03,634
+Nine: You have six alarms.
+
+3
+00:00:03,684 --> 00:00:04,573
+Oduya: Six?
+
+4
+00:00:04,623 --> 00:00:07,252
+Nine: I've sorted them by how upset they sound.
+
+5
+00:00:07,402 --> 00:00:08,371
+Oduya: Hatch. Off. Drip.
+
+6
+00:00:08,371 --> 00:00:09,340
+Oduya: Off. Camera. Off.
+
+7
+00:00:09,340 --> 00:00:10,375
+Oduya: Battery. Off.
+
+8
+00:00:10,425 --> 00:00:12,323
+Finn: Basil. Off. Sorry, Kevin.
+
+9
+00:00:12,373 --> 00:00:14,230
+Oduya: That's five. Where's number six?
+
+10
+00:00:14,280 --> 00:00:16,367
+Nine: Number six doesn't say where it is.
+
+11
+00:00:16,367 --> 00:00:17,794
+Nine: It only says help.
+
+12
+00:00:18,744 --> 00:00:22,156
+Nine: To explain how we got here, I need to go back six hours.
+
+13
+00:00:27,406 --> 00:00:28,693
+Nine: This is Station Nine.
+
+14
+00:00:28,693 --> 00:00:29,773
+Nine: I'm the computer.
+
+15
+00:00:29,773 --> 00:00:33,368
+Nine: Two people live here at the moment, and they are both asleep.
+
+16
+00:00:33,418 --> 00:00:34,903
+Nine: Oduya is the engineer.
+
+17
+00:00:34,903 --> 00:00:36,045
+Nine: In eleven years,
+
+18
+00:00:36,045 --> 00:00:39,151
+Nine: Oduya has closed four thousand repair tickets.
+
+19
+00:00:39,201 --> 00:00:40,333
+Nine: Finn is the trainee.
+
+20
+00:00:40,333 --> 00:00:41,465
+Nine: Finn has closed one.
+
+21
+00:00:41,465 --> 00:00:42,658
+Nine: It was a drawer.
+
+22
+00:00:43,008 --> 00:00:43,715
+Finn: It was stuck.
+
+23
+00:00:43,715 --> 00:00:45,710
+Finn: I folded a bit of strap and wedged it.
+
+24
+00:00:45,760 --> 00:00:47,167
+Nine: It has not moved since.
+
+25
+00:00:47,167 --> 00:00:48,719
+Nine: We're all very proud.
+
+26
+00:00:49,069 --> 00:00:50,272
+Nine: There's also Kevin.
+
+27
+00:00:50,272 --> 00:00:51,683
+Nine: Kevin is a basil plant.
+
+28
+00:00:51,683 --> 00:00:55,332
+Nine: Finn says goodnight to Kevin, and Kevin does not say it back.
+
+29
+00:00:55,382 --> 00:00:56,127
+Finn: Night, Kevin.
+
+30
+00:00:56,127 --> 00:00:57,047
+Finn: Big day tomorrow.
+
+31
+00:00:57,047 --> 00:00:57,999
+Finn: More leaves.
+
+32
+00:00:58,349 --> 00:00:59,987
+Nine: At two minutes to midnight,
+
+33
+00:00:59,987 --> 00:01:02,682
+Nine: Oduya closed one last ticket with one eye open,
+
+34
+00:01:02,682 --> 00:01:04,359
+Nine: and went back to sleep.
+
+35
+00:01:04,509 --> 00:01:07,378
+Nine: I mention it only because I mention everything.
+
+36
+00:01:07,728 --> 00:01:11,461
+Nine: At eleven minutes past midnight, a hatch refused to seal.
+
+37
+00:01:13,211 --> 00:01:14,239
+Oduya: All right, all right.
+
+38
+00:01:14,239 --> 00:01:14,941
+Oduya: I'm up.
+
+39
+00:01:14,991 --> 00:01:16,119
+Finn: Is it bad?
+
+40
+00:01:16,169 --> 00:01:17,006
+Oduya: It's a hatch.
+
+41
+00:01:17,006 --> 00:01:19,667
+Oduya: There's a rubber seal all the way around the edge.
+
+42
+00:01:19,667 --> 00:01:22,080
+Oduya: The door squashes it, the rubber pushes back,
+
+43
+00:01:22,080 --> 00:01:24,153
+Oduya: and that's what keeps the air in.
+
+44
+00:01:24,203 --> 00:01:25,984
+Finn: And if it doesn't push back?
+
+45
+00:01:26,034 --> 00:01:27,075
+Oduya: Then there's a gap,
+
+46
+00:01:27,075 --> 00:01:29,632
+Oduya: and the air goes and has a look around outside.
+
+47
+00:01:29,882 --> 00:01:32,337
+Oduya: This is only the inner door, so we're safe.
+
+48
+00:01:32,337 --> 00:01:35,042
+Oduya: But I can't use the airlock until it seals.
+
+49
+00:01:35,092 --> 00:01:36,151
+Oduya: Feel that.
+
+50
+00:01:36,201 --> 00:01:37,178
+Finn: It's stiff.
+
+51
+00:01:37,228 --> 00:01:38,323
+Oduya: It should spring back.
+
+52
+00:01:38,323 --> 00:01:39,962
+Oduya: This one's thinking about it.
+
+53
+00:01:40,312 --> 00:01:41,888
+Finn: Why would it go stiff?
+
+54
+00:01:41,938 --> 00:01:43,205
+Oduya: Old rubber, probably.
+
+55
+00:01:43,205 --> 00:01:44,771
+Oduya: Pass me the heat wrap.
+
+56
+00:01:47,421 --> 00:01:48,592
+Nine: The seal warmed up.
+
+57
+00:01:48,592 --> 00:01:49,610
+Nine: The door closed.
+
+58
+00:01:49,610 --> 00:01:51,692
+Nine: Oduya closed the ticket as well.
+
+59
+00:01:53,341 --> 00:01:55,348
+Finn: Should we find out why it was cold?
+
+60
+00:01:55,398 --> 00:01:56,561
+Oduya: I didn't say cold.
+
+61
+00:01:56,561 --> 00:01:57,604
+Oduya: I said old.
+
+62
+00:01:58,054 --> 00:01:59,499
+Finn: It felt cold.
+
+63
+00:01:59,549 --> 00:02:01,159
+Oduya: It's a door in space, Finn.
+
+64
+00:02:01,159 --> 00:02:04,524
+Oduya: If we chased every cold thing up here, we'd never sleep.
+
+65
+00:02:04,874 --> 00:02:07,069
+Nine: I noticed that Finn had said cold.
+
+66
+00:02:07,069 --> 00:02:08,358
+Nine: I made a note.
+
+67
+00:02:08,708 --> 00:02:11,423
+Nine: One hour later, the wall started sweating.
+
+68
+00:02:11,873 --> 00:02:14,285
+Finn: Oduya? There's a wobbly thing on the wall.
+
+69
+00:02:14,335 --> 00:02:15,145
+Oduya: That's water.
+
+70
+00:02:15,145 --> 00:02:16,479
+Oduya: In here it doesn't drip.
+
+71
+00:02:16,479 --> 00:02:18,300
+Oduya: It just sits there and grows.
+
+72
+00:02:18,350 --> 00:02:19,935
+Finn: It's sort of beautiful.
+
+73
+00:02:19,985 --> 00:02:21,969
+Oduya: It's sort of next to a fuse box.
+
+74
+00:02:21,969 --> 00:02:23,211
+Oduya: Towel, please.
+
+75
+00:02:23,461 --> 00:02:24,822
+Finn: Is there a leak?
+
+76
+00:02:24,872 --> 00:02:26,306
+Oduya: No pipes behind this one.
+
+77
+00:02:26,306 --> 00:02:27,147
+Oduya: It's from us.
+
+78
+00:02:27,147 --> 00:02:30,612
+Oduya: We breathe out water all night, and it has to land somewhere.
+
+79
+00:02:30,662 --> 00:02:32,157
+Finn: Why did it land here?
+
+80
+00:02:32,207 --> 00:02:33,415
+Oduya: Because it did.
+
+81
+00:02:33,665 --> 00:02:35,302
+Nine: That isn't an explanation.
+
+82
+00:02:35,302 --> 00:02:37,298
+Nine: I'd like that on the record.
+
+83
+00:02:37,348 --> 00:02:38,939
+Oduya: Nobody asked you, Nine.
+
+84
+00:02:42,789 --> 00:02:44,272
+Finn: You wrote wiped it.
+
+85
+00:02:44,322 --> 00:02:45,601
+Oduya: I did wipe it.
+
+86
+00:02:45,951 --> 00:02:48,186
+Finn: But if it came from the air, and the air's still here,
+
+87
+00:02:48,186 --> 00:02:49,322
+Finn: won't it come back?
+
+88
+00:02:49,372 --> 00:02:50,663
+Oduya: Then I'll wipe it again.
+
+89
+00:02:50,663 --> 00:02:52,388
+Oduya: That's what the towel's for.
+
+90
+00:02:52,738 --> 00:02:54,594
+Nine: Finn waited until Oduya had gone.
+
+91
+00:02:54,594 --> 00:02:55,999
+Nine: Then Finn took a marker,
+
+92
+00:02:55,999 --> 00:02:59,360
+Nine: and drew a line around the place where the water had been.
+
+93
+00:02:59,410 --> 00:03:01,229
+Finn: So we'll know if it moves.
+
+94
+00:03:01,279 --> 00:03:03,285
+Nine: Nobody had told Finn to do that.
+
+95
+00:03:03,285 --> 00:03:04,872
+Nine: I made another note.
+
+96
+00:03:05,222 --> 00:03:07,258
+Nine: Think of a cold glass on a warm day.
+
+97
+00:03:07,258 --> 00:03:10,261
+Nine: The water on the outside didn't come through the glass.
+
+98
+00:03:10,261 --> 00:03:11,885
+Nine: It came out of the air.
+
+99
+00:03:11,935 --> 00:03:14,566
+Nine: Finn did think of that, at ten to two in the morning,
+
+100
+00:03:14,566 --> 00:03:15,555
+Nine: lying awake.
+
+101
+00:03:15,805 --> 00:03:18,325
+Nine: At two o'clock, camera four went blind.
+
+102
+00:03:18,875 --> 00:03:21,705
+Oduya: It's fogged. The inside of the glass is covered.
+
+103
+00:03:21,755 --> 00:03:23,356
+Finn: So that's water again.
+
+104
+00:03:23,406 --> 00:03:24,427
+Oduya: It's fog.
+
+105
+00:03:24,477 --> 00:03:25,963
+Finn: Fog is water.
+
+106
+00:03:26,313 --> 00:03:27,868
+Oduya: There's a little fan for that.
+
+107
+00:03:27,868 --> 00:03:28,576
+Oduya: Watch.
+
+108
+00:03:32,326 --> 00:03:34,163
+Finn: What does camera four look at?
+
+109
+00:03:34,213 --> 00:03:35,610
+Oduya: The outside of the hull.
+
+110
+00:03:35,610 --> 00:03:37,157
+Oduya: Mostly it looks at nothing.
+
+111
+00:03:37,157 --> 00:03:38,954
+Oduya: It's a very relaxed camera.
+
+112
+00:03:39,104 --> 00:03:40,179
+Nine: Remember that, please.
+
+113
+00:03:40,179 --> 00:03:42,204
+Nine: The one camera that could have shown them the
+
+114
+00:03:42,204 --> 00:03:44,149
+Nine: answer was the one that couldn't see.
+
+115
+00:03:44,599 --> 00:03:46,197
+Finn: Oduya, can you look at something?
+
+116
+00:03:46,197 --> 00:03:47,397
+Finn: It's the wet wall.
+
+117
+00:03:47,447 --> 00:03:48,942
+Oduya: I've done the wet wall.
+
+118
+00:03:48,992 --> 00:03:50,194
+Finn: I drew a line round it.
+
+119
+00:03:50,194 --> 00:03:52,758
+Finn: Look. It's come back, and it's outside the line.
+
+120
+00:03:52,808 --> 00:03:54,417
+Oduya: So it's a bigger wet patch.
+
+121
+00:03:54,467 --> 00:03:56,636
+Finn: It's a bigger wet patch than it was an hour ago.
+
+122
+00:03:56,636 --> 00:03:59,096
+Finn: Doesn't that mean that something's getting worse?
+
+123
+00:03:59,346 --> 00:04:01,368
+Oduya: It means I need a bigger towel.
+
+124
+00:04:01,718 --> 00:04:03,379
+Nine: I'd like to be fair to Oduya.
+
+125
+00:04:03,379 --> 00:04:04,990
+Nine: When you fix things all day,
+
+126
+00:04:04,990 --> 00:04:07,357
+Nine: a problem that comes back looks like a job.
+
+127
+00:04:07,357 --> 00:04:09,520
+Nine: To Finn, it looked like a message.
+
+128
+00:04:09,970 --> 00:04:11,115
+Nine: At twenty to three,
+
+129
+00:04:11,115 --> 00:04:14,005
+Nine: a battery that should last nine hours lasted two.
+
+130
+00:04:14,255 --> 00:04:16,013
+Pell: Station Nine, this is the ground.
+
+131
+00:04:16,013 --> 00:04:17,675
+Pell: Your bay two power just dipped.
+
+132
+00:04:17,675 --> 00:04:19,540
+Pell: Everything all right up there?
+
+133
+00:04:19,590 --> 00:04:21,572
+Oduya: Fine, Pell. Tired battery.
+
+134
+00:04:21,622 --> 00:04:24,007
+Pell: You've sent me four tickets since midnight.
+
+135
+00:04:24,057 --> 00:04:25,669
+Oduya: And I've closed three of them.
+
+136
+00:04:25,919 --> 00:04:27,287
+Pell: I'm not saying anything.
+
+137
+00:04:27,287 --> 00:04:29,198
+Pell: I'm just saying four is a lot.
+
+138
+00:04:29,348 --> 00:04:31,143
+Finn: Do batteries get tired?
+
+139
+00:04:31,193 --> 00:04:32,459
+Oduya: Everybody gets tired.
+
+140
+00:04:32,459 --> 00:04:35,089
+Oduya: Some of us were up at midnight with a door.
+
+141
+00:04:35,339 --> 00:04:36,878
+Nine: Finn had stopped listening.
+
+142
+00:04:36,878 --> 00:04:40,057
+Nine: Finn had found a map of the station, and a box of pins.
+
+143
+00:04:40,107 --> 00:04:41,230
+Finn: Hatch. Drip. Camera.
+
+144
+00:04:41,230 --> 00:04:42,042
+Finn: Battery.
+
+145
+00:04:42,792 --> 00:04:43,952
+Oduya: What are you doing?
+
+146
+00:04:44,002 --> 00:04:45,979
+Finn: I just want to see where they are.
+
+147
+00:04:46,029 --> 00:04:47,340
+Oduya: They're where they are.
+
+148
+00:04:47,340 --> 00:04:49,823
+Oduya: Come on. That battery won't change itself.
+
+149
+00:04:50,073 --> 00:04:51,619
+Nine: Here's everything they had.
+
+150
+00:04:51,619 --> 00:04:52,467
+Nine: A stiff seal.
+
+151
+00:04:52,467 --> 00:04:54,212
+Nine: Water that came out of the air.
+
+152
+00:04:54,212 --> 00:04:55,060
+Nine: A foggy lens.
+
+153
+00:04:55,060 --> 00:04:56,955
+Nine: A battery that ran out early.
+
+154
+00:04:57,105 --> 00:04:58,442
+Nine: You can see the map too.
+
+155
+00:04:58,442 --> 00:05:00,257
+Nine: If you think you know, say it now.
+
+156
+00:05:00,257 --> 00:05:02,943
+Nine: You'll be ahead of a very experienced engineer.
+
+157
+00:05:07,893 --> 00:05:09,375
+Finn: Oh, no. Kevin.
+
+158
+00:05:09,425 --> 00:05:11,098
+Nine: At bedtime, Kevin was green.
+
+159
+00:05:11,098 --> 00:05:14,381
+Nine: By half past three, the leaves had gone dark and soft.
+
+160
+00:05:14,431 --> 00:05:15,649
+Oduya: Did you water it?
+
+161
+00:05:15,699 --> 00:05:17,446
+Finn: I did everything right.
+
+162
+00:05:17,796 --> 00:05:19,491
+Oduya: All right. Here's what I think.
+
+163
+00:05:19,491 --> 00:05:21,719
+Oduya: The lamp over your plant runs off bay two.
+
+164
+00:05:21,719 --> 00:05:22,833
+Oduya: So does the camera.
+
+165
+00:05:22,833 --> 00:05:24,439
+Oduya: So does the hatch motor.
+
+166
+00:05:24,489 --> 00:05:27,263
+Oduya: One bad battery, and everything on it misbehaves.
+
+167
+00:05:27,263 --> 00:05:28,467
+Oduya: That's your answer.
+
+168
+00:05:28,467 --> 00:05:31,124
+Oduya: We swap the battery, and it all goes away.
+
+169
+00:05:31,174 --> 00:05:32,719
+Finn: That does make sense.
+
+170
+00:05:32,769 --> 00:05:34,570
+Oduya: It's a lovely feeling, isn't it?
+
+171
+00:05:34,570 --> 00:05:36,771
+Oduya: When one thing explains everything.
+
+172
+00:05:36,921 --> 00:05:38,840
+Finn: What about the water on the wall?
+
+173
+00:05:38,890 --> 00:05:40,330
+Oduya: One thing at a time.
+
+174
+00:05:40,480 --> 00:05:41,732
+Nine: It was a good theory.
+
+175
+00:05:41,732 --> 00:05:43,836
+Nine: It explained three faults out of five,
+
+176
+00:05:43,836 --> 00:05:46,341
+Nine: and I've seen people get married on less.
+
+177
+00:05:49,791 --> 00:05:53,030
+Nine: The spare came from the store on the far side of the station.
+
+178
+00:05:53,030 --> 00:05:55,274
+Nine: It went in at eight minutes to four.
+
+179
+00:05:55,324 --> 00:05:56,346
+Oduya: There. Full power.
+
+180
+00:05:56,346 --> 00:05:57,991
+Oduya: Hatch, good. Camera, good.
+
+181
+00:05:58,041 --> 00:05:59,085
+Finn: It worked!
+
+182
+00:05:59,135 --> 00:06:00,305
+Oduya: Of course it worked.
+
+183
+00:06:00,305 --> 00:06:02,262
+Oduya: Four thousand and four tickets.
+
+184
+00:06:02,312 --> 00:06:03,586
+Pell: Your power's back up.
+
+185
+00:06:03,586 --> 00:06:04,956
+Pell: Nice job, you two.
+
+186
+00:06:06,906 --> 00:06:08,707
+Nine: It worked for four minutes.
+
+187
+00:06:14,857 --> 00:06:15,686
+Oduya: No.
+
+188
+00:06:16,136 --> 00:06:18,878
+Finn: The new battery's gone the same way as the old one.
+
+189
+00:06:18,928 --> 00:06:20,565
+Oduya: Then it isn't the battery.
+
+190
+00:06:21,015 --> 00:06:24,722
+Nine: Oduya has said that sentence only a few times in eleven years.
+
+191
+00:06:24,722 --> 00:06:25,846
+Nine: It's a hard one.
+
+192
+00:06:25,846 --> 00:06:28,174
+Nine: It means the last hour was wrong.
+
+193
+00:06:28,424 --> 00:06:30,474
+Finn: The new one was fine when we picked it up.
+
+194
+00:06:30,474 --> 00:06:31,437
+Finn: It was warm.
+
+195
+00:06:31,487 --> 00:06:32,697
+Oduya: Say that again.
+
+196
+00:06:32,747 --> 00:06:34,839
+Finn: It was warm. The old one's freezing.
+
+197
+00:06:35,589 --> 00:06:38,239
+Nine: A test that fails has still told you something.
+
+198
+00:06:38,239 --> 00:06:39,642
+Nine: Oduya's idea was wrong.
+
+199
+00:06:39,642 --> 00:06:42,645
+Nine: But it had just shown them exactly where to look.
+
+200
+00:06:43,095 --> 00:06:44,399
+Oduya: Show me your pins.
+
+201
+00:06:44,549 --> 00:06:45,653
+Finn: Hatch. Drip. Camera.
+
+202
+00:06:45,653 --> 00:06:46,776
+Finn: Battery. Kevin.
+
+203
+00:06:47,126 --> 00:06:48,241
+Oduya: That's a line.
+
+204
+00:06:48,291 --> 00:06:50,007
+Finn: They're all on the same wall.
+
+205
+00:06:50,257 --> 00:06:51,626
+Oduya: I had five problems.
+
+206
+00:06:51,626 --> 00:06:54,784
+Oduya: I went to five places, and I fixed five things.
+
+207
+00:06:54,834 --> 00:06:57,063
+Oduya: And you put them on one piece of paper.
+
+208
+00:06:57,313 --> 00:06:59,049
+Nine: Oduya went to the wall and did
+
+209
+00:06:59,049 --> 00:07:00,991
+Nine: something no ticket had asked for.
+
+210
+00:07:00,991 --> 00:07:02,620
+Nine: Oduya put a hand on it.
+
+211
+00:07:03,170 --> 00:07:04,269
+Oduya: It's freezing.
+
+212
+00:07:04,419 --> 00:07:07,500
+Nine: So let's go back over the night, with one word added.
+
+213
+00:07:07,550 --> 00:07:11,459
+Nine: The seal was cold, and cold rubber is slow to spring back.
+
+214
+00:07:11,509 --> 00:07:14,595
+Nine: The wall was cold, so water in the air settled on it.
+
+215
+00:07:14,595 --> 00:07:16,218
+Nine: The camera glass was cold.
+
+216
+00:07:16,218 --> 00:07:17,605
+Nine: That was the fog.
+
+217
+00:07:17,655 --> 00:07:18,918
+Nine: The battery was cold.
+
+218
+00:07:18,918 --> 00:07:22,098
+Nine: A cold battery can't give you everything it's holding.
+
+219
+00:07:22,148 --> 00:07:24,005
+Nine: And basil comes from hot places.
+
+220
+00:07:24,005 --> 00:07:26,422
+Nine: It hates the cold more than any of us.
+
+221
+00:07:26,772 --> 00:07:28,832
+Finn: So why did the new battery work?
+
+222
+00:07:28,882 --> 00:07:30,798
+Oduya: Because it came from the warm side.
+
+223
+00:07:30,798 --> 00:07:32,861
+Oduya: It took four minutes to catch the same
+
+224
+00:07:32,861 --> 00:07:34,487
+Oduya: cold as everything else.
+
+225
+00:07:34,537 --> 00:07:36,791
+Finn: You were sure about the last idea too.
+
+226
+00:07:36,841 --> 00:07:40,307
+Oduya: I was. So this time we test it before I write anything down.
+
+227
+00:07:40,307 --> 00:07:43,644
+Oduya: If I'm right, what should happen to the dead battery?
+
+228
+00:07:43,694 --> 00:07:45,464
+Finn: If it's only cold, then it isn't dead.
+
+229
+00:07:45,464 --> 00:07:47,526
+Finn: We warm it up, and it should come back.
+
+230
+00:07:50,676 --> 00:07:52,846
+Nine: Oduya zipped the battery inside a jacket
+
+231
+00:07:52,846 --> 00:07:54,523
+Nine: and hugged it for ten minutes.
+
+232
+00:07:54,523 --> 00:07:55,657
+Nine: I have the footage.
+
+233
+00:07:55,657 --> 00:07:57,682
+Nine: I've been asked not to share it.
+
+234
+00:07:57,932 --> 00:08:00,500
+Nine: Then they tried it on the far side of the station,
+
+235
+00:08:00,500 --> 00:08:01,844
+Nine: away from the wall.
+
+236
+00:08:02,094 --> 00:08:03,491
+Finn: Eighty percent!
+
+237
+00:08:03,541 --> 00:08:04,651
+Oduya: It was never tired.
+
+238
+00:08:04,651 --> 00:08:07,267
+Oduya: I called it tired, and I put it in the scrap.
+
+239
+00:08:07,317 --> 00:08:09,354
+Finn: So now we know it's the cold.
+
+240
+00:08:09,704 --> 00:08:11,756
+Finn: Then what's making the wall cold?
+
+241
+00:08:11,806 --> 00:08:13,309
+Oduya: Nothing's making it cold.
+
+242
+00:08:13,309 --> 00:08:14,605
+Oduya: It's space out there.
+
+243
+00:08:14,605 --> 00:08:15,693
+Oduya: It's always cold.
+
+244
+00:08:15,693 --> 00:08:18,482
+Oduya: The question is what stopped keeping it warm.
+
+245
+00:08:18,832 --> 00:08:20,856
+Finn: Nine, how cold is the wall?
+
+246
+00:08:20,906 --> 00:08:22,520
+Nine: Four degrees, and falling.
+
+247
+00:08:22,520 --> 00:08:25,029
+Nine: About one degree every twenty minutes.
+
+248
+00:08:25,079 --> 00:08:26,805
+Finn: What happens at zero?
+
+249
+00:08:26,855 --> 00:08:29,433
+Oduya: There's a drinking water pipe behind that wall.
+
+250
+00:08:29,433 --> 00:08:32,210
+Oduya: Water swells when it freezes, and pipes don't.
+
+251
+00:08:32,260 --> 00:08:34,263
+Nine: That gives you about eighty minutes.
+
+252
+00:08:34,263 --> 00:08:37,717
+Nine: I'll put a clock on it, because I know you both enjoy those.
+
+253
+00:08:38,167 --> 00:08:40,130
+Finn: Then where does the cold start?
+
+254
+00:08:40,180 --> 00:08:43,177
+Nine: Finn went along the wall with one hand flat against it,
+
+255
+00:08:43,177 --> 00:08:46,324
+Nine: sticking a pin wherever it changed from warm to cold.
+
+256
+00:08:46,574 --> 00:08:47,850
+Finn: Warm. Warm. Warm.
+
+257
+00:08:47,850 --> 00:08:48,647
+Finn: Cold.
+
+258
+00:08:49,097 --> 00:08:50,960
+Finn: It starts here, just before the hatch.
+
+259
+00:08:50,960 --> 00:08:53,074
+Finn: Then it's cold all the way to the end.
+
+260
+00:08:53,124 --> 00:08:55,912
+Oduya: So something reaches this spot, and then it stops.
+
+261
+00:08:55,912 --> 00:08:59,106
+Oduya: What runs along this wall, from that end to this one?
+
+262
+00:08:59,356 --> 00:09:00,604
+Nine: This is the wall loop.
+
+263
+00:09:00,604 --> 00:09:02,044
+Nine: It's a pipe full of fluid.
+
+264
+00:09:02,044 --> 00:09:04,204
+Nine: It picks up spare heat from the machines,
+
+265
+00:09:04,204 --> 00:09:06,374
+Nine: and carries it along the outer wall.
+
+266
+00:09:06,424 --> 00:09:08,179
+Nine: There's one short stretch where the
+
+267
+00:09:08,179 --> 00:09:09,574
+Nine: pipe runs outside the hull,
+
+268
+00:09:09,574 --> 00:09:10,724
+Nine: in the sunlight.
+
+269
+00:09:10,774 --> 00:09:12,885
+Oduya: Nine, what's the flow in the wall loop?
+
+270
+00:09:12,935 --> 00:09:13,892
+Nine: Almost nothing.
+
+271
+00:09:13,892 --> 00:09:16,759
+Nine: The pump is running, but the fluid isn't moving.
+
+272
+00:09:16,809 --> 00:09:18,287
+Oduya: Why didn't you say so?
+
+273
+00:09:18,337 --> 00:09:19,963
+Nine: I did. It's alarm number six.
+
+274
+00:09:19,963 --> 00:09:21,935
+Nine: It's been asking for help all night.
+
+275
+00:09:21,935 --> 00:09:23,561
+Nine: But it won't say where it is,
+
+276
+00:09:23,561 --> 00:09:25,733
+Nine: because somebody closed its ticket.
+
+277
+00:09:25,983 --> 00:09:28,390
+Oduya: Who closes a ticket on a dead pump loop?
+
+278
+00:09:28,440 --> 00:09:30,661
+Nine: It was closed at two minutes to midnight.
+
+279
+00:09:30,661 --> 00:09:32,984
+Nine: The note says, sensor's wrong, ignore.
+
+280
+00:09:33,634 --> 00:09:34,799
+Finn: Two minutes to midnight.
+
+281
+00:09:34,799 --> 00:09:36,214
+Finn: That's before the hatch.
+
+282
+00:09:36,264 --> 00:09:37,702
+Oduya: Whose name is on it?
+
+283
+00:09:38,252 --> 00:09:39,235
+Nine: Yours.
+
+284
+00:09:40,585 --> 00:09:41,700
+Oduya: I was half asleep.
+
+285
+00:09:41,700 --> 00:09:44,585
+Oduya: It was one more number, and I wanted it to stop.
+
+286
+00:09:44,935 --> 00:09:46,817
+Finn: You'd have fixed it if you'd known.
+
+287
+00:09:46,867 --> 00:09:47,772
+Oduya: It told me, Finn.
+
+288
+00:09:47,772 --> 00:09:49,143
+Oduya: I didn't want to know.
+
+289
+00:09:49,693 --> 00:09:51,411
+Nine: I could have said so earlier.
+
+290
+00:09:51,411 --> 00:09:52,400
+Nine: I did say help.
+
+291
+00:09:52,400 --> 00:09:54,941
+Nine: In future, I'll say it with more detail.
+
+292
+00:09:55,391 --> 00:09:57,836
+Pell: Station Nine, I can see a shadow on your hull.
+
+293
+00:09:57,836 --> 00:09:59,847
+Pell: Right where that pipe comes out.
+
+294
+00:09:59,897 --> 00:10:01,406
+Finn: A shadow of what?
+
+295
+00:10:01,456 --> 00:10:03,127
+Pell: Looks like one of your own panels.
+
+296
+00:10:03,127 --> 00:10:04,741
+Pell: It's come loose at one end.
+
+297
+00:10:04,991 --> 00:10:06,560
+Oduya: The pipe's in the shade.
+
+298
+00:10:06,560 --> 00:10:09,420
+Oduya: The fluid gets cold, and cold fluid gets thick.
+
+299
+00:10:09,420 --> 00:10:12,473
+Oduya: Then it hardly moves, so it gets colder still.
+
+300
+00:10:12,523 --> 00:10:14,807
+Finn: And no warm fluid gets to the wall.
+
+301
+00:10:15,057 --> 00:10:16,894
+Finn: Can't we just turn the pump up?
+
+302
+00:10:16,944 --> 00:10:18,181
+Oduya: Try it, Nine.
+
+303
+00:10:20,931 --> 00:10:23,094
+Nine: The pump is now working twice as hard,
+
+304
+00:10:23,094 --> 00:10:26,332
+Nine: and the flow has gone from one percent to one percent.
+
+305
+00:10:26,382 --> 00:10:27,408
+Finn: What about heat wraps?
+
+306
+00:10:27,408 --> 00:10:28,922
+Finn: Put them all along the wall.
+
+307
+00:10:28,972 --> 00:10:30,171
+Oduya: We own one heat wrap.
+
+308
+00:10:30,171 --> 00:10:31,332
+Oduya: It's on a door.
+
+309
+00:10:31,682 --> 00:10:32,018
+Oduya: No.
+
+310
+00:10:32,018 --> 00:10:34,992
+Oduya: We've spent all night warming up the things that got cold.
+
+311
+00:10:34,992 --> 00:10:37,209
+Oduya: We're going to go and fix the reason.
+
+312
+00:10:37,459 --> 00:10:38,663
+Oduya: Get your suit.
+
+313
+00:10:38,713 --> 00:10:39,562
+Finn: Me?
+
+314
+00:10:39,612 --> 00:10:40,747
+Oduya: You found it.
+
+315
+00:10:44,997 --> 00:10:45,949
+Oduya: Seal's holding.
+
+316
+00:10:45,949 --> 00:10:47,852
+Oduya: Best thing I fixed all night.
+
+317
+00:10:47,902 --> 00:10:49,456
+Nine: The wall is at two degrees.
+
+318
+00:10:49,456 --> 00:10:51,060
+Nine: You have forty minutes.
+
+319
+00:10:51,310 --> 00:10:54,289
+Nine: Finn had practised this ninety times in a swimming pool.
+
+320
+00:10:54,289 --> 00:10:56,674
+Nine: The pool didn't have a planet under it.
+
+321
+00:10:57,224 --> 00:10:58,062
+Finn: Wow.
+
+322
+00:10:58,612 --> 00:11:00,033
+Oduya: Look at the station, Finn.
+
+323
+00:11:00,033 --> 00:11:02,225
+Oduya: The planet will still be there later.
+
+324
+00:11:02,275 --> 00:11:03,348
+Finn: My hands have stopped.
+
+325
+00:11:03,348 --> 00:11:05,662
+Finn: I'm telling them to move, and they've stopped.
+
+326
+00:11:05,712 --> 00:11:06,673
+Oduya: That's all right.
+
+327
+00:11:06,673 --> 00:11:08,001
+Oduya: Mine did, the first time.
+
+328
+00:11:08,001 --> 00:11:09,237
+Oduya: Don't do the whole job.
+
+329
+00:11:09,237 --> 00:11:10,677
+Oduya: What's the next thing?
+
+330
+00:11:10,727 --> 00:11:12,388
+Finn: Clip the hook on the rail.
+
+331
+00:11:12,438 --> 00:11:14,307
+Oduya: Then do that, and only that.
+
+332
+00:11:16,757 --> 00:11:17,592
+Finn: Done. Next hook.
+
+333
+00:11:17,592 --> 00:11:18,510
+Finn: Then my left hand.
+
+334
+00:11:18,510 --> 00:11:19,512
+Finn: Then my right.
+
+335
+00:11:19,562 --> 00:11:20,369
+Oduya: There you go.
+
+336
+00:11:20,369 --> 00:11:22,709
+Oduya: That's all anybody's ever done out here.
+
+337
+00:11:23,059 --> 00:11:24,125
+Finn: I can see the panel.
+
+338
+00:11:24,125 --> 00:11:26,685
+Finn: One bolt's gone, and it's swung across the pipe.
+
+339
+00:11:26,735 --> 00:11:28,081
+Finn: The pipe's got ice on it.
+
+340
+00:11:28,081 --> 00:11:29,677
+Finn: It looks like a lollipop.
+
+341
+00:11:29,727 --> 00:11:31,063
+Oduya: Please don't lick it.
+
+342
+00:11:31,413 --> 00:11:32,569
+Oduya: Two hands. Slowly.
+
+343
+00:11:32,569 --> 00:11:34,552
+Oduya: Push it back the way it came.
+
+344
+00:11:39,202 --> 00:11:40,454
+Finn: It's moving! It's moving.
+
+345
+00:11:40,454 --> 00:11:41,611
+Finn: It's coming back.
+
+346
+00:11:44,061 --> 00:11:45,058
+Oduya: The hinge is bent.
+
+347
+00:11:45,058 --> 00:11:46,260
+Oduya: It wants to shut.
+
+348
+00:11:46,310 --> 00:11:48,902
+Finn: I've got a strap, but there's nothing to hook it to.
+
+349
+00:11:48,952 --> 00:11:50,878
+Nine: The wall is at one degree.
+
+350
+00:11:51,128 --> 00:11:52,667
+Finn: Oh. It's a drawer.
+
+351
+00:11:52,717 --> 00:11:53,779
+Oduya: It's a what?
+
+352
+00:11:53,829 --> 00:11:55,243
+Finn: It's just a very big drawer.
+
+353
+00:11:55,243 --> 00:11:57,703
+Finn: I fold the strap, and I wedge it in the hinge.
+
+354
+00:12:02,853 --> 00:12:04,770
+Finn: It's clear! The pipe's in the sun!
+
+355
+00:12:04,820 --> 00:12:05,958
+Oduya: Is it holding?
+
+356
+00:12:06,008 --> 00:12:07,208
+Finn: It's holding.
+
+357
+00:12:07,258 --> 00:12:08,765
+Oduya: Nine, what's the flow?
+
+358
+00:12:08,815 --> 00:12:10,248
+Nine: Almost nothing.
+
+359
+00:12:10,998 --> 00:12:12,624
+Finn: Did we get it wrong again?
+
+360
+00:12:12,674 --> 00:12:13,594
+Oduya: I don't know yet.
+
+361
+00:12:13,594 --> 00:12:15,423
+Oduya: This is the part where you wait.
+
+362
+00:12:19,573 --> 00:12:21,226
+Finn: How long do we wait?
+
+363
+00:12:21,276 --> 00:12:23,669
+Oduya: I once waited nine hours for a valve.
+
+364
+00:12:23,819 --> 00:12:25,107
+Finn: What did you do?
+
+365
+00:12:25,157 --> 00:12:28,513
+Oduya: I closed the ticket too early, and had to open it again.
+
+366
+00:12:29,163 --> 00:12:31,423
+Finn: Is that why you close them so fast?
+
+367
+00:12:31,473 --> 00:12:34,716
+Oduya: No. I close them fast because it feels like finishing.
+
+368
+00:12:38,366 --> 00:12:40,125
+Nine: Flow is two percent.
+
+369
+00:12:40,375 --> 00:12:41,598
+Finn: Is that good?
+
+370
+00:12:41,648 --> 00:12:42,851
+Nine: It was one.
+
+371
+00:12:43,801 --> 00:12:44,722
+Nine: Five. Eleven.
+
+372
+00:12:44,722 --> 00:12:46,273
+Nine: Thirty. It's moving.
+
+373
+00:12:46,623 --> 00:12:49,913
+Nine: Once the fluid warms up, it gets thinner, so it moves faster.
+
+374
+00:12:49,913 --> 00:12:53,201
+Nine: That brings more warm fluid, and that warms it up again.
+
+375
+00:12:53,251 --> 00:12:54,511
+Finn: So it's the same circle.
+
+376
+00:12:54,511 --> 00:12:56,292
+Finn: It's just going the other way.
+
+377
+00:12:56,542 --> 00:12:59,309
+Nine: The wall was at half a degree when it stopped falling.
+
+378
+00:12:59,309 --> 00:13:01,848
+Nine: I'm told that's called a comfortable margin.
+
+379
+00:13:02,198 --> 00:13:03,323
+Oduya: There it goes.
+
+380
+00:13:03,673 --> 00:13:05,433
+Nine: The faults went out in the opposite
+
+381
+00:13:05,433 --> 00:13:07,218
+Nine: order to the one they came in.
+
+382
+00:13:07,268 --> 00:13:08,295
+Nine: The basil first.
+
+383
+00:13:08,295 --> 00:13:09,682
+Nine: Kevin lost some leaves.
+
+384
+00:13:09,682 --> 00:13:11,986
+Nine: Two new ones came up by the weekend.
+
+385
+00:13:12,236 --> 00:13:13,291
+Nine: Then the battery.
+
+386
+00:13:13,291 --> 00:13:14,597
+Nine: Both of them, in fact.
+
+387
+00:13:14,597 --> 00:13:17,207
+Nine: Oduya went and said sorry to the scrap bin.
+
+388
+00:13:17,457 --> 00:13:18,953
+Nine: The camera cleared.
+
+389
+00:13:19,403 --> 00:13:20,138
+Finn: It's working!
+
+390
+00:13:20,138 --> 00:13:21,252
+Finn: What can it see?
+
+391
+00:13:21,302 --> 00:13:24,959
+Nine: One pipe, one panel, and one strap, folded very neatly.
+
+392
+00:13:25,409 --> 00:13:26,870
+Nine: The wall dried.
+
+393
+00:13:27,320 --> 00:13:29,196
+Pell: Station Nine, all your power's back.
+
+394
+00:13:29,196 --> 00:13:30,712
+Pell: What was it in the end?
+
+395
+00:13:30,762 --> 00:13:32,517
+Oduya: Something Finn drew on a map.
+
+396
+00:13:32,667 --> 00:13:34,032
+Pell: I looked into your bolt.
+
+397
+00:13:34,032 --> 00:13:36,422
+Pell: That panel goes from sunlight into shadow and
+
+398
+00:13:36,422 --> 00:13:38,129
+Pell: back about sixteen times a day.
+
+399
+00:13:38,129 --> 00:13:39,592
+Pell: It heats up, it stretches.
+
+400
+00:13:39,592 --> 00:13:41,305
+Pell: It cools down, it shrinks.
+
+401
+00:13:41,355 --> 00:13:44,856
+Pell: Do that for eleven years, and a bolt can work itself loose.
+
+402
+00:13:45,106 --> 00:13:45,948
+Oduya: Eleven years.
+
+403
+00:13:45,948 --> 00:13:47,387
+Oduya: I know how it feels.
+
+404
+00:13:47,737 --> 00:13:49,588
+Oduya: Hatch last. Seal's soft, look.
+
+405
+00:13:49,588 --> 00:13:51,090
+Oduya: Springs right back.
+
+406
+00:13:53,540 --> 00:13:55,232
+Nine: Oduya opened a new ticket.
+
+407
+00:13:55,232 --> 00:13:57,625
+Nine: It was the only one that mattered.
+
+408
+00:13:58,275 --> 00:14:00,967
+Nine: Then Oduya did something that isn't in any manual.
+
+409
+00:14:00,967 --> 00:14:03,957
+Nine: Oduya went back to the one from two minutes to midnight,
+
+410
+00:14:03,957 --> 00:14:06,500
+Nine: opened it again, and crossed out the note.
+
+411
+00:14:06,950 --> 00:14:08,256
+Finn: You didn't have to do that.
+
+412
+00:14:08,256 --> 00:14:09,685
+Finn: Nobody would've seen it.
+
+413
+00:14:09,735 --> 00:14:11,559
+Oduya: The next tired person would.
+
+414
+00:14:12,009 --> 00:14:14,104
+Nine: Pell sent up two new bolts and a proper
+
+415
+00:14:14,104 --> 00:14:15,761
+Nine: hinge on the next supply ship.
+
+416
+00:14:15,761 --> 00:14:18,197
+Nine: Finn asked if the strap could stay on as well.
+
+417
+00:14:18,197 --> 00:14:19,470
+Nine: It's still there.
+
+418
+00:14:19,920 --> 00:14:23,174
+Nine: The night after that, Oduya sat up reading old tickets.
+
+419
+00:14:23,174 --> 00:14:24,609
+Nine: Not all four thousand.
+
+420
+00:14:24,609 --> 00:14:26,899
+Nine: Only the ones that said wiped it.
+
+421
+00:14:27,449 --> 00:14:30,223
+Nine: If you ever have a night like this one, here's the trick.
+
+422
+00:14:30,223 --> 00:14:32,178
+Nine: Don't ask what's wrong with each thing.
+
+423
+00:14:32,178 --> 00:14:33,701
+Nine: Ask what they all share.
+
+424
+00:14:33,751 --> 00:14:34,611
+Nine: The same wall.
+
+425
+00:14:34,611 --> 00:14:35,472
+Nine: The same hour.
+
+426
+00:14:35,472 --> 00:14:36,524
+Nine: The same supplier.
+
+427
+00:14:36,524 --> 00:14:39,739
+Nine: Then change one thing, and see if your answer survives it.
+
+428
+00:14:40,189 --> 00:14:41,607
+Oduya: Six faults. One bolt.
+
+429
+00:14:41,607 --> 00:14:43,161
+Oduya: You did well, Finn.
+
+430
+00:14:43,511 --> 00:14:44,353
+Oduya: Finn?
+
+431
+00:14:47,503 --> 00:14:49,366
+Finn: It seals really well now!
+
+432
+00:14:49,716 --> 00:14:50,690
+Oduya: Oh, no.
+
+433
+00:14:50,940 --> 00:14:53,170
+Nine: I have opened ticket number seven.
