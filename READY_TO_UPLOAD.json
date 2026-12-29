@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:24:43Z",
+  "updated_at": "2026-12-29T09:25:02Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1926,6 +1926,37 @@
       "sha256": "04996b2de7d87b2d3b5d9f39bf1b59de0b1f40caa7e88ae9e6b6486be2a92557",
       "metadata_path": "deliverables/snack-shift/juice-is-terrible-at-hide-and-seek/metadata.md",
       "ready_at": "2026-12-29T09:24:43Z"
+    },
+    {
+      "id": "pip-in-orbit/the-alien-copied-everything-except-this",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "The Alien Copied Everything Except This",
+      "description": "This alien copies every single thing Pip does. Even the snack.\n\nThen Pip does one thing it can't copy.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "Pip in Orbit",
+        "animation",
+        "space",
+        "alien",
+        "sharing",
+        "robot",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "alien-copied-everything.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-alien-copied-everything-except-this-50640c2b.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/alien-copied-everything.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-alien-copied-everything-except-this-thumbnail-6bf0e4d0.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 18795249,
+      "sha256": "50640c2b2301cf9c790f61390514e32e8dd4824b2eb1adffb54d3fd6721afa12",
+      "metadata_path": "deliverables/pip-in-orbit/the-alien-copied-everything-except-this/metadata.md",
+      "ready_at": "2026-12-29T09:25:01Z"
     }
   ],
   "uploaded": [],
