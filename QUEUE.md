@@ -84,7 +84,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Snacks Make a Movie Before Sunrise | Snack Shift | Long, 15+ min | Claude | Claimed | | |
 | One Spare Fuse, Two Dead Systems | Orbit Repair Live | Short | Claude | Claimed | | |
 | The Painting Had One Empty Chair | Odd Scene Studio | Short | Claude | Claimed | | |
-| Pip Finished Painting the Half Moon | Pip in Orbit | Short | Claude | In production | | |
+| Pip Painted the Wrong Half of the Moon 🎨🌕 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-painted-moon-54ed491f.mp4), [details](deliverables/pip-in-orbit/pip-painted-moon/metadata.md). Sound checked by levels and timing, not by ear. |
 | Cookie Got Left Out of the Lunchbox | Snack Shift | Short | Claude | In production | | |
 | Two Cats, One Sunbeam | Pocket Paws Cinema | Short | Claude | In production | | |
 | The Parrot Learned the Doorbell | Pocket Paws Cinema | Short | Claude | Claimed | | |

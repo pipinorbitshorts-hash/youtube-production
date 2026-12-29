@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T08:59:01Z",
+  "updated_at": "2026-12-29T09:02:04Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -831,6 +831,34 @@
       "sha256": "be1a3acf6d040c1887a8569fce55836e0a65188b46034ab6b5bd5b77dd2f4514",
       "metadata_path": "deliverables/checkpoint-chaos/this-shortcut-ruins-your-run/metadata.md",
       "ready_at": "2026-12-29T08:59:01Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-painted-moon",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Painted the Wrong Half of the Moon 🎨🌕 #Shorts",
+      "description": "Half the Moon is wet paint, and the painter fell asleep. Pip only wants to help.\n\nOne full Moon later, a wolf is howling on the wrong night and the tide has come in early. The Moon has a schedule.\n\nDid you spot what Pip left behind?\n\n#PipInOrbit #Moon #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "moon",
+        "space",
+        "animation",
+        "robot"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-painted-moon.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-painted-moon-54ed491f.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-painted-moon.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-painted-moon-thumbnail-ee8689ba.jpg",
+      "duration_seconds": 36.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6663247,
+      "sha256": "54ed491f6f7fc310ee6f5bfb4fdcc8f9a639b64bd6e69e21b8d6d9cff54695c2",
+      "metadata_path": "deliverables/pip-in-orbit/pip-painted-moon/metadata.md",
+      "ready_at": "2026-12-29T09:02:04Z"
     }
   ],
   "uploaded": []
