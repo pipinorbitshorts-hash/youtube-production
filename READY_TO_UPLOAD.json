@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T08:52:17Z",
+  "updated_at": "2026-12-29T08:52:34Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -512,6 +512,34 @@
       "sha256": "db97173d849f1654baeb5436483c3597fa1cb3e6adc2ff6f7bcdfed543124a0a",
       "metadata_path": "deliverables/pip-in-orbit/pip-footprints/metadata.md",
       "ready_at": "2026-12-29T08:52:17Z"
+    },
+    {
+      "id": "snack-shift/last-fry-wont-fit",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "The Last Fry Won't Fit in the Box 🍟 #Shorts",
+      "description": "One fry. One box. No room. And something is asleep in there.\n\nSqueezing in pops one out. Squeezing harder pops out three. The real problem is at the bottom of the box.\n\nWho should the night shift help next?\n\n#SnackShift #Animation #Food #Shorts",
+      "tags": [
+        "snack shift",
+        "fries",
+        "animation",
+        "food",
+        "funny"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "last-fry-wont-fit.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/last-fry-wont-fit-71cae11f.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Snack Shift/last-fry-wont-fit.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/last-fry-wont-fit-thumbnail-b2059c5b.jpg",
+      "duration_seconds": 31.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6628531,
+      "sha256": "71cae11f6f81d393ca274ad943b6d0fd1a86852d3a8e9fbf0ae75d5d7a3bb062",
+      "metadata_path": "deliverables/snack-shift/last-fry-wont-fit/metadata.md",
+      "ready_at": "2026-12-29T08:52:33Z"
     }
   ],
   "uploaded": []
