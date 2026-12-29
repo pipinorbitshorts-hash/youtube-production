@@ -230,7 +230,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Musical Chairs, but the Chair Quits 🪑🎵 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/musical-chairs-but-the-chair-quits-390b996a.mp4), [details](deliverables/snack-shift/musical-chairs-but-the-chair-quits/metadata.md). Sound checked by levels and timing, not by ear |
 | Pip Ate the Moon | Pip in Orbit | Short | Claude | In production | | |
 | How Low Can Cookie Go | Snack Shift | Short | Claude | In production | | |
-| The Magic Trick Worked Too Well | Snack Shift | Short | Claude | Claimed | | |
+| The Magic Trick Worked Too Well 🎩🍪 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-magic-trick-worked-too-well-3f986c29.mp4), [details](deliverables/snack-shift/the-magic-trick-worked-too-well/metadata.md). Sound checked by levels and timing, not by ear |
 | Nobody Touch the Wet Paint | Snack Shift | Short | Claude | Claimed | | |
 | The Box Keeps Getting Smaller | Snack Shift | Short | Claude | Claimed | | |
 | He Was Banned From His Own Tournament | Stream After Hours | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/he-was-banned-from-his-own-tournament-05583b7b.mp4), [details](deliverables/stream-after-hours/he-was-banned-from-his-own-tournament/metadata.md) |
