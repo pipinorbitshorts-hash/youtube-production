@@ -136,6 +136,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip's Vacuum Cleaned Up Too Much | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip Needs One Bar of Signal | Pip in Orbit | Short | Claude | In production | | |
 | The Note Says EAT ME FIRST | Snack Shift | Short | Claude | In production | | |
+| Pip's New Pet Is a Black Hole | Pip in Orbit | Short | Claude | Claimed | | |
 
 ### Statuses
 
