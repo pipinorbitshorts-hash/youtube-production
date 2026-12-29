@@ -1,0 +1,1619 @@
+1
+00:00:01,000 --> 00:00:02,910
+Vee: This is Dot. Dot has one job.
+
+2
+00:00:02,910 --> 00:00:04,318
+Vee: Get to the lamp.
+
+3
+00:00:04,348 --> 00:00:06,449
+Vee: A hundred people are steering Dot,
+
+4
+00:00:06,449 --> 00:00:08,992
+Vee: and every one of them is a perfect player.
+
+5
+00:00:08,992 --> 00:00:10,735
+Vee: No trolls. No mistakes.
+
+6
+00:00:10,765 --> 00:00:11,758
+Gus: So they'll win.
+
+7
+00:00:11,788 --> 00:00:13,030
+Vee: They will never win.
+
+8
+00:00:13,680 --> 00:00:14,601
+Vee: Watch the drop.
+
+9
+00:00:14,601 --> 00:00:15,764
+Vee: There it goes again.
+
+10
+00:00:15,764 --> 00:00:18,146
+Vee: They'll do that until the sun burns out.
+
+11
+00:00:18,176 --> 00:00:19,402
+Gus: But they're perfect.
+
+12
+00:00:19,432 --> 00:00:20,950
+Vee: That's what's wrong with them.
+
+13
+00:00:25,800 --> 00:00:27,375
+Vee: Hello. I'm Vee, that's Gus,
+
+14
+00:00:27,375 --> 00:00:30,012
+Vee: and this is a true story from the internet.
+
+15
+00:00:30,042 --> 00:00:32,379
+Vee: On the twelfth of February, 2014,
+
+16
+00:00:32,379 --> 00:00:34,905
+Vee: an anonymous programmer in Australia
+
+17
+00:00:34,905 --> 00:00:36,800
+Vee: put an old game on Twitch.
+
+18
+00:00:36,800 --> 00:00:38,503
+Vee: It was Pokémon Red.
+
+19
+00:00:38,533 --> 00:00:40,440
+Vee: Nobody was holding the controller.
+
+20
+00:00:40,440 --> 00:00:42,046
+Vee: The chat was the controller.
+
+21
+00:00:42,046 --> 00:00:44,404
+Vee: You typed up, and the game pressed up.
+
+22
+00:00:44,434 --> 00:00:45,658
+Gus: You, and everyone else.
+
+23
+00:00:45,688 --> 00:00:47,378
+Vee: All at once. For all of them.
+
+24
+00:00:47,378 --> 00:00:49,574
+Vee: One character, one set of buttons.
+
+25
+00:00:49,724 --> 00:00:53,477
+Vee: The programmer was partly inspired by a site called Salty Bet,
+
+26
+00:00:53,477 --> 00:00:57,230
+Vee: where people gamble pretend money on fights between computers.
+
+27
+00:00:57,230 --> 00:00:59,186
+Vee: It was a small experiment.
+
+28
+00:00:59,216 --> 00:01:00,225
+Gus: Why that game, though?
+
+29
+00:01:00,225 --> 00:01:01,987
+Gus: Why not something with a car in it?
+
+30
+00:01:02,017 --> 00:01:03,882
+Vee: Because that game waits for you.
+
+31
+00:01:03,882 --> 00:01:06,886
+Vee: Nothing in it happens until somebody presses a button.
+
+32
+00:01:06,886 --> 00:01:09,941
+Vee: If you make a mess, it just sits there, looking at you.
+
+33
+00:01:09,941 --> 00:01:12,013
+Vee: The programmer said it was difficult
+
+34
+00:01:12,013 --> 00:01:13,618
+Vee: not to make progress in it,
+
+35
+00:01:13,618 --> 00:01:15,370
+Vee: even if you played badly.
+
+36
+00:01:15,400 --> 00:01:18,063
+Vee: For the first day and a half, it was pretty quiet.
+
+37
+00:01:18,313 --> 00:01:19,434
+Vee: Then it wasn't.
+
+38
+00:01:19,584 --> 00:01:21,962
+Vee: By the end, Twitch counted one million,
+
+39
+00:01:21,962 --> 00:01:24,173
+Vee: one hundred and sixty-five thousand,
+
+40
+00:01:24,173 --> 00:01:27,575
+Vee: one hundred and forty people who had typed a command.
+
+41
+00:01:27,605 --> 00:01:29,397
+Vee: Between them they sent more than a
+
+42
+00:01:29,397 --> 00:01:31,298
+Vee: hundred and twenty-two million.
+
+43
+00:01:31,328 --> 00:01:33,005
+Gus: What does that come to per second?
+
+44
+00:01:33,035 --> 00:01:34,105
+Vee: About eighty-six.
+
+45
+00:01:34,105 --> 00:01:34,971
+Vee: Every second.
+
+46
+00:01:34,971 --> 00:01:37,055
+Vee: Day and night, for sixteen days.
+
+47
+00:01:37,205 --> 00:01:39,774
+Gus: I can't agree with my own two thumbs that often.
+
+48
+00:01:40,024 --> 00:01:42,900
+Vee: They weren't all in it for the whole trip, though.
+
+49
+00:01:42,900 --> 00:01:45,617
+Vee: When the researchers sorted players by how much
+
+50
+00:01:45,617 --> 00:01:47,534
+Vee: they typed around the third day,
+
+51
+00:01:47,534 --> 00:01:50,198
+Vee: nearly half had sent only one or two commands.
+
+52
+00:01:50,198 --> 00:01:53,324
+Vee: Just one in twenty had sent more than twenty-five.
+
+53
+00:01:53,354 --> 00:01:56,481
+Gus: So most people walked in, pressed a button, and walked out.
+
+54
+00:01:56,511 --> 00:01:59,363
+Vee: And the person on the screen felt every one of them.
+
+55
+00:01:59,613 --> 00:02:02,265
+Vee: So how does something like that ever finish a game?
+
+56
+00:02:02,265 --> 00:02:04,869
+Vee: Most people would guess it took patience, or luck.
+
+57
+00:02:04,869 --> 00:02:06,614
+Vee: And there was some of both.
+
+58
+00:02:06,644 --> 00:02:09,746
+Vee: But years later, two researchers went through the chat logs,
+
+59
+00:02:09,746 --> 00:02:11,837
+Vee: and found something much stranger.
+
+60
+00:02:11,987 --> 00:02:15,236
+Vee: The crowd got through because some of it was getting it wrong.
+
+61
+00:02:15,586 --> 00:02:17,111
+Vee: The first problem was time.
+
+62
+00:02:17,111 --> 00:02:19,669
+Vee: What you saw on the stream had already happened,
+
+63
+00:02:19,669 --> 00:02:21,740
+Vee: twenty to thirty seconds earlier.
+
+64
+00:02:21,770 --> 00:02:23,309
+Gus: That doesn't sound so bad.
+
+65
+00:02:23,339 --> 00:02:24,335
+Vee: Have a go, then.
+
+66
+00:02:24,335 --> 00:02:26,478
+Vee: I've put the same delay on your screen.
+
+67
+00:02:26,478 --> 00:02:28,272
+Vee: Walk to the edge, and stop.
+
+68
+00:02:28,302 --> 00:02:29,156
+Gus: Easy. Right. Right.
+
+69
+00:02:29,156 --> 00:02:30,148
+Gus: Right. And stop.
+
+70
+00:02:31,498 --> 00:02:32,642
+Gus: I did stop.
+
+71
+00:02:32,672 --> 00:02:34,334
+Vee: You stopped when you saw the edge.
+
+72
+00:02:34,334 --> 00:02:36,290
+Vee: By then you'd already gone over it.
+
+73
+00:02:36,540 --> 00:02:37,644
+Gus: Can I go again?
+
+74
+00:02:37,674 --> 00:02:38,423
+Vee: So could they.
+
+75
+00:02:38,423 --> 00:02:39,712
+Vee: That was the trouble.
+
+76
+00:02:39,962 --> 00:02:41,767
+Vee: How much does a delay matter?
+
+77
+00:02:41,767 --> 00:02:44,996
+Vee: I measured it, on a little map you'll meet in a minute.
+
+78
+00:02:44,996 --> 00:02:46,418
+Vee: Same crowd every time.
+
+79
+00:02:46,418 --> 00:02:49,154
+Vee: Five of them in every hundred press at random,
+
+80
+00:02:49,154 --> 00:02:51,155
+Vee: and the rest play perfectly.
+
+81
+00:02:51,185 --> 00:02:54,300
+Vee: With no delay at all, it takes about thirty-two moves.
+
+82
+00:02:54,300 --> 00:02:57,666
+Vee: Make them one move late, and it takes over a thousand.
+
+83
+00:02:57,696 --> 00:02:58,821
+Gus: From one move?
+
+84
+00:02:58,851 --> 00:03:01,437
+Vee: Two moves late, it's more than thirty thousand.
+
+85
+00:03:01,437 --> 00:03:03,313
+Vee: The players didn't get any worse.
+
+86
+00:03:03,313 --> 00:03:04,780
+Vee: They only got later.
+
+87
+00:03:05,130 --> 00:03:08,201
+Vee: Now, on open ground, that doesn't matter very much.
+
+88
+00:03:08,201 --> 00:03:11,495
+Vee: If everyone's pressing right, and right is a mile long,
+
+89
+00:03:11,495 --> 00:03:13,811
+Vee: who cares how old the picture is?
+
+90
+00:03:13,840 --> 00:03:16,052
+Vee: It matters when the ground gets narrow.
+
+91
+00:03:16,402 --> 00:03:18,848
+Vee: On the third day, the crowd reached a ledge.
+
+92
+00:03:18,998 --> 00:03:21,409
+Vee: A ledge in this game is a one-way step.
+
+93
+00:03:21,409 --> 00:03:24,212
+Vee: You can hop down, but you can't climb back up.
+
+94
+00:03:24,212 --> 00:03:26,791
+Vee: And the way forward was a long, thin path,
+
+95
+00:03:26,791 --> 00:03:28,779
+Vee: right along the top of one.
+
+96
+00:03:28,809 --> 00:03:30,924
+Vee: Press right, right, right, and you're fine.
+
+97
+00:03:30,924 --> 00:03:33,648
+Vee: One down, and you're back at the start of the walk.
+
+98
+00:03:33,798 --> 00:03:36,998
+Vee: The researchers worked out that a single person playing well
+
+99
+00:03:36,998 --> 00:03:39,699
+Vee: can clear that area in less than two minutes.
+
+100
+00:03:39,729 --> 00:03:40,772
+Gus: And the crowd?
+
+101
+00:03:40,802 --> 00:03:42,272
+Vee: Over fifteen hours.
+
+102
+00:03:43,022 --> 00:03:44,747
+Gus: I have had jobs shorter than that.
+
+103
+00:03:44,997 --> 00:03:46,486
+Vee: So here's the question.
+
+104
+00:03:46,486 --> 00:03:48,031
+Vee: Why did it take so long?
+
+105
+00:03:48,031 --> 00:03:49,742
+Vee: Everyone blamed the trolls.
+
+106
+00:03:49,742 --> 00:03:53,412
+Vee: People were typing down on purpose, just to watch it fall.
+
+107
+00:03:53,442 --> 00:03:54,610
+Vee: And they were real.
+
+108
+00:03:54,610 --> 00:03:57,404
+Vee: But for only about one player in a hundred was down
+
+109
+00:03:57,404 --> 00:03:59,889
+Vee: more than half of everything they typed.
+
+110
+00:03:59,919 --> 00:04:01,443
+Gus: One percent. That's all?
+
+111
+00:04:01,473 --> 00:04:03,458
+Vee: So let's do what the researchers did.
+
+112
+00:04:03,458 --> 00:04:06,080
+Vee: Let's build a crowd, and take the trolls out.
+
+113
+00:04:06,230 --> 00:04:08,114
+Vee: This is our own little version.
+
+114
+00:04:08,114 --> 00:04:10,859
+Vee: It isn't their map, and it isn't the real game.
+
+115
+00:04:10,859 --> 00:04:13,477
+Vee: It's a toy, and it has just three rules.
+
+116
+00:04:13,507 --> 00:04:16,828
+Vee: One. Every turn, one person out of the crowd gets picked,
+
+117
+00:04:16,828 --> 00:04:18,766
+Vee: and Dot does what they say.
+
+118
+00:04:18,796 --> 00:04:22,077
+Vee: Two. Everybody sees Dot where Dot was three moves ago.
+
+119
+00:04:22,107 --> 00:04:24,115
+Vee: Three. The orange floor is a drop.
+
+120
+00:04:24,115 --> 00:04:27,218
+Vee: Fall off it, and you walk all the way round again.
+
+121
+00:04:27,468 --> 00:04:28,675
+Gus: Only a hundred people?
+
+122
+00:04:28,675 --> 00:04:30,828
+Gus: The real one had thousands at a time.
+
+123
+00:04:30,858 --> 00:04:32,279
+Vee: It doesn't matter here.
+
+124
+00:04:32,279 --> 00:04:35,385
+Vee: Buttons go in one at a time, however long the queue is.
+
+125
+00:04:35,385 --> 00:04:37,806
+Vee: What counts is how many of them are wrong,
+
+126
+00:04:37,806 --> 00:04:39,635
+Vee: and how late they all are.
+
+127
+00:04:39,885 --> 00:04:40,809
+Vee: With no delay,
+
+128
+00:04:40,809 --> 00:04:43,984
+Vee: one good player gets to the lamp in twenty-six moves.
+
+129
+00:04:47,334 --> 00:04:50,639
+Vee: Now turn the delay on, and hand it to a perfect crowd.
+
+130
+00:04:51,589 --> 00:04:52,664
+Gus: Down, down, down...
+
+131
+00:04:52,664 --> 00:04:53,522
+Gus: no, stop!
+
+132
+00:04:54,072 --> 00:04:56,634
+Vee: They can't. When Dot lands on the narrow bit,
+
+133
+00:04:56,634 --> 00:04:59,458
+Vee: they're all still looking at Dot three squares up.
+
+134
+00:04:59,458 --> 00:05:02,637
+Vee: And from three squares up, down is the right answer.
+
+135
+00:05:02,787 --> 00:05:04,049
+Gus: So they're all correct.
+
+136
+00:05:04,079 --> 00:05:05,940
+Vee: They're all correct about the past.
+
+137
+00:05:06,590 --> 00:05:09,446
+Vee: And since every one of them makes the same decision,
+
+138
+00:05:09,446 --> 00:05:10,977
+Vee: every lap is the same lap.
+
+139
+00:05:10,977 --> 00:05:12,864
+Vee: That's what you saw at the start.
+
+140
+00:05:12,864 --> 00:05:15,460
+Vee: It's a loop, and there's no way out of it.
+
+141
+00:05:15,810 --> 00:05:18,009
+Vee: So I'm going to let you change one thing.
+
+142
+00:05:18,009 --> 00:05:20,258
+Vee: You can swap some of those perfect players
+
+143
+00:05:20,258 --> 00:05:22,218
+Vee: for people who press at random.
+
+144
+00:05:22,248 --> 00:05:23,505
+Gus: Why would I want that?
+
+145
+00:05:23,535 --> 00:05:24,464
+Vee: Pick a number.
+
+146
+00:05:24,464 --> 00:05:27,870
+Vee: How many random players should there be, out of every hundred,
+
+147
+00:05:27,870 --> 00:05:29,927
+Vee: to get Dot to the lamp fastest?
+
+148
+00:05:29,957 --> 00:05:31,120
+Vee: None? Ten? Forty?
+
+149
+00:05:31,120 --> 00:05:32,423
+Vee: Or all hundred?
+
+150
+00:05:37,973 --> 00:05:39,240
+Gus: Ten. A sprinkle.
+
+151
+00:05:39,270 --> 00:05:40,068
+Vee: Let's run it.
+
+152
+00:05:40,068 --> 00:05:41,867
+Vee: A thousand attempts for each.
+
+153
+00:05:43,517 --> 00:05:44,671
+Vee: No random players.
+
+154
+00:05:44,671 --> 00:05:46,180
+Vee: It never gets there.
+
+155
+00:05:46,210 --> 00:05:47,310
+Vee: One in a hundred.
+
+156
+00:05:47,310 --> 00:05:50,664
+Vee: Nearly all of the attempts were still going when we gave up,
+
+157
+00:05:50,664 --> 00:05:53,273
+Vee: and we gave up after three million moves.
+
+158
+00:05:53,303 --> 00:05:55,053
+Vee: Ten. Now they do all get there,
+
+159
+00:05:55,053 --> 00:05:58,353
+Vee: and it takes around a hundred and seventy thousand moves.
+
+160
+00:05:58,383 --> 00:05:59,791
+Gus: That's not a great number.
+
+161
+00:05:59,821 --> 00:06:02,078
+Vee: Twenty. About thirty-two thousand.
+
+162
+00:06:02,108 --> 00:06:04,254
+Vee: Forty. About fourteen thousand.
+
+163
+00:06:04,504 --> 00:06:05,716
+Gus: It's still getting better?
+
+164
+00:06:05,716 --> 00:06:07,945
+Gus: Nearly half of them are just hitting buttons!
+
+165
+00:06:08,095 --> 00:06:10,203
+Vee: And that's the bottom of the curve.
+
+166
+00:06:10,203 --> 00:06:12,365
+Vee: Go past it, and it gets worse again.
+
+167
+00:06:12,365 --> 00:06:14,959
+Vee: At eighty, it's over three hundred thousand.
+
+168
+00:06:14,959 --> 00:06:17,965
+Vee: With all hundred of them random, it's hopeless.
+
+169
+00:06:18,215 --> 00:06:20,702
+Vee: The researchers' model used a different map,
+
+170
+00:06:20,702 --> 00:06:21,893
+Vee: and a longer delay.
+
+171
+00:06:21,893 --> 00:06:23,292
+Vee: With one percent noise,
+
+172
+00:06:23,292 --> 00:06:25,623
+Vee: they worked out that the crowd would need
+
+173
+00:06:25,623 --> 00:06:27,531
+Vee: almost three thousand hours.
+
+174
+00:06:27,561 --> 00:06:28,176
+Gus: For the ledge?
+
+175
+00:06:28,176 --> 00:06:29,213
+Gus: That's four months!
+
+176
+00:06:29,243 --> 00:06:31,179
+Vee: And the best amount of noise in their
+
+177
+00:06:31,179 --> 00:06:33,083
+Vee: model was around forty percent.
+
+178
+00:06:33,633 --> 00:06:34,855
+Vee: It's the same shape.
+
+179
+00:06:34,855 --> 00:06:35,924
+Vee: Too little noise,
+
+180
+00:06:35,924 --> 00:06:38,470
+Vee: and everybody makes the same mistake together.
+
+181
+00:06:38,470 --> 00:06:40,553
+Vee: Too much, and nobody's steering.
+
+182
+00:06:40,703 --> 00:06:41,514
+Vee: In between,
+
+183
+00:06:41,514 --> 00:06:44,648
+Vee: somebody presses the wrong button at the right moment.
+
+184
+00:06:44,648 --> 00:06:46,108
+Vee: Dot stops for a second.
+
+185
+00:06:46,108 --> 00:06:47,567
+Vee: The picture catches up.
+
+186
+00:06:47,567 --> 00:06:49,655
+Vee: And everybody goes, oh, right.
+
+187
+00:06:52,805 --> 00:06:53,939
+Gus: There! There it is!
+
+188
+00:06:54,489 --> 00:06:57,281
+Vee: They even found that when there's very little noise,
+
+189
+00:06:57,281 --> 00:06:59,724
+Vee: adding a few trolls can speed things up.
+
+190
+00:06:59,754 --> 00:07:01,650
+Vee: I tried that in our toy as well,
+
+191
+00:07:01,650 --> 00:07:03,441
+Vee: and it only made things worse.
+
+192
+00:07:03,441 --> 00:07:04,758
+Vee: Our map's too simple.
+
+193
+00:07:04,758 --> 00:07:08,221
+Vee: But in theirs, now and then, the trolls were the way out.
+
+194
+00:07:08,251 --> 00:07:10,469
+Gus: I'd like to apologise to some people.
+
+195
+00:07:10,819 --> 00:07:12,992
+Vee: The real players hadn't read the paper,
+
+196
+00:07:12,992 --> 00:07:14,610
+Vee: because it didn't exist yet.
+
+197
+00:07:14,610 --> 00:07:17,894
+Vee: But they worked out a fix of their own, and it's lovely.
+
+198
+00:07:17,924 --> 00:07:19,610
+Vee: They opened the pause menu.
+
+199
+00:07:19,760 --> 00:07:20,841
+Gus: On purpose?
+
+200
+00:07:20,871 --> 00:07:22,942
+Vee: Kotaku wrote about it at the time.
+
+201
+00:07:22,942 --> 00:07:25,232
+Vee: While the menu's open, Dot can't move.
+
+202
+00:07:25,232 --> 00:07:28,175
+Vee: So all those late button presses land on the menu,
+
+203
+00:07:28,175 --> 00:07:29,461
+Vee: and do nothing.
+
+204
+00:07:29,491 --> 00:07:30,845
+Vee: By the time it closes,
+
+205
+00:07:30,845 --> 00:07:33,136
+Vee: everyone's looking at the right picture.
+
+206
+00:07:33,136 --> 00:07:36,522
+Vee: Here's our perfect crowd again, the one that could never win.
+
+207
+00:07:36,522 --> 00:07:38,491
+Vee: This time, they get one menu.
+
+208
+00:07:42,841 --> 00:07:44,668
+Gus: That's it? They just needed to wait?
+
+209
+00:07:44,698 --> 00:07:46,197
+Vee: They didn't need to be smarter.
+
+210
+00:07:46,197 --> 00:07:47,475
+Vee: They needed a pause.
+
+211
+00:07:47,925 --> 00:07:49,122
+Vee: Now it's your turn.
+
+212
+00:07:49,122 --> 00:07:50,579
+Vee: I'll take the menu away.
+
+213
+00:07:50,579 --> 00:07:53,910
+Vee: You can put one single block on this map, anywhere you like.
+
+214
+00:07:53,910 --> 00:07:57,439
+Vee: Where would you put it, so that a perfect crowd can't fail?
+
+215
+00:07:57,489 --> 00:07:58,960
+Gus: Can I put it on the trolls?
+
+216
+00:08:04,910 --> 00:08:06,203
+Vee: I tried every square.
+
+217
+00:08:06,203 --> 00:08:08,014
+Vee: There's exactly one that works.
+
+218
+00:08:08,014 --> 00:08:11,057
+Vee: It's right here, under the corner where Dot lands.
+
+219
+00:08:11,087 --> 00:08:12,678
+Vee: The late presses still come.
+
+220
+00:08:12,678 --> 00:08:14,070
+Vee: They just hit the block.
+
+221
+00:08:14,070 --> 00:08:16,756
+Vee: Then the picture catches up, and off they go.
+
+222
+00:08:20,906 --> 00:08:23,579
+Vee: The crowd is exactly as late as it was before,
+
+223
+00:08:23,579 --> 00:08:25,077
+Vee: and exactly as stubborn.
+
+224
+00:08:25,077 --> 00:08:26,681
+Vee: You didn't fix the people.
+
+225
+00:08:26,681 --> 00:08:28,268
+Vee: You fixed the corner.
+
+226
+00:08:28,618 --> 00:08:30,794
+Vee: People did all sorts of things like that.
+
+227
+00:08:30,794 --> 00:08:32,536
+Vee: They used a doorway as a funnel,
+
+228
+00:08:32,536 --> 00:08:34,616
+Vee: so that walking out of it lined them up
+
+229
+00:08:34,616 --> 00:08:36,212
+Vee: with where they wanted to be.
+
+230
+00:08:36,212 --> 00:08:39,171
+Vee: And there was a shared document with the plan in it.
+
+231
+00:08:39,201 --> 00:08:41,626
+Vee: Think about how hard the simple things were.
+
+232
+00:08:41,626 --> 00:08:43,697
+Vee: Say there's a little tree in the way.
+
+233
+00:08:43,697 --> 00:08:46,830
+Vee: To cut it down, you have to stand in front of it, face it,
+
+234
+00:08:46,830 --> 00:08:49,154
+Vee: open a menu, choose the right team member,
+
+235
+00:08:49,154 --> 00:08:50,920
+Vee: and choose the right move.
+
+236
+00:08:50,950 --> 00:08:52,820
+Vee: Five things, in the right order,
+
+237
+00:08:52,820 --> 00:08:56,250
+Vee: from thousands of people who can't see what they're doing yet.
+
+238
+00:08:56,250 --> 00:08:59,159
+Vee: One wrong button in the middle, and you start again.
+
+239
+00:08:59,159 --> 00:09:00,760
+Vee: Trees took them hours.
+
+240
+00:09:00,910 --> 00:09:03,494
+Gus: I'm starting to feel quite good about my gardening.
+
+241
+00:09:03,744 --> 00:09:05,807
+Gus: Somebody always makes a document.
+
+242
+00:09:06,157 --> 00:09:08,594
+Vee: The man who ran that document was asked how
+
+243
+00:09:08,594 --> 00:09:10,564
+Vee: they were getting anywhere at all.
+
+244
+00:09:10,564 --> 00:09:12,846
+Vee: He said it was like a bottle in the sea.
+
+245
+00:09:12,846 --> 00:09:14,609
+Vee: Waves push it every which way,
+
+246
+00:09:14,609 --> 00:09:16,830
+Vee: and it still ends up on the shore.
+
+247
+00:09:17,180 --> 00:09:20,077
+Vee: Then, on about the sixth day, they got to a maze.
+
+248
+00:09:20,127 --> 00:09:22,157
+Vee: The floor was covered in arrows that
+
+249
+00:09:22,157 --> 00:09:23,678
+Vee: slide you across the room.
+
+250
+00:09:23,678 --> 00:09:25,403
+Vee: One wrong step sends you back.
+
+251
+00:09:25,403 --> 00:09:28,139
+Vee: They were stuck there for almost a whole day.
+
+252
+00:09:28,289 --> 00:09:30,398
+Vee: So the programmer changed the rules.
+
+253
+00:09:30,398 --> 00:09:32,033
+Vee: No more doing every button.
+
+254
+00:09:32,033 --> 00:09:34,934
+Vee: Now the game would collect votes for a few seconds,
+
+255
+00:09:34,934 --> 00:09:36,608
+Vee: and only do the winner.
+
+256
+00:09:36,638 --> 00:09:37,823
+Gus: That's sensible.
+
+257
+00:09:37,853 --> 00:09:39,001
+Vee: They hated it.
+
+258
+00:09:39,351 --> 00:09:41,820
+Vee: Even Twitch's own account took a side.
+
+259
+00:09:41,820 --> 00:09:43,348
+Vee: It posted three words.
+
+260
+00:09:43,348 --> 00:09:44,774
+Vee: Anarchy or riot.
+
+261
+00:09:44,924 --> 00:09:48,164
+Vee: The new system let you type a number after a command,
+
+262
+00:09:48,164 --> 00:09:49,130
+Vee: to repeat it.
+
+263
+00:09:49,130 --> 00:09:51,518
+Vee: So people began voting for start nine.
+
+264
+00:09:51,518 --> 00:09:54,303
+Vee: That opens and shuts the menu, over and over,
+
+265
+00:09:54,303 --> 00:09:56,202
+Vee: and nothing else happens.
+
+266
+00:09:56,232 --> 00:09:57,552
+Vee: In about three minutes,
+
+267
+00:09:57,552 --> 00:10:00,585
+Vee: it went from four of those a minute to over three hundred.
+
+268
+00:10:00,585 --> 00:10:03,427
+Vee: The game was stalled for more than eight minutes.
+
+269
+00:10:03,457 --> 00:10:05,843
+Gus: They held a protest inside a pause menu?
+
+270
+00:10:05,873 --> 00:10:06,738
+Vee: And it worked.
+
+271
+00:10:06,738 --> 00:10:08,276
+Vee: The voting was switched off.
+
+272
+00:10:08,276 --> 00:10:11,506
+Vee: When it came back a few hours later, it came with a lever.
+
+273
+00:10:11,656 --> 00:10:13,745
+Vee: Now you could vote on how to play.
+
+274
+00:10:13,745 --> 00:10:15,614
+Vee: One side was called democracy.
+
+275
+00:10:15,614 --> 00:10:17,953
+Vee: The other side was called anarchy.
+
+276
+00:10:17,983 --> 00:10:21,119
+Vee: It took three quarters of the votes to turn democracy on,
+
+277
+00:10:21,119 --> 00:10:23,021
+Vee: and later it took eighty percent.
+
+278
+00:10:23,021 --> 00:10:25,893
+Vee: Anarchy was what you got if nobody could agree.
+
+279
+00:10:25,923 --> 00:10:29,544
+Vee: Nearly four hundred thousand people pulled on that lever.
+
+280
+00:10:29,544 --> 00:10:33,165
+Vee: Fifty-four percent of them only ever voted for democracy.
+
+281
+00:10:33,165 --> 00:10:36,311
+Vee: Twenty-eight percent only ever voted for anarchy.
+
+282
+00:10:36,311 --> 00:10:37,867
+Vee: The rest did both.
+
+283
+00:10:37,897 --> 00:10:39,956
+Gus: So more people wanted democracy.
+
+284
+00:10:39,986 --> 00:10:40,937
+Vee: More people did.
+
+285
+00:10:40,937 --> 00:10:43,896
+Vee: But the ones who typed the most leaned the other way.
+
+286
+00:10:44,146 --> 00:10:46,097
+Vee: And the protest never quite died.
+
+287
+00:10:46,097 --> 00:10:48,418
+Vee: About ten days later it flared up again,
+
+288
+00:10:48,418 --> 00:10:51,002
+Vee: and fewer than one in ten of those protesters
+
+289
+00:10:51,002 --> 00:10:53,204
+Vee: had been there for the first one.
+
+290
+00:10:53,234 --> 00:10:54,619
+Gus: So who was protesting?
+
+291
+00:10:54,649 --> 00:10:57,047
+Vee: New people. They'd turned up, looked around,
+
+292
+00:10:57,047 --> 00:10:59,295
+Vee: and learned that this is what we do here.
+
+293
+00:10:59,295 --> 00:11:01,993
+Vee: The habit outlived the people who started it.
+
+294
+00:11:02,343 --> 00:11:03,253
+Gus: Who was right, though?
+
+295
+00:11:03,253 --> 00:11:03,988
+Gus: You've got a toy.
+
+296
+00:11:03,988 --> 00:11:04,798
+Gus: Ask the toy.
+
+297
+00:11:04,828 --> 00:11:06,850
+Vee: All right. Two crowds, and two rooms.
+
+298
+00:11:06,850 --> 00:11:08,675
+Vee: On the left, every button counts.
+
+299
+00:11:08,675 --> 00:11:10,056
+Vee: On the right, they vote,
+
+300
+00:11:10,056 --> 00:11:12,476
+Vee: and then they wait to see what happened.
+
+301
+00:11:12,506 --> 00:11:14,392
+Vee: The first room is wide open.
+
+302
+00:11:19,742 --> 00:11:21,042
+Vee: Anarchy, by a mile.
+
+303
+00:11:21,042 --> 00:11:23,722
+Vee: Voting takes four turns for every step.
+
+304
+00:11:23,872 --> 00:11:25,595
+Vee: The second room is our ledge.
+
+305
+00:11:29,545 --> 00:11:32,156
+Vee: The voters get there in a hundred and four turns.
+
+306
+00:11:32,156 --> 00:11:34,722
+Vee: The other lot could be there for thousands.
+
+307
+00:11:34,752 --> 00:11:35,869
+Vee: And look at why.
+
+308
+00:11:35,869 --> 00:11:38,325
+Vee: It isn't only that the silly votes lose.
+
+309
+00:11:38,325 --> 00:11:41,060
+Vee: Everybody has to stop and look between steps.
+
+310
+00:11:41,060 --> 00:11:44,213
+Vee: It's the menu trick again, built into the rules.
+
+311
+00:11:44,243 --> 00:11:45,517
+Gus: So they're both right.
+
+312
+00:11:45,547 --> 00:11:47,660
+Vee: There's an old story about this.
+
+313
+00:11:47,660 --> 00:11:48,365
+Vee: In 1907,
+
+314
+00:11:48,365 --> 00:11:51,241
+Vee: a scientist called Francis Galton looked at a
+
+315
+00:11:51,241 --> 00:11:53,237
+Vee: competition at a country fair,
+
+316
+00:11:53,237 --> 00:11:56,715
+Vee: where people had paid to guess the weight of an ox.
+
+317
+00:11:56,745 --> 00:11:59,459
+Vee: There were seven hundred and eighty-seven guesses.
+
+318
+00:11:59,459 --> 00:12:01,068
+Vee: Plenty of them were way out.
+
+319
+00:12:01,068 --> 00:12:03,128
+Vee: But the middle guess was within about
+
+320
+00:12:03,128 --> 00:12:04,836
+Vee: one percent of the truth.
+
+321
+00:12:04,866 --> 00:12:06,264
+Gus: So crowds are clever.
+
+322
+00:12:06,294 --> 00:12:08,833
+Vee: Crowds are clever when you add them up first.
+
+323
+00:12:08,833 --> 00:12:11,423
+Vee: The silly guesses that are too high cancel the
+
+324
+00:12:11,423 --> 00:12:13,236
+Vee: silly guesses that are too low.
+
+325
+00:12:13,236 --> 00:12:14,419
+Vee: That's voting.
+
+326
+00:12:14,449 --> 00:12:16,374
+Vee: Anarchy doesn't add anything up.
+
+327
+00:12:16,374 --> 00:12:18,459
+Vee: It takes the guesses one at a time,
+
+328
+00:12:18,459 --> 00:12:20,474
+Vee: and acts on every single one.
+
+329
+00:12:20,824 --> 00:12:23,677
+Vee: On most of the map, voting is the slow way round.
+
+330
+00:12:23,677 --> 00:12:26,584
+Vee: On the worst bits, it's the only sane way through.
+
+331
+00:12:26,584 --> 00:12:28,953
+Vee: The argument was really about which kind
+
+332
+00:12:28,953 --> 00:12:30,980
+Vee: of room you were standing in.
+
+333
+00:12:31,330 --> 00:12:33,269
+Vee: And they did meet rooms like that.
+
+334
+00:12:33,269 --> 00:12:35,923
+Vee: There was a park where you only got five hundred
+
+335
+00:12:35,923 --> 00:12:37,811
+Vee: steps before you were thrown out.
+
+336
+00:12:37,811 --> 00:12:41,277
+Vee: When every wrong step costs you, a vote looks a lot better.
+
+337
+00:12:41,427 --> 00:12:43,882
+Gus: What if you waste them all walking into a fence?
+
+338
+00:12:43,912 --> 00:12:45,649
+Vee: Then you pay to go in again.
+
+339
+00:12:45,999 --> 00:12:47,660
+Vee: A crowd can lose things, too.
+
+340
+00:12:47,660 --> 00:12:49,472
+Vee: On the twenty-third of February,
+
+341
+00:12:49,472 --> 00:12:52,693
+Vee: they were in the storage menu, where you put your team away,
+
+342
+00:12:52,693 --> 00:12:54,352
+Vee: or let them go for good.
+
+343
+00:12:54,382 --> 00:12:57,305
+Vee: By the end of that day they had let twelve of them go.
+
+344
+00:12:58,055 --> 00:12:59,282
+Gus: All by accident?
+
+345
+00:12:59,312 --> 00:13:01,113
+Vee: That's how it's usually told.
+
+346
+00:13:01,113 --> 00:13:02,969
+Vee: Players call it Bloody Sunday.
+
+347
+00:13:02,969 --> 00:13:05,316
+Vee: The researchers can see it in the logs.
+
+348
+00:13:05,316 --> 00:13:06,735
+Vee: People were typing no,
+
+349
+00:13:06,735 --> 00:13:09,442
+Vee: and the number of Os in the word went up.
+
+350
+00:13:09,892 --> 00:13:11,256
+Vee: And then there's the shell.
+
+351
+00:13:11,406 --> 00:13:13,008
+Vee: They were carrying a fossil.
+
+352
+00:13:13,008 --> 00:13:14,760
+Vee: It couldn't be used in a fight,
+
+353
+00:13:14,760 --> 00:13:16,713
+Vee: but it sat near the top of the bag,
+
+354
+00:13:16,713 --> 00:13:18,615
+Vee: so random presses kept picking it.
+
+355
+00:13:18,615 --> 00:13:21,118
+Vee: Over and over, in the middle of a battle.
+
+356
+00:13:21,148 --> 00:13:24,525
+Vee: So the crowd decided they must be asking it for advice.
+
+357
+00:13:24,555 --> 00:13:26,724
+Gus: They made up a religion out of a mis-click.
+
+358
+00:13:26,754 --> 00:13:28,254
+Vee: They did, more or less.
+
+359
+00:13:28,254 --> 00:13:30,533
+Vee: And I don't think it was only a joke.
+
+360
+00:13:30,533 --> 00:13:33,700
+Vee: A million people had no way of talking to each other,
+
+361
+00:13:33,700 --> 00:13:37,013
+Vee: except through one small character doing odd things.
+
+362
+00:13:37,013 --> 00:13:39,058
+Vee: They needed a reason for the odd things.
+
+363
+00:13:39,058 --> 00:13:40,330
+Vee: So they wrote one.
+
+364
+00:13:40,780 --> 00:13:42,224
+Vee: After about fifteen days,
+
+365
+00:13:42,224 --> 00:13:44,363
+Vee: they reached the last room of the game.
+
+366
+00:13:44,363 --> 00:13:46,105
+Vee: It's five fights, back to back.
+
+367
+00:13:46,105 --> 00:13:49,391
+Vee: Lose any one of them, and you start again from the first.
+
+368
+00:13:49,421 --> 00:13:50,726
+Gus: So it's another ledge.
+
+369
+00:13:50,756 --> 00:13:53,117
+Vee: It's the biggest ledge in the whole game.
+
+370
+00:13:53,117 --> 00:13:54,849
+Vee: And they lost, over and over.
+
+371
+00:13:54,849 --> 00:13:56,895
+Vee: But every time they walked back in,
+
+372
+00:13:56,895 --> 00:14:00,189
+Vee: their team was a little bit stronger from the last go.
+
+373
+00:14:00,339 --> 00:14:02,231
+Gus: So getting it wrong was helping again.
+
+374
+00:14:02,581 --> 00:14:07,071
+Vee: On the first of March, 2014, they beat the final opponent.
+
+375
+00:14:07,221 --> 00:14:10,135
+Vee: Sixteen days, seven hours, forty-five minutes,
+
+376
+00:14:10,135 --> 00:14:13,066
+Vee: and thirty seconds, by Twitch's own count.
+
+377
+00:14:13,416 --> 00:14:14,914
+Gus: How long would I have taken?
+
+378
+00:14:14,944 --> 00:14:16,522
+Vee: Going by the researchers,
+
+379
+00:14:16,522 --> 00:14:20,365
+Vee: the crowd needed about ten times as long as an average player.
+
+380
+00:14:20,395 --> 00:14:21,388
+Gus: Only ten?
+
+381
+00:14:21,538 --> 00:14:24,142
+Vee: Only ten! A million people, one controller,
+
+382
+00:14:24,142 --> 00:14:27,410
+Vee: half a minute late, with somebody always pressing down.
+
+383
+00:14:27,410 --> 00:14:28,878
+Vee: And it's only ten.
+
+384
+00:14:29,228 --> 00:14:31,660
+Vee: Then they put on the next game, and did it again.
+
+385
+00:14:31,660 --> 00:14:33,377
+Vee: That one took thirteen days.
+
+386
+00:14:33,727 --> 00:14:36,295
+Vee: Guinness World Records gave them an entry.
+
+387
+00:14:36,295 --> 00:14:38,808
+Vee: The most users to input a command to play
+
+388
+00:14:38,808 --> 00:14:40,732
+Vee: a live streamed videogame.
+
+389
+00:14:40,982 --> 00:14:42,665
+Vee: So what do we do with that?
+
+390
+00:14:42,665 --> 00:14:45,053
+Vee: I keep thinking about our perfect crowd.
+
+391
+00:14:45,053 --> 00:14:46,301
+Vee: Everybody sensible.
+
+392
+00:14:46,301 --> 00:14:47,550
+Vee: Everybody agreeing.
+
+393
+00:14:47,550 --> 00:14:49,862
+Vee: Walking off the same edge forever.
+
+394
+00:14:50,212 --> 00:14:52,218
+Vee: If you're ever in a group that keeps
+
+395
+00:14:52,218 --> 00:14:54,023
+Vee: failing in exactly the same way,
+
+396
+00:14:54,023 --> 00:14:55,728
+Vee: more agreement might not help.
+
+397
+00:14:55,728 --> 00:14:58,084
+Vee: Try one of the two things that worked.
+
+398
+00:14:58,114 --> 00:15:00,743
+Vee: Stop for a moment, and let the picture catch up.
+
+399
+00:15:00,743 --> 00:15:03,065
+Vee: Or let somebody try the wrong button.
+
+400
+00:15:03,415 --> 00:15:05,617
+Gus: I've been training for this my whole life.
+
+401
+00:15:05,967 --> 00:15:08,393
+Vee: So, were you anarchy, or democracy?
+
+402
+00:15:08,393 --> 00:15:10,135
+Vee: Tell us in the comments.
+
+403
+00:15:10,135 --> 00:15:13,993
+Vee: And if you were there in 2014, tell us what you typed.
+
+404
+00:15:14,143 --> 00:15:15,763
+Gus: It was down. I typed down.
+
+405
+00:15:16,413 --> 00:15:17,236
+Vee: Gus!
