@@ -180,7 +180,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Grandma's Great Escape | Snack Shift | Long, 15+ min | Claude | Claimed | | Long story 4: a rescue from the cookie jar, and a sunrise. |
 | Donut Is Not a Basketball Hoop 🍩🏀 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/donut-not-a-hoop-4662ae42.mp4), [details](deliverables/snack-shift/donut-not-a-hoop/metadata.md). Sound checked by levels and timing, not by ear. |
 | The Countdown Got Stuck on One 🚀 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-stuck-countdown-14ec8e63.mp4), [details](deliverables/pip-in-orbit/pip-stuck-countdown/metadata.md). Sound checked by levels and timing, not by ear. |
-| The Genius Picked Zero and Lost | Game Show Blueprint | Short | Claude | Claimed | | |
+| The Genius Picked ZERO and Lost | Game Show Blueprint | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/the-genius-picked-zero-and-lost-030dff75.mp4), [details](deliverables/game-show-blueprint/the-genius-picked-zero-and-lost/metadata.md) |
 | No Sardine Cake? So You Hate Food! | Argument Clinic | Short | Claude | Claimed | | |
 | It Spins Left. It Spins Right. Same Picture. | Reaction Room Shorts | Short | Claude | Claimed | | |
 | One Laser, Three Bells, One Sleeping Cat | Vertical Replay | Short | Claude | Claimed | | |

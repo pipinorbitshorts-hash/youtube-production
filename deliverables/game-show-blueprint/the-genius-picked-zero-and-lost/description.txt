@@ -1,0 +1,7 @@
+Pick a number from 0 to 100. Closest to two thirds of the average wins. The perfect answer is zero, and it lost.
+
+An original animated game show, based on the classic "guess 2/3 of the average" game from game theory.
+
+#gameshow #gametheory #shorts
+
+Original animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.

@@ -1,0 +1,55 @@
+1
+00:00:00,400 --> 00:00:02,397
+The cleverest guess
+just lost
+
+2
+00:00:02,797 --> 00:00:05,399
+5 players. Pick any
+number, 0 to 100
+
+3
+00:00:05,699 --> 00:00:07,822
+Closest to 2/3 of
+the average wins
+
+4
+00:00:08,222 --> 00:00:10,480
+50. 45. 33. 22.
+
+5
+00:00:10,730 --> 00:00:11,744
+ZED: Zero. Obviously.
+
+6
+00:00:12,144 --> 00:00:13,433
+So who wins?
+
+7
+00:00:17,033 --> 00:00:19,686
+Average: 30.
+Two thirds: 20
+
+8
+00:00:20,086 --> 00:00:20,991
+22 wins!
+
+9
+00:00:21,591 --> 00:00:23,122
+ZED: But zero is
+the perfect answer!
+
+10
+00:00:23,422 --> 00:00:25,688
+Only if everybody
+plays perfectly
+
+11
+00:00:26,088 --> 00:00:29,013
+Don't out-think them.
+Be one step ahead.
+
+12
+00:00:29,513 --> 00:00:31,116
+ZED: Again. I pick…
+zero

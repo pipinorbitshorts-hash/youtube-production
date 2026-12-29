@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:33:40Z",
+  "updated_at": "2026-12-29T13:36:58Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4642,6 +4642,35 @@
       "sha256": "49007bac95f2647a3464d4ffd78ca492b8262e1893fb38ec17ccd26292820030",
       "metadata_path": "deliverables/pip-in-orbit/the-moon-rolled-away-from-pip/metadata.md",
       "ready_at": "2026-12-29T13:33:39Z"
+    },
+    {
+      "id": "game-show-blueprint/the-genius-picked-zero-and-lost",
+      "channel": "Game Show Blueprint",
+      "handle": "@LudwigFormatFanReview",
+      "format": "Short",
+      "title": "The Genius Picked ZERO and Lost",
+      "description": "Pick a number from 0 to 100. Closest to two thirds of the average wins. The perfect answer is zero, and it lost.\n\nAn original animated game show, based on the classic \"guess 2/3 of the average\" game from game theory.\n\n#gameshow #gametheory #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "game theory",
+        "guess two thirds of the average",
+        "game show",
+        "strategy",
+        "psychology",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "zero_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/the-genius-picked-zero-and-lost-030dff75.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/the-genius-picked-zero-and-lost-thumbnail-80cfb2e2.jpg",
+      "duration_seconds": 33.4,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 19697477,
+      "sha256": "030dff7589f9f8d40d54faa96b35eda4f0212db7013ce87a05cd0a3fa19f03c0",
+      "metadata_path": "deliverables/game-show-blueprint/the-genius-picked-zero-and-lost/metadata.md",
+      "ready_at": "2026-12-29T13:36:58Z"
     }
   ],
   "uploaded": [],
