@@ -1,0 +1,50 @@
+1
+00:00:00,500 --> 00:00:02,671
+Everyone jumps here.
+Everyone falls here.
+
+2
+00:00:03,071 --> 00:00:04,734
+Longer run-up?
+
+3
+00:00:06,234 --> 00:00:07,515
+Double jump?
+
+4
+00:00:09,415 --> 00:00:11,015
+Blue stops
+and looks
+
+5
+00:00:11,365 --> 00:00:13,608
+Two clues: one above,
+one below
+
+6
+00:00:13,858 --> 00:00:14,555
+See them?
+
+7
+00:00:17,955 --> 00:00:19,490
+Blue just…
+walks off
+
+8
+00:00:21,190 --> 00:00:22,968
+Low ceiling:
+don't jump
+
+9
+00:00:23,218 --> 00:00:25,285
+Blue light:
+there's a floor
+
+10
+00:00:25,685 --> 00:00:27,521
+Red watches.
+Red understands.
+
+11
+00:00:28,021 --> 00:00:29,260
+Wrong side, Red.
