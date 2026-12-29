@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:19:17Z",
+  "updated_at": "2026-12-29T09:20:15Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1713,6 +1713,35 @@
       "sha256": "3391c80b784d45ded5588ffe1e1429295de6e94b91f7e0f1328c5349ad0084b6",
       "metadata_path": "deliverables/pocket-paws-cinema/parrot-learned-the-doorbell/metadata.md",
       "ready_at": "2026-12-29T09:19:16Z"
+    },
+    {
+      "id": "snack-shift/butter-both-sides",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "They Buttered Both Sides of the Toast 🍞🧈 #Shorts",
+      "description": "Toast always lands butter side down. So Donut buttered both sides, and the toast had no idea what to do.\n\nSnack Shift: what the snacks get up to when the kitchen closes.\n\nOriginal animation, music and sound effects.\n\n#animation #funny #shorts",
+      "tags": [
+        "snack shift",
+        "animation",
+        "funny",
+        "toast",
+        "cartoon",
+        "snacks"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "butter-both-sides.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/butter-both-sides-c9d692eb.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Snack Shift/butter-both-sides.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/butter-both-sides-thumbnail-c263ffb7.jpg",
+      "duration_seconds": 32.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6631220,
+      "sha256": "c9d692eb447624dbc9828304a218002eeb5eca6d687e986e65a99e853d4ce57a",
+      "metadata_path": "deliverables/snack-shift/butter-both-sides/metadata.md",
+      "ready_at": "2026-12-29T09:20:14Z"
     }
   ],
   "uploaded": [],
