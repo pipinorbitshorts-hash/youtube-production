@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:34:03Z",
+  "updated_at": "2026-12-29T18:35:30Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5864,6 +5864,36 @@
       "sha256": "e98c87801031057a20b4773ca2c7749e37c5112796f1527fc584958ff1db2c1d",
       "metadata_path": "deliverables/snack-shift/candy-magnifying-glass/metadata.md",
       "ready_at": "2026-12-29T18:34:02Z"
+    },
+    {
+      "id": "pocket-paws-cinema/stick-does-not-fit-through-the-door",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "The Stick Does NOT Fit Through The Door 🐶🚪 *BONK*",
+      "description": "Faster. Backwards. Sneaky. Nothing works, until the kitten steps in.\n\nThen he brings a bigger one.\n\nOriginal 3D animation with original music and sound effects.\n\n#dog #funnydog #kitten #animation #shorts",
+      "tags": [
+        "dog with big stick",
+        "dog stick door",
+        "funny dog",
+        "kitten",
+        "cute animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "stick-does-not-fit-through-the-door.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/stick-does-not-fit-through-the-door-69dbda38.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/stick-does-not-fit-through-the-door-thumbnail-70d414a9.jpg",
+      "duration_seconds": 35.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 17952520,
+      "sha256": "69dbda3897e78942b101df0bf13fcbd0c1a6a5ee7df29ceb6f4c9a6ab169350d",
+      "metadata_path": "deliverables/pocket-paws-cinema/stick-does-not-fit-through-the-door/metadata.md",
+      "ready_at": "2026-12-29T18:35:30Z"
     }
   ],
   "uploaded": [
