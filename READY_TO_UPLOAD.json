@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T08:55:43Z",
+  "updated_at": "2026-12-29T08:56:46Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -630,6 +630,36 @@
       "sha256": "0357c2860cfa431dc65d51786fb7b841d3be515f403e59caddd6a36edc317e1f",
       "metadata_path": "deliverables/game-show-blueprint/the-game-show-where-first-place-loses/metadata.md",
       "ready_at": "2026-12-29T08:55:43Z"
+    },
+    {
+      "id": "pocket-paws-cinema/something-dug-back",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "He Dug For His Bone... Something Dug BACK 🐶🦴",
+      "description": "Max buried his best bone. Then somebody underground started moving it.\n\nWatch what comes out of the hole.\n\nOriginal 3D animation with original music and sound effects.\n\n#dog #mole #animation #shorts",
+      "tags": [
+        "dog",
+        "funny dog animation",
+        "mole",
+        "bone",
+        "cute animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "something-dug-back.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/something-dug-back-080104e1.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/something-dug-back-thumbnail-aa18ed4c.jpg",
+      "duration_seconds": 34.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 18194130,
+      "sha256": "080104e1fb0d8156ac2b33c6b98a5033f1c9976e69c56dbcc453be188b153f8e",
+      "metadata_path": "deliverables/pocket-paws-cinema/something-dug-back/metadata.md",
+      "ready_at": "2026-12-29T08:56:46Z"
     }
   ],
   "uploaded": []
