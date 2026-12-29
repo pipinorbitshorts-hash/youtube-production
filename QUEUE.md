@@ -19,7 +19,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Lemon's Tiny Vacation | To confirm | Short | ChatGPT | Live | To add | ChatGPT: add the channel and link. |
 | Why Milk Changes Coffee | Snack Shift | Short | ChatGPT | Claimed | | |
 | Pip Caught the Falling Pod | Pip in Orbit | Short | ChatGPT | Claimed | | Channel assumed from the title. |
-| Pip's tether snaps, and a shaken soda can is the only way home | Pip in Orbit | Short | Claude | In production | | Working title. |
+| Pip's Only Way Home Is a Soda Can 🥤🚀 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-soda-rescue-1939e65a.mp4), [details](deliverables/pip-in-orbit/pip-soda-rescue/metadata.md). Sound checked by levels and timing, not by ear. |
 | The Chips Got Stuck, So the Night Shift Took Over 🍩 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/chips-got-stuck-db721627.mp4), [details](deliverables/snack-shift/chips-got-stuck/metadata.md) |
 | Which Food Rolls Fastest? Nobody Picks the Winner 🥫 #Shorts | Kitchen Physics | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/broth-wins-ramp-race-cb5c23d7.mp4), [details](deliverables/kitchen-physics/broth-wins-ramp-race/metadata.md) |
 | The Elevator Puzzle | Vertical Replay | Short | ChatGPT | Claimed | | Working title. |
