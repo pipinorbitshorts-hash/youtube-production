@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:04:39Z",
+  "updated_at": "2026-12-29T13:04:52Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -3086,6 +3086,37 @@
       "sha256": "44d0cc1cc7e38f9020ea97f84e4014178cb7d387a99960ca86b3c39cbc5c001e",
       "metadata_path": "deliverables/pip-in-orbit/pip-went-fishing-in-a-black-hole/metadata.md",
       "ready_at": "2026-12-29T13:04:38Z"
+    },
+    {
+      "id": "pocket-paws-cinema/raccoon-keeps-washing-its-biscuit",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "He Washed His Biscuit... Where Did It GO? 🦝🍪",
+      "description": "He washes everything. Even the biscuit. Three times.\n\nMeanwhile, somebody downstream is having a great day.\n\nOriginal 3D animation with original music and sound effects.\n\n#raccoon #funnyanimals #animation #shorts",
+      "tags": [
+        "raccoon",
+        "raccoon washing food",
+        "funny raccoon",
+        "biscuit",
+        "cookie",
+        "cute animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "raccoon-keeps-washing-its-biscuit.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/raccoon-keeps-washing-its-biscuit-f3cc6e08.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/raccoon-keeps-washing-its-biscuit-thumbnail-7e797ceb.jpg",
+      "duration_seconds": 34.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 21743874,
+      "sha256": "f3cc6e08b0a809f2c2fb58c2db8afc9e7b80ac9afcc457bce1c5260a32be6e61",
+      "metadata_path": "deliverables/pocket-paws-cinema/raccoon-keeps-washing-its-biscuit/metadata.md",
+      "ready_at": "2026-12-29T13:04:51Z"
     }
   ],
   "uploaded": [],

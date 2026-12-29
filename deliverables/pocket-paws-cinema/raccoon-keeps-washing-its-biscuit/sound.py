@@ -1,0 +1,28 @@
+# Runs inside deliverables/shared-engine/sfx.py
+def raccoon():
+    M=Mix(34.5);S=M.s
+    M.song(118,CAL,0,4.2,P1,g=.8);M.song(108,CAL,6.8,9.2,P1,g=.75);M.song(88,SNK,11.6,14.3,P3,g=.9);M.song(144,SUN,14.6,17.0,P2,g=1.0);M.song(116,SUN,19.7,25.3,P2,g=.85,hatg=.08);M.song(120,CAL,28.7,32.9,P1,g=.8)
+    x=filt(noise(34.4),300,2600)*(.6+.4*np.sin(2*np.pi*.4*T(34.4)));S(x,0,.045)
+    for i in range(9):S(blub(.8+.5*((i*7)%5)/4),1.0+i*3.7,.12,(-1)**i*.5)
+    S(mrrp(.25,.9),.05,.35);S(splash(.5),.62,.5)
+    for i in range(12):S(filt(noise(.12),900,5000)*env(.12,.03,3),.85+i*.21,.28,.1*(-1)**i);S(squeak(.06,700+60*(i%2),820),.88+i*.21,.09)
+    S(splash(.3),3.5,.3);S(mrrp(.3,.7),4.35,.35);S(squeak(.1,600,900),4.8,.12,-.3);S(squeak(.1,600,900),5.2,.12,.3);S(pluck(hz(55),.6),5.65,.45)
+    S(splash(.35),7.6,.3)
+    for i in range(3):S(filt(noise(.2),700,3500)*env(.2,.06,3),7.8+i*.35,.22)
+    S(pop(.1,300),8.75,.3);S(womp(),9.6,.24);S(whine(.7,.6),10.6,.22)
+    for i in range(5):S(tick(),12.4+i*.38,.3)
+    S(splash(.2),14.35,.3);S(whoosh(.25,2500),14.45,.4)
+    for i,m in enumerate((67,71,74,79)):S(bell(hz(m),.9),14.65+i*.09,.3)
+    for i in range(4):S(mrrp(.2,1.2+.1*i),15.1+i*.4,.25);S(thud(.1,140),15.05+i*.35,.25)
+    for i in range(7):S(filt(noise(.07),900,5000)*env(.07,.002,7),17.12+i*.055,.45)
+    S(pluck(hz(43),1.2),17.6,.55);S(whine(.5,.65),18.35,.22)
+    S(whoosh(.4,1800),19.55,.35,.3)
+    for i in range(13):S(blub(.5+.25*(i%3)),20.0+i*.38,.35,[-.5,.1,.5][i%3]);S(pop(.05,380),20.05+i*.38,.18,[-.5,.1,.5][i%3])
+    for i in range(6):S(step(.8),24.45+i*.19,.38,-.5+.08*i)
+    S(snap(.3),25.75,.3);[S(pluck(f,1.1),25.8,.5) for f in(110,155,165)]
+    for k in range(3):S(blub(.6),26.4+k*.45,.3,-.4+.4*k)
+    S(splash(.35),27.95,.4);S(whoosh(.5,1800),28.0,.35);S(pop(.12,420),28.6,.5);S(ding(1.2),28.65,.35);S(mrrp(.3,1.15),29.1,.35)
+    for i in range(5):S(blub(1.0+.1*i),29.4+i*.3,.25,-.4+.2*i)
+    S(tick(),31.9,.3,-.3);S(tick(),32.3,.3,.3);S(sweep(300,560,.7)*swell(np.ones(int(.7*SR)),.9),32.5,.18)
+    S(splash(.6),33.2,.6);S(boing(.4,200),33.3,.3);S(pluck(hz(48),.9),33.9,.5)
+    M.out('raccoon','out/raccoon_video.mp4','out/raccoon_final.mp4')
