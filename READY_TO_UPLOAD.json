@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:39:06Z",
+  "updated_at": "2026-12-29T18:39:09Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -6042,6 +6042,36 @@
       "sha256": "14e3188835d06133737519d7547eacbcea1c4edec84571c6eb0bcf95132900a8",
       "metadata_path": "deliverables/pip-in-orbit/the-echo-answered-pip-back/metadata.md",
       "ready_at": "2026-12-29T18:39:02Z"
+    },
+    {
+      "id": "argument-clinic/the-rooster-who-raises-the-sun",
+      "channel": "Argument Clinic",
+      "handle": "@ArgumentClinicDebates",
+      "format": "Short",
+      "title": "The Rooster Who RAISES the Sun",
+      "description": "He crows, the sun comes up, 300 mornings in a row. The hen has one simple test.\n\nThe mistake is called post hoc: thinking that because one thing came first, it caused the other. Original animation with made-up characters.\n\n#logic #debate #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "logic",
+        "cause and effect",
+        "post hoc",
+        "logical fallacy",
+        "debate",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "sunrise_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/the-rooster-who-raises-the-sun-4d745b40.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/the-rooster-who-raises-the-sun-thumbnail-9d60ab6c.jpg",
+      "duration_seconds": 31.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14716925,
+      "sha256": "4d745b40e378ee674ceb0af6dd6cfac8a58831b3a1a11a54be5b3587bca690b7",
+      "metadata_path": "deliverables/argument-clinic/the-rooster-who-raises-the-sun/metadata.md",
+      "ready_at": "2026-12-29T18:39:08Z"
     }
   ],
   "uploaded": [
