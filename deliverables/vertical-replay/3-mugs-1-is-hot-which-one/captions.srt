@@ -1,0 +1,48 @@
+1
+00:00:00,500 --> 00:00:02,578
+One mug is hot.
+Don't touch it.
+
+2
+00:00:02,978 --> 00:00:04,913
+Same mug, same lid,
+same drink
+
+3
+00:00:05,213 --> 00:00:07,381
+A: steam   B: label
+C: nothing?
+
+4
+00:00:07,681 --> 00:00:09,963
+Two clues are lying.
+Which mug is hot?
+
+5
+00:00:15,264 --> 00:00:16,008
+It's C!
+
+6
+00:00:16,407 --> 00:00:18,376
+A's steam?
+A hidden kettle
+
+7
+00:00:18,776 --> 00:00:21,329
+B's label?
+Every mug has one
+
+8
+00:00:21,729 --> 00:00:23,531
+Look at the chocolate
+next to C
+
+9
+00:00:23,831 --> 00:00:25,405
+It was sagging
+the whole time
+
+10
+00:00:25,905 --> 00:00:28,346
+Steam moves. Labels lie.
+Melting needs heat.

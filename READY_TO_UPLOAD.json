@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:37:53Z",
+  "updated_at": "2026-12-29T09:38:29Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2550,6 +2550,35 @@
       "sha256": "32813c153a48ec4311f6eb1f0d730e667386b8711245ce4b9a603fad45b59bd2",
       "metadata_path": "deliverables/snack-shift/marshmallow-sat-too-close-to-the-campfire/metadata.md",
       "ready_at": "2026-12-29T09:37:53Z"
+    },
+    {
+      "id": "vertical-replay/3-mugs-1-is-hot-which-one",
+      "channel": "Vertical Replay",
+      "handle": "@VerticalReplayPuzzles",
+      "format": "Short",
+      "title": "3 Mugs. 1 Is HOT. Which One?",
+      "description": "Two of the clues are lying. One is melting. Pick A, B or C before the timer ends.\n\nOriginal animated puzzle.\n\n#puzzle #riddle #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "puzzle",
+        "riddle",
+        "brain teaser",
+        "observation",
+        "logic",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "mugs_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/3-mugs-1-is-hot-which-one-786ceb29.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/3-mugs-1-is-hot-which-one-thumbnail-bc1edc98.jpg",
+      "duration_seconds": 30.8,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11986822,
+      "sha256": "786ceb29b8d4d03c7e4aa0d07c8b9d73ab517fa1c5f4381b8ca5488cd068bd15",
+      "metadata_path": "deliverables/vertical-replay/3-mugs-1-is-hot-which-one/metadata.md",
+      "ready_at": "2026-12-29T09:38:28Z"
     }
   ],
   "uploaded": [],
