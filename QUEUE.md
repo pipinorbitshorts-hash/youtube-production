@@ -53,7 +53,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Keep Your Eye on the Pearl | Reef Riddles | Short | Claude | In production | | Octopus shell shuffle with a guess pause. |
 | Which Crab Is Lying? | Reef Riddles | Short | Claude | In production | | Three statements, one lie. |
 | Which Current Takes the Baby Turtle Home? | Reef Riddles | Short | Claude | In production | | Follow-the-path puzzle. |
-| The Bottle Came Back With Pip's Handwriting | Pip in Orbit | Short | Claude | Claimed | | |
+| Someone Sent Pip a One-Word Warning 🍾🌀 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/someone-sent-pip-a-one-word-warning-shorts-29f4a53a.mp4), [details](deliverables/pip-in-orbit/someone-sent-pip-a-one-word-warning-shorts/metadata.md) |
 | Pip Pressed the Button 14 Times | Pip in Orbit | Short | Claude | Claimed | | |
 | This Tiny Planet Has the Hiccups 🪐 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/this-tiny-planet-has-the-hiccups-shorts-54e767f4.mp4), [details](deliverables/pip-in-orbit/this-tiny-planet-has-the-hiccups-shorts/metadata.md) |
 | Pip's Shadow Waved First | Pip in Orbit | Short | Claude | Claimed | | |
