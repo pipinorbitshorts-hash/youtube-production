@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:24:15Z",
+  "updated_at": "2026-12-29T13:24:31Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4127,6 +4127,37 @@
       "sha256": "d3ff00bf441529e2205305d1cc86ce3207bcba11439b9f8dde0d65de43b4c12c",
       "metadata_path": "deliverables/pip-in-orbit/pip-and-the-falling-station/metadata.md",
       "ready_at": "2026-12-29T13:24:15Z"
+    },
+    {
+      "id": "pip-in-orbit/the-tiny-cloud-that-followed-pip-home",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "The Tiny Cloud That Followed Pip Home",
+      "description": "A tiny cloud picked Pip, and only Pip, to rain on.\nThen it followed Pip all the way home.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "cloud",
+        "rain",
+        "robot",
+        "space",
+        "animation",
+        "cute",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "tiny-cloud-followed-pip.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-tiny-cloud-that-followed-pip-home-256b00c2.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/tiny-cloud-followed-pip.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-tiny-cloud-that-followed-pip-home-thumbnail-c89fc37d.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 15830400,
+      "sha256": "256b00c2292f51d8a7812596e524828cd646a5adf5854e8f21692413c9be8193",
+      "metadata_path": "deliverables/pip-in-orbit/the-tiny-cloud-that-followed-pip-home/metadata.md",
+      "ready_at": "2026-12-29T13:24:31Z"
     }
   ],
   "uploaded": [],
