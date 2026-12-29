@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:31:39Z",
+  "updated_at": "2026-12-29T13:32:11Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4490,6 +4490,35 @@
       "sha256": "276081d94f47975f7a51d760eee95237b1576b45e30278e4870f1abea686b32e",
       "metadata_path": "deliverables/snack-shift/grape-wants-to-ride-the-seesaw/metadata.md",
       "ready_at": "2026-12-29T13:31:38Z"
+    },
+    {
+      "id": "snack-shift/fridge-magnets",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "The Fridge Magnets Are Writing Back 🧲👀 #Shorts",
+      "description": "The magnets on the fridge moved. Gummy wrote back. That may have been a mistake.\n\nSnack Shift: what the snacks get up to when the kitchen closes. Original animation, music and sound effects.\n\n#animation #funny #shorts",
+      "tags": [
+        "snack shift",
+        "animation",
+        "funny",
+        "fridge",
+        "magnets",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "fridge-magnets.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/fridge-magnets-eda0ecba.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Snack Shift/fridge-magnets.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/fridge-magnets-thumbnail-e4e25ed5.jpg",
+      "duration_seconds": 34.8,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6621704,
+      "sha256": "eda0ecba471e2ca339517508b0a92bed64d50ce1c818d28dbad5a477518a20fc",
+      "metadata_path": "deliverables/snack-shift/fridge-magnets/metadata.md",
+      "ready_at": "2026-12-29T13:32:11Z"
     }
   ],
   "uploaded": [],
