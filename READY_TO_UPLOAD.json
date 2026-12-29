@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:36:30Z",
+  "updated_at": "2026-12-29T18:36:37Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5954,6 +5954,35 @@
       "sha256": "c630d887abeaa397c1a6518f3f1a1be812d4de6987ea8de4eab41808033a1151",
       "metadata_path": "deliverables/snack-shift/the-floor-is-lava-and-nobody-told-lemon/metadata.md",
       "ready_at": "2026-12-29T18:36:29Z"
+    },
+    {
+      "id": "reaction-room-shorts/which-pink-donut-is-bigger",
+      "channel": "Reaction Room Shorts",
+      "handle": "@ReactionRoomShortsTV",
+      "format": "Short",
+      "title": "Which Pink Donut Is BIGGER?",
+      "description": "Max wants the big one. Bea takes everything else away and slides them together. Which one did you pick?\n\nOriginal animation. The size effect is known as the Ebbinghaus illusion. The two pink donuts are built at exactly the same size.\n\n#opticalillusion #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "optical illusion",
+        "ebbinghaus illusion",
+        "reaction",
+        "brain",
+        "donut",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "donut_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/which-pink-donut-is-bigger-996e0329.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/which-pink-donut-is-bigger-thumbnail-8e56fd71.jpg",
+      "duration_seconds": 30.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14821415,
+      "sha256": "996e032960eed993e346f8820211a12898fa0f985127b954e331b78fd04c5922",
+      "metadata_path": "deliverables/reaction-room-shorts/which-pink-donut-is-bigger/metadata.md",
+      "ready_at": "2026-12-29T18:36:36Z"
     }
   ],
   "uploaded": [

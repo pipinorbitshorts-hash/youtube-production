@@ -245,7 +245,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Photo Booth Has a Fifth Face 📸😱 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-snack-photo-booth-has-a-fifth-face-3bc17ea0.mp4), [details](deliverables/snack-shift/the-snack-photo-booth-has-a-fifth-face/metadata.md). Sound checked by levels and timing, not by ear |
 | She SWITCHED Doors and Doubled Her Odds | Game Show Blueprint | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/she-switched-doors-and-doubled-her-odds-b2c51121.mp4), [details](deliverables/game-show-blueprint/she-switched-doors-and-doubled-her-odds/metadata.md) |
 | The Rooster Who Raises the Sun | Argument Clinic | Short | Claude | Claimed | | |
-| Which Donut Is Bigger? Max Is Sure. | Reaction Room Shorts | Short | Claude | Claimed | | |
+| Which Pink Donut Is BIGGER? | Reaction Room Shorts | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/which-pink-donut-is-bigger-996e0329.mp4), [details](deliverables/reaction-room-shorts/which-pink-donut-is-bigger/metadata.md) |
 | Fold This Box in Your Head | Vertical Replay | Short | Claude | Claimed | | |
 | The Flood Is the Elevator | Checkpoint Chaos | Short | Claude | Claimed | | |
 | The Mirror Is Empty. Don't Move Over Yet. | Bend Review | Short | Claude | Claimed | | |
