@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:29:22Z",
+  "updated_at": "2026-12-29T18:30:27Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5776,6 +5776,36 @@
       "sha256": "c1250ef65e88c445fb9e174e9b204eec461a0d2251f01219934f2f2343179685",
       "metadata_path": "deliverables/pocket-paws-cinema/hamster-hid-everything-in-his-cheeks/metadata.md",
       "ready_at": "2026-12-29T18:29:21Z"
+    },
+    {
+      "id": "snack-shift/cookie-plugged-one-tiny-leak",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Cookie Plugged One Tiny Leak 💧🍪 #Shorts",
+      "description": "One tiny drip. Four snacks. No plumber.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "leak",
+        "plumbing",
+        "funny animation",
+        "snacks",
+        "cookie",
+        "donut",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cookie-plugged-one-tiny-leak.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-plugged-one-tiny-leak-b4ce2541.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-plugged-one-tiny-leak-thumbnail-b81d6f62.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 12853830,
+      "sha256": "b4ce2541485ee0ad55384ee9ef76c7ea1eaee5c4ea9e2bca37c2ffdd830ea31b",
+      "metadata_path": "deliverables/snack-shift/cookie-plugged-one-tiny-leak/metadata.md",
+      "ready_at": "2026-12-29T18:30:27Z"
     }
   ],
   "uploaded": [

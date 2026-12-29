@@ -256,7 +256,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | There Is an Octopus in This Picture | Reef Riddles | Short | Claude | Claimed | | Camouflage hunt, three rounds. |
 | Guess Which Turtle Wins the Race | Reef Riddles | Short | Claude | Claimed | | Three lanes, three problems, pick before the finish. |
 | The Robot Vacuum Wants Every Crumb 🤖🍪 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-robot-vacuum-wants-every-crumb-be6c7194.mp4), [details](deliverables/snack-shift/the-robot-vacuum-wants-every-crumb/metadata.md). Sound checked by levels and timing, not by ear |
-| Cookie Plugged One Tiny Leak | Snack Shift | Short | Claude | Claimed | | |
+| Cookie Plugged One Tiny Leak 💧🍪 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-plugged-one-tiny-leak-b4ce2541.mp4), [details](deliverables/snack-shift/cookie-plugged-one-tiny-leak/metadata.md). Sound checked by levels and timing, not by ear |
 | The Shopping Cart Has No Brakes | Snack Shift | Short | Claude | Claimed | | |
 | Pip Shrank the Spaceship in the Wash | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-shrank-the-spaceship-in-the-wash-9b7a5fae.mp4), [details](deliverables/pip-in-orbit/pip-shrank-the-spaceship-in-the-wash/metadata.md) |
 | The Echo Answered Pip Back | Pip in Orbit | Short | Claude | Claimed | | |
