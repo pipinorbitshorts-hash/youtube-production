@@ -17,6 +17,8 @@ L2.update({'s1':"How many snails weigh one turtle?",'s2':"Clue one. One crab wei
 'l1':"One chest has the pearl. And only one crab tells the truth.",'l2':"It's in my chest!",'l3':"It's not in my chest.",'l4':"It's not in the red one.",'l5':"So which chest do you open?",'l6':"Red and yellow disagree, so one of them is the honest one.",'l7':"That means blue is lying. Open the blue chest!",'l8':"There it is!",'l9':"So what was in the red one?",'l10':"Shh. He's sleeping.",
 't1':"Only two of these fish are exactly the same.",'t2':"These two!",'t3':"Harder. Find the twins.",'t4':"Got them!",'t5':"Last round. Nobody gets this one.",'t6':"There they are.",'t7':"Wait. Triplets?",
 'z1':"Which orange fish is bigger?",'z2':"Same size! The neighbors tricked you.",'z3':"Okay. Which of these is bigger?",'z4':"Same again! The tunnel tricked you.",'z5':"Last one. This has to be obvious.",'z6':"Nope. He's tiny. He was just really, really close."})
+L2.update({'r1':"Three turtles. One finish line. Pick your winner now.",'r2':"Red is the fastest!",'r3':"But red stops for a snack.",'r4':"Green is way ahead.",'r5':"And green goes the wrong way.",'r6':"Poor blue is still at the start.",'r7':"Wait. What is he riding?",'r8':"Blue wins!",'r9':"Did you pick blue?",
+'o1':"There is an octopus in this picture.",'o2':"Can you find her?",'o3':"There!",'o4':"She is hiding again.",'o5':"She was the coral!",'o6':"Last one. This time there are none.",'o7':"Just kidding. She was the whole rock.",'o8':"Okay, that was good."})
 import os
 L={k:v for k,v in {**L,**L2}.items() if not os.path.exists(f'vo/{k}.wav')}
 for n,s in L.items():
