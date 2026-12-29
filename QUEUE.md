@@ -233,7 +233,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Magic Trick Worked Too Well | Snack Shift | Short | Claude | Claimed | | |
 | Nobody Touch the Wet Paint | Snack Shift | Short | Claude | Claimed | | |
 | The Box Keeps Getting Smaller | Snack Shift | Short | Claude | Claimed | | |
-| He Was Banned From His Own Tournament | Stream After Hours | Short | Claude | Claimed | | |
+| He Was Banned From His Own Tournament | Stream After Hours | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/he-was-banned-from-his-own-tournament-05583b7b.mp4), [details](deliverables/stream-after-hours/he-was-banned-from-his-own-tournament/metadata.md) |
 | One Phone Notification Beat a Las Vegas Arena | Stream After Hours | Short | Claude | Claimed | | |
 | Nobody Knows Who Really Won This Twitch Record | Stream After Hours | Short | Claude | Claimed | | |
 | Pip Pulled the Plug on a Planet | Pip in Orbit | Short | Claude | In production | | |

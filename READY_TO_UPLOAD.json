@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:13:14Z",
+  "updated_at": "2026-12-29T18:13:43Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -4996,6 +4996,34 @@
       "sha256": "d575edec1d78cef70596eb3b576fadc6a7a335049d91ec212b8e4403e9543426",
       "metadata_path": "deliverables/pocket-paws-cinema/five-penguins-one-umbrella/metadata.md",
       "ready_at": "2026-12-29T18:13:13Z"
+    },
+    {
+      "id": "stream-after-hours/he-was-banned-from-his-own-tournament",
+      "channel": "Stream After Hours",
+      "handle": "@StreamAfterHoursRecaps",
+      "format": "Short",
+      "title": "He Was Banned From His Own Tournament",
+      "description": "Tyler1 was banned from League of Legends in 2016, then hosted a tournament for the game he couldn't play. When the ban ended in January 2018, his comeback broke Twitch's record for one channel.\n\nSources:\nKotaku: https://kotaku.com/two-of-twitchs-biggest-streamers-are-fighting-over-a-vi-1822851806\nWikipedia: https://en.wikipedia.org/wiki/Tyler1\nPC Gamer, January 2018\n\nFan commentary. Not affiliated with or endorsed by Tyler1, Riot Games or Twitch. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#tyler1 #twitch #leagueoflegends",
+      "tags": [
+        "tyler1",
+        "twitch",
+        "league of legends",
+        "streamer",
+        "twitch record"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "banned_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/he-was-banned-from-his-own-tournament-05583b7b.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/he-was-banned-from-his-own-tournament-thumbnail-85545aea.jpg",
+      "duration_seconds": 48.1,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11654517,
+      "sha256": "05583b7b913c743a2b5d205f4e5ed6155b1037a790e7d722fd350812c5c78218",
+      "metadata_path": "deliverables/stream-after-hours/he-was-banned-from-his-own-tournament/metadata.md",
+      "ready_at": "2026-12-29T18:13:43Z"
     }
   ],
   "uploaded": [
