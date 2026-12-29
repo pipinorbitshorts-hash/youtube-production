@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T23:04:33Z",
+  "updated_at": "2026-12-29T23:04:41Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -6344,6 +6344,37 @@
       "sha256": "4ef2b1796b39fb19358bb0a1bc4a42aa8b70f83021dd69233dfa7eaa719f73b1",
       "metadata_path": "deliverables/reef-riddles/whose-shadow-is-this/metadata.md",
       "ready_at": "2026-12-29T23:04:10Z"
+    },
+    {
+      "id": "pip-in-orbit/the-moon-is-winning-at-hide-and-seek",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "The Moon Is Winning at Hide and Seek",
+      "description": "The Moon is terrible at hiding. Until it isn't.\nNobody ever looks up.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "robot",
+        "moon",
+        "hide and seek",
+        "animation",
+        "space",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-moon-is-winning-at-hide-and-seek.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-moon-is-winning-at-hide-and-seek-4d88a180.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/the-moon-is-winning-at-hide-and-seek.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-moon-is-winning-at-hide-and-seek-thumbnail-f22d4206.jpg",
+      "duration_seconds": 33.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 21124371,
+      "sha256": "4d88a18043b1d371a5804620f85079a57a8603f864d7a8bb6a62b7066b3410f7",
+      "metadata_path": "deliverables/pip-in-orbit/the-moon-is-winning-at-hide-and-seek/metadata.md",
+      "ready_at": "2026-12-29T23:04:40Z"
     }
   ],
   "uploaded": [
