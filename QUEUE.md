@@ -214,7 +214,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Gave a Planet a Haircut | Pip in Orbit | Short | Claude | Claimed | | |
 | The Quietest Planet in Space | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip Got the Wrong Legs | Pip in Orbit | Short | Claude | Claimed | | |
-| Everyone Came Dressed as Pip | Pip in Orbit | Short | Claude | Claimed | | |
+| Pip Lost a Pip Lookalike Contest | Pip in Orbit | Short | Claude | Claimed | | |
 | 1 in 7.5 Trillion: The Luck That Ended a Speedrun | Stream After Hours | Long, 15+ min | Claude | Claimed | | Dream's 2020 Minecraft speedruns, told through dice and odds. Own simulations, no footage. |
 | One Family Photo, Seven Tries | Pocket Paws Cinema | Short | Claude | Claimed | | Every picture goes wrong in a new way. |
 | The Frog Picked the Cow's Nose | Pocket Paws Cinema | Short | Claude | Claimed | | A frog will not leave. |
