@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:35:30Z",
+  "updated_at": "2026-12-29T18:35:59Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5894,6 +5894,37 @@
       "sha256": "69dbda3897e78942b101df0bf13fcbd0c1a6a5ee7df29ceb6f4c9a6ab169350d",
       "metadata_path": "deliverables/pocket-paws-cinema/stick-does-not-fit-through-the-door/metadata.md",
       "ready_at": "2026-12-29T18:35:30Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-baked-a-cake-in-zero-gravity",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Baked a Cake in Zero Gravity",
+      "description": "Pip tried to bake a cake with zero gravity. It never stopped rising.\nNow it has frosting, a candle and uninvited guests.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "robot",
+        "baking",
+        "cake",
+        "animation",
+        "space",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-baked-a-cake-in-zero-gravity.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-baked-a-cake-in-zero-gravity-280e4107.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-baked-a-cake-in-zero-gravity.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-baked-a-cake-in-zero-gravity-thumbnail-5172c99a.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 17886212,
+      "sha256": "280e4107532e8f1e8376efdb264062d4977bd8940cc6e251bdb2a289bf8686d6",
+      "metadata_path": "deliverables/pip-in-orbit/pip-baked-a-cake-in-zero-gravity/metadata.md",
+      "ready_at": "2026-12-29T18:35:58Z"
     }
   ],
   "uploaded": [

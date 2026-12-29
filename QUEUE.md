@@ -260,7 +260,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Shopping Cart Has No Brakes 🛒💨 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-shopping-cart-has-no-brakes-5b71e94a.mp4), [details](deliverables/snack-shift/the-shopping-cart-has-no-brakes/metadata.md). Sound checked by levels and timing, not by ear |
 | Pip Shrank the Spaceship in the Wash | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-shrank-the-spaceship-in-the-wash-9b7a5fae.mp4), [details](deliverables/pip-in-orbit/pip-shrank-the-spaceship-in-the-wash/metadata.md) |
 | The Echo Answered Pip Back | Pip in Orbit | Short | Claude | Claimed | | |
-| Pip Baked a Cake in Zero Gravity | Pip in Orbit | Short | Claude | Claimed | | |
+| Pip Baked a Cake in Zero Gravity | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-baked-a-cake-in-zero-gravity-280e4107.mp4), [details](deliverables/pip-in-orbit/pip-baked-a-cake-in-zero-gravity/metadata.md) |
 | The Race Nobody Ever Won | Pip in Orbit | Long, 15+ min | Claude | Claimed | | |
 | The Floor Is Lava and Nobody Told Lemon | Snack Shift | Short | Claude | Claimed | | |
 | This Tent Has Other Plans | Snack Shift | Short | Claude | Claimed | | |
