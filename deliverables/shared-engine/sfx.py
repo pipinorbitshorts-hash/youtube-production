@@ -294,5 +294,236 @@ def goat():
     for i,m in enumerate((55,54,53,48)):S(pluck(hz(m),.7),33.9+i*.2,.45)
     S(clop(),34.6,.4)
     M.out('goat','out/goat_video.mp4','out/goat_final.mp4')
+def zoom():
+    M=Mix(36.5);S=M.s
+    for r in range(4):
+        a=r*8.5;M.song(104,SNK,a+.02,a+4.6,P3 if r%2 else P1,g=.7,hatg=.06);M.song(124,CAL,a+4.75,a+8.4,P2,g=.75)
+        S(whoosh(.35),a,.35 if r else .2);S(pop(.1,500+60*r),a+.1,.4)
+        for i in range(3):S(bell(880,.35),a+2.2+i*.83,.28);S(tick(),a+2.2+i*.83,.4)
+        S(whoosh(.55),a+4.6,.5);S(ding(1.2),a+4.85,.35);S(bell(1568,.6),a+4.97,.25);S(bub(.8),a+4.75,.6)
+    M.song(124,CAL,34,36.5,P2,g=.85)
+    for k,t in dict(z1=.12,z2=4.8,z3=6.4,z4=8.62,z5=13.35,z6=15.0,z7=17.12,z8=21.85,z9=23.5,z10=25.6,z11=30.3,z12=32.0,z13=34.15).items():vo(M,k,t)
+    M.s(bub(36.4),0,.3)
+    S(squeak(.5,900,300),15.0,.18);S(bub(.7),15.3,.8);S(sweep(150,600,.35)*env(.35,.05,2),16.15,.35);S(pop(.12,300),16.4,.5)
+    for i in range(3):S(thud(.12,95),32.3+i*.32,.5)
+    S(ding(1.5),35.4,.3)
+    M.out('zoom','out/zoom_video.mp4','out/zoom_final.mp4')
+def fakefish():
+    M=Mix(35);S=M.s
+    M.song(108,SNK,0,5.6,P1,g=.75,hatg=.07);M.song(120,CAL,5.8,8.7,P2,g=.75);M.song(112,SNK,8.8,14.6,P1,g=.75,hatg=.07);M.song(120,CAL,14.8,17.9,P2,g=.75);M.song(96,SNK,18,23.7,P3,g=.95,hatg=.06);M.song(132,SUN,29.0,35,P2,g=.9)
+    for k,t in dict(f1=.1,f2=1.45,f3=6.3,f4=8.95,f5=14.95,f6=18.15,f7=24.0,f8=26.5,f9=28.95,f10=32.1).items():vo(M,k,t)
+    M.s(bub(34.8),0,.32);S(bub(.5),0,.6);S(pop(.1,600),.02,.4)
+    for a in(2.9,11.9,21.0):
+        for i in range(3):S(bell(880,.35),a+i*.9,.28);S(tick(),a+i*.9,.4)
+    for a in(5.6,14.6,23.7):S(ding(1.2),a,.4);S(bell(1568,.6),a+.12,.25);S(whoosh(.4),a,.3)
+    t=.2;k=0
+    while t<7.9:S(click(.02),t,.16 if t<5.5 else .3*max(.2,1-(t-7)/1.0) if t>7 else .3);t+=.14 if t<7 else .14+(t-7)*.12
+    S(np.sin(2*np.pi*np.cumsum(np.interp(T(.7),[0,.7],[320,90]))/SR)*env(.7,.01,2),7.3,.3);S(click(),8.15,.4)
+    for a in(10.6,12.7):S(whoosh(.8,1800),a,.45)
+    S(whoosh(.7,2500),14.9,.35);S(filt(noise(.2),700,4000)*env(.2,.002,8),15.9,.35)
+    S(squeak(.3,300,500),25.0,.2);S(sweep(140,420,.8)*swell(np.ones(int(.8*SR)),.7),25.0,.35);S(bub(1.2),25.1,1.0);S(pop(.15,250),25.85,.5);S(boing(.4,200),25.9,.3)
+    S(snap(.3),28.3,.3)
+    for i in range(3):S(pop(.12,450+90*i),28.5+i*.25,.5,[.4,.5,-.5][i])
+    for i in range(5):S(whoosh(.4,2200),29.2+i*.12,.25,.1*i)
+    for i in range(12):S(squeak(.06,1000+120*(i%3),1300+120*(i%3)),31.0+i*.32,.09,(-1)**i*.5)
+    S(ding(1.5),33.9,.3)
+    M.out('fakefish','out/fakefish_video.mp4','out/fakefish_final.mp4')
+def hermit():
+    M=Mix(35.5);S=M.s
+    M.song(112,SUN,.9,3.1,P1,g=.7);M.song(104,SNK,3.2,10.7,P1,g=.7,hatg=.06);M.song(96,SNK,10.8,19.0,P3,g=.85,hatg=.05);M.song(126,CAL,19.2,21.6,P2,g=.85);M.song(100,SNK,21.8,24.1,P3,g=.8);M.song(116,SUN,24.2,31.6,P1,g=.7,hatg=.06);M.song(132,SUN,33.0,35.5,P2,g=.9)
+    for k,t in dict(h1=.15,h2=3.25,h3=5.75,h4=12.4,h5=16.45,h6=19.2,h7=21.95,h8=24.25,h9=29.65,h10=32.05).items():vo(M,k,t)
+    M.s(bub(35.3),0,.3)
+    for i in range(5):S(squeak(.14,400+40*i,520+60*i),.05+i*.18,.2)
+    S(pop(.16,300),1.0,.7);S(boing(.35,260),1.02,.35);S(whoosh(.5,1500),1.05,.3);S(thud(.15,200),1.8,.35,.4)
+    for i in range(3):S(pop(.09,520+120*i),3.35+i*.35,.45,-.5+.5*i)
+    for i in range(3):S(bell(880,.35),7.9+i*.9,.28);S(tick(),7.9+i*.9,.4)
+    for b,n in((10.8,8),(15.2,6)):
+        for i in range(n):S(click(.03),b+.03+i*.12,.28)
+    S(whoosh(.9,1200),12.0,.4,-.4);S(womp(),13.0,.18);S(bub(.8),13.4,.6)
+    S(pop(.14,220),16.75,.7,.3);S(voice([240,200],.25,[(500,420,200,1),(1100,900,300,.4)],.15),16.8,.3,.3)
+    S(whoosh(.5,2200),19.6,.4);S(pop(.2,260),20.3,.7);S(ding(1.2),20.32,.35);S(bell(1568,.6),20.44,.25)
+    for i in range(9):S(click(.03),20.5+i*.15,.3,(-1)**i*.4)
+    for i,b in enumerate((25.5,26.5,27.5)):S(whoosh(.4,1800+300*i),b,.35,.2*i);S(pop(.14,330+90*i),b+.58,.6,.2*i);S(bell(hz(76+[0,3,7][i]),.7),b+.6,.22,.2*i)
+    for i in range(8):S(click(.03),29.0+i*.3,.2,(-1)**i*.4)
+    S(whoosh(.4,2400),32.4,.3);S(click(),33.0,.7);S(bell(2093,.6),33.02,.3);S(boing(.2,420),33.05,.25)
+    M.out('hermit','out/hermit_video.mp4','out/hermit_final.mp4')
+def raccoon():
+    M=Mix(34.5);S=M.s
+    M.song(118,CAL,0,4.2,P1,g=.8);M.song(108,CAL,6.8,9.2,P1,g=.75);M.song(88,SNK,11.6,14.3,P3,g=.9);M.song(144,SUN,14.6,17.0,P2,g=1.0);M.song(116,SUN,19.7,25.3,P2,g=.85,hatg=.08);M.song(120,CAL,28.7,32.9,P1,g=.8)
+    x=filt(noise(34.4),300,2600)*(.6+.4*np.sin(2*np.pi*.4*T(34.4)));S(x,0,.045)
+    for i in range(9):S(blub(.8+.5*((i*7)%5)/4),1.0+i*3.7,.12,(-1)**i*.5)
+    S(mrrp(.25,.9),.05,.35);S(splash(.5),.62,.5)
+    for i in range(12):S(filt(noise(.12),900,5000)*env(.12,.03,3),.85+i*.21,.28,.1*(-1)**i);S(squeak(.06,700+60*(i%2),820),.88+i*.21,.09)
+    S(splash(.3),3.5,.3);S(mrrp(.3,.7),4.35,.35);S(squeak(.1,600,900),4.8,.12,-.3);S(squeak(.1,600,900),5.2,.12,.3);S(pluck(hz(55),.6),5.65,.45)
+    S(splash(.35),7.6,.3)
+    for i in range(3):S(filt(noise(.2),700,3500)*env(.2,.06,3),7.8+i*.35,.22)
+    S(pop(.1,300),8.75,.3);S(womp(),9.6,.24);S(whine(.7,.6),10.6,.22)
+    for i in range(5):S(tick(),12.4+i*.38,.3)
+    S(splash(.2),14.35,.3);S(whoosh(.25,2500),14.45,.4)
+    for i,m in enumerate((67,71,74,79)):S(bell(hz(m),.9),14.65+i*.09,.3)
+    for i in range(4):S(mrrp(.2,1.2+.1*i),15.1+i*.4,.25);S(thud(.1,140),15.05+i*.35,.25)
+    for i in range(7):S(filt(noise(.07),900,5000)*env(.07,.002,7),17.12+i*.055,.45)
+    S(pluck(hz(43),1.2),17.6,.55);S(whine(.5,.65),18.35,.22)
+    S(whoosh(.4,1800),19.55,.35,.3)
+    for i in range(13):S(blub(.5+.25*(i%3)),20.0+i*.38,.35,[-.5,.1,.5][i%3]);S(pop(.05,380),20.05+i*.38,.18,[-.5,.1,.5][i%3])
+    for i in range(6):S(step(.8),24.45+i*.19,.38,-.5+.08*i)
+    S(snap(.3),25.75,.3);[S(pluck(f,1.1),25.8,.5) for f in(110,155,165)]
+    for k in range(3):S(blub(.6),26.4+k*.45,.3,-.4+.4*k)
+    S(splash(.35),27.95,.4);S(whoosh(.5,1800),28.0,.35);S(pop(.12,420),28.6,.5);S(ding(1.2),28.65,.35);S(mrrp(.3,1.15),29.1,.35)
+    for i in range(5):S(blub(1.0+.1*i),29.4+i*.3,.25,-.4+.2*i)
+    S(tick(),31.9,.3,-.3);S(tick(),32.3,.3,.3);S(sweep(300,560,.7)*swell(np.ones(int(.7*SR)),.9),32.5,.18)
+    S(splash(.6),33.2,.6);S(boing(.4,200),33.3,.3);S(pluck(hz(48),.9),33.9,.5)
+    M.out('raccoon','out/raccoon_video.mp4','out/raccoon_final.mp4')
+def honk(d=.22,p=1.):return voice([300*p,360*p,270*p],d,[(900,800,160,1),(1900,1700,260,.6),(2900,2800,350,.3)],.15)
+def pebble():
+    M=Mix(35);S=M.s
+    M.song(112,SNK,0,2.3,P3,g=.9);M.song(112,CAL,2.4,4.9,P1,g=.8);M.song(96,SNK,8.0,10.9,P3,g=.9,hatg=.06);M.song(152,SNK,11.0,14.0,P2,g=.9);M.song(172,SNK,14.0,16.9,P2,g=.95);M.song(84,SUN,26.8,31.3,P1,g=.8,hatg=.05);M.song(126,CAL,31.5,35,P2,g=.85)
+    x=filt(noise(34.8),200,900)*(.55+.45*np.sin(2*np.pi*.17*T(34.8)));S(x,0,.05)
+    sq=lambda t,g=.2,p=0:S(filt(noise(.09),1500,6000)*env(.09,.02,4),t,g,p)
+    S(clop(1.3),.42,.55);S(honk(.18,1.2),.62,.25)
+    for i in range(7):sq(.75+i*.2,.24,-.3+.06*i)
+    S(clop(1.2),2.72,.5);S(ding(1.3),2.78,.25);S(honk(.25,1.1),3.35,.32);S(honk(.2,.9),4.1,.25,-.5)
+    S(whoosh(.7,2600),5.1,.5,.3);S(clop(1.4),5.72,.6);S(filt(noise(1.2),900,5000)*env(1.2,.02,2),5.7,.28);S(honk(.3,1.05),6.35,.35);S(clop(1.2),7.4,.5,.4);S(honk(.15,1.3),7.6,.22,.4)
+    for i in range(6):sq(8.05+i*.16,.18,-.3+.1*i);S(pluck([98,104,110,117,110,104][i],.3),8.05+i*.16,.35)
+    S(clop(1.4),9.37,.55,.4)
+    for i in range(6):sq(9.55+i*.15,.24,.4-.12*i)
+    S(honk(.28,.85),9.8,.33,.4);S(clop(1.2),10.76,.5,-.4)
+    t=11.05
+    for k,d in enumerate((.62,.62,.62,.52,.52,.46,.42,.38,.34,.3,.28,.26,.24)):
+        S(whoosh(d*.8,2200+90*k),t,.3,(k%3-1)*.4);S(clop(1.1+.04*k),t+d-.03,.5,((k+1)%3-1)*.5)
+        if k%2==0:S(honk(.13,.95+.05*k),t+.1,.24,(k%3-1)*.5)
+        t+=d
+    S(thud(.2,150),17.0,.6)
+    for i in range(9):S(squeak(.2,420+35*i,520+40*i),17.3+i*.33,.14,(-1)**i*.3);S(honk(.12,.8+.03*i),17.4+i*.33,.18,(i%3-1)*.5)
+    S(pop(.18,300),20.35,.8);S(whoosh(.9,2600),20.4,.4);S(sweep(500,1500,.9)*env(.9,.2,1),20.4,.12);S(sweep(1500,450,.9)*env(.9,.3,1),21.3,.12);S(thud(.18,170),22.2,.55);sq(22.22,.3)
+    for a,b in((22.95,2),(23.6,2),(24.3,3)):
+        for i in range(b):S(click(.03),a+i*.11,.45)
+    S(filt(noise(.14),1500,8000)*env(.14,.002,6),24.55,.6);
+    for i in range(14):S(click(.02),24.7+i*.095,.22+.02*i)
+    S(filt(noise(.25),1200,9000)*env(.25,.002,6),26.05,.7);S(pop(.16,420),26.07,.6)
+    for i,m in enumerate((72,76,79,84)):S(bell(hz(m),1.0),26.15+i*.08,.25)
+    for a in(26.75,27.55,28.25):S(peep(.16,.8),a,.42);S(peep(.13,.9),a+.17,.3)
+    for i in range(3):S(honk(.3,.72+.06*i),29.1+i*.12,.16,(i-1)*.5)
+    for i in range(6):sq(31.55+i*.13,.16,-.05*i)
+    S(clop(1.7),32.68,.55,-.4);S(honk(.2,1.1),33.05,.28,-.4)
+    for i in range(12):sq(33.15+i*.14,.2,-.4+.08*i)
+    S(peep(.12,.9),34.0,.35,.2);S(honk(.2,.85),34.35,.28)
+    M.out('pebble','out/pebble_video.mp4','out/pebble_final.mp4')
+def count():
+    M=Mix(36);S=M.s
+    M.song(120,SNK,0,4.4,P1,g=.75,hatg=.07);M.song(126,CAL,7.25,9.4,P2,g=.85);M.song(124,SNK,9.5,16.9,P1,g=.75,hatg=.07);M.song(126,CAL,19.9,22.1,P2,g=.85);M.song(112,SNK,22.2,25.9,P1,g=.75,hatg=.06);M.song(126,CAL,28.75,30.2,P2,g=.8);M.song(132,SUN,32.05,36,P2,g=.95)
+    for k,t in dict(n1=.1,n2=4.6,n3=7.35,n4=9.6,n5=17.15,n6=19.95,n7=22.3,n9=28.85,n10=32.05,n11=34.1).items():vo(M,k,t)
+    M.s(bub(35.8),0,.3);S(pop(.1,500),0,.4)
+    for a,d in((.05,-1),(.9,-1),(1.7,1),(2.6,-1),(3.4,1),(10.0,-1),(10.5,-1),(11.5,1),(12.1,1),(13.1,1),(13.9,-1),(14.9,-1),(15.7,1),(22.6,-1),(23.4,1),(24.1,-1),(25.0,1)):
+        for i in range(7):S(click(.03),a+i*.125,.32,d*(.7-.1*i))
+    S(blub(.6),14.3,.3);S(squeak(.1,900,700),14.7,.1)
+    for a in(4.5,17.1,26.0):
+        for i in range(3):S(bell(880,.35),a+i*.9,.28);S(tick(),a+i*.9,.4)
+    for a,n in((7.2,5),(19.8,4),(28.7,2)):
+        S(whoosh(.35,2000),a,.35)
+        for i in range(n):S(pop(.1,420+80*i),a+.15+i*.18,.5,-.4+.2*i);S(bell(hz(72+[0,4,7,12,16][i]),.6),a+.18+i*.18,.24)
+    S(filt(noise(1.7),40,260)*swell(np.ones(int(1.7*SR)),.7),30.3,.9);S(filt(noise(1.2),300,1800)*swell(np.ones(int(1.2*SR)),.6),30.7,.3);S(sweep(60,140,.9)*env(.9,.3,2),31.0,.7);S(boing(.5,120),31.7,.4)
+    S(thud(.35,80),32.05,.8);S(bell(hz(84),1.0),32.1,.3)
+    for i in range(6):S(click(.03),32.4+i*.45,.35,(-1)**i*.6)
+    M.out('count','out/count_video.mp4','out/count_final.mp4')
+def lunch():
+    M=Mix(36.5);S=M.s
+    M.song(92,SNK,2.8,14.4,P3,g=.95,hatg=.07);M.song(104,SNK,14.6,18.9,P1,g=.75,hatg=.07);M.song(92,SNK,23.0,26.2,P3,g=.95,hatg=.05);M.song(116,CAL,26.6,36.5,P1,g=.72,hatg=.06)
+    for k,t in dict(l1=.35,l2=2.9,l3=5.9,l4=10.25,l5=14.65,l6=19.15,l7=23.3,l8=26.7,l9=29.65,l10=34.1).items():vo(M,k,t)
+    M.s(bub(36.3),0,.3);S(snap(.3),0,.3);[S(pluck(f,1.2),.02,.5) for f in(110,155,165)]
+    for i in range(3):S(pop(.1,420+90*i),2.95+i*.25,.4,[-.6,.6,-.5][i])
+    for i in range(9):S(click(.03),6.95+i*.12,.32,-.5+.04*i)
+    bz=lambda:voice([190,170],.25,[(400,380,200,1),(900,800,300,.5)],.1)
+    S(bz(),8.1,.4,-.4);S(bz(),12.6,.4,.4);S(whoosh(.4,1800),10.05,.3)
+    for i in range(3):S(bell(880,.35),16.2+i*.9,.28);S(tick(),16.2+i*.9,.4)
+    S(sweep(150,600,.35)*env(.35,.05,2),19.3,.4);S(pop(.14,300),19.65,.5)
+    S(filt(noise(1.1),300,3500)*env(1.1,.01,2),20.35,.35);S(voice([420,300,520,260,420,200],1.0,[(500,700,200,1),(1300,900,300,.5)],.5),20.35,.35,-.2);S(bub(1.2),20.4,1.2)
+    S(sweep(120,320,1.2)*swell(np.ones(int(1.2*SR)),.8),23.0,.3,.3);S(squeak(.2,500,700),24.1,.12,.4)
+    S(snap(.3),26.3,.4);S(thud(.3,90),26.35,.8);S(ding(1.3),26.45,.3)
+    for i in range(3):S(squeak(.12,900+100*i,1200+100*i),27.4+i*.3,.12,.4)
+    for i in range(6):S(filt(noise(.09),600,4000)*env(.09,.003,6),33.35+i*.22,.35)
+    S(ding(1),34.9,.3);S(bell(hz(79),1),35.1,.25)
+    M.out('lunch','out/lunch_video.mp4','out/lunch_final.mp4')
+def sheep4():
+    M=Mix(36);S=M.s
+    M.song(76,SUN,0,5.0,P3,drums=False,g=1.0);M.song(104,SNK,9.8,12.6,P1,g=.75,hatg=.05);M.song(88,SNK,13.0,16.2,P3,g=.95);M.song(100,SUN,16.8,19.6,P1,g=.7,hatg=.04);M.song(72,SUN,19.9,23.0,P3,drums=False,g=1.0);M.song(168,CAL,25.0,29.6,P2,g=.95);M.song(70,SUN,32.5,36,P3,drums=False,g=1.05)
+    x=filt(noise(35.8),4300,5300)*(.5+.5*np.sign(np.sin(2*np.pi*8*T(35.8))))*(.5+.5*np.sin(2*np.pi*.6*T(35.8)));S(x,0,.035)
+    for i,a in enumerate((.0,1.55,3.15)):S(whoosh(.45,1500),a,.3);S(bleat(.35,1.05+.05*i),a+.1,.3,.2);S(bell(hz(76+[0,2,4][i]),1.1),a+.25,.28);S(thud(.14,150),a+.62,.35,.4)
+    for i in range(5):S(step(.8),4.65+i*.18,.25,-.6+.08*i)
+    S(pluck(hz(53),.8),5.75,.5);S(bleat(.45,.8),7.0,.35,-.4)
+    for i in range(3):S(squeak(.09,500,430),7.9+i*.35,.14,-.4)
+    S(bleat(.3,.72),8.75,.32,-.4)
+    S(thud(.15,150),9.85,.4);S(sweep(200,420,.25),10.05,.15);S(boing(.35,230),10.35,.4);S(whoosh(.7,2200),10.4,.45);S(thud(.25,110),11.5,.8,.3)
+    S(bark(.18,1.1),12.0,.35,.3);S(bleat(.25,.9),12.3,.25,-.4)
+    for i in range(5):S(voice([170,215,180],.35,[(500,650,200,1),(1100,1000,300,.3)],.25),13.05+i*.66,.28,-.3);S(filt(noise(.3),200,900)*swell(np.ones(int(.3*SR)),.5),13.1+i*.66,.35,-.3);S(squeak(.2,300+20*i,360+20*i),13.2+i*.66,.13)
+    S(bleat(.3,.75),15.6,.28)
+    S(thud(.25,120),16.6,.6,-.4)
+    for i in range(6):S(step(.8),16.5+i*.17,.25,-.2+.1*i)
+    S(click(),17.45,.5,.5);S(squeak(.5,420,640),17.5,.22,.5);S(clop(.8),17.95,.4,.5)
+    for i in range(6):S(step(.8),18.0+i*.2,.25,.5)
+    S(squeak(.3,600,430),19.0,.15,.5);S(clop(.8),19.3,.45,.5);S(womp(),18.3,.16,-.3)
+    S(bell(hz(84),1.3),20.05,.3)
+    for i in range(3):S(filt(noise(1.0),200,800)*swell(np.ones(int(1.0*SR)),.5),21.3+i*.6 if i<2 else 22.4,.1)
+    n=int(7.2*SR);S(filt(noise(7.2),30,140)*np.clip(np.linspace(0,1.4,n),0,1)*np.clip(np.linspace(8,0,n),0,1),22.9,1.0)
+    S(snap(.2),23.55,.25)
+    rs2=np.random.RandomState(4)
+    for i in range(46):S(step(.7+.5*rs2.rand()),24.8+i*.1,.35,rs2.uniform(-.7,.7))
+    for i in range(12):S(bleat(.22,.8+.6*rs2.rand()),25.0+i*.38,.26,rs2.uniform(-.7,.7))
+    for i in range(14):S(bell(hz(72+i),.3),25.0+i*(.42-.012*i),.12)
+    S(click(),29.8,.4);S(tick(),30.4,.3,-.4);S(tick(),31.3,.3,.4);S(bleat(.2,1.3),31.9,.22,.4)
+    for i in range(2):S(filt(noise(1.2),150,700)*swell(np.ones(int(1.2*SR)),.55),32.9+i*1.6,.2);S(voice([95,80],.8,[(300,280,200,1)],.9),32.95+i*1.6,.12)
+    S(bleat(.3,.6),34.9,.12,.3)
+    M.out('sheep4','out/sheep4_video.mp4','out/sheep4_final.mp4')
+def knock(d=.12,f=260):
+    t=T(d);return (np.sin(2*np.pi*f*t)+.4*np.sin(2*np.pi*f*2.7*t))*np.exp(-t*45)*.8+filt(noise(d),400,2500)*np.exp(-t*160)*.5
+def table():
+    M=Mix(35);S=M.s
+    M.song(108,SNK,0,2.3,P1,g=.8,hatg=.06);M.song(108,SNK,4.6,7.1,P1,g=.8,hatg=.06);M.song(132,SUN,9.4,14.1,P2,g=.85);M.song(150,CAL,17.3,20.1,P2,g=.8);M.song(152,SUN,22.9,31.0,P2,g=1.05);M.song(108,SNK,32.4,35,P1,g=.8,hatg=.06)
+    ev=[(0,e) for e in(.55,5.75,9.95,12.6,14.1,18.0,20.6,26.6,29.0)]+[(1,e) for e in(10.75,13.1,17.2,19.6,27.3,)]+[(2,e) for e in(11.45,18.8,28.0)]+[(3,e) for e in(12.1,16.6,21.3,25.9,28.5)]
+    for k,e in ev:
+        op=17.2<e+.6<31
+        S(filt(noise(.16),600,2600)*np.linspace(.3,1,int(.16*SR)),e-.17,.25,.4);S(sweep(900,420,.4),e+.02,.1,.5)
+        if op:S(boing(.3,[260,220,340,190][k]),e+.62,.3,.6);S(boing(.3,[290,250,380,210][k]),e+1.42,.3,-.6)
+        if e>31:continue
+        (S(ding(.35),e+2.37,.4,-.5) if k==0 else S(knock(.12,[0,260,420,200][k]),e+2.37,.5,-.4))
+    S(tick(),2.45,.25);S(squeak(.1,500,640),3.2,.13)
+    for i in range(6):S(step(.7),4.65+i*.18,.25,-.5+.15*i)
+    S(womp(),7.7,.2);S(meow(.3,.9),8.4,.3)
+    for i,a in enumerate((8.6,9.2,9.4)):S(knock(.12,[260,420,200][i]),a+.33,.6,[-.2,-.6,0][i])
+    for a in(9.95,10.75,11.45,12.1,12.6,13.1,14.1):S(whoosh(.14,2500),a-.16,.4,.3)
+    S(pluck(hz(60),.6),14.95,.3);S(pluck(hz(63),.8),15.4,.3)
+    S(whoosh(.9,1600),16.35,.5);[S(bell(hz(m),.9),17.3+.08*i,.2) for i,m in enumerate((72,76,79,84))]
+    S(meow(.18,1.6),17.9,.35);S(meow(.25,1.1),18.7,.3,.3)
+    for i in range(7):S(squeak(.05,500+20*i,540+20*i),21.65+i*.12,.07,.3)
+    for a in(23.0,26.6,27.55):
+        S(whoosh(.5,2000),a,.4,.4);S(boing(.45,170),a+.62,.55,.6);S(boing(.45,190),a+1.42,.55,-.6);S(thud(.2,130),a+2.37,.5,-.4)
+    S(boing(.45,190),25.4,.5,-.6);S(thud(.18,150),26.35,.45,-.4)
+    S(meow(.6,1.3),23.1,.45);S(meow(.5,1.7),25.2,.4);S(meow(.5,1.35),27.0,.35);S(meow(.4,1.75),28.0,.35);S(meow(.25,1.8),30.2,.35,-.3);S(meow(.25,1.2),30.6,.3,.2)
+    S(whoosh(.9,1200),31.4,.4);S(squeak(.25,380,430),34.1,.16,.3)
+    M.out('table','out/table_video.mp4','out/table_final.mp4')
+def vacuum():
+    M=Mix(36);S=M.s
+    M.song(100,SNK,0,5.1,P1,g=.75,hatg=.05);M.song(126,SNK,7.8,14.1,P2,g=.8);M.song(140,CAL,18.6,24.8,P2,g=.85);M.song(128,SUN,27.9,36,P2,g=1.05)
+    def mot(a,b,g=.05,f=118):
+        n=T(b-a);e=np.clip(n/.4,0,1)*np.clip((b-a-n)/.4,0,1);S((np.sin(2*np.pi*f*n+.6*np.sin(2*np.pi*3*n))+.5*np.sin(2*np.pi*f*2*n)+.25*np.sin(2*np.pi*f*5*n))*e,a,g);S(filt(noise(b-a),500,2200)*e,a,g*1.4)
+    mot(0,7.6,.06);mot(7.6,10.6,.035,96);mot(10.6,18.2,.06);mot(18.2,25.2,.06,132);mot(25.2,27.7,.03,96);mot(27.7,35.9,.05,140)
+    for a in(.42,1.22):S(bark(.17,1.1),a,.5,-.3)
+    rs2=np.random.RandomState(2)
+    for a in list(rs2.uniform(.6,5.0,30))+list(rs2.uniform(29.5,33.5,24)):S(tick(),a,.14,rs2.uniform(-.4,.4))
+    S(pluck(hz(50),.9),5.3,.6);S(voice([120,100],.7,[(400,400,200,1)],.6),5.6,.35)
+    for a in(8.5,8.9,9.3,9.7,10.1):S(bark(.16,1.0),a-.06,.6,-.2)
+    S(bell(hz(79),.4),10.35,.25,.3);S(bell(hz(74),.5),10.5,.25,.3)
+    for a in(12.2,13.1):S(thud(.2,130),a,.8);S(squeak(.12,700,500),a+.04,.15)
+    S(womp(),13.4,.16);S(whoosh(.35,2400),15.05,.4);S(ding(.3),15.35,.35);S(yelp(.3) if 'yelp' in globals() else bark(.25,1.5),15.6,.4,-.3)
+    S(meow(.25,1.3),17.0,.4,.3);S(whoosh(.5,1800),17.15,.35,.5)
+    for a in(18.3,18.75,22.4,22.6):
+        n=T(.16);S(np.sign(np.sin(2*np.pi*620*n))*.3*np.exp(-n*6)+np.sin(2*np.pi*930*n)*.4*np.exp(-n*6),a,.35,.5 if a<20 else 0)
+    S(meow(.4,1.5),20.9,.4,.2);S(squeak(.3,420,760),21.2,.18,-.3)
+    S(bell(hz(76),.5),25.25,.2);S(bark(.15,1.35),26.2,.4,-.3);S(meow(.25,1.2),26.8,.35,.3);S(whoosh(.3,2400),25.55,.3);S(thud(.12,190),26.05,.4,-.4)
+    S(whoosh(.4,2000),27.95,.45);S(thud(.2,120),28.6,.6);[S(bell(hz(m),.8),28.05+.07*i,.2) for i,m in enumerate((72,76,79,84))]
+    for a in(29.6,31.2):S(bark(.15,1.25),a,.42)
+    for i in range(4):S(tick(),29.0+i*.12,.3)
+    S(meow(.3,1.4),32.2,.35,.4);S(ding(.8),35.0,.3)
+    M.out('vacuum','out/vacuum_video.mp4','out/vacuum_final.mp4')
 if __name__=='__main__':
     for n in sys.argv[1:]:globals()[n]()
