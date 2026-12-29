@@ -114,6 +114,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Juice Is Terrible at Hide and Seek | Snack Shift | Short | Claude | Claimed | | |
 | Baguette Won't Fit in the Photo | Snack Shift | Short | Claude | Claimed | | |
 | Everyone Makes a Face at Lemon | Snack Shift | Short | Claude | Claimed | | |
+| Does the Fridge Light Really Turn Off? | Snack Shift | Short | Claude | Claimed | | |
 
 ### Statuses
 
