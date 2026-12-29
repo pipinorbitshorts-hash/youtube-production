@@ -57,7 +57,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Pressed the Button 14 Times | Pip in Orbit | Short | Claude | Claimed | | |
 | The Tiny Planet Had the Hiccups | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip's Shadow Waved First | Pip in Orbit | Short | Claude | Claimed | | |
-| Gummy vs. the Toaster | Snack Shift | Short | Claude | Claimed | | |
+| Gummy Lost Every Round to the Toaster 🍞 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/gummy-vs-the-toaster-fff34ea1.mp4), [details](deliverables/snack-shift/gummy-vs-the-toaster/metadata.md) |
 | One Kernel Refused to Pop | Snack Shift | Short | Claude | Claimed | | |
 | Nobody Stand Near the Shaken Soda | Snack Shift | Short | Claude | Claimed | | |
 | Donut Went Looking for Its Middle | Snack Shift | Short | Claude | Claimed | | |

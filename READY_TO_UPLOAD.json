@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T08:48:59Z",
+  "updated_at": "2026-12-29T08:49:05Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -394,6 +394,37 @@
       "sha256": "c29367037ae238b6e852106c0336e4f89ba77969394e01a723378a60f00d31ce",
       "metadata_path": "deliverables/clip-court/is-this-robot-guilty-watch-what-happened-first/metadata.md",
       "ready_at": "2026-12-29T08:48:58Z"
+    },
+    {
+      "id": "snack-shift/gummy-vs-the-toaster",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Gummy Lost Every Round to the Toaster 🍞 #Shorts",
+      "description": "Gummy wants breakfast. The toaster has other plans.\n\nFour rounds, one toaster, zero wins for Gummy. Now look at the counter: every loss put one more thing in place.\n\nWhich launch was the best? 1, 2, 3 or 4?\n\n#SnackShift #Animation #Funny #Shorts",
+      "tags": [
+        "snack shift",
+        "animation",
+        "funny animation",
+        "gummy bear",
+        "toaster",
+        "3d animation",
+        "cartoon",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "gummy-vs-the-toaster.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/gummy-vs-the-toaster-fff34ea1.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/gummy-vs-the-toaster-thumbnail-3c09d4f6.jpg",
+      "duration_seconds": 30.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 10150094,
+      "sha256": "fff34ea1b5a67c771a47801eecebb58c48fea1e535fbf40df95e9481dddcd719",
+      "metadata_path": "deliverables/snack-shift/gummy-vs-the-toaster/metadata.md",
+      "ready_at": "2026-12-29T08:49:05Z"
     }
   ],
   "uploaded": []
