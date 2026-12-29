@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:39:09Z",
+  "updated_at": "2026-12-29T13:39:32Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4761,6 +4761,38 @@
       "sha256": "7a9ed1013037e6b6d5b6e1d6cf5529a3a62eb9e9dc62b5c8aa47de15c07d5534",
       "metadata_path": "deliverables/odd-scene-studio/the-elevator-opens-into-yesterday/metadata.md",
       "ready_at": "2026-12-29T13:39:09Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-slipped-and-never-landed",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Slipped and Never Landed",
+      "description": "Pip slips on a banana peel while carrying a cake.\nOn a planet this small, you can fall all the way around it.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "banana peel",
+        "cake",
+        "gravity",
+        "robot",
+        "space",
+        "animation",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-slipped-never-landed.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-slipped-and-never-landed-5a68e384.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-slipped-never-landed.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-slipped-and-never-landed-thumbnail-2cd386c6.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 16617825,
+      "sha256": "5a68e384fd4d9e5d4e41dbc99ffc1b682c2cd62c603c931bbe882cd4d2cabdd8",
+      "metadata_path": "deliverables/pip-in-orbit/pip-slipped-and-never-landed/metadata.md",
+      "ready_at": "2026-12-29T13:39:32Z"
     }
   ],
   "uploaded": [],
