@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:16:03Z",
+  "updated_at": "2026-12-29T09:16:28Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1533,6 +1533,35 @@
       "sha256": "3933aae0abbc77ab16502bad5407642f47504159f8a4be3bf920aeccb95fca41",
       "metadata_path": "deliverables/pip-in-orbit/pip-plugged-every-hole-in-the-ship/metadata.md",
       "ready_at": "2026-12-29T09:16:02Z"
+    },
+    {
+      "id": "kitchen-physics/flat-paper-vs-ball",
+      "channel": "Kitchen Physics",
+      "handle": "@KitchenPhysicsExperiments",
+      "format": "Short",
+      "title": "Flat Paper vs. Paper Ball: Which Lands First?",
+      "description": "Two identical sheets of paper. Crumple one and it wins the race to the floor every time. Then the air goes away, and something changes.\n\nApollo 15 ran the same race on the Moon in 1971 with a hammer and a feather.\nSource: NASA, https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html\n\nAnimated model, not filmed footage. AI-generated voice.\n\n#physics #science #shorts",
+      "tags": [
+        "physics",
+        "gravity",
+        "air resistance",
+        "vacuum",
+        "apollo 15",
+        "science"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "flat-paper-vs-ball.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/flat-paper-vs-ball-8bfc7146.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Kitchen Physics/flat-paper-vs-ball.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/flat-paper-vs-ball-thumbnail-58159cbb.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6650467,
+      "sha256": "8bfc71462ff8106e768dafe8d835ce024de11d631e53e304a127d429c4ab9861",
+      "metadata_path": "deliverables/kitchen-physics/flat-paper-vs-ball/metadata.md",
+      "ready_at": "2026-12-29T09:16:28Z"
     }
   ],
   "uploaded": [],

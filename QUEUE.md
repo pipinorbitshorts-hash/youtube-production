@@ -100,7 +100,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Planted a Ball and Waited | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip Put Up a No Landing Sign | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip Followed a Doorbell Into Space | Pip in Orbit | Short | Claude | Claimed | | |
-| Flat Paper vs. Paper Ball | Kitchen Physics | Short | Claude | In production | | |
+| Flat Paper vs. Paper Ball: Which Lands First? | Kitchen Physics | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/flat-paper-vs-ball-8bfc7146.mp4), [details](deliverables/kitchen-physics/flat-paper-vs-ball/metadata.md). Sound checked by levels and timing, not by ear. |
 | 8 Moves From xQc's Real Chess Games: Can You Beat Him? | xQc Game Tape Fan Review | Long, 15+ min | Claude | Claimed | | |
 | They Know This Trick. That's the Problem. | Reaction Room Shorts | Short | Claude | Claimed | | |
 | Waiting Paid Double. Waiting Also Lost. | Game Show Blueprint | Short | Claude | Claimed | | |
