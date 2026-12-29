@@ -1,0 +1,46 @@
+{
+ "voice": 6,
+ "speed": 1.12,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "v1",
+   "text": "This stadium holds about 80,000 people. To fit everyone who watched on Twitch, you'd need about 96 of them.",
+   "gap": 0.26,
+   "say": "This stadium holds about eighty thousand people. To fit everyone who watched on Twitch, you'd need about ninety-six of them."
+  },
+  {
+   "id": "v2",
+   "text": "In 2021, a streamer called TheGrefg set the record by revealing a Fortnite skin. Almost 2.5 million watched at once.",
+   "gap": 0.26,
+   "say": "In twenty twenty-one, a streamer called The Gref G set the record by revealing a Fortnite skin. Almost two point five million watched at once."
+  },
+  {
+   "id": "v3",
+   "text": "Then Ibai Llanos had a stranger idea. Get streamers to box each other.",
+   "gap": 0.26
+  },
+  {
+   "id": "v4",
+   "text": "2022: 3.3 million. 2023: 3.4. 2024: 3.8.",
+   "gap": 0.26,
+   "say": "Twenty twenty-two: three point three million. Twenty twenty-three: three point four. Twenty twenty-four: three point eight."
+  },
+  {
+   "id": "v5",
+   "text": "Then July 26th, 2025, in Seville. About 7.7 million people, on one channel, at one time. You may have heard 9.3. The tracker later revised it.",
+   "gap": 0.26,
+   "say": "Then July twenty-sixth, twenty twenty-five, in Seville. About seven point seven million people, on one channel, at one time. You may have heard nine point three. The tracker later revised it."
+  },
+  {
+   "id": "v6",
+   "text": "That still doubled his own record. No movie studio. No TV network. A guy with a channel, and his friends in boxing gloves.",
+   "gap": 0.26
+  },
+  {
+   "id": "v7",
+   "text": "Every one of those records began with an idea that sounded silly. Which one sounds silly right now?",
+   "gap": 0.26
+  }
+ ]
+}
