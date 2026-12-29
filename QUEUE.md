@@ -114,7 +114,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Juice Is Terrible at Hide and Seek | Snack Shift | Short | Claude | Claimed | | |
 | Baguette Won't Fit in the Photo | Snack Shift | Short | Claude | Claimed | | |
 | Everyone Makes a Face at Lemon | Snack Shift | Short | Claude | Claimed | | |
-| Does the Fridge Light Really Turn Off? | Snack Shift | Short | Claude | Claimed | | |
+| Does the Fridge Light Really Turn Off? | Snack Shift | Short | Claude | In production | | |
 | Something Is in Every One of Pip's Selfies | Pip in Orbit | Short | Claude | In production | | |
 | The Hermit Crab Needs a Bigger Shell | Reef Riddles | Short | Claude | Claimed | | Which home fits? Guess before it moves in. |
 | One Fish in This School Is Fake | Reef Riddles | Short | Claude | Claimed | | Spot the odd fish in three rounds. |
