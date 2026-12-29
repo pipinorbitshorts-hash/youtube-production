@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T23:07:16Z",
+  "updated_at": "2026-12-29T23:33:28Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -6434,6 +6434,39 @@
       "sha256": "64876d882f7bdb49ba2df3ae4b1ad55d9a669b4a22cf71e9f0c42cf3527fab07",
       "metadata_path": "deliverables/stream-after-hours/the-pixel-war/metadata.md",
       "ready_at": "2026-12-29T23:07:16Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-and-the-race-nobody-won",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Long",
+      "title": "The Race Nobody Ever Won: 6 Ships, 1 Door, 0 Winners / Pip in Orbit Full Adventure",
+      "description": "Six ships. Three bells. One door. In forty years, nobody has ever got through it.\n\nPip and Biscuit only stopped to ask the way. Now they're in the oldest race in space, against the fastest captain, the cleverest professor, twins with two steering wheels, a granny in a teapot, and a cardboard box nobody wants to ask about.\n\nThey keep stopping to help. They're going to come last. That might be the whole idea.\n\nChapters\n0:00 The door nobody has crossed\n0:28 Part 1: The Starting Line\n2:43 Part 2: The Bubble Fields\n4:57 Part 3: Magnet Mountain\n7:16 Part 4: After You\n9:25 Part 5: The Long Dark\n12:15 Part 6: Won by Six\n14:09 Part 7: Lunch\n\nThe rules told you how to win right at the start. When did you spot it?\n\nStory, animation and music are original. Character voices are computer generated.\n\n#PipInOrbit #Animation #Space",
+      "tags": [
+        "Pip in Orbit",
+        "animation",
+        "space race",
+        "animated story",
+        "full adventure",
+        "space",
+        "robot",
+        "cartoon",
+        "teamwork",
+        "3D animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-and-the-race-nobody-won.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-and-the-race-nobody-won-acc3dd0e.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-and-the-race-nobody-won-thumbnail-15e8d16f.jpg",
+      "duration_seconds": 975.6,
+      "width": 1920,
+      "height": 1080,
+      "size_bytes": 93570702,
+      "sha256": "acc3dd0eaa39e0036cadc53f0d420cba8abebb1182c45f959ecaef63996a3086",
+      "metadata_path": "deliverables/pip-in-orbit/pip-and-the-race-nobody-won/metadata.md",
+      "ready_at": "2026-12-29T23:33:28Z"
     }
   ],
   "uploaded": [
