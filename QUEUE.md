@@ -92,6 +92,9 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Goat Is on the Roof Again | Pocket Paws Cinema | Short | Claude | Claimed | | |
 | The Glass Is Full and the Ice Is Melting | Kitchen Physics | Short | Claude | In production | | |
 | Nobody Wake the Cat (Bubble Wrap Night) | Snack Shift | Short | Claude | Claimed | | The snacks have to cross bubble wrap past a sleeping cat. |
+| Egg Read the Recipe and Ran | Snack Shift | Short | Claude | Claimed | | |
+| The Door Won't Open for Candy | Snack Shift | Short | Claude | Claimed | | |
+| Something Huge Is in the Kitchen | Snack Shift | Short | Claude | Claimed | | |
 
 ### Statuses
 
