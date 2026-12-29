@@ -28,7 +28,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Cookie Rolls Back Up the Ramp | Snack Shift | Short | Claude | Claimed | | |
 | The Last Fry Won't Fit in the Box | Snack Shift | Short | Claude | Claimed | | |
 | The Final Round That Rewards Second Place | Game Show Blueprint | Short | Claude | Claimed | | |
-| The Question Both Speakers Answered Differently | Destiny Debate Fan Review | Short | Claude | In production | | |
+| Destiny and Ben Shapiro Got the Same Question. Here's the Split. | Destiny Debate Fan Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/destiny-debate-fan-review/destiny-and-ben-shapiro-got-the-same-question-heres-the-split-7216c198.mp4), [details](deliverables/destiny-debate-fan-review/destiny-and-ben-shapiro-got-the-same-question-heres-the-split/metadata.md) |
 | What the Chat Message Changed | The Context Cut | Short | Claude | In production | | |
 | Four Moves Lose. xQc Found the One That Wins. | xQc Game Tape Fan Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/four-moves-lose-xqc-found-the-one-that-wins-98fbd580.mp4), [details](deliverables/xqc-game-tape-fan-review/four-moves-lose-xqc-found-the-one-that-wins/metadata.md) |
 | The Last 30 Seconds That Changed the Result | Stream After Hours | Short | Claude | In production | | |

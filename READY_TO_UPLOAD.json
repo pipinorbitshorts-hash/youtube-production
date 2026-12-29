@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T08:48:12Z",
+  "updated_at": "2026-12-29T08:48:20Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -254,6 +254,34 @@
       "sha256": "98fbd5809ddea79ebbfa247e565cbc4b49055a5c474ede9dac807dac063cf433",
       "metadata_path": "deliverables/xqc-game-tape-fan-review/four-moves-lose-xqc-found-the-one-that-wins/metadata.md",
       "ready_at": "2026-12-29T08:48:11Z"
+    },
+    {
+      "id": "destiny-debate-fan-review/destiny-and-ben-shapiro-got-the-same-question-heres-the-split",
+      "channel": "Destiny Debate Fan Review",
+      "handle": "@DestinyDebateFanReview",
+      "format": "Short",
+      "title": "Destiny and Ben Shapiro Got the Same Question. Here's the Split.",
+      "description": "Lex Fridman asked both guests which values sit under their politics. Destiny described a government that helps everybody achieve as much as possible. Shapiro described one that preserves certain key liberties. Which picture do you start from: ladder or fence?\n\nSource: Lex Fridman Podcast #410 (January 2024), question at 1:36, answers from 1:50 and 3:07.\nhttps://lexfridman.com/ben-shapiro-destiny-debate-transcript\n\nThe ladder and the fence are our pictures, not theirs. Fan commentary. Not affiliated with or endorsed by Destiny, Ben Shapiro or Lex Fridman. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#debate #politics #destiny",
+      "tags": [
+        "destiny",
+        "ben shapiro",
+        "lex fridman",
+        "debate",
+        "political philosophy"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "destiny_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/destiny-debate-fan-review/destiny-and-ben-shapiro-got-the-same-question-heres-the-split-7216c198.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/destiny-debate-fan-review/destiny-and-ben-shapiro-got-the-same-question-heres-the-split-thumbnail-3df21c6f.jpg",
+      "duration_seconds": 47.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 5607285,
+      "sha256": "7216c198db7c3b86e144fa1d3eb3d1c7d50d9468c6fb2855aee801a332a39ea0",
+      "metadata_path": "deliverables/destiny-debate-fan-review/destiny-and-ben-shapiro-got-the-same-question-heres-the-split/metadata.md",
+      "ready_at": "2026-12-29T08:48:20Z"
     }
   ],
   "uploaded": []
