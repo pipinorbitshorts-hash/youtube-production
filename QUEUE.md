@@ -150,7 +150,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Dog Versus the Robot Vacuum | Pocket Paws Cinema | Short | Claude | Claimed | | The kitten learns to drive it. |
 | Count the Crabs Before They Hide | Reef Riddles | Short | Claude | Claimed | | Counting puzzle with a trick in round three. |
 | Who Ate the Octopus's Lunch? | Reef Riddles | Short | Claude | Claimed | | Three suspects, three clues. |
-| Pancake Is Stuck to the Ceiling | Snack Shift | Short | Claude | Claimed | | |
+| Pancake Is Stuck to the Ceiling 🥞 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/pancake-is-stuck-to-the-ceiling-d3ff74f7.mp4), [details](deliverables/snack-shift/pancake-is-stuck-to-the-ceiling/metadata.md). Sound checked by levels and timing, not by ear |
 | They Used Pretzel for Tug of War | Snack Shift | Short | Claude | Claimed | | |
 | Three Peas, One Very Small Pod | Snack Shift | Short | Claude | Claimed | | |
 | 1 Million Players, 1 Controller: How a Crowd Beat a Game | Stream After Hours | Long, 15+ min | Claude | Claimed | | Twitch Plays Pokemon 2014, retold with original crowd simulations. No game art. |

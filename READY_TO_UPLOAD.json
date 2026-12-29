@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:44:41Z",
+  "updated_at": "2026-12-29T09:45:32Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2849,6 +2849,36 @@
       "sha256": "b0b3efaddc8d3b7829a98308e6affbe651ffc8a9d38e751593111755489c3a1c",
       "metadata_path": "deliverables/reef-riddles/hermit-crab-needs-a-bigger-shell/metadata.md",
       "ready_at": "2026-12-29T09:44:40Z"
+    },
+    {
+      "id": "snack-shift/pancake-is-stuck-to-the-ceiling",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Pancake Is Stuck to the Ceiling 🥞 #Shorts",
+      "description": "\"Higher!\" was a mistake.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "pancake",
+        "breakfast",
+        "ceiling",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pancake-is-stuck-to-the-ceiling.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/pancake-is-stuck-to-the-ceiling-d3ff74f7.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/pancake-is-stuck-to-the-ceiling-thumbnail-4db2a800.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 9863752,
+      "sha256": "d3ff74f7d518c6ac734bde109890de90dddbb927cb641f4163ba76fa4b380b69",
+      "metadata_path": "deliverables/snack-shift/pancake-is-stuck-to-the-ceiling/metadata.md",
+      "ready_at": "2026-12-29T09:45:32Z"
     }
   ],
   "uploaded": [],
