@@ -4,7 +4,7 @@
 import * as THREE from 'three';
 
 const P=Math.PI;
-const seg=(px,arc,orig,min)=>Math.min(orig,Math.max(min,Math.ceil(3.9*Math.sqrt(Math.max(px,1))*arc/(2*P))));
+const seg=(px,arc,orig,min)=>Math.min(orig,Math.max(min,Math.ceil(4.8*Math.sqrt(Math.max(px,1))*arc/(2*P))));
 const ev=n=>n+(n&1);
 const make={
  SphereGeometry:(p,px)=>[p.radius,ev(seg(px,p.phiLength,p.widthSegments,10)),ev(seg(px,p.thetaLength,p.heightSegments,6)),p.phiStart,p.phiLength,p.thetaStart,p.thetaLength],

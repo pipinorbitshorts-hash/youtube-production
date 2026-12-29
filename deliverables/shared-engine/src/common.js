@@ -41,5 +41,5 @@ export function setup({lod=!window.NOLOD,dur,captions=[],env=.45,shadow=2048,exp
       c.shadowColor='transparent';q=xx;parts.forEach((p,j)=>{c.fillStyle=j%2?'#ffd23f':color;c.fillText(p,q,yy);q+=wid[j]})});c.restore()}
   function captionsAt(t){for(const k of captions)if(t>=k.t0&&t<k.t1){const a=clamp((t-k.t0)/.18);text(k.s,W/2,k.y||(LONG?H-135:345),k.size||(LONG?72:98),k.color,lerp(.7,1,t===0?1:ease.back(a)))}}
   function flush(){lod&&trimInstances(scene);r.render(scene,cam);c.drawImage(canvas,0,0)}
-  function expose(draw){window.DUR=dur;if(lod)window.LOD=autoLOD(scene,cam,T=>draw(window.warp?window.warp(T):T),dur,H);window.frame=T=>{const t=window.warp?window.warp(T):T;draw(t);flush();window.hud&&window.hud(c,t,text);captionsAt(t);return out.toDataURL('image/jpeg',.93)}}
+  function expose(draw){window.DUR=dur;window.TEXT=text;if(lod)window.LOD=autoLOD(scene,cam,T=>draw(window.warp?window.warp(T):T),dur,H);window.frame=T=>{const t=window.warp?window.warp(T):T;draw(t);flush();window.hud&&window.hud(c,t,text);captionsAt(t);return out.toDataURL('image/jpeg',.93)}}
   return{scene,cam,r,sun,text,c,expose}}
