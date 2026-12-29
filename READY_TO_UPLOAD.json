@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T23:03:40Z",
+  "updated_at": "2026-12-29T23:03:57Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -6192,6 +6192,35 @@
       "sha256": "a37b4ffa45a1315dab68c16a392dcda9e241d1a1d7646e26fc3a4fc30f2bd79a",
       "metadata_path": "deliverables/snack-shift/gummy-has-one-job-in-the-band/metadata.md",
       "ready_at": "2026-12-29T23:03:40Z"
+    },
+    {
+      "id": "snack-shift/the-fortune-cookie-is-always-right",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "The Fortune Cookie Is Always Right 🥠🔮 #Shorts",
+      "description": "Duck! Look up. Don't go left. This fortune cookie has never been wrong, and nobody listens in time. What would it say to you? 🥠",
+      "tags": [
+        "shorts",
+        "animation",
+        "fortune cookie",
+        "funny",
+        "snacks",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-fortune-cookie-is-always-right.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-fortune-cookie-is-always-right-708dbb25.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-fortune-cookie-is-always-right-thumbnail-f5448ae8.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 12634789,
+      "sha256": "708dbb25b1d77d261168ce11dacd7a18e4fd1aef4eeb6062a860b15459b508d0",
+      "metadata_path": "deliverables/snack-shift/the-fortune-cookie-is-always-right/metadata.md",
+      "ready_at": "2026-12-29T23:03:56Z"
     }
   ],
   "uploaded": [
