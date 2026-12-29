@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:14:19Z",
+  "updated_at": "2026-12-29T13:15:23Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -3737,6 +3737,35 @@
       "sha256": "bc5b73b3056b28d803c628cff5462cc2bf4f8b6171e365dc4e5801847f38690d",
       "metadata_path": "deliverables/checkpoint-chaos/this-floor-is-lying-to-you/metadata.md",
       "ready_at": "2026-12-29T13:14:08Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-stuck-countdown",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "The Countdown Got Stuck on One 🚀 #Shorts",
+      "description": "Three. Two. One. One. One. Pip got out to see who built this countdown.\n\nPip in Orbit: small astronaut, big ideas. Original animation, music and sound effects.\n\n#animation #space #shorts",
+      "tags": [
+        "pip in orbit",
+        "animation",
+        "funny",
+        "space",
+        "rocket",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-stuck-countdown.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-stuck-countdown-14ec8e63.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-stuck-countdown.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-stuck-countdown-thumbnail-b858be03.jpg",
+      "duration_seconds": 33.4,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6637300,
+      "sha256": "14ec8e634148fd8ac2af0fbbf3f2317b09d2048a5c58f660d759e8e58a701875",
+      "metadata_path": "deliverables/pip-in-orbit/pip-stuck-countdown/metadata.md",
+      "ready_at": "2026-12-29T13:15:23Z"
     }
   ],
   "uploaded": [],
