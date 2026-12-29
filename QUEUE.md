@@ -96,6 +96,10 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Door Won't Open for Candy | Snack Shift | Short | Claude | Claimed | | |
 | Something Huge Is in the Kitchen | Snack Shift | Short | Claude | Claimed | | |
 | How One Countdown Clock Kept Breaking Twitch: The Subathon Record, 2021 to Now | Stream After Hours | Long, 15+ min | Claude | Claimed | | |
+| Pip Will Not Blink First | Pip in Orbit | Short | Claude | Claimed | | |
+| Pip Planted a Ball and Waited | Pip in Orbit | Short | Claude | Claimed | | |
+| Pip Put Up a No Landing Sign | Pip in Orbit | Short | Claude | Claimed | | |
+| Pip Finished Painting the Half Moon | Pip in Orbit | Short | Claude | Claimed | | |
 
 ### Statuses
 
