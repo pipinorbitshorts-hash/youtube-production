@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:14:09Z",
+  "updated_at": "2026-12-29T13:14:19Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2436,34 +2436,6 @@
       "sha256": "8e3ea9effa1d777cdad1349fcbf40f190ac212e1703f5d274d978add831935c3",
       "metadata_path": "deliverables/pip-in-orbit/pip-put-up-a-no-landing-sign/metadata.md",
       "ready_at": "2026-12-29T09:35:20Z"
-    },
-    {
-      "id": "stream-after-hours/9-3-million-people-watched-one-twitch-stream",
-      "channel": "Stream After Hours",
-      "handle": "@StreamAfterHoursRecaps",
-      "format": "Short",
-      "title": "9.3 Million People Watched One Twitch Stream",
-      "description": "On July 26, 2025, more than nine million people watched one Twitch channel at the same time: Ibai's La Velada del Ano, where streamers box each other in a stadium. Here's how the record climbed from a Fortnite skin reveal to that.\n\nSources:\nTubefilter: https://www.tubefilter.com/2025/07/28/ibai-llanos-la-velada-del-ano-v-twitch-record-influencer-boxing/\nWikipedia: https://en.wikipedia.org/wiki/La_Velada_del_A%C3%B1o\nWikipedia: https://en.wikipedia.org/wiki/TheGrefg\n\nPeak figures differ between trackers, so treat them as approximate. Fan commentary. Not affiliated with or endorsed by Ibai, TheGrefg or Twitch. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#twitch #ibai #streamer",
-      "tags": [
-        "ibai",
-        "la velada",
-        "twitch record",
-        "thegrefg",
-        "streaming"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "velada_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/9-3-million-people-watched-one-twitch-stream-7a71e05d.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/9-3-million-people-watched-one-twitch-stream-thumbnail-09dbd6a1.jpg",
-      "duration_seconds": 47.2,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 6662336,
-      "sha256": "7a71e05d6eb05a0eeb247ece6b3e831a952ef7b05e8a3f600f26e69193b41055",
-      "metadata_path": "deliverables/stream-after-hours/9-3-million-people-watched-one-twitch-stream/metadata.md",
-      "ready_at": "2026-12-29T09:35:25Z"
     },
     {
       "id": "stream-after-hours/this-streamer-went-live-in-2021-and-never-hung-up",

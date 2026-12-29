@@ -123,7 +123,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | They All Wanted The SAME Pebble 🐧 (Wait For It) | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/penguin-wants-that-exact-pebble-579e9b0c.mp4), [details](deliverables/pocket-paws-cinema/penguin-wants-that-exact-pebble/metadata.md) |
 | Pip Runs the Lighthouse for One Night | Pip in Orbit | Long, 15+ min | Claude | Claimed | | |
 | Destiny and Shapiro Agreed 3 Times. Did You Catch It? | Destiny Debate Fan Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/destiny-debate-fan-review/destiny-and-shapiro-agreed-3-times-did-you-catch-it-1f37a708.mp4), [details](deliverables/destiny-debate-fan-review/destiny-and-shapiro-agreed-3-times-did-you-catch-it/metadata.md) |
-| 9.3 Million People Watched One Twitch Stream | Stream After Hours | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/9-3-million-people-watched-one-twitch-stream-7a71e05d.mp4), [details](deliverables/stream-after-hours/9-3-million-people-watched-one-twitch-stream/metadata.md) |
+| 9.3 Million People Watched One Twitch Stream | Stream After Hours | Short | Claude | In production | | Being corrected: the tracker revised the 9.3 million figure to about 7.7 million. Do not upload the first version. |
 | This Streamer Went Live in 2021 and Never Hung Up | Stream After Hours | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/this-streamer-went-live-in-2021-and-never-hung-up-dda556b9.mp4), [details](deliverables/stream-after-hours/this-streamer-went-live-in-2021-and-never-hung-up/metadata.md) |
 | This 1926 Train Crash Is Completely Real | Worth a Watch | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/this-1926-train-crash-is-completely-real-c3246d49.mp4), [details](deliverables/worth-a-watch/this-1926-train-crash-is-completely-real/metadata.md) |
 | Fry Asked for a Small Trim ✂️🍟 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/fry-asked-for-a-small-trim-e9cf722f.mp4), [details](deliverables/snack-shift/fry-asked-for-a-small-trim/metadata.md). Sound checked by levels and timing, not by ear |
@@ -189,7 +189,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Sandwich Cannot Agree on the Order | Snack Shift | Short | Claude | Claimed | | |
 | Ketchup Has the Hiccups | Snack Shift | Short | Claude | Claimed | | |
 | Donut Joined the Wheel Race | Snack Shift | Short | Claude | Claimed | | |
-| Every Time Twitch's Live Viewer Record Broke: 382,000 to 9.3 Million | Stream After Hours | Long, 15+ min | Claude | Claimed | | |
+| Every Time Twitch's Live Viewer Record Broke: 382,000 to 7.7 Million | Stream After Hours | Long, 15+ min | Claude | Claimed | | |
 | Pip Ordered a Planet by Mail | Pip in Orbit | Short | Claude | Claimed | | |
 | The Moon Rolled Away From Pip | Pip in Orbit | Short | Claude | Claimed | | |
 | The Sun Slept In | Pip in Orbit | Short | Claude | Claimed | | |
