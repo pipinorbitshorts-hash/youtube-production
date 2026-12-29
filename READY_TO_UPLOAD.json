@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:35:35Z",
+  "updated_at": "2026-12-29T09:35:48Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2492,6 +2492,34 @@
       "sha256": "dda556b9fa4bd8de3dd330a7524e3ee9adbf0891a2088538151feb0991f4b154",
       "metadata_path": "deliverables/stream-after-hours/this-streamer-went-live-in-2021-and-never-hung-up/metadata.md",
       "ready_at": "2026-12-29T09:35:35Z"
+    },
+    {
+      "id": "worth-a-watch/this-1926-train-crash-is-completely-real",
+      "channel": "Worth a Watch",
+      "handle": "@WorthAWatchReviews-p1j",
+      "format": "Short",
+      "title": "This 1926 Train Crash Is Completely Real",
+      "description": "Buster Keaton wanted a train to fall through a burning bridge, so he used a real train and a real bridge. One take. Is The General (1926) still worth a watch? Yes.\n\nSources:\nPetaPixel: https://petapixel.com/2025/11/20/the-most-expensive-shot-in-silent-film-history-buster-keaton-the-general\nOregon Encyclopedia: https://oregonencyclopedia.org/articles/the_general_film\nOffbeat Oregon: https://offbeatoregon.com/1002b_TheGeneral.html\n\nAll pictures are original drawings, not film stills. Narration is a synthetic voice.\n#movies #busterkeaton #filmhistory",
+      "tags": [
+        "buster keaton",
+        "the general",
+        "silent film",
+        "movie history",
+        "stunts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "general_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/this-1926-train-crash-is-completely-real-c3246d49.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/this-1926-train-crash-is-completely-real-thumbnail-7564f3bc.jpg",
+      "duration_seconds": 43.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11752934,
+      "sha256": "c3246d499545e428600a168280008206a0c39b348fd2d1739ad9cc07dbadbd76",
+      "metadata_path": "deliverables/worth-a-watch/this-1926-train-crash-is-completely-real/metadata.md",
+      "ready_at": "2026-12-29T09:35:48Z"
     }
   ],
   "uploaded": [],

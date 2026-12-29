@@ -1,0 +1,44 @@
+{
+ "voice": 5,
+ "speed": 1.08,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "g1",
+   "text": "That is a real train. That is a real bridge. And they only had one of each.",
+   "gap": 0.26
+  },
+  {
+   "id": "g2",
+   "text": "It's July 1926, in Oregon. Buster Keaton is shooting The General, and he wants a locomotive to fall into a river.",
+   "gap": 0.26,
+   "say": "It's July, nineteen twenty-six, in Oregon. Buster Keaton is shooting The General, and he wants a locomotive to fall into a river."
+  },
+  {
+   "id": "g3",
+   "text": "No miniature. The crew builds a working bridge, sets it on fire, and waits for it to weaken.",
+   "gap": 0.26
+  },
+  {
+   "id": "g4",
+   "text": "The town takes the day off. Thousands of people come to watch. There's no second train, so there's no second take.",
+   "gap": 0.26
+  },
+  {
+   "id": "g5",
+   "text": "Then they send it across. Cost: about 42,000 dollars, often called the most expensive shot in silent film.",
+   "gap": 0.26,
+   "say": "Then they send it across. Cost: about forty-two thousand dollars, often called the most expensive shot in silent film."
+  },
+  {
+   "id": "g6",
+   "text": "Now the smart part. He doesn't add drama. The camera stays far back, and holds still. You believe it, because nothing is hiding.",
+   "gap": 0.26
+  },
+  {
+   "id": "g7",
+   "text": "Critics shrugged. The wreck sat in that river until World War Two. Today, it's called a masterpiece. Worth a watch? Yes.",
+   "gap": 0.26
+  }
+ ]
+}
