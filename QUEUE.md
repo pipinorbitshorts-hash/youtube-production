@@ -116,6 +116,11 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Everyone Makes a Face at Lemon | Snack Shift | Short | Claude | Claimed | | |
 | Does the Fridge Light Really Turn Off? | Snack Shift | Short | Claude | Claimed | | |
 | Something Is in Every One of Pip's Selfies | Pip in Orbit | Short | Claude | Claimed | | |
+| The Hermit Crab Needs a Bigger Shell | Reef Riddles | Short | Claude | Claimed | | Which home fits? Guess before it moves in. |
+| One Fish in This School Is Fake | Reef Riddles | Short | Claude | Claimed | | Spot the odd fish in three rounds. |
+| Name the Sea Animal From One Tiny Clue | Reef Riddles | Short | Claude | Claimed | | Close-up zoom-out guessing game. |
+| The Raccoon Keeps Washing Its Biscuit | Pocket Paws Cinema | Short | Claude | Claimed | | |
+| The Penguin Wants That Exact Pebble | Pocket Paws Cinema | Short | Claude | Claimed | | Pebble theft goes around in a circle. |
 
 ### Statuses
 
