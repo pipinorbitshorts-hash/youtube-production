@@ -142,7 +142,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | He Paid 11 Points for a 10 Point Prize | Game Show Blueprint | Short | Claude | Claimed | | |
 | The Average Person in This Room Is a Millionaire | Argument Clinic | Short | Claude | Claimed | | |
 | Which Way Does the LAST Gear Spin? | Vertical Replay | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/which-way-does-the-last-gear-spin-a8671766.mp4), [details](deliverables/vertical-replay/which-way-does-the-last-gear-spin/metadata.md) |
-| The Floor Lies Every Third Step | Checkpoint Chaos | Short | Claude | Claimed | | |
+| This Floor Is LYING to You | Checkpoint Chaos | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/this-floor-is-lying-to-you-bc5b73b3.mp4), [details](deliverables/checkpoint-chaos/this-floor-is-lying-to-you/metadata.md) |
 | First the Ball, Then What? | Bend Review | Short | Claude | Claimed | | |
 | Who Bit the Birthday Cake? | Snack Shift | Long, 15+ min | Claude | Claimed | | Long story 3: a pickle detective and a missing bite of cake. |
 | Sheep Number Four Refuses to Jump | Pocket Paws Cinema | Short | Claude | Claimed | | A dog tries counting sheep to fall asleep. |
