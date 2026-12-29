@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T23:59:32Z",
+  "updated_at": "2026-12-29T23:59:48Z",
   "ready": [
     {
       "id": "vertical-replay/which-door-opens-first-only-one-pipe-works",
@@ -29,7 +29,8 @@
       "size_bytes": 15757991,
       "sha256": "aad5025de8a4fa9951f3825da8b7983789d180ac3d039eed3509910c0eb762db",
       "metadata_path": "deliverables/vertical-replay/which-door-opens-first-only-one-pipe-works/metadata.md",
-      "ready_at": "2026-12-29T08:42:32Z"
+      "ready_at": "2026-12-29T08:42:32Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "reaction-room-shorts/its-a-ball-no-its-a-box-whos-right",
@@ -58,7 +59,8 @@
       "size_bytes": 15488836,
       "sha256": "0cc34672d0c1895a5919300383855c7922bcc827a2aeb72d3a25a53a3d6fd599",
       "metadata_path": "deliverables/reaction-room-shorts/its-a-ball-no-its-a-box-whos-right/metadata.md",
-      "ready_at": "2026-12-29T08:42:57Z"
+      "ready_at": "2026-12-29T08:42:57Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "bend-review/this-road-looks-straight-would-you-spot-the-turn",
@@ -87,7 +89,8 @@
       "size_bytes": 13020586,
       "sha256": "694d671cb79a6be9383ccb14895ad5d63772e78773ac2ac05692149853d3a4cc",
       "metadata_path": "deliverables/bend-review/this-road-looks-straight-would-you-spot-the-turn/metadata.md",
-      "ready_at": "2026-12-29T08:44:29Z"
+      "ready_at": "2026-12-29T08:44:29Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "destiny-debate-fan-review/destiny-and-ben-shapiro-got-the-same-question-heres-the-split",
@@ -115,7 +118,8 @@
       "size_bytes": 5607285,
       "sha256": "7216c198db7c3b86e144fa1d3eb3d1c7d50d9468c6fb2855aee801a332a39ea0",
       "metadata_path": "deliverables/destiny-debate-fan-review/destiny-and-ben-shapiro-got-the-same-question-heres-the-split/metadata.md",
-      "ready_at": "2026-12-29T08:48:20Z"
+      "ready_at": "2026-12-29T08:48:20Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "the-context-cut/the-chat-message-that-explains-hasans-outburst",
@@ -143,7 +147,8 @@
       "size_bytes": 6450933,
       "sha256": "497fbc4199e054c057f31dd87b357881f710e146a769e01c103fe00b6672c147",
       "metadata_path": "deliverables/the-context-cut/the-chat-message-that-explains-hasans-outburst/metadata.md",
-      "ready_at": "2026-12-29T08:48:28Z"
+      "ready_at": "2026-12-29T08:48:28Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "stream-after-hours/1-second-left-how-ludwigs-stream-almost-ended",
@@ -171,7 +176,8 @@
       "size_bytes": 10357730,
       "sha256": "31fb8f09adfc207ca12eac522f24af5944b7e992fb195e34cb5a2bb5493225f8",
       "metadata_path": "deliverables/stream-after-hours/1-second-left-how-ludwigs-stream-almost-ended/metadata.md",
-      "ready_at": "2026-12-29T08:48:37Z"
+      "ready_at": "2026-12-29T08:48:37Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "worth-a-watch/this-horror-movie-shows-you-the-monster-first",
@@ -199,7 +205,8 @@
       "size_bytes": 27700397,
       "sha256": "fc4e9718b1a84e804b1440d948acac85ab3e178b0f1843cb7ecc3305fbe383d3",
       "metadata_path": "deliverables/worth-a-watch/this-horror-movie-shows-you-the-monster-first/metadata.md",
-      "ready_at": "2026-12-29T08:48:50Z"
+      "ready_at": "2026-12-29T08:48:50Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "clip-court/is-this-robot-guilty-watch-what-happened-first",
@@ -227,7 +234,8 @@
       "size_bytes": 11615465,
       "sha256": "c29367037ae238b6e852106c0336e4f89ba77969394e01a723378a60f00d31ce",
       "metadata_path": "deliverables/clip-court/is-this-robot-guilty-watch-what-happened-first/metadata.md",
-      "ready_at": "2026-12-29T08:48:58Z"
+      "ready_at": "2026-12-29T08:48:58Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/this-tiny-planet-has-the-hiccups-shorts",
@@ -257,7 +265,8 @@
       "size_bytes": 18245745,
       "sha256": "54e767f4c7031d5d498b417f4c97742355f4598b5665247a75e5a5a89551b3fc",
       "metadata_path": "deliverables/pip-in-orbit/this-tiny-planet-has-the-hiccups-shorts/metadata.md",
-      "ready_at": "2026-12-29T08:49:45Z"
+      "ready_at": "2026-12-29T08:49:45Z",
+      "uploader": "Claude"
     },
     {
       "id": "reef-riddles/find-the-fish-before-it-moves-there-are-two",
@@ -286,7 +295,8 @@
       "size_bytes": 35176964,
       "sha256": "cee8c0aed97cb1cea806ea082eb74519465765225b6289465c4de9bb906e9bdc",
       "metadata_path": "deliverables/reef-riddles/find-the-fish-before-it-moves-there-are-two/metadata.md",
-      "ready_at": "2026-12-29T08:51:13Z"
+      "ready_at": "2026-12-29T08:51:13Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-footprints",
@@ -314,7 +324,8 @@
       "size_bytes": 6717699,
       "sha256": "db97173d849f1654baeb5436483c3597fa1cb3e6adc2ff6f7bcdfed543124a0a",
       "metadata_path": "deliverables/pip-in-orbit/pip-footprints/metadata.md",
-      "ready_at": "2026-12-29T08:52:17Z"
+      "ready_at": "2026-12-29T08:52:17Z",
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/something-dug-back",
@@ -344,7 +355,8 @@
       "size_bytes": 18194130,
       "sha256": "080104e1fb0d8156ac2b33c6b98a5033f1c9976e69c56dbcc453be188b153f8e",
       "metadata_path": "deliverables/pocket-paws-cinema/something-dug-back/metadata.md",
-      "ready_at": "2026-12-29T08:56:46Z"
+      "ready_at": "2026-12-29T08:56:46Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/moon-fox-wrong-helmet",
@@ -372,7 +384,8 @@
       "size_bytes": 6663912,
       "sha256": "6582fa37f2a8966f25e63d4bd3de7be04e5b82950d8ffcc318bc37e6c4154b2d",
       "metadata_path": "deliverables/pip-in-orbit/moon-fox-wrong-helmet/metadata.md",
-      "ready_at": "2026-12-29T08:57:52Z"
+      "ready_at": "2026-12-29T08:57:52Z",
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/the-dog-taught-him-to-fetch",
@@ -398,7 +411,8 @@
       "size_bytes": 8579769,
       "sha256": "da7363168ddc1eb9331feaeeef1270896c3ede52ebe8b3cb88242840581c2dae",
       "metadata_path": "deliverables/pocket-paws-cinema/the-dog-taught-him-to-fetch/metadata.md",
-      "ready_at": "2026-12-29T08:58:23Z"
+      "ready_at": "2026-12-29T08:58:23Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "argument-clinic/they-both-said-fair-and-meant-different-things",
@@ -427,7 +441,8 @@
       "size_bytes": 12611344,
       "sha256": "e6dd8c1ba7110955011dcd5455dc94d064ec177a7b19e9189e153a0773d276bd",
       "metadata_path": "deliverables/argument-clinic/they-both-said-fair-and-meant-different-things/metadata.md",
-      "ready_at": "2026-12-29T08:58:47Z"
+      "ready_at": "2026-12-29T08:58:47Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "checkpoint-chaos/this-shortcut-ruins-your-run",
@@ -456,7 +471,8 @@
       "size_bytes": 18959216,
       "sha256": "be1a3acf6d040c1887a8569fce55836e0a65188b46034ab6b5bd5b77dd2f4514",
       "metadata_path": "deliverables/checkpoint-chaos/this-shortcut-ruins-your-run/metadata.md",
-      "ready_at": "2026-12-29T08:59:01Z"
+      "ready_at": "2026-12-29T08:59:01Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-painted-moon",
@@ -484,7 +500,8 @@
       "size_bytes": 6663247,
       "sha256": "54ed491f6f7fc310ee6f5bfb4fdcc8f9a639b64bd6e69e21b8d6d9cff54695c2",
       "metadata_path": "deliverables/pip-in-orbit/pip-painted-moon/metadata.md",
-      "ready_at": "2026-12-29T09:02:04Z"
+      "ready_at": "2026-12-29T09:02:04Z",
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/someone-sent-pip-a-one-word-warning-shorts",
@@ -513,7 +530,8 @@
       "size_bytes": 16819428,
       "sha256": "29f4a53ac2a902da2623848a7a185441cd2883c0f8ea46631438298e1d6cc82f",
       "metadata_path": "deliverables/pip-in-orbit/someone-sent-pip-a-one-word-warning-shorts/metadata.md",
-      "ready_at": "2026-12-29T09:02:37Z"
+      "ready_at": "2026-12-29T09:02:37Z",
+      "uploader": "Claude"
     },
     {
       "id": "reaction-room-shorts/the-ball-rolls-uphill-magnets-or-camera",
@@ -542,7 +560,8 @@
       "size_bytes": 9222553,
       "sha256": "4371e257392aa2e91505462b5b7c0247171c763344cd3c6a98d6dd6202f727eb",
       "metadata_path": "deliverables/reaction-room-shorts/the-ball-rolls-uphill-magnets-or-camera/metadata.md",
-      "ready_at": "2026-12-29T09:03:45Z"
+      "ready_at": "2026-12-29T09:03:45Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "the-minute-brief/this-rocket-took-10-hours-to-go-4-miles",
@@ -571,7 +590,8 @@
       "sha256": "e6a780fa137cdcf33d299cc7c2853ac58ecb1a4fd2396c0d23dda2b04a689f48",
       "metadata_path": "deliverables/the-minute-brief/this-rocket-took-10-hours-to-go-4-miles/metadata.md",
       "ready_at": "2026-12-29T09:04:06Z",
-      "note": "Facts as of Dec 28, 2026. Best uploaded before NASA finishes the tanking test."
+      "note": "Facts as of Dec 28, 2026. Best uploaded before NASA finishes the tanking test.",
+      "uploader": "ChatGPT"
     },
     {
       "id": "the-minute-brief/this-star-is-stealing-a-planets-air",
@@ -599,7 +619,8 @@
       "size_bytes": 14091467,
       "sha256": "df5cc3729eadc59a6bcb5591604fffd781369f8738371dc37c8f9cf606b2bb7e",
       "metadata_path": "deliverables/the-minute-brief/this-star-is-stealing-a-planets-air/metadata.md",
-      "ready_at": "2026-12-29T09:04:15Z"
+      "ready_at": "2026-12-29T09:04:15Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -629,7 +650,8 @@
       "metadata_path": "deliverables/the-minute-brief/how-a-bill-becomes-law-with-no-signature/metadata.md",
       "ready_at": "2026-12-29T09:04:23Z",
       "upload_before": "2027-01-01",
-      "note": "Time sensitive: upload before January 1, 2027. After that the wording is out of date."
+      "note": "Time sensitive: upload before January 1, 2027. After that the wording is out of date.",
+      "uploader": "ChatGPT"
     },
     {
       "id": "finance-stream-desk/gas-fell-8-6-why-is-it-still-up-22",
@@ -657,7 +679,8 @@
       "size_bytes": 3821024,
       "sha256": "f3cbf82f065d46822feb3202678a128accb31fc85de06680dfb7ec2989d4345f",
       "metadata_path": "deliverables/finance-stream-desk/gas-fell-8-6-why-is-it-still-up-22/metadata.md",
-      "ready_at": "2026-12-29T09:04:36Z"
+      "ready_at": "2026-12-29T09:04:36Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/donut-went-looking-for-its-middle",
@@ -688,7 +711,8 @@
       "size_bytes": 18360491,
       "sha256": "f8926e50dff36c67027e4eecaf46915009ded816ced8dab79a99712cff727685",
       "metadata_path": "deliverables/snack-shift/donut-went-looking-for-its-middle/metadata.md",
-      "ready_at": "2026-12-29T09:04:42Z"
+      "ready_at": "2026-12-29T09:04:42Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "finance-stream-desk/75-more-a-month-social-security-in-2027",
@@ -716,7 +740,8 @@
       "size_bytes": 7384447,
       "sha256": "1916b702f107c7d3e8e4b77f15df13b010f26f6dfb5895cb230ad35ce236a1e2",
       "metadata_path": "deliverables/finance-stream-desk/75-more-a-month-social-security-in-2027/metadata.md",
-      "ready_at": "2026-12-29T09:04:47Z"
+      "ready_at": "2026-12-29T09:04:47Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "finance-stream-desk/why-make-loans-cost-more-on-purpose",
@@ -744,7 +769,8 @@
       "size_bytes": 4515419,
       "sha256": "2c75c36c634817d8f63dc4ba0b9d340a076cd7a66aeca4063591d0e52228c2ec",
       "metadata_path": "deliverables/finance-stream-desk/why-make-loans-cost-more-on-purpose/metadata.md",
-      "ready_at": "2026-12-29T09:04:54Z"
+      "ready_at": "2026-12-29T09:04:54Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "finance-stream-desk/your-401-k-limit-is-going-up-one-age-group-gets-more",
@@ -772,7 +798,8 @@
       "size_bytes": 5147266,
       "sha256": "731f49c8342df7c3520d8dda254a5d6407e7ec472b2ab20d5fe226256d3f478c",
       "metadata_path": "deliverables/finance-stream-desk/your-401-k-limit-is-going-up-one-age-group-gets-more/metadata.md",
-      "ready_at": "2026-12-29T09:05:18Z"
+      "ready_at": "2026-12-29T09:05:18Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-pressed-a-button-that-does-nothing-shorts",
@@ -801,7 +828,8 @@
       "size_bytes": 20143929,
       "sha256": "ab2ebb43bd90ae167c9bb8109ed427571d49f29c81b338c2bcd7d4bc84f93678",
       "metadata_path": "deliverables/pip-in-orbit/pip-pressed-a-button-that-does-nothing-shorts/metadata.md",
-      "ready_at": "2026-12-29T09:06:16Z"
+      "ready_at": "2026-12-29T09:06:16Z",
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/cookie-left-behind",
@@ -829,7 +857,8 @@
       "size_bytes": 6571557,
       "sha256": "bed0c3d58e2d735c46ed365a18004027d9613a56a44fd0b070e91a8f867df3a8",
       "metadata_path": "deliverables/snack-shift/cookie-left-behind/metadata.md",
-      "ready_at": "2026-12-29T09:06:36Z"
+      "ready_at": "2026-12-29T09:06:36Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/choco-sat-in-the-sun-too-long",
@@ -860,7 +889,8 @@
       "size_bytes": 16093721,
       "sha256": "174b705b0bc0735fb4f62db29f2f491023d443cf22c7d1e12eccbc7da2b624ea",
       "metadata_path": "deliverables/snack-shift/choco-sat-in-the-sun-too-long/metadata.md",
-      "ready_at": "2026-12-29T09:06:52Z"
+      "ready_at": "2026-12-29T09:06:52Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "reef-riddles/keep-your-eye-on-the-pearl",
@@ -889,7 +919,8 @@
       "size_bytes": 31894700,
       "sha256": "4f25a3c09409e0c01bbbef17ea09fc804478d23051c29dea5a0880f133d9f779",
       "metadata_path": "deliverables/reef-riddles/keep-your-eye-on-the-pearl/metadata.md",
-      "ready_at": "2026-12-29T09:07:23Z"
+      "ready_at": "2026-12-29T09:07:23Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "reef-riddles/which-crab-is-lying",
@@ -918,7 +949,8 @@
       "size_bytes": 25211210,
       "sha256": "47d40ee9f0d29fed27bfb4ed946171e12c7883cfae01fc53c5e551f75165fb8d",
       "metadata_path": "deliverables/reef-riddles/which-crab-is-lying/metadata.md",
-      "ready_at": "2026-12-29T09:08:15Z"
+      "ready_at": "2026-12-29T09:08:15Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "argument-clinic/he-moved-the-goalposts-4-times-in-one-argument",
@@ -947,7 +979,8 @@
       "size_bytes": 17221047,
       "sha256": "f6dd5eafb7fe22408d1e62fa4acb6bd26cb51db79136f9bda0e7b2803691e5aa",
       "metadata_path": "deliverables/argument-clinic/he-moved-the-goalposts-4-times-in-one-argument/metadata.md",
-      "ready_at": "2026-12-29T09:09:19Z"
+      "ready_at": "2026-12-29T09:09:19Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/nobody-wake-the-cat",
@@ -978,7 +1011,8 @@
       "size_bytes": 26904101,
       "sha256": "baa1b7d5f7c27cc3247c3140d4d05cd6ae297d9aa4c2b800a5a5e317fee6145f",
       "metadata_path": "deliverables/snack-shift/nobody-wake-the-cat/metadata.md",
-      "ready_at": "2026-12-29T09:10:16Z"
+      "ready_at": "2026-12-29T09:10:16Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "kitchen-physics/full-glass-melting-ice",
@@ -1006,7 +1040,8 @@
       "size_bytes": 6614757,
       "sha256": "3019c7329e61b2c4d36307f4f567ecfafef49e3e7255b3faa95d0a25d46be1d0",
       "metadata_path": "deliverables/kitchen-physics/full-glass-melting-ice/metadata.md",
-      "ready_at": "2026-12-29T09:11:15Z"
+      "ready_at": "2026-12-29T09:11:15Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "vertical-replay/4-trains-only-one-can-leave-which",
@@ -1035,7 +1070,8 @@
       "size_bytes": 18593721,
       "sha256": "35e3271c0eda501d23c0f4109889ecd5bb4adb9b97fea212ebad7899457ad69a",
       "metadata_path": "deliverables/vertical-replay/4-trains-only-one-can-leave-which/metadata.md",
-      "ready_at": "2026-12-29T09:11:56Z"
+      "ready_at": "2026-12-29T09:11:56Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/the-snow-globe-had-a-pip-inside",
@@ -1066,7 +1102,8 @@
       "size_bytes": 28054646,
       "sha256": "d1a2c1f28bbd401e24a42e9ff2ae78573a188f7796402a4122561668d5c0bfbb",
       "metadata_path": "deliverables/pip-in-orbit/the-snow-globe-had-a-pip-inside/metadata.md",
-      "ready_at": "2026-12-29T09:12:27Z"
+      "ready_at": "2026-12-29T09:12:27Z",
+      "uploader": "Claude"
     },
     {
       "id": "reef-riddles/which-current-takes-the-baby-turtle-home",
@@ -1095,7 +1132,8 @@
       "size_bytes": 29189509,
       "sha256": "2377d451519aebf7f3462792dff4e766c3554234cd27d92f66e1991a8ecaf042",
       "metadata_path": "deliverables/reef-riddles/which-current-takes-the-baby-turtle-home/metadata.md",
-      "ready_at": "2026-12-29T09:13:05Z"
+      "ready_at": "2026-12-29T09:13:05Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/egg-read-the-recipe-and-ran",
@@ -1127,7 +1165,8 @@
       "size_bytes": 9513623,
       "sha256": "1679cd63a91a36d839ef0913b3d9938be6456cefec7baccaef119f3bc4b613c2",
       "metadata_path": "deliverables/snack-shift/egg-read-the-recipe-and-ran/metadata.md",
-      "ready_at": "2026-12-29T09:14:48Z"
+      "ready_at": "2026-12-29T09:14:48Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-plugged-every-hole-in-the-ship",
@@ -1157,7 +1196,8 @@
       "size_bytes": 17996673,
       "sha256": "3933aae0abbc77ab16502bad5407642f47504159f8a4be3bf920aeccb95fca41",
       "metadata_path": "deliverables/pip-in-orbit/pip-plugged-every-hole-in-the-ship/metadata.md",
-      "ready_at": "2026-12-29T09:16:02Z"
+      "ready_at": "2026-12-29T09:16:02Z",
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -1189,7 +1229,8 @@
       "size_bytes": 12543002,
       "sha256": "4ee829ee11347ef14ecf4444fdbb64338ad5be4e07d41a6c8b89822cf6b4f471",
       "metadata_path": "deliverables/snack-shift/the-door-wont-open-for-candy/metadata.md",
-      "ready_at": "2026-12-29T09:16:32Z"
+      "ready_at": "2026-12-29T09:16:32Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pocket-paws-cinema/two-cats-one-sunbeam",
@@ -1219,7 +1260,8 @@
       "size_bytes": 16929395,
       "sha256": "66d74d6c55a87f9808735203454e0fd5054e2d5120a9aa17bd89035e62b924a4",
       "metadata_path": "deliverables/pocket-paws-cinema/two-cats-one-sunbeam/metadata.md",
-      "ready_at": "2026-12-29T09:16:52Z"
+      "ready_at": "2026-12-29T09:16:52Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-parked-on-something-that-blinked",
@@ -1249,7 +1291,8 @@
       "size_bytes": 15924609,
       "sha256": "b934658bb533a9b1c526c17491e56f90432363fa7193f8261a786c668e70ad1b",
       "metadata_path": "deliverables/pip-in-orbit/pip-parked-on-something-that-blinked/metadata.md",
-      "ready_at": "2026-12-29T09:18:39Z"
+      "ready_at": "2026-12-29T09:18:39Z",
+      "uploader": "Claude"
     },
     {
       "id": "checkpoint-chaos/the-slow-route-wins-this-race",
@@ -1278,7 +1321,8 @@
       "size_bytes": 15497881,
       "sha256": "f868c083b4562202af549920c0bf94ca137d0c43b48fdea86a264bd9760b7073",
       "metadata_path": "deliverables/checkpoint-chaos/the-slow-route-wins-this-race/metadata.md",
-      "ready_at": "2026-12-29T09:19:07Z"
+      "ready_at": "2026-12-29T09:19:07Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pocket-paws-cinema/parrot-learned-the-doorbell",
@@ -1308,7 +1352,8 @@
       "size_bytes": 20559682,
       "sha256": "3391c80b784d45ded5588ffe1e1429295de6e94b91f7e0f1328c5349ad0084b6",
       "metadata_path": "deliverables/pocket-paws-cinema/parrot-learned-the-doorbell/metadata.md",
-      "ready_at": "2026-12-29T09:19:16Z"
+      "ready_at": "2026-12-29T09:19:16Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/butter-both-sides",
@@ -1337,7 +1382,8 @@
       "size_bytes": 6631220,
       "sha256": "c9d692eb447624dbc9828304a218002eeb5eca6d687e986e65a99e853d4ce57a",
       "metadata_path": "deliverables/snack-shift/butter-both-sides/metadata.md",
-      "ready_at": "2026-12-29T09:20:14Z"
+      "ready_at": "2026-12-29T09:20:14Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/something-huge-is-in-the-kitchen",
@@ -1369,7 +1415,8 @@
       "size_bytes": 16473416,
       "sha256": "6893ca89fc5fd871f96d5b0def47ec6c352cb57cc339cd81fe0689232ec56e75",
       "metadata_path": "deliverables/snack-shift/something-huge-is-in-the-kitchen/metadata.md",
-      "ready_at": "2026-12-29T09:21:07Z"
+      "ready_at": "2026-12-29T09:21:07Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pips-shadow-waved-first",
@@ -1400,7 +1447,8 @@
       "size_bytes": 14829677,
       "sha256": "b02a1df217f6b77cee0212082c38259549f0c2e22ba1839dda21dcff3239f5c4",
       "metadata_path": "deliverables/pip-in-orbit/pips-shadow-waved-first/metadata.md",
-      "ready_at": "2026-12-29T09:22:25Z"
+      "ready_at": "2026-12-29T09:22:25Z",
+      "uploader": "Claude"
     },
     {
       "id": "bend-review/the-truck-was-hidden-its-shadow-was-not",
@@ -1429,7 +1477,8 @@
       "size_bytes": 9097578,
       "sha256": "842604c6bd780b68c58e15e94b21918af5bb863e4f9743594f6f25b45e850f31",
       "metadata_path": "deliverables/bend-review/the-truck-was-hidden-its-shadow-was-not/metadata.md",
-      "ready_at": "2026-12-29T09:22:57Z"
+      "ready_at": "2026-12-29T09:22:57Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pizza-to-the-moon",
@@ -1458,7 +1507,8 @@
       "size_bytes": 6709700,
       "sha256": "2c77885ec35b310fc2d1781ef8b6b4b04033125cc792fcda7b46fd2b9b1f97c8",
       "metadata_path": "deliverables/pip-in-orbit/pizza-to-the-moon/metadata.md",
-      "ready_at": "2026-12-29T09:23:59Z"
+      "ready_at": "2026-12-29T09:23:59Z",
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/baguette-wont-fit-in-the-photo",
@@ -1489,7 +1539,8 @@
       "size_bytes": 8566560,
       "sha256": "07d738ebb21969a99d10f3cffcbe3c3f670cf515af0568c521256d102aff6f9f",
       "metadata_path": "deliverables/snack-shift/baguette-wont-fit-in-the-photo/metadata.md",
-      "ready_at": "2026-12-29T09:24:28Z"
+      "ready_at": "2026-12-29T09:24:28Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/juice-is-terrible-at-hide-and-seek",
@@ -1521,7 +1572,8 @@
       "size_bytes": 10256927,
       "sha256": "04996b2de7d87b2d3b5d9f39bf1b59de0b1f40caa7e88ae9e6b6486be2a92557",
       "metadata_path": "deliverables/snack-shift/juice-is-terrible-at-hide-and-seek/metadata.md",
-      "ready_at": "2026-12-29T09:24:43Z"
+      "ready_at": "2026-12-29T09:24:43Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/the-alien-copied-everything-except-this",
@@ -1552,7 +1604,8 @@
       "size_bytes": 18795249,
       "sha256": "50640c2b2301cf9c790f61390514e32e8dd4824b2eb1adffb54d3fd6721afa12",
       "metadata_path": "deliverables/pip-in-orbit/the-alien-copied-everything-except-this/metadata.md",
-      "ready_at": "2026-12-29T09:25:01Z"
+      "ready_at": "2026-12-29T09:25:01Z",
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/someone-keeps-taking-one-sock",
@@ -1582,7 +1635,8 @@
       "size_bytes": 34961021,
       "sha256": "60b34cb0b431df57f3209da48e778bc8678df3d10a7af483ce9c9bf8b97fd8b0",
       "metadata_path": "deliverables/pocket-paws-cinema/someone-keeps-taking-one-sock/metadata.md",
-      "ready_at": "2026-12-29T09:25:43Z"
+      "ready_at": "2026-12-29T09:25:43Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "reaction-room-shorts/she-knows-this-illusion-thats-why-shes-wrong",
@@ -1611,7 +1665,8 @@
       "size_bytes": 15718579,
       "sha256": "c90fc2665df571392899ab14f2d47810b422ec2a591c424b9947a92a459c33fd",
       "metadata_path": "deliverables/reaction-room-shorts/she-knows-this-illusion-thats-why-shes-wrong/metadata.md",
-      "ready_at": "2026-12-29T09:27:26Z"
+      "ready_at": "2026-12-29T09:27:26Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-selfie-rock",
@@ -1640,7 +1695,8 @@
       "size_bytes": 6633156,
       "sha256": "8ace919638369affda190bc3b41045015ab7cf0af8a65625d946bc4ae691d488",
       "metadata_path": "deliverables/pip-in-orbit/pip-selfie-rock/metadata.md",
-      "ready_at": "2026-12-29T09:27:48Z"
+      "ready_at": "2026-12-29T09:27:48Z",
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-planted-a-ball-and-waited",
@@ -1671,7 +1727,8 @@
       "size_bytes": 16050579,
       "sha256": "8a59a2fd858b68c927f4d9a05b76ede90302880310ce773e046409141032073f",
       "metadata_path": "deliverables/pip-in-orbit/pip-planted-a-ball-and-waited/metadata.md",
-      "ready_at": "2026-12-29T09:29:18Z"
+      "ready_at": "2026-12-29T09:29:18Z",
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/the-claw-keeps-picking-cookie",
@@ -1700,7 +1757,8 @@
       "size_bytes": 12746318,
       "sha256": "eb6eb350d5a3ecc0cd168fe66353655cb27525000a7a01f966642010dd0f5264",
       "metadata_path": "deliverables/snack-shift/the-claw-keeps-picking-cookie/metadata.md",
-      "ready_at": "2026-12-29T09:29:41Z"
+      "ready_at": "2026-12-29T09:29:41Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/everyone-makes-a-face-at-lemon",
@@ -1730,7 +1788,8 @@
       "size_bytes": 8872016,
       "sha256": "960704535937cc1126b5989a3854701f8c4e57421dbbc5e9428c0eee0f212718",
       "metadata_path": "deliverables/snack-shift/everyone-makes-a-face-at-lemon/metadata.md",
-      "ready_at": "2026-12-29T09:30:01Z"
+      "ready_at": "2026-12-29T09:30:01Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pocket-paws-cinema/goat-is-on-the-roof-again",
@@ -1761,7 +1820,8 @@
       "size_bytes": 25464246,
       "sha256": "5ff8959fc38c71eb672b57489d74bfee66134cc713dd3111fbdf98f798787a92",
       "metadata_path": "deliverables/pocket-paws-cinema/goat-is-on-the-roof-again/metadata.md",
-      "ready_at": "2026-12-29T09:30:14Z"
+      "ready_at": "2026-12-29T09:30:14Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/fridge-light",
@@ -1790,7 +1850,8 @@
       "size_bytes": 6686295,
       "sha256": "d06b41c0c30d28f1f4e62ee8f1d7354e01421a2688ca063e2f36fea0fcd35986",
       "metadata_path": "deliverables/snack-shift/fridge-light/metadata.md",
-      "ready_at": "2026-12-29T09:32:02Z"
+      "ready_at": "2026-12-29T09:32:02Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/fry-asked-for-a-small-trim",
@@ -1820,7 +1881,8 @@
       "size_bytes": 11663658,
       "sha256": "e9cf722f09d5fcadf721590e3f57a72aea06538008ed26d472d5c40e82c3e36f",
       "metadata_path": "deliverables/snack-shift/fry-asked-for-a-small-trim/metadata.md",
-      "ready_at": "2026-12-29T09:33:33Z"
+      "ready_at": "2026-12-29T09:33:33Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "reef-riddles/name-the-sea-animal-from-one-clue",
@@ -1851,7 +1913,8 @@
       "size_bytes": 27876587,
       "sha256": "b69aaa9d1e9583ec9e3feae7f68215ccd505d1f03f7370d11a0709519f758600",
       "metadata_path": "deliverables/reef-riddles/name-the-sea-animal-from-one-clue/metadata.md",
-      "ready_at": "2026-12-29T09:35:03Z"
+      "ready_at": "2026-12-29T09:35:03Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "argument-clinic/get-one-cat-and-you-get-a-lion-says-dad",
@@ -1880,7 +1943,8 @@
       "size_bytes": 11524089,
       "sha256": "e4890b025b9f34caa0a4adaa040f80e212833f16543e7354b7a3eb69536eba3c",
       "metadata_path": "deliverables/argument-clinic/get-one-cat-and-you-get-a-lion-says-dad/metadata.md",
-      "ready_at": "2026-12-29T09:35:10Z"
+      "ready_at": "2026-12-29T09:35:10Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "destiny-debate-fan-review/destiny-and-shapiro-agreed-3-times-did-you-catch-it",
@@ -1908,7 +1972,8 @@
       "size_bytes": 4980775,
       "sha256": "1f37a708b7fc2e6fc6ad463b3cffc624c5156d47dd2dd104d8bb2ed848ee25a2",
       "metadata_path": "deliverables/destiny-debate-fan-review/destiny-and-shapiro-agreed-3-times-did-you-catch-it/metadata.md",
-      "ready_at": "2026-12-29T09:35:13Z"
+      "ready_at": "2026-12-29T09:35:13Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-put-up-a-no-landing-sign",
@@ -1938,7 +2003,8 @@
       "size_bytes": 17809468,
       "sha256": "8e3ea9effa1d777cdad1349fcbf40f190ac212e1703f5d274d978add831935c3",
       "metadata_path": "deliverables/pip-in-orbit/pip-put-up-a-no-landing-sign/metadata.md",
-      "ready_at": "2026-12-29T09:35:20Z"
+      "ready_at": "2026-12-29T09:35:20Z",
+      "uploader": "Claude"
     },
     {
       "id": "stream-after-hours/this-streamer-went-live-in-2021-and-never-hung-up",
@@ -1966,7 +2032,8 @@
       "size_bytes": 9587924,
       "sha256": "dda556b9fa4bd8de3dd330a7524e3ee9adbf0891a2088538151feb0991f4b154",
       "metadata_path": "deliverables/stream-after-hours/this-streamer-went-live-in-2021-and-never-hung-up/metadata.md",
-      "ready_at": "2026-12-29T09:35:35Z"
+      "ready_at": "2026-12-29T09:35:35Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "worth-a-watch/this-1926-train-crash-is-completely-real",
@@ -1994,7 +2061,8 @@
       "size_bytes": 11752934,
       "sha256": "c3246d499545e428600a168280008206a0c39b348fd2d1739ad9cc07dbadbd76",
       "metadata_path": "deliverables/worth-a-watch/this-1926-train-crash-is-completely-real/metadata.md",
-      "ready_at": "2026-12-29T09:35:48Z"
+      "ready_at": "2026-12-29T09:35:48Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/marshmallow-sat-too-close-to-the-campfire",
@@ -2024,7 +2092,8 @@
       "size_bytes": 15559060,
       "sha256": "32813c153a48ec4311f6eb1f0d730e667386b8711245ce4b9a603fad45b59bd2",
       "metadata_path": "deliverables/snack-shift/marshmallow-sat-too-close-to-the-campfire/metadata.md",
-      "ready_at": "2026-12-29T09:37:53Z"
+      "ready_at": "2026-12-29T09:37:53Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "vertical-replay/3-mugs-1-is-hot-which-one",
@@ -2053,7 +2122,8 @@
       "size_bytes": 11986822,
       "sha256": "786ceb29b8d4d03c7e4aa0d07c8b9d73ab517fa1c5f4381b8ca5488cd068bd15",
       "metadata_path": "deliverables/vertical-replay/3-mugs-1-is-hot-which-one/metadata.md",
-      "ready_at": "2026-12-29T09:38:28Z"
+      "ready_at": "2026-12-29T09:38:28Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pips-tiny-neighbor-baked-a-pie",
@@ -2084,7 +2154,8 @@
       "size_bytes": 18794937,
       "sha256": "1e661726127e159774fb1413f288f1bd9e1f831370f1915c5eb16a39736c201e",
       "metadata_path": "deliverables/pip-in-orbit/pips-tiny-neighbor-baked-a-pie/metadata.md",
-      "ready_at": "2026-12-29T09:38:41Z"
+      "ready_at": "2026-12-29T09:38:41Z",
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/eat-me-first-note",
@@ -2113,7 +2184,8 @@
       "size_bytes": 6650172,
       "sha256": "299e37bc4a65ce4cfb0a48a760beee983aef745235d450a71a16bb2a9efbe65d",
       "metadata_path": "deliverables/snack-shift/eat-me-first-note/metadata.md",
-      "ready_at": "2026-12-29T09:39:44Z"
+      "ready_at": "2026-12-29T09:39:44Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-pet-black-hole",
@@ -2142,7 +2214,8 @@
       "size_bytes": 6602169,
       "sha256": "2609f1bfc608cfe32bb450779bba2a27cd7dc99abf8ae53a27f3d292642fbd83",
       "metadata_path": "deliverables/pip-in-orbit/pip-pet-black-hole/metadata.md",
-      "ready_at": "2026-12-29T09:41:36Z"
+      "ready_at": "2026-12-29T09:41:36Z",
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/cookie-is-not-ready-for-the-milk",
@@ -2172,7 +2245,8 @@
       "size_bytes": 8126009,
       "sha256": "b9b1cf5ce06d041720cf8b4e84b2302b11d6428154b3e3cf067d21c42734ab94",
       "metadata_path": "deliverables/snack-shift/cookie-is-not-ready-for-the-milk/metadata.md",
-      "ready_at": "2026-12-29T09:41:53Z"
+      "ready_at": "2026-12-29T09:41:53Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "checkpoint-chaos/dont-jump-at-this-gap",
@@ -2201,7 +2275,8 @@
       "size_bytes": 14188397,
       "sha256": "b2674423375f11b8865fb57c4f161b2f6f1b376d6851693df1d77521f241038d",
       "metadata_path": "deliverables/checkpoint-chaos/dont-jump-at-this-gap/metadata.md",
-      "ready_at": "2026-12-29T09:42:17Z"
+      "ready_at": "2026-12-29T09:42:17Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "reef-riddles/one-fish-is-fake",
@@ -2231,7 +2306,8 @@
       "size_bytes": 38101300,
       "sha256": "daa40231a887ab7d364b262973cc64d7be8ae44792007dae0fd7637223b1f6c8",
       "metadata_path": "deliverables/reef-riddles/one-fish-is-fake/metadata.md",
-      "ready_at": "2026-12-29T09:42:43Z"
+      "ready_at": "2026-12-29T09:42:43Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "bend-review/4-parked-cars-which-one-pulls-out",
@@ -2260,7 +2336,8 @@
       "size_bytes": 15370457,
       "sha256": "48d8dad72f63307e950ca56495db6d1c897fe34de97c2f1a83a01895d4c12bc7",
       "metadata_path": "deliverables/bend-review/4-parked-cars-which-one-pulls-out/metadata.md",
-      "ready_at": "2026-12-29T09:43:52Z"
+      "ready_at": "2026-12-29T09:43:52Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "stream-after-hours/the-clock-that-kept-breaking-twitch-every-subathon-record-explained",
@@ -2293,7 +2370,8 @@
       "size_bytes": 80015969,
       "sha256": "ec3f48b4a79d5240c5cd7e63896679c75bb8203184d9bcd897ce4d8c29190b65",
       "metadata_path": "deliverables/stream-after-hours/the-clock-that-kept-breaking-twitch-every-subathon-record-explained/metadata.md",
-      "ready_at": "2026-12-29T09:44:15Z"
+      "ready_at": "2026-12-29T09:44:15Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "reef-riddles/hermit-crab-needs-a-bigger-shell",
@@ -2323,7 +2401,8 @@
       "size_bytes": 28648564,
       "sha256": "b0b3efaddc8d3b7829a98308e6affbe651ffc8a9d38e751593111755489c3a1c",
       "metadata_path": "deliverables/reef-riddles/hermit-crab-needs-a-bigger-shell/metadata.md",
-      "ready_at": "2026-12-29T09:44:40Z"
+      "ready_at": "2026-12-29T09:44:40Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/pancake-is-stuck-to-the-ceiling",
@@ -2353,7 +2432,8 @@
       "size_bytes": 9863752,
       "sha256": "d3ff74f7d518c6ac734bde109890de90dddbb927cb641f4163ba76fa4b380b69",
       "metadata_path": "deliverables/snack-shift/pancake-is-stuck-to-the-ceiling/metadata.md",
-      "ready_at": "2026-12-29T09:45:32Z"
+      "ready_at": "2026-12-29T09:45:32Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "orbit-repair-live/the-antenna-that-only-works-in-shadow",
@@ -2383,7 +2463,8 @@
       "size_bytes": 21472155,
       "sha256": "2c7ce5bb8b22a518a680f1bf605babe50e0c9d2e1396850e477cbc6285870f98",
       "metadata_path": "deliverables/orbit-repair-live/the-antenna-that-only-works-in-shadow/metadata.md",
-      "ready_at": "2026-12-29T09:45:41Z"
+      "ready_at": "2026-12-29T09:45:41Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-will-not-blink-first",
@@ -2413,7 +2494,8 @@
       "size_bytes": 23302969,
       "sha256": "25d4a0143084431cd219b549170d70289d0543ed8b328a7353f28f5ce213b65e",
       "metadata_path": "deliverables/pip-in-orbit/pip-will-not-blink-first/metadata.md",
-      "ready_at": "2026-12-29T09:46:19Z"
+      "ready_at": "2026-12-29T09:46:19Z",
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/cookie-five-seconds",
@@ -2442,7 +2524,8 @@
       "size_bytes": 6654492,
       "sha256": "c276fed4794476ec311ef284ed84868c682f70faf6e11502c19abced0203f8d6",
       "metadata_path": "deliverables/snack-shift/cookie-five-seconds/metadata.md",
-      "ready_at": "2026-12-29T09:46:46Z"
+      "ready_at": "2026-12-29T09:46:46Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-one-bar-signal",
@@ -2471,7 +2554,8 @@
       "size_bytes": 6702855,
       "sha256": "003260140f37b2d5ad0be173ac3880139beb238701eb3070b22b114269f080ab",
       "metadata_path": "deliverables/pip-in-orbit/pip-one-bar-signal/metadata.md",
-      "ready_at": "2026-12-29T13:03:47Z"
+      "ready_at": "2026-12-29T13:03:47Z",
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/moon-light-switch",
@@ -2500,7 +2584,8 @@
       "size_bytes": 6762289,
       "sha256": "186a7cb1ad79f35b9c15a871531eadf8c1bb03734ae03fe81c845d13cb03c2fb",
       "metadata_path": "deliverables/pip-in-orbit/moon-light-switch/metadata.md",
-      "ready_at": "2026-12-29T13:04:21Z"
+      "ready_at": "2026-12-29T13:04:21Z",
+      "uploader": "Claude"
     },
     {
       "id": "vertical-replay/which-way-does-the-last-gear-spin",
@@ -2529,7 +2614,8 @@
       "size_bytes": 20955131,
       "sha256": "a8671766bd37d44a6af0b95966db3b6e59eea1150ed87a2d05183287664cf526",
       "metadata_path": "deliverables/vertical-replay/which-way-does-the-last-gear-spin/metadata.md",
-      "ready_at": "2026-12-29T13:04:27Z"
+      "ready_at": "2026-12-29T13:04:27Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-went-fishing-in-a-black-hole",
@@ -2560,7 +2646,8 @@
       "size_bytes": 28879443,
       "sha256": "44d0cc1cc7e38f9020ea97f84e4014178cb7d387a99960ca86b3c39cbc5c001e",
       "metadata_path": "deliverables/pip-in-orbit/pip-went-fishing-in-a-black-hole/metadata.md",
-      "ready_at": "2026-12-29T13:04:38Z"
+      "ready_at": "2026-12-29T13:04:38Z",
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/raccoon-keeps-washing-its-biscuit",
@@ -2591,7 +2678,8 @@
       "size_bytes": 21743874,
       "sha256": "f3cc6e08b0a809f2c2fb58c2db8afc9e7b80ac9afcc457bce1c5260a32be6e61",
       "metadata_path": "deliverables/pocket-paws-cinema/raccoon-keeps-washing-its-biscuit/metadata.md",
-      "ready_at": "2026-12-29T13:04:51Z"
+      "ready_at": "2026-12-29T13:04:51Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/something-keeps-photobombing-pip",
@@ -2622,7 +2710,8 @@
       "size_bytes": 12106951,
       "sha256": "ce7169ba2d785f5852020b24dd2ed89a47a47d3af24809d0ca52dbc9f19df5ac",
       "metadata_path": "deliverables/pip-in-orbit/something-keeps-photobombing-pip/metadata.md",
-      "ready_at": "2026-12-29T13:04:56Z"
+      "ready_at": "2026-12-29T13:04:56Z",
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/penguin-wants-that-exact-pebble",
@@ -2652,7 +2741,8 @@
       "size_bytes": 17109774,
       "sha256": "579e9b0cd5e7da619aaafa7a5e9fb3d14bb759a4d9bbad32ea57f54a94434a1c",
       "metadata_path": "deliverables/pocket-paws-cinema/penguin-wants-that-exact-pebble/metadata.md",
-      "ready_at": "2026-12-29T13:05:15Z"
+      "ready_at": "2026-12-29T13:05:15Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pips-vacuum-cleaned-up-too-much",
@@ -2683,7 +2773,8 @@
       "size_bytes": 21402243,
       "sha256": "840b514d7bc82813c28d3b3657204de1bdb3bd20ad15bccc623947d0de8112b6",
       "metadata_path": "deliverables/pip-in-orbit/pips-vacuum-cleaned-up-too-much/metadata.md",
-      "ready_at": "2026-12-29T13:05:21Z"
+      "ready_at": "2026-12-29T13:05:21Z",
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/the-star-that-wouldnt-stay-hung",
@@ -2714,7 +2805,8 @@
       "size_bytes": 20119736,
       "sha256": "1fbe7c59ed8a5e352d899d2e1169307eabc522a29ef21a1c67ce2d9565991599",
       "metadata_path": "deliverables/pip-in-orbit/the-star-that-wouldnt-stay-hung/metadata.md",
-      "ready_at": "2026-12-29T13:05:43Z"
+      "ready_at": "2026-12-29T13:05:43Z",
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/popcorn-picked-the-wrong-movie",
@@ -2744,7 +2836,8 @@
       "size_bytes": 11734498,
       "sha256": "1efdf9bf65aa169bc84cd9a16d68b16662ffc02df82ab663127d9e4ff5243a77",
       "metadata_path": "deliverables/snack-shift/popcorn-picked-the-wrong-movie/metadata.md",
-      "ready_at": "2026-12-29T13:06:41Z"
+      "ready_at": "2026-12-29T13:06:41Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/they-used-pretzel-for-tug-of-war",
@@ -2773,7 +2866,8 @@
       "size_bytes": 9689112,
       "sha256": "7c96cb8924be6b7d267e5e32b2a0652601139cdbeda4de17789fbdbedc3af9b3",
       "metadata_path": "deliverables/snack-shift/they-used-pretzel-for-tug-of-war/metadata.md",
-      "ready_at": "2026-12-29T13:06:58Z"
+      "ready_at": "2026-12-29T13:06:58Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/three-peas-one-very-small-pod",
@@ -2802,7 +2896,8 @@
       "size_bytes": 7972295,
       "sha256": "439e2a9e869ee10485e178c4fb133757da03816e52c44071338bf44cc7b4b011",
       "metadata_path": "deliverables/snack-shift/three-peas-one-very-small-pod/metadata.md",
-      "ready_at": "2026-12-29T13:07:15Z"
+      "ready_at": "2026-12-29T13:07:15Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/gum-blew-a-bubble-too-big",
@@ -2831,7 +2926,8 @@
       "size_bytes": 13980690,
       "sha256": "6ed1e60ba609e677b69c6ccaccdf8b051b4398944c595f36a0d71ccf5a7c23e0",
       "metadata_path": "deliverables/snack-shift/gum-blew-a-bubble-too-big/metadata.md",
-      "ready_at": "2026-12-29T13:07:32Z"
+      "ready_at": "2026-12-29T13:07:32Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/gummy-in-the-spoon",
@@ -2860,7 +2956,8 @@
       "size_bytes": 6698378,
       "sha256": "17c8c0dd7647d7595e57a92056f02ac107926bc9127261536273113f4b3590e4",
       "metadata_path": "deliverables/snack-shift/gummy-in-the-spoon/metadata.md",
-      "ready_at": "2026-12-29T13:07:48Z"
+      "ready_at": "2026-12-29T13:07:48Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "xqc-game-tape-fan-review/xqc-lost-this-chess-game-in-6-moves-can-you-save-it",
@@ -2888,7 +2985,8 @@
       "size_bytes": 4819198,
       "sha256": "7f5d0b2a6a724dbb9dfc8f7847e0ea9fb9a82b0eb683d97a59f609bdafe44f50",
       "metadata_path": "deliverables/xqc-game-tape-fan-review/xqc-lost-this-chess-game-in-6-moves-can-you-save-it/metadata.md",
-      "ready_at": "2026-12-29T13:09:40Z"
+      "ready_at": "2026-12-29T13:09:40Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/cookie-hired-a-bodyguard",
@@ -2918,7 +3016,8 @@
       "size_bytes": 10083024,
       "sha256": "b93052812b5f2d1352dbd7aece35673ee7bd547d8ee6a9d23359883d22d1b0c0",
       "metadata_path": "deliverables/snack-shift/cookie-hired-a-bodyguard/metadata.md",
-      "ready_at": "2026-12-29T13:09:57Z"
+      "ready_at": "2026-12-29T13:09:57Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "stream-after-hours/a-million-people-shared-one-controller-heres-what-happened",
@@ -2946,7 +3045,8 @@
       "size_bytes": 11022220,
       "sha256": "35b5366790fbd48194b47cf9e814793eb8bfd74997515b9e204e8b05370ea3ee",
       "metadata_path": "deliverables/stream-after-hours/a-million-people-shared-one-controller-heres-what-happened/metadata.md",
-      "ready_at": "2026-12-29T13:10:05Z"
+      "ready_at": "2026-12-29T13:10:05Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "worth-a-watch/a-court-ordered-this-movie-destroyed-you-can-still-watch-it",
@@ -2974,7 +3074,8 @@
       "size_bytes": 8153871,
       "sha256": "b6560a5e3a706427987010c44b330529211044f46a6f0cb1127d41d9d372903c",
       "metadata_path": "deliverables/worth-a-watch/a-court-ordered-this-movie-destroyed-you-can-still-watch-it/metadata.md",
-      "ready_at": "2026-12-29T13:10:19Z"
+      "ready_at": "2026-12-29T13:10:19Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "the-context-cut/435-000-people-watched-this-stream-the-number-is-missing-something",
@@ -3002,7 +3103,8 @@
       "size_bytes": 12902737,
       "sha256": "37fb1f3c1f7a56babdfa074846aa7b35b25df682036d70281ec33b9056e50cce",
       "metadata_path": "deliverables/the-context-cut/435-000-people-watched-this-stream-the-number-is-missing-something/metadata.md",
-      "ready_at": "2026-12-29T13:10:33Z"
+      "ready_at": "2026-12-29T13:10:33Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/the-snacks-make-a-movie",
@@ -3036,7 +3138,8 @@
       "size_bytes": 90792593,
       "sha256": "783a9b58294ca16b493c16b375a5dda9eb990f6af195f0f32dc1cad52d545525",
       "metadata_path": "deliverables/snack-shift/the-snacks-make-a-movie/metadata.md",
-      "ready_at": "2026-12-29T13:10:47Z"
+      "ready_at": "2026-12-29T13:10:47Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-two-doors",
@@ -3065,7 +3168,8 @@
       "size_bytes": 6681054,
       "sha256": "ed66812f695a201d5657d7a73289f1c0005da6fbc505aeb304505c3cf0b0fcdf",
       "metadata_path": "deliverables/pip-in-orbit/pip-two-doors/metadata.md",
-      "ready_at": "2026-12-29T13:11:44Z"
+      "ready_at": "2026-12-29T13:11:44Z",
+      "uploader": "Claude"
     },
     {
       "id": "reef-riddles/count-the-crabs",
@@ -3094,7 +3198,8 @@
       "size_bytes": 23808242,
       "sha256": "399cb4c2997a8e557cd5c4e995eac276a35345e3081c36dfd21eee681f37898f",
       "metadata_path": "deliverables/reef-riddles/count-the-crabs/metadata.md",
-      "ready_at": "2026-12-29T13:11:56Z"
+      "ready_at": "2026-12-29T13:11:56Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "worth-a-watch/he-broke-his-neck-on-this-stunt-and-finished-the-scene",
@@ -3122,7 +3227,8 @@
       "size_bytes": 6807637,
       "sha256": "2f0bb456474c81c41cf5f9d058291af495eb1cc665627a4b8e7af947255c4085",
       "metadata_path": "deliverables/worth-a-watch/he-broke-his-neck-on-this-stunt-and-finished-the-scene/metadata.md",
-      "ready_at": "2026-12-29T13:12:04Z"
+      "ready_at": "2026-12-29T13:12:04Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "clip-court/goal-or-no-goal-the-camera-is-lying-to-you",
@@ -3150,7 +3256,8 @@
       "size_bytes": 4590882,
       "sha256": "e84bf81f95e7263b439a7e19afcfd3b9e6b3b88d52228fa1ef623b910e1ca3e3",
       "metadata_path": "deliverables/clip-court/goal-or-no-goal-the-camera-is-lying-to-you/metadata.md",
-      "ready_at": "2026-12-29T13:12:19Z"
+      "ready_at": "2026-12-29T13:12:19Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/this-candle-will-not-go-out",
@@ -3179,7 +3286,8 @@
       "size_bytes": 13637381,
       "sha256": "862fd324b192db45c5c346f610a46832b194146f6b0352d76963505cc04686c9",
       "metadata_path": "deliverables/snack-shift/this-candle-will-not-go-out/metadata.md",
-      "ready_at": "2026-12-29T13:12:24Z"
+      "ready_at": "2026-12-29T13:12:24Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-built-a-snowman-on-a-hot-planet",
@@ -3210,7 +3318,8 @@
       "size_bytes": 17953921,
       "sha256": "d68e8a9ef9100d7c2a6e88e768bf599189078186d352a95301fac6d584d846ae",
       "metadata_path": "deliverables/pip-in-orbit/pip-built-a-snowman-on-a-hot-planet/metadata.md",
-      "ready_at": "2026-12-29T13:12:34Z"
+      "ready_at": "2026-12-29T13:12:34Z",
+      "uploader": "Claude"
     },
     {
       "id": "checkpoint-chaos/this-floor-is-lying-to-you",
@@ -3239,7 +3348,8 @@
       "size_bytes": 20905109,
       "sha256": "bc5b73b3056b28d803c628cff5462cc2bf4f8b6171e365dc4e5801847f38690d",
       "metadata_path": "deliverables/checkpoint-chaos/this-floor-is-lying-to-you/metadata.md",
-      "ready_at": "2026-12-29T13:14:08Z"
+      "ready_at": "2026-12-29T13:14:08Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-stuck-countdown",
@@ -3268,7 +3378,8 @@
       "size_bytes": 6637300,
       "sha256": "14ec8e634148fd8ac2af0fbbf3f2317b09d2048a5c58f660d759e8e58a701875",
       "metadata_path": "deliverables/pip-in-orbit/pip-stuck-countdown/metadata.md",
-      "ready_at": "2026-12-29T13:15:23Z"
+      "ready_at": "2026-12-29T13:15:23Z",
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-got-stuck-behind-a-space-turtle",
@@ -3299,7 +3410,8 @@
       "size_bytes": 23151649,
       "sha256": "49e73de37e9ddec20f5a4ee4d2c7ec32de8fc4e7d14e6a52f0923d8b551c8b10",
       "metadata_path": "deliverables/pip-in-orbit/pip-got-stuck-behind-a-space-turtle/metadata.md",
-      "ready_at": "2026-12-29T13:15:48Z"
+      "ready_at": "2026-12-29T13:15:48Z",
+      "uploader": "Claude"
     },
     {
       "id": "stream-after-hours/7-7-million-people-watched-one-twitch-stream",
@@ -3327,7 +3439,8 @@
       "size_bytes": 7070642,
       "sha256": "91f9d84b817c177c4ec6f64d318f1b1c513a625d299efa59360e884ceba9c25f",
       "metadata_path": "deliverables/stream-after-hours/7-7-million-people-watched-one-twitch-stream/metadata.md",
-      "ready_at": "2026-12-29T13:16:04Z"
+      "ready_at": "2026-12-29T13:16:04Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "bend-review/a-ball-rolls-out-what-comes-next",
@@ -3356,7 +3469,8 @@
       "size_bytes": 17385303,
       "sha256": "5ef3508bd93b355722e48eee556a3b4e39371153bff2297a23c149386e8c102f",
       "metadata_path": "deliverables/bend-review/a-ball-rolls-out-what-comes-next/metadata.md",
-      "ready_at": "2026-12-29T13:17:24Z"
+      "ready_at": "2026-12-29T13:17:24Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/snacks-in-the-box",
@@ -3385,7 +3499,8 @@
       "size_bytes": 6675165,
       "sha256": "63ea8637bd847a92e576a6c62ee2aa4901b80597fa356cf78e707d3a572ba7e4",
       "metadata_path": "deliverables/snack-shift/snacks-in-the-box/metadata.md",
-      "ready_at": "2026-12-29T13:18:08Z"
+      "ready_at": "2026-12-29T13:18:08Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/ketchup-has-the-hiccups",
@@ -3414,7 +3529,8 @@
       "size_bytes": 10188806,
       "sha256": "be1119666abc67c8ffa9d587319e6a95c75e8a51fc675dd52290d1eb77a005c4",
       "metadata_path": "deliverables/snack-shift/ketchup-has-the-hiccups/metadata.md",
-      "ready_at": "2026-12-29T13:18:35Z"
+      "ready_at": "2026-12-29T13:18:35Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/gravity-kept-changing-its-mind",
@@ -3445,7 +3561,8 @@
       "size_bytes": 18579298,
       "sha256": "c25d2f04b26a7da470674d7db1da5df2b79f5db054d90bf7899879fa1915aacd",
       "metadata_path": "deliverables/pip-in-orbit/gravity-kept-changing-its-mind/metadata.md",
-      "ready_at": "2026-12-29T13:19:36Z"
+      "ready_at": "2026-12-29T13:19:36Z",
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/donut-joined-the-wheel-race",
@@ -3475,7 +3592,8 @@
       "size_bytes": 9406357,
       "sha256": "c835b82880223cfd069ec8ea33e758fd9b413a0abfe63d3ebd81a9d7e033798f",
       "metadata_path": "deliverables/snack-shift/donut-joined-the-wheel-race/metadata.md",
-      "ready_at": "2026-12-29T13:21:05Z"
+      "ready_at": "2026-12-29T13:21:05Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/donut-not-a-hoop",
@@ -3504,7 +3622,8 @@
       "size_bytes": 6652330,
       "sha256": "4662ae4264ea6b93e3d68c7c752bc4f147c0df4253b8b6232185cbbd87efbf16",
       "metadata_path": "deliverables/snack-shift/donut-not-a-hoop/metadata.md",
-      "ready_at": "2026-12-29T13:21:50Z"
+      "ready_at": "2026-12-29T13:21:50Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/sandwich-cannot-agree-on-the-order",
@@ -3534,7 +3653,8 @@
       "size_bytes": 11322117,
       "sha256": "2f3fbcc6e20eb10a5f85be22cda487ac89ff0b4b44a3073e6557b4042d976e49",
       "metadata_path": "deliverables/snack-shift/sandwich-cannot-agree-on-the-order/metadata.md",
-      "ready_at": "2026-12-29T13:22:57Z"
+      "ready_at": "2026-12-29T13:22:57Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pocket-paws-cinema/sheep-number-four-refuses",
@@ -3565,7 +3685,8 @@
       "size_bytes": 27030178,
       "sha256": "bf2c6a8e795fdd7cc8cc8aeceed355c8d8d19ddc7e69cbaf82725c8de982bbf4",
       "metadata_path": "deliverables/pocket-paws-cinema/sheep-number-four-refuses/metadata.md",
-      "ready_at": "2026-12-29T13:23:58Z"
+      "ready_at": "2026-12-29T13:23:58Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-and-the-falling-station",
@@ -3597,7 +3718,8 @@
       "size_bytes": 91454307,
       "sha256": "d3ff00bf441529e2205305d1cc86ce3207bcba11439b9f8dde0d65de43b4c12c",
       "metadata_path": "deliverables/pip-in-orbit/pip-and-the-falling-station/metadata.md",
-      "ready_at": "2026-12-29T13:24:15Z"
+      "ready_at": "2026-12-29T13:24:15Z",
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/the-tiny-cloud-that-followed-pip-home",
@@ -3628,7 +3750,8 @@
       "size_bytes": 15830400,
       "sha256": "256b00c2292f51d8a7812596e524828cd646a5adf5854e8f21692413c9be8193",
       "metadata_path": "deliverables/pip-in-orbit/the-tiny-cloud-that-followed-pip-home/metadata.md",
-      "ready_at": "2026-12-29T13:24:31Z"
+      "ready_at": "2026-12-29T13:24:31Z",
+      "uploader": "Claude"
     },
     {
       "id": "reaction-room-shorts/these-2-squares-are-the-same-color",
@@ -3657,7 +3780,8 @@
       "size_bytes": 15570737,
       "sha256": "be574f651927e2bf4019a126156e58d591d59a79f9586f499644555e59c66220",
       "metadata_path": "deliverables/reaction-room-shorts/these-2-squares-are-the-same-color/metadata.md",
-      "ready_at": "2026-12-29T13:24:45Z"
+      "ready_at": "2026-12-29T13:24:45Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/chips-went-to-the-library",
@@ -3687,7 +3811,8 @@
       "size_bytes": 13221869,
       "sha256": "b039f6c09bb880805390244fbaafa2005c3066329a181b11d7946a24317f0df4",
       "metadata_path": "deliverables/snack-shift/chips-went-to-the-library/metadata.md",
-      "ready_at": "2026-12-29T13:24:53Z"
+      "ready_at": "2026-12-29T13:24:53Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/who-bit-the-birthday-cake",
@@ -3721,7 +3846,8 @@
       "size_bytes": 90983244,
       "sha256": "7ba0f55ddd8f7244541ad23b288fc32344b4f658217f58a8311acf1499f8f1e7",
       "metadata_path": "deliverables/snack-shift/who-bit-the-birthday-cake/metadata.md",
-      "ready_at": "2026-12-29T13:25:03Z"
+      "ready_at": "2026-12-29T13:25:03Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/moon-fox-fetch",
@@ -3750,7 +3876,8 @@
       "size_bytes": 6592827,
       "sha256": "01f099610658a101bcc495344a99cf27b870031f698f4b712b0c25899cc7e051",
       "metadata_path": "deliverables/pip-in-orbit/moon-fox-fetch/metadata.md",
-      "ready_at": "2026-12-29T13:25:10Z"
+      "ready_at": "2026-12-29T13:25:10Z",
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/popsicle-is-waiting-in-line",
@@ -3780,7 +3907,8 @@
       "size_bytes": 10473431,
       "sha256": "53f7a1cdf1ed7b7748d6a60702c7fe9f69d437441ac8b92a2d1c375d02ee4f93",
       "metadata_path": "deliverables/snack-shift/popsicle-is-waiting-in-line/metadata.md",
-      "ready_at": "2026-12-29T13:28:52Z"
+      "ready_at": "2026-12-29T13:28:52Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "reef-riddles/who-ate-the-octopus-lunch",
@@ -3810,7 +3938,8 @@
       "size_bytes": 35390435,
       "sha256": "0861044b95a9908f604a3a3ab2083ff59bbc688f2eff31543a32124f7675638c",
       "metadata_path": "deliverables/reef-riddles/who-ate-the-octopus-lunch/metadata.md",
-      "ready_at": "2026-12-29T13:29:11Z"
+      "ready_at": "2026-12-29T13:29:11Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "argument-clinic/the-average-person-here-is-a-millionaire",
@@ -3839,7 +3968,8 @@
       "size_bytes": 14159033,
       "sha256": "540af1addeaec301ef998af96b9d2326d3623378a864eaed95f5110b26e87406",
       "metadata_path": "deliverables/argument-clinic/the-average-person-here-is-a-millionaire/metadata.md",
-      "ready_at": "2026-12-29T13:29:20Z"
+      "ready_at": "2026-12-29T13:29:20Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/cookie-has-a-very-late-reflection",
@@ -3869,7 +3999,8 @@
       "size_bytes": 7618315,
       "sha256": "a392681322815682b69138251da23544adeb2eabd6a6443ff1bdff7f053f756a",
       "metadata_path": "deliverables/snack-shift/cookie-has-a-very-late-reflection/metadata.md",
-      "ready_at": "2026-12-29T13:30:15Z"
+      "ready_at": "2026-12-29T13:30:15Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/the-sun-slept-in",
@@ -3901,7 +4032,8 @@
       "size_bytes": 22755844,
       "sha256": "241563d696231d40d30ceb0f45ba21a63cf53a6eee43b4e663f41064d34c9b51",
       "metadata_path": "deliverables/pip-in-orbit/the-sun-slept-in/metadata.md",
-      "ready_at": "2026-12-29T13:30:24Z"
+      "ready_at": "2026-12-29T13:30:24Z",
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-planet-kit",
@@ -3930,7 +4062,8 @@
       "size_bytes": 6666256,
       "sha256": "e095e6baa71c7a7d051d50eb2118d8947a73b5ff75c5d92575df75813edecef5",
       "metadata_path": "deliverables/pip-in-orbit/pip-planet-kit/metadata.md",
-      "ready_at": "2026-12-29T13:30:46Z"
+      "ready_at": "2026-12-29T13:30:46Z",
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/grape-wants-to-ride-the-seesaw",
@@ -3960,7 +4093,8 @@
       "size_bytes": 10242056,
       "sha256": "276081d94f47975f7a51d760eee95237b1576b45e30278e4870f1abea686b32e",
       "metadata_path": "deliverables/snack-shift/grape-wants-to-ride-the-seesaw/metadata.md",
-      "ready_at": "2026-12-29T13:31:38Z"
+      "ready_at": "2026-12-29T13:31:38Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/fridge-magnets",
@@ -3989,7 +4123,8 @@
       "size_bytes": 6621704,
       "sha256": "eda0ecba471e2ca339517508b0a92bed64d50ce1c818d28dbad5a477518a20fc",
       "metadata_path": "deliverables/snack-shift/fridge-magnets/metadata.md",
-      "ready_at": "2026-12-29T13:32:11Z"
+      "ready_at": "2026-12-29T13:32:11Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pocket-paws-cinema/cat-keeps-pushing-things-off-table",
@@ -4019,7 +4154,8 @@
       "size_bytes": 16362144,
       "sha256": "fe5e96c5b3ff713ba85dd65f543c7c40539b6b9b1c34ea36d2fba30c1ce8fc78",
       "metadata_path": "deliverables/pocket-paws-cinema/cat-keeps-pushing-things-off-table/metadata.md",
-      "ready_at": "2026-12-29T13:32:15Z"
+      "ready_at": "2026-12-29T13:32:15Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "stream-after-hours/one-million-players-one-controller",
@@ -4050,7 +4186,8 @@
       "size_bytes": 92670926,
       "sha256": "28227fb47823d07681bd4c2b53e743e23b24a00afe2e6af46bb77cb3093d8a03",
       "metadata_path": "deliverables/stream-after-hours/one-million-players-one-controller/metadata.md",
-      "ready_at": "2026-12-29T13:32:32Z"
+      "ready_at": "2026-12-29T13:32:32Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/the-elevator-is-too-heavy",
@@ -4080,7 +4217,8 @@
       "size_bytes": 10480217,
       "sha256": "b4387b296025220687715124b589ef9bda325a378197bec52fadaa6f70e30281",
       "metadata_path": "deliverables/snack-shift/the-elevator-is-too-heavy/metadata.md",
-      "ready_at": "2026-12-29T13:33:03Z"
+      "ready_at": "2026-12-29T13:33:03Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/the-moon-rolled-away-from-pip",
@@ -4112,7 +4250,8 @@
       "size_bytes": 17406127,
       "sha256": "49007bac95f2647a3464d4ffd78ca492b8262e1893fb38ec17ccd26292820030",
       "metadata_path": "deliverables/pip-in-orbit/the-moon-rolled-away-from-pip/metadata.md",
-      "ready_at": "2026-12-29T13:33:39Z"
+      "ready_at": "2026-12-29T13:33:39Z",
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/dog-versus-robot-vacuum",
@@ -4142,7 +4281,8 @@
       "size_bytes": 24389836,
       "sha256": "56125613a0ba0f278e52b14ca2b06615662c857b1e75c725d6553bb92a19150a",
       "metadata_path": "deliverables/pocket-paws-cinema/dog-versus-robot-vacuum/metadata.md",
-      "ready_at": "2026-12-29T13:37:52Z"
+      "ready_at": "2026-12-29T13:37:52Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/nobody-beats-this-can-at-staring",
@@ -4172,7 +4312,8 @@
       "size_bytes": 7484626,
       "sha256": "ce73029443e5fdd4c5235412b2dfb1ba8a7c00029b8b1140da12d342b49e8330",
       "metadata_path": "deliverables/snack-shift/nobody-beats-this-can-at-staring/metadata.md",
-      "ready_at": "2026-12-29T13:38:21Z"
+      "ready_at": "2026-12-29T13:38:21Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "odd-scene-studio/the-elevator-opens-into-yesterday",
@@ -4202,7 +4343,8 @@
       "size_bytes": 18866639,
       "sha256": "7a9ed1013037e6b6d5b6e1d6cf5529a3a62eb9e9dc62b5c8aa47de15c07d5534",
       "metadata_path": "deliverables/odd-scene-studio/the-elevator-opens-into-yesterday/metadata.md",
-      "ready_at": "2026-12-29T13:39:09Z"
+      "ready_at": "2026-12-29T13:39:09Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-slipped-and-never-landed",
@@ -4234,7 +4376,8 @@
       "size_bytes": 16617825,
       "sha256": "5a68e384fd4d9e5d4e41dbc99ffc1b682c2cd62c603c931bbe882cd4d2cabdd8",
       "metadata_path": "deliverables/pip-in-orbit/pip-slipped-and-never-landed/metadata.md",
-      "ready_at": "2026-12-29T13:39:32Z"
+      "ready_at": "2026-12-29T13:39:32Z",
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-ordered-a-planet-by-mail",
@@ -4266,7 +4409,8 @@
       "size_bytes": 14448551,
       "sha256": "b3a7cdc681d570fe713bcd3fabd0ea1cbeeee47995b3e35f2ee65790f7d6e781",
       "metadata_path": "deliverables/pip-in-orbit/pip-ordered-a-planet-by-mail/metadata.md",
-      "ready_at": "2026-12-29T13:41:37Z"
+      "ready_at": "2026-12-29T13:41:37Z",
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/hedgehog-just-wants-a-balloon",
@@ -4297,7 +4441,8 @@
       "size_bytes": 23610245,
       "sha256": "95de9528d9925760eb7873cd932e2903779d38649e7641fb8e1973439b595381",
       "metadata_path": "deliverables/pocket-paws-cinema/hedgehog-just-wants-a-balloon/metadata.md",
-      "ready_at": "2026-12-29T13:42:28Z"
+      "ready_at": "2026-12-29T13:42:28Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/toast-will-not-pop-up",
@@ -4327,7 +4472,8 @@
       "size_bytes": 7233323,
       "sha256": "6058f01783d67f6fb5e99759db9ab8b70746be360c2bc05c16219650192c8e0f",
       "metadata_path": "deliverables/snack-shift/toast-will-not-pop-up/metadata.md",
-      "ready_at": "2026-12-29T18:02:38Z"
+      "ready_at": "2026-12-29T18:02:38Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/the-vending-machine-dropped-the-wrong-snack",
@@ -4357,7 +4503,8 @@
       "size_bytes": 12465787,
       "sha256": "c4a4058d59645f26b8e8d0d566bd97fd5d2f257815f5c686cf0d9dc75e1490d4",
       "metadata_path": "deliverables/snack-shift/the-vending-machine-dropped-the-wrong-snack/metadata.md",
-      "ready_at": "2026-12-29T18:03:01Z"
+      "ready_at": "2026-12-29T18:03:01Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-moon-zipper",
@@ -4386,7 +4533,8 @@
       "size_bytes": 6671505,
       "sha256": "e41c58bc4a6793a3dd7a96d345101e7209af0da825340ef2907f60311b00fe02",
       "metadata_path": "deliverables/pip-in-orbit/pip-moon-zipper/metadata.md",
-      "ready_at": "2026-12-29T18:03:31Z"
+      "ready_at": "2026-12-29T18:03:31Z",
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/gummy-stuck-honey",
@@ -4415,7 +4563,8 @@
       "size_bytes": 6689292,
       "sha256": "8cadf61c27f54666bc37ec81a322e7a331e2135959891332575e899998f1214f",
       "metadata_path": "deliverables/snack-shift/gummy-stuck-honey/metadata.md",
-      "ready_at": "2026-12-29T18:03:45Z"
+      "ready_at": "2026-12-29T18:03:45Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "argument-clinic/no-sardine-cake-so-you-hate-food",
@@ -4444,7 +4593,8 @@
       "size_bytes": 14850685,
       "sha256": "3ed90b291dca221dab8cbf66a79a39e362867127a70e33c60dbb503bca7a8ac0",
       "metadata_path": "deliverables/argument-clinic/no-sardine-cake-so-you-hate-food/metadata.md",
-      "ready_at": "2026-12-29T18:03:55Z"
+      "ready_at": "2026-12-29T18:03:55Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/musical-chairs-but-the-chair-quits",
@@ -4474,7 +4624,8 @@
       "size_bytes": 9788111,
       "sha256": "390b996adb5d9dd167db937508b7fce32e5d75e7087b1e0ca0bc8ac902411556",
       "metadata_path": "deliverables/snack-shift/musical-chairs-but-the-chair-quits/metadata.md",
-      "ready_at": "2026-12-29T18:04:30Z"
+      "ready_at": "2026-12-29T18:04:30Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "orbit-repair-live/six-faults-on-station-nine",
@@ -4505,7 +4656,8 @@
       "size_bytes": 94925477,
       "sha256": "dfbb7c2de05c7f4f6b13d537f6f2d6a17966ac7f87ff3110cd16c59825d98f38",
       "metadata_path": "deliverables/orbit-repair-live/six-faults-on-station-nine/metadata.md",
-      "ready_at": "2026-12-29T18:05:55Z"
+      "ready_at": "2026-12-29T18:05:55Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-babysat-the-wrong-egg",
@@ -4537,7 +4689,8 @@
       "size_bytes": 21710328,
       "sha256": "6aef428f9c61ea646750af8a6881e9eea294c180e53856ebdafeac0a6ad5936b",
       "metadata_path": "deliverables/pip-in-orbit/pip-babysat-the-wrong-egg/metadata.md",
-      "ready_at": "2026-12-29T18:06:11Z"
+      "ready_at": "2026-12-29T18:06:11Z",
+      "uploader": "Claude"
     },
     {
       "id": "stream-after-hours/every-time-twitchs-live-viewer-record-broke-245-000-to-7-7-million",
@@ -4572,7 +4725,8 @@
       "size_bytes": 75714818,
       "sha256": "38c63a7087e35d879782a23c44c8f3e6d76cb019854d1d3ecdecde9fd855314d",
       "metadata_path": "deliverables/stream-after-hours/every-time-twitchs-live-viewer-record-broke-245-000-to-7-7-million/metadata.md",
-      "ready_at": "2026-12-29T18:06:50Z"
+      "ready_at": "2026-12-29T18:06:50Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pocket-paws-cinema/the-cat-guards-a-box-until-it-moves",
@@ -4602,7 +4756,8 @@
       "size_bytes": 17974142,
       "sha256": "ab81b5d16b5eb8d552382465b28afe597b93a9210879451d50175c4e588b635b",
       "metadata_path": "deliverables/pocket-paws-cinema/the-cat-guards-a-box-until-it-moves/metadata.md",
-      "ready_at": "2026-12-29T18:06:58Z"
+      "ready_at": "2026-12-29T18:06:58Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-gave-a-planet-a-haircut",
@@ -4634,7 +4789,8 @@
       "size_bytes": 53932171,
       "sha256": "eda62e55bd5853323c90df2d63a2be498c130e565b8881f4e138abf8330cd1ea",
       "metadata_path": "deliverables/pip-in-orbit/pip-gave-a-planet-a-haircut/metadata.md",
-      "ready_at": "2026-12-29T18:07:08Z"
+      "ready_at": "2026-12-29T18:07:08Z",
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/which-puppy-is-real",
@@ -4664,7 +4820,8 @@
       "size_bytes": 23894958,
       "sha256": "7e7013ab94c5137c8469459bfe4b58bb20e0c75ede05fcdc78c2ae74e3c37838",
       "metadata_path": "deliverables/pocket-paws-cinema/which-puppy-is-real/metadata.md",
-      "ready_at": "2026-12-29T18:07:21Z"
+      "ready_at": "2026-12-29T18:07:21Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/grandmas-great-escape",
@@ -4699,7 +4856,8 @@
       "size_bytes": 90668075,
       "sha256": "3c570d65a241b305c3bdfb7240aac06f10da445fe6ca89b9be34576df43be1f5",
       "metadata_path": "deliverables/snack-shift/grandmas-great-escape/metadata.md",
-      "ready_at": "2026-12-29T18:07:49Z"
+      "ready_at": "2026-12-29T18:07:49Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "vertical-replay/1-laser-3-bells-which-one-rings",
@@ -4728,7 +4886,8 @@
       "size_bytes": 15765350,
       "sha256": "a60763a902cb7a6b16b5ca1fc0da346d1d70c117652aec07cb17518df039d57f",
       "metadata_path": "deliverables/vertical-replay/1-laser-3-bells-which-one-rings/metadata.md",
-      "ready_at": "2026-12-29T18:09:48Z"
+      "ready_at": "2026-12-29T18:09:48Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "checkpoint-chaos/this-door-runs-away-from-you",
@@ -4757,7 +4916,8 @@
       "size_bytes": 17954543,
       "sha256": "3190036ad9e6ebebfb3b468b3c92e0ef73212b7c9c36e31b67b1739690f08ea6",
       "metadata_path": "deliverables/checkpoint-chaos/this-door-runs-away-from-you/metadata.md",
-      "ready_at": "2026-12-29T18:10:03Z"
+      "ready_at": "2026-12-29T18:10:03Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "bend-review/your-light-is-green-dont-go-yet",
@@ -4787,7 +4947,8 @@
       "size_bytes": 14877640,
       "sha256": "65ae59559a3ac1db863abbef38d5b1932730cbb74b150ad277a5e4ff0c8d25e6",
       "metadata_path": "deliverables/bend-review/your-light-is-green-dont-go-yet/metadata.md",
-      "ready_at": "2026-12-29T18:10:52Z"
+      "ready_at": "2026-12-29T18:10:52Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/the-quietest-planet-in-space",
@@ -4819,7 +4980,8 @@
       "size_bytes": 21779333,
       "sha256": "091df4443452293e5c68d30de904f39a06d463f98b5b0cdec1a63b3ecb97b47e",
       "metadata_path": "deliverables/pip-in-orbit/the-quietest-planet-in-space/metadata.md",
-      "ready_at": "2026-12-29T18:12:38Z"
+      "ready_at": "2026-12-29T18:12:38Z",
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/five-penguins-one-umbrella",
@@ -4850,7 +5012,8 @@
       "size_bytes": 30862611,
       "sha256": "d575edec1d78cef70596eb3b576fadc6a7a335049d91ec212b8e4403e9543426",
       "metadata_path": "deliverables/pocket-paws-cinema/five-penguins-one-umbrella/metadata.md",
-      "ready_at": "2026-12-29T18:13:13Z"
+      "ready_at": "2026-12-29T18:13:13Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "stream-after-hours/he-was-banned-from-his-own-tournament",
@@ -4878,7 +5041,8 @@
       "size_bytes": 11654517,
       "sha256": "05583b7b913c743a2b5d205f4e5ed6155b1037a790e7d722fd350812c5c78218",
       "metadata_path": "deliverables/stream-after-hours/he-was-banned-from-his-own-tournament/metadata.md",
-      "ready_at": "2026-12-29T18:13:43Z"
+      "ready_at": "2026-12-29T18:13:43Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "stream-after-hours/one-phone-notification-did-more-than-a-las-vegas-arena",
@@ -4906,7 +5070,8 @@
       "size_bytes": 12871893,
       "sha256": "2e5c9d79b9fd852649514eca58dfcd8ca091cf41b2ed795a84d4bfaba53a1753",
       "metadata_path": "deliverables/stream-after-hours/one-phone-notification-did-more-than-a-las-vegas-arena/metadata.md",
-      "ready_at": "2026-12-29T18:13:57Z"
+      "ready_at": "2026-12-29T18:13:57Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "stream-after-hours/nobody-knows-who-really-won-this-twitch-record",
@@ -4934,7 +5099,8 @@
       "size_bytes": 11273713,
       "sha256": "1cc6d6deb68c9a0d73ff6c9203799d18d11b1c42ae84090d0c6e4732d6ac34b0",
       "metadata_path": "deliverables/stream-after-hours/nobody-knows-who-really-won-this-twitch-record/metadata.md",
-      "ready_at": "2026-12-29T18:14:10Z"
+      "ready_at": "2026-12-29T18:14:10Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-got-the-wrong-legs",
@@ -4966,7 +5132,8 @@
       "size_bytes": 13606649,
       "sha256": "2f1c002234d4376e64dcb2d4d98da7ac1163368449bc08242caf55aa1391bea9",
       "metadata_path": "deliverables/pip-in-orbit/pip-got-the-wrong-legs/metadata.md",
-      "ready_at": "2026-12-29T18:14:26Z"
+      "ready_at": "2026-12-29T18:14:26Z",
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/the-midnight-games",
@@ -5000,7 +5167,8 @@
       "size_bytes": 91151523,
       "sha256": "482a3132ceccf6bb9256bc8bc04fb9c70ac16e1f1e22851e40da3f0ebc83cc89",
       "metadata_path": "deliverables/snack-shift/the-midnight-games/metadata.md",
-      "ready_at": "2026-12-29T18:14:37Z"
+      "ready_at": "2026-12-29T18:14:37Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/the-magic-trick-worked-too-well",
@@ -5029,7 +5197,8 @@
       "size_bytes": 11511388,
       "sha256": "3f986c29257bca4a93707318af82b06274860935e57d5bd853becfbe3f018283",
       "metadata_path": "deliverables/snack-shift/the-magic-trick-worked-too-well/metadata.md",
-      "ready_at": "2026-12-29T18:15:08Z"
+      "ready_at": "2026-12-29T18:15:08Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/nobody-touch-the-wet-paint",
@@ -5058,7 +5227,8 @@
       "size_bytes": 7070535,
       "sha256": "4d654c63a4ce8d6774f5f8833ba710dfb951a879a1c91f34381fe0f81b2940cc",
       "metadata_path": "deliverables/snack-shift/nobody-touch-the-wet-paint/metadata.md",
-      "ready_at": "2026-12-29T18:15:25Z"
+      "ready_at": "2026-12-29T18:15:25Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-runs-the-lighthouse",
@@ -5089,7 +5259,8 @@
       "size_bytes": 91726278,
       "sha256": "4e9ab790805fdc0afcff5459e20f03c170c32d2e7559d7cf4a99e1a2970d3db9",
       "metadata_path": "deliverables/pip-in-orbit/pip-runs-the-lighthouse/metadata.md",
-      "ready_at": "2026-12-29T18:16:00Z"
+      "ready_at": "2026-12-29T18:16:00Z",
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/cookie-limbo",
@@ -5118,7 +5289,8 @@
       "size_bytes": 6805833,
       "sha256": "61abc2fd9e9a530bc144a2fa40e5c5d013fc1bb13fcc2f1a3449c3093518cbed",
       "metadata_path": "deliverables/snack-shift/cookie-limbo/metadata.md",
-      "ready_at": "2026-12-29T18:16:35Z"
+      "ready_at": "2026-12-29T18:16:35Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pocket-paws-cinema/cow-thinks-she-is-a-cat",
@@ -5148,7 +5320,8 @@
       "size_bytes": 25108393,
       "sha256": "4ff17458f03b90a0f8b618f498d37a359379c4df190d8406d5a05dcd86f752c7",
       "metadata_path": "deliverables/pocket-paws-cinema/cow-thinks-she-is-a-cat/metadata.md",
-      "ready_at": "2026-12-29T18:16:49Z"
+      "ready_at": "2026-12-29T18:16:49Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/the-box-keeps-getting-smaller",
@@ -5177,7 +5350,8 @@
       "size_bytes": 10190057,
       "sha256": "d8a261246f8c1ae44bfb5feea35272c0c5c293d532ec0c3f7e90184c62d38c25",
       "metadata_path": "deliverables/snack-shift/the-box-keeps-getting-smaller/metadata.md",
-      "ready_at": "2026-12-29T18:16:58Z"
+      "ready_at": "2026-12-29T18:16:58Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-lost-a-pip-lookalike-contest",
@@ -5209,7 +5383,8 @@
       "size_bytes": 17767149,
       "sha256": "10ea210ce4bf0e47923ac75cba446752cd19030806a31a31ef094fe5088c6312",
       "metadata_path": "deliverables/pip-in-orbit/pip-lost-a-pip-lookalike-contest/metadata.md",
-      "ready_at": "2026-12-29T18:17:35Z"
+      "ready_at": "2026-12-29T18:17:35Z",
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-ate-the-moon",
@@ -5238,7 +5413,8 @@
       "size_bytes": 6819795,
       "sha256": "3a01e54f66865c74124e25ddf0e3df48d86298e7e64fc6e663e3194ea860fad8",
       "metadata_path": "deliverables/pip-in-orbit/pip-ate-the-moon/metadata.md",
-      "ready_at": "2026-12-29T18:19:50Z"
+      "ready_at": "2026-12-29T18:19:50Z",
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/the-balloon-will-not-let-go-of-cookie",
@@ -5267,7 +5443,8 @@
       "size_bytes": 10921185,
       "sha256": "809a1ffb6a53c346e606181bc58ec489d1042bc026c0881e7398d5aab4131570",
       "metadata_path": "deliverables/snack-shift/the-balloon-will-not-let-go-of-cookie/metadata.md",
-      "ready_at": "2026-12-29T18:20:07Z"
+      "ready_at": "2026-12-29T18:20:07Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-sneezed-and-broke-the-sky",
@@ -5299,7 +5476,8 @@
       "size_bytes": 17115729,
       "sha256": "99798bb2aca1352e168a443b8bd10073711735811b7e204d276bff5f71f3339a",
       "metadata_path": "deliverables/pip-in-orbit/pip-sneezed-and-broke-the-sky/metadata.md",
-      "ready_at": "2026-12-29T18:20:19Z"
+      "ready_at": "2026-12-29T18:20:19Z",
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/the-rocket-was-afraid-of-heights",
@@ -5331,7 +5509,8 @@
       "size_bytes": 17811627,
       "sha256": "01e680c8275070e844e9373c5888569bf5d1cf744725f11f2dfc3fa61510e316",
       "metadata_path": "deliverables/pip-in-orbit/the-rocket-was-afraid-of-heights/metadata.md",
-      "ready_at": "2026-12-29T18:20:35Z"
+      "ready_at": "2026-12-29T18:20:35Z",
+      "uploader": "Claude"
     },
     {
       "id": "reef-riddles/which-arm-is-holding-the-treasure",
@@ -5362,7 +5541,8 @@
       "size_bytes": 30561792,
       "sha256": "d173c02ddd70dad3bd0cee2a633a52330de1aa10bf6e4fa3b655aa6c2a6606ce",
       "metadata_path": "deliverables/reef-riddles/which-arm-is-holding-the-treasure/metadata.md",
-      "ready_at": "2026-12-29T18:21:50Z"
+      "ready_at": "2026-12-29T18:21:50Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/everybody-sneezed-except-donut",
@@ -5391,7 +5571,8 @@
       "size_bytes": 11399920,
       "sha256": "b70e7165c6deac6f24e6ba2b41726539d24555b18134eaa3207a8a1fb452f2ef",
       "metadata_path": "deliverables/snack-shift/everybody-sneezed-except-donut/metadata.md",
-      "ready_at": "2026-12-29T18:22:19Z"
+      "ready_at": "2026-12-29T18:22:19Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/the-snack-photo-booth-has-a-fifth-face",
@@ -5420,7 +5601,8 @@
       "size_bytes": 11578080,
       "sha256": "3bc17ea07e96730196ab2601d4d5e504719a6fcb46bdc3527cba26548d17cc95",
       "metadata_path": "deliverables/snack-shift/the-snack-photo-booth-has-a-fifth-face/metadata.md",
-      "ready_at": "2026-12-29T18:23:26Z"
+      "ready_at": "2026-12-29T18:23:26Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-pulled-the-plug",
@@ -5449,7 +5631,8 @@
       "size_bytes": 6765819,
       "sha256": "9d564afca367ed1fec3664f43663ce2cddac8cbcb2d4da91d34b1e902f84242c",
       "metadata_path": "deliverables/pip-in-orbit/pip-pulled-the-plug/metadata.md",
-      "ready_at": "2026-12-29T18:25:14Z"
+      "ready_at": "2026-12-29T18:25:14Z",
+      "uploader": "Claude"
     },
     {
       "id": "stream-after-hours/one-in-7-5-trillion",
@@ -5480,7 +5663,8 @@
       "size_bytes": 93887086,
       "sha256": "4ff6a338e8a953b450bf92347da0d46d931d3f2c90edf231f147054fc3a1c167",
       "metadata_path": "deliverables/stream-after-hours/one-in-7-5-trillion/metadata.md",
-      "ready_at": "2026-12-29T18:25:59Z"
+      "ready_at": "2026-12-29T18:25:59Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "reef-riddles/one-thing-changes-every-time",
@@ -5511,7 +5695,8 @@
       "size_bytes": 31622797,
       "sha256": "4ff08609b22e6449b23ed266da04ed2a456823b39b965ca249ddc07ea6b08a7b",
       "metadata_path": "deliverables/reef-riddles/one-thing-changes-every-time/metadata.md",
-      "ready_at": "2026-12-29T18:27:11Z"
+      "ready_at": "2026-12-29T18:27:11Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/the-robot-vacuum-wants-every-crumb",
@@ -5540,7 +5725,8 @@
       "size_bytes": 9088909,
       "sha256": "be6c7194c1d8bb058c301ca0c91b4ff473ddfd6f2129d4d388e01904e49b276e",
       "metadata_path": "deliverables/snack-shift/the-robot-vacuum-wants-every-crumb/metadata.md",
-      "ready_at": "2026-12-29T18:28:48Z"
+      "ready_at": "2026-12-29T18:28:48Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-shrank-the-spaceship-in-the-wash",
@@ -5570,7 +5756,8 @@
       "size_bytes": 17716663,
       "sha256": "9b7a5fae0de70cca723e8739eee29fb6f9e63ab17a724544f46aa5ff4fc3e2c4",
       "metadata_path": "deliverables/pip-in-orbit/pip-shrank-the-spaceship-in-the-wash/metadata.md",
-      "ready_at": "2026-12-29T18:29:12Z"
+      "ready_at": "2026-12-29T18:29:12Z",
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/hamster-hid-everything-in-his-cheeks",
@@ -5601,7 +5788,8 @@
       "size_bytes": 17263223,
       "sha256": "c1250ef65e88c445fb9e174e9b204eec461a0d2251f01219934f2f2343179685",
       "metadata_path": "deliverables/pocket-paws-cinema/hamster-hid-everything-in-his-cheeks/metadata.md",
-      "ready_at": "2026-12-29T18:29:21Z"
+      "ready_at": "2026-12-29T18:29:21Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/cookie-plugged-one-tiny-leak",
@@ -5631,7 +5819,8 @@
       "size_bytes": 12853830,
       "sha256": "b4ce2541485ee0ad55384ee9ef76c7ea1eaee5c4ea9e2bca37c2ffdd830ea31b",
       "metadata_path": "deliverables/snack-shift/cookie-plugged-one-tiny-leak/metadata.md",
-      "ready_at": "2026-12-29T18:30:27Z"
+      "ready_at": "2026-12-29T18:30:27Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/the-shopping-cart-has-no-brakes",
@@ -5660,7 +5849,8 @@
       "size_bytes": 21490364,
       "sha256": "5b71e94a8ae0e29e29779cd8823d526546097b7cfd343a40dc25911d78121a14",
       "metadata_path": "deliverables/snack-shift/the-shopping-cart-has-no-brakes/metadata.md",
-      "ready_at": "2026-12-29T18:33:07Z"
+      "ready_at": "2026-12-29T18:33:07Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/candy-magnifying-glass",
@@ -5689,7 +5879,8 @@
       "size_bytes": 6805831,
       "sha256": "e98c87801031057a20b4773ca2c7749e37c5112796f1527fc584958ff1db2c1d",
       "metadata_path": "deliverables/snack-shift/candy-magnifying-glass/metadata.md",
-      "ready_at": "2026-12-29T18:34:02Z"
+      "ready_at": "2026-12-29T18:34:02Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pocket-paws-cinema/stick-does-not-fit-through-the-door",
@@ -5719,7 +5910,8 @@
       "size_bytes": 17952520,
       "sha256": "69dbda3897e78942b101df0bf13fcbd0c1a6a5ee7df29ceb6f4c9a6ab169350d",
       "metadata_path": "deliverables/pocket-paws-cinema/stick-does-not-fit-through-the-door/metadata.md",
-      "ready_at": "2026-12-29T18:35:30Z"
+      "ready_at": "2026-12-29T18:35:30Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-baked-a-cake-in-zero-gravity",
@@ -5750,7 +5942,8 @@
       "size_bytes": 17886212,
       "sha256": "280e4107532e8f1e8376efdb264062d4977bd8940cc6e251bdb2a289bf8686d6",
       "metadata_path": "deliverables/pip-in-orbit/pip-baked-a-cake-in-zero-gravity/metadata.md",
-      "ready_at": "2026-12-29T18:35:58Z"
+      "ready_at": "2026-12-29T18:35:58Z",
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/the-floor-is-lava-and-nobody-told-lemon",
@@ -5779,7 +5972,8 @@
       "size_bytes": 10525196,
       "sha256": "c630d887abeaa397c1a6518f3f1a1be812d4de6987ea8de4eab41808033a1151",
       "metadata_path": "deliverables/snack-shift/the-floor-is-lava-and-nobody-told-lemon/metadata.md",
-      "ready_at": "2026-12-29T18:36:29Z"
+      "ready_at": "2026-12-29T18:36:29Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "reaction-room-shorts/which-pink-donut-is-bigger",
@@ -5808,7 +6002,8 @@
       "size_bytes": 14821415,
       "sha256": "996e032960eed993e346f8820211a12898fa0f985127b954e331b78fd04c5922",
       "metadata_path": "deliverables/reaction-room-shorts/which-pink-donut-is-bigger/metadata.md",
-      "ready_at": "2026-12-29T18:36:36Z"
+      "ready_at": "2026-12-29T18:36:36Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/the-alarm-goes-off-if-anyone-moves",
@@ -5837,7 +6032,8 @@
       "size_bytes": 13840891,
       "sha256": "fa3680e4746555198331cdbaef2ae1ab1289345742d0333073faae1837727964",
       "metadata_path": "deliverables/snack-shift/the-alarm-goes-off-if-anyone-moves/metadata.md",
-      "ready_at": "2026-12-29T18:37:39Z"
+      "ready_at": "2026-12-29T18:37:39Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/the-echo-answered-pip-back",
@@ -5867,7 +6063,8 @@
       "size_bytes": 16982461,
       "sha256": "14e3188835d06133737519d7547eacbcea1c4edec84571c6eb0bcf95132900a8",
       "metadata_path": "deliverables/pip-in-orbit/the-echo-answered-pip-back/metadata.md",
-      "ready_at": "2026-12-29T18:39:02Z"
+      "ready_at": "2026-12-29T18:39:02Z",
+      "uploader": "Claude"
     },
     {
       "id": "argument-clinic/the-rooster-who-raises-the-sun",
@@ -5897,7 +6094,8 @@
       "size_bytes": 14716925,
       "sha256": "4d745b40e378ee674ceb0af6dd6cfac8a58831b3a1a11a54be5b3587bca690b7",
       "metadata_path": "deliverables/argument-clinic/the-rooster-who-raises-the-sun/metadata.md",
-      "ready_at": "2026-12-29T18:39:08Z"
+      "ready_at": "2026-12-29T18:39:08Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pocket-paws-cinema/goldfish-goes-for-a-walk",
@@ -5927,7 +6125,8 @@
       "size_bytes": 30980103,
       "sha256": "df81fa34fe6b9fb34ace262309b35b2d63edcddafc09c9904624edab04833faa",
       "metadata_path": "deliverables/pocket-paws-cinema/goldfish-goes-for-a-walk/metadata.md",
-      "ready_at": "2026-12-29T18:39:20Z"
+      "ready_at": "2026-12-29T18:39:20Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/this-tent-has-other-plans",
@@ -5957,7 +6156,8 @@
       "size_bytes": 9886970,
       "sha256": "3a1bbd25e5e0f63809d8d778bbedae01d3b6da190bd2f2cd818dfdb37897464e",
       "metadata_path": "deliverables/snack-shift/this-tent-has-other-plans/metadata.md",
-      "ready_at": "2026-12-29T18:39:59Z"
+      "ready_at": "2026-12-29T18:39:59Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "vertical-replay/fold-this-box-in-your-head",
@@ -5986,7 +6186,8 @@
       "size_bytes": 11693974,
       "sha256": "8e0d82bd170b14a622235ef11fe6fa86d4c7fca5059f06cb327630f8c3252b4c",
       "metadata_path": "deliverables/vertical-replay/fold-this-box-in-your-head/metadata.md",
-      "ready_at": "2026-12-29T23:02:48Z"
+      "ready_at": "2026-12-29T23:02:48Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/somebody-found-the-remote",
@@ -6015,7 +6216,8 @@
       "size_bytes": 9547191,
       "sha256": "a0f37d6afef1bfc244e620ed5d442eb661918e6be409fb01509ade88539ed526",
       "metadata_path": "deliverables/snack-shift/somebody-found-the-remote/metadata.md",
-      "ready_at": "2026-12-29T23:02:55Z"
+      "ready_at": "2026-12-29T23:02:55Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/the-paper-plane-is-fully-booked",
@@ -6044,7 +6246,8 @@
       "size_bytes": 14250012,
       "sha256": "2fc75e25e11a5a806c66b5b2e90e1449f4ad35f3b23b1fa9059c54f2dbae663e",
       "metadata_path": "deliverables/snack-shift/the-paper-plane-is-fully-booked/metadata.md",
-      "ready_at": "2026-12-29T23:03:10Z"
+      "ready_at": "2026-12-29T23:03:10Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "odd-scene-studio/the-painting-had-one-empty-chair",
@@ -6074,7 +6277,8 @@
       "size_bytes": 21587956,
       "sha256": "7e1cb56dd14ef45ef73a045660fc92c9ef89be826236ef8ea8f2c5b4367c8791",
       "metadata_path": "deliverables/odd-scene-studio/the-painting-had-one-empty-chair/metadata.md",
-      "ready_at": "2026-12-29T23:03:16Z"
+      "ready_at": "2026-12-29T23:03:16Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "checkpoint-chaos/the-flood-is-the-elevator",
@@ -6103,7 +6307,8 @@
       "size_bytes": 15388193,
       "sha256": "7848923007d6d9bcaa85382ed57e479797b2c9922623a9b57383c8c9b91f753f",
       "metadata_path": "deliverables/checkpoint-chaos/the-flood-is-the-elevator/metadata.md",
-      "ready_at": "2026-12-29T23:03:23Z"
+      "ready_at": "2026-12-29T23:03:23Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pocket-paws-cinema/duckling-picked-the-wrong-mom",
@@ -6133,7 +6338,8 @@
       "size_bytes": 23033713,
       "sha256": "fbd37c3f3832d73e2f6405f1eb1db2cc39ca5a441cb743dda47ace71f4e0a065",
       "metadata_path": "deliverables/pocket-paws-cinema/duckling-picked-the-wrong-mom/metadata.md",
-      "ready_at": "2026-12-29T23:03:35Z"
+      "ready_at": "2026-12-29T23:03:35Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/gummy-has-one-job-in-the-band",
@@ -6163,7 +6369,8 @@
       "size_bytes": 18371014,
       "sha256": "a37b4ffa45a1315dab68c16a392dcda9e241d1a1d7646e26fc3a4fc30f2bd79a",
       "metadata_path": "deliverables/snack-shift/gummy-has-one-job-in-the-band/metadata.md",
-      "ready_at": "2026-12-29T23:03:40Z"
+      "ready_at": "2026-12-29T23:03:40Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "snack-shift/the-fortune-cookie-is-always-right",
@@ -6192,7 +6399,8 @@
       "size_bytes": 12634789,
       "sha256": "708dbb25b1d77d261168ce11dacd7a18e4fd1aef4eeb6062a860b15459b508d0",
       "metadata_path": "deliverables/snack-shift/the-fortune-cookie-is-always-right/metadata.md",
-      "ready_at": "2026-12-29T23:03:56Z"
+      "ready_at": "2026-12-29T23:03:56Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/this-planet-is-ticklish",
@@ -6223,7 +6431,8 @@
       "size_bytes": 23470307,
       "sha256": "8727c755c0ee09993cc7f0260d431adb699dec12feff686d0245bf925de4ecd6",
       "metadata_path": "deliverables/pip-in-orbit/this-planet-is-ticklish/metadata.md",
-      "ready_at": "2026-12-29T23:04:00Z"
+      "ready_at": "2026-12-29T23:04:00Z",
+      "uploader": "Claude"
     },
     {
       "id": "bend-review/the-mirror-is-empty-dont-move-over-yet",
@@ -6253,7 +6462,8 @@
       "size_bytes": 14472528,
       "sha256": "7f659f7af9ee596b7775444a9425047f9491b95c5b13b3b85284fd02e92831f5",
       "metadata_path": "deliverables/bend-review/the-mirror-is-empty-dont-move-over-yet/metadata.md",
-      "ready_at": "2026-12-29T23:04:05Z"
+      "ready_at": "2026-12-29T23:04:05Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-built-a-robot-to-do-the-chores",
@@ -6283,7 +6493,8 @@
       "size_bytes": 19523402,
       "sha256": "626fec9eb65ed09ab801bfd023c355e14f3487acd0329813668ac34b29db8c8c",
       "metadata_path": "deliverables/pip-in-orbit/pip-built-a-robot-to-do-the-chores/metadata.md",
-      "ready_at": "2026-12-29T23:04:19Z"
+      "ready_at": "2026-12-29T23:04:19Z",
+      "uploader": "Claude"
     },
     {
       "id": "reef-riddles/whose-shadow-is-this",
@@ -6315,7 +6526,8 @@
       "size_bytes": 24992280,
       "sha256": "4ef2b1796b39fb19358bb0a1bc4a42aa8b70f83021dd69233dfa7eaa719f73b1",
       "metadata_path": "deliverables/reef-riddles/whose-shadow-is-this/metadata.md",
-      "ready_at": "2026-12-29T23:04:10Z"
+      "ready_at": "2026-12-29T23:04:10Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/the-moon-is-winning-at-hide-and-seek",
@@ -6346,7 +6558,8 @@
       "size_bytes": 21124371,
       "sha256": "4d88a18043b1d371a5804620f85079a57a8603f864d7a8bb6a62b7066b3410f7",
       "metadata_path": "deliverables/pip-in-orbit/the-moon-is-winning-at-hide-and-seek/metadata.md",
-      "ready_at": "2026-12-29T23:04:40Z"
+      "ready_at": "2026-12-29T23:04:40Z",
+      "uploader": "Claude"
     },
     {
       "id": "the-minute-brief/it-took-3-spacewalks-to-fix-the-space-stations-cooling",
@@ -6374,7 +6587,8 @@
       "size_bytes": 6064222,
       "sha256": "b5ae8f5a13d6b43159908c84ee99b7c709894ded7724861b2eee2e575ab2763a",
       "metadata_path": "deliverables/the-minute-brief/it-took-3-spacewalks-to-fix-the-space-stations-cooling/metadata.md",
-      "ready_at": "2026-12-29T23:04:58Z"
+      "ready_at": "2026-12-29T23:04:58Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "stream-after-hours/the-pixel-war",
@@ -6405,7 +6619,8 @@
       "size_bytes": 91465148,
       "sha256": "64876d882f7bdb49ba2df3ae4b1ad55d9a669b4a22cf71e9f0c42cf3527fab07",
       "metadata_path": "deliverables/stream-after-hours/the-pixel-war/metadata.md",
-      "ready_at": "2026-12-29T23:07:16Z"
+      "ready_at": "2026-12-29T23:07:16Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/pip-and-the-race-nobody-won",
@@ -6438,7 +6653,8 @@
       "size_bytes": 93570702,
       "sha256": "acc3dd0eaa39e0036cadc53f0d420cba8abebb1182c45f959ecaef63996a3086",
       "metadata_path": "deliverables/pip-in-orbit/pip-and-the-race-nobody-won/metadata.md",
-      "ready_at": "2026-12-29T23:33:28Z"
+      "ready_at": "2026-12-29T23:33:28Z",
+      "uploader": "Claude"
     }
   ],
   "uploaded": [
