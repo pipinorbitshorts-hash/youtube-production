@@ -160,6 +160,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Built a Snowman on a Hot Planet | Pip in Orbit | Short | Claude | Claimed | | |
 | Gravity Kept Changing Its Mind | Pip in Orbit | Short | Claude | Claimed | | |
 | The Tiny Cloud That Followed Pip Home | Pip in Orbit | Short | Claude | Claimed | | |
+| The Claw Keeps Missing Pip | Pip in Orbit | Short | Claude | Claimed | | |
 
 ### Statuses
 
