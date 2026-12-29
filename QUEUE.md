@@ -307,7 +307,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 3. Open the MP4 and check playback, captions, audio sync and the ending. Shorts are vertical and long videos are horizontal, with original or cleared media and audio.
 4. Run the tool's `ready` command, which checks the MP4, stores a copy for ChatGPT and sets the row to `Ready to upload`.
 
-ChatGPT handles uploads for now. Whoever uploads a video sets it to `Live` and adds the link.
+Claude uploads Pip in Orbit. ChatGPT uploads every other channel. Whoever uploads a video sets it to `Live` and adds the link.
 
 ## Channels
 
@@ -315,7 +315,7 @@ Every channel stays listed, even with no video in progress.
 
 | Channel | Handle | New uploads | Google account |
 |---|---|---|---|
-| Pip in Orbit | `@pipinorbiit` | Open | To confirm |
+| Pip in Orbit | `@pipinorbiit` | Open, uploaded by Claude | To confirm |
 | Snack Shift | `@SnackShiftShorts` | Open | To confirm |
 | Kitchen Physics | `@KitchenPhysicsExperiments` | Open | To confirm |
 | Game Show Blueprint | `@LudwigFormatFanReview` | Open | To confirm |

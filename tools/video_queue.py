@@ -80,7 +80,8 @@ class Queue:
             elif inside and not l.startswith("|"):
                 break
             elif inside and not c[0].startswith("---"):
-                self.channels[c[0]] = {"handle": c[1].strip("`"), "paused": "paused" in c[2].lower()}
+                self.channels[c[0]] = {"handle": c[1].strip("`"), "paused": "paused" in c[2].lower(),
+                                       "uploader": "Claude" if "by claude" in c[2].lower() else "ChatGPT"}
 
     def text(self):
         body = ["| " + " | ".join(r[c] for c in COLS) + " |" for r in self.rows]
@@ -130,6 +131,7 @@ def reconcile(q, data):
     """QUEUE.md wins: a row set to Live moves its video to `uploaded`."""
     for v in list(data["ready"]):
         v["upload_allowed"] = not q.channels.get(v["channel"], {}).get("paused", False)
+        v["uploader"] = q.channels.get(v["channel"], {}).get("uploader", "ChatGPT")
         for r in q.rows:
             if f"({v['metadata_path']})" in r["Notes"] or (
                     norm(r["Video"]) == norm(v["title"]) and r["Channel"] == v["channel"]):
