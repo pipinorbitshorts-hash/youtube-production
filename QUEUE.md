@@ -238,7 +238,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Nobody Knows Who Really Won This Twitch Record | Stream After Hours | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/nobody-knows-who-really-won-this-twitch-record-1cc6d6de.mp4), [details](deliverables/stream-after-hours/nobody-knows-who-really-won-this-twitch-record/metadata.md) |
 | Pip Pulled the Plug on a Planet | Pip in Orbit | Short | Claude | In production | | |
 | Candy Found a Magnifying Glass | Snack Shift | Short | Claude | In production | | |
-| Pip Sneezed and Broke the Sky | Pip in Orbit | Short | Claude | Claimed | | |
+| Pip Sneezed and Broke the Sky | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-sneezed-and-broke-the-sky-99798bb2.mp4), [details](deliverables/pip-in-orbit/pip-sneezed-and-broke-the-sky/metadata.md) |
 | The Rocket Was Afraid of Heights | Pip in Orbit | Short | Claude | Claimed | | |
 | The Balloon Will Not Let Go of Cookie 🎈🍪 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-balloon-will-not-let-go-of-cookie-809a1ffb.mp4), [details](deliverables/snack-shift/the-balloon-will-not-let-go-of-cookie/metadata.md). Sound checked by levels and timing, not by ear |
 | Everybody Sneezed Except Donut | Snack Shift | Short | Claude | Claimed | | |

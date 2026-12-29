@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:20:08Z",
+  "updated_at": "2026-12-29T18:20:20Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5413,6 +5413,38 @@
       "sha256": "809a1ffb6a53c346e606181bc58ec489d1042bc026c0881e7398d5aab4131570",
       "metadata_path": "deliverables/snack-shift/the-balloon-will-not-let-go-of-cookie/metadata.md",
       "ready_at": "2026-12-29T18:20:07Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-sneezed-and-broke-the-sky",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Sneezed and Broke the Sky",
+      "description": "One sneeze, and every star in the sky lands on the ground.\nPip tries to put them back from memory.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "sneeze",
+        "stars",
+        "constellation",
+        "robot",
+        "space",
+        "animation",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-sneezed-and-broke-the-sky.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-sneezed-and-broke-the-sky-99798bb2.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-sneezed-and-broke-the-sky.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-sneezed-and-broke-the-sky-thumbnail-6fbc9976.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 17115729,
+      "sha256": "99798bb2aca1352e168a443b8bd10073711735811b7e204d276bff5f71f3339a",
+      "metadata_path": "deliverables/pip-in-orbit/pip-sneezed-and-broke-the-sky/metadata.md",
+      "ready_at": "2026-12-29T18:20:19Z"
     }
   ],
   "uploaded": [
