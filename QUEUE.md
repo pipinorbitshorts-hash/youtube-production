@@ -60,7 +60,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Gummy Lost Every Round to the Toaster 🍞 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/gummy-vs-the-toaster-fff34ea1.mp4), [details](deliverables/snack-shift/gummy-vs-the-toaster/metadata.md) |
 | One Kernel Refused to Pop 🍿 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/one-kernel-refused-to-pop-9af56ec9.mp4), [details](deliverables/snack-shift/one-kernel-refused-to-pop/metadata.md) |
 | Nobody Stand Near the Shaken Soda 🥤 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/nobody-stand-near-the-shaken-soda-e2b69399.mp4), [details](deliverables/snack-shift/nobody-stand-near-the-shaken-soda/metadata.md) |
-| Donut Went Looking for Its Middle | Snack Shift | Short | Claude | Claimed | | |
+| Donut Went Looking for Its Middle | Snack Shift | Short | Claude | In production | | |
 | Choco Sat in the Sun Too Long | Snack Shift | Short | Claude | Claimed | | |
 | Six Faults on Station Nine | Orbit Repair Live | Long, 15+ min | Claude | Claimed | | |
 | The Dog Taught Him to Fetch | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-dog-taught-him-to-fetch-da736316.mp4), [details](deliverables/pocket-paws-cinema/the-dog-taught-him-to-fetch/metadata.md) |
