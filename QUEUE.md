@@ -177,6 +177,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | He Broke His Neck on This Stunt and Finished the Scene | Worth a Watch | Short | Claude | Claimed | | |
 | 435,000 People Watched This Stream. The Number Is Missing Something. | The Context Cut | Short | Claude | Claimed | | |
 | Goal or No Goal? The Camera Is Lying to You. | Clip Court | Short | Claude | Claimed | | |
+| Grandma's Great Escape | Snack Shift | Long, 15+ min | Claude | Claimed | | Long story 4: a rescue from the cookie jar, and a sunrise. |
 
 ### Statuses
 
