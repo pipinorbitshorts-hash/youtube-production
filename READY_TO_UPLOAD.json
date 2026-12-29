@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:22:58Z",
+  "updated_at": "2026-12-29T09:23:59Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1834,6 +1834,35 @@
       "sha256": "842604c6bd780b68c58e15e94b21918af5bb863e4f9743594f6f25b45e850f31",
       "metadata_path": "deliverables/bend-review/the-truck-was-hidden-its-shadow-was-not/metadata.md",
       "ready_at": "2026-12-29T09:22:57Z"
+    },
+    {
+      "id": "pip-in-orbit/pizza-to-the-moon",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pizza to the Moon: 30 Minutes or It's Free 🍕🌙 #Shorts",
+      "description": "Pizza to the Moon: 30 minutes or it's free. Pip has the timer running, the courier has 20 seconds, and somebody already opened the box.\n\nPip in Orbit: small robot, big Moon, very normal problems.\n\nOriginal animation, music and sound effects.\n\n#animation #space #shorts",
+      "tags": [
+        "pip in orbit",
+        "animation",
+        "space",
+        "pizza",
+        "moon",
+        "robot"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pizza-to-the-moon.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pizza-to-the-moon-2c77885e.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pizza-to-the-moon.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pizza-to-the-moon-thumbnail-22a3cc11.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6709700,
+      "sha256": "2c77885ec35b310fc2d1781ef8b6b4b04033125cc792fcda7b46fd2b9b1f97c8",
+      "metadata_path": "deliverables/pip-in-orbit/pizza-to-the-moon/metadata.md",
+      "ready_at": "2026-12-29T09:23:59Z"
     }
   ],
   "uploaded": [],

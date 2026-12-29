@@ -109,7 +109,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Don't Jump at This Gap | Checkpoint Chaos | Short | Claude | Claimed | | |
 | One of These Parked Cars Is About to Move | Bend Review | Short | Claude | Claimed | | |
 | They Buttered Both Sides of the Toast 🍞🧈 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/butter-both-sides-c9d692eb.mp4), [details](deliverables/snack-shift/butter-both-sides/metadata.md). Sound checked by levels and timing, not by ear. |
-| Pizza to the Moon: 30 Minutes or It's Free | Pip in Orbit | Short | Claude | In production | | |
+| Pizza to the Moon: 30 Minutes or It's Free 🍕🌙 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pizza-to-the-moon-2c77885e.mp4), [details](deliverables/pip-in-orbit/pizza-to-the-moon/metadata.md). Sound checked by levels and timing, not by ear. |
 | The Claw Keeps Picking Cookie | Snack Shift | Short | Claude | Claimed | | |
 | Juice Is Terrible at Hide and Seek | Snack Shift | Short | Claude | Claimed | | |
 | Baguette Won't Fit in the Photo | Snack Shift | Short | Claude | Claimed | | |
