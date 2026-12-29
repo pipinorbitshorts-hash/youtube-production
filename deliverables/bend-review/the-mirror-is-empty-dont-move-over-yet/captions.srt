@@ -1,0 +1,47 @@
+1
+00:00:00,350 --> 00:00:02,444
+Your mirror is empty.
+Don't move over yet.
+
+2
+00:00:02,844 --> 00:00:05,254
+You want the left lane.
+Mirror: nothing
+
+3
+00:00:05,604 --> 00:00:07,894
+But 2 seconds ago…
+a motorbike
+
+4
+00:00:08,244 --> 00:00:09,373
+Freeze!
+Where did it go?
+
+5
+00:00:13,073 --> 00:00:14,000
+Right beside you.
+
+6
+00:00:14,500 --> 00:00:16,937
+The mirror sees behind.
+Your eyes see ahead.
+
+7
+00:00:17,287 --> 00:00:20,088
+This gap: nobody.
+The blind spot
+
+8
+00:00:20,438 --> 00:00:22,761
+One look over your
+shoulder
+
+9
+00:00:23,111 --> 00:00:25,486
+Things don't vanish from
+mirrors. They get closer.
+
+10
+00:00:25,986 --> 00:00:27,127
+Let him by. Then go.

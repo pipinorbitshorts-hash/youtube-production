@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T23:04:05Z",
+  "updated_at": "2026-12-29T23:04:09Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -6252,6 +6252,36 @@
       "sha256": "8727c755c0ee09993cc7f0260d431adb699dec12feff686d0245bf925de4ecd6",
       "metadata_path": "deliverables/pip-in-orbit/this-planet-is-ticklish/metadata.md",
       "ready_at": "2026-12-29T23:04:00Z"
+    },
+    {
+      "id": "bend-review/the-mirror-is-empty-dont-move-over-yet",
+      "channel": "Bend Review",
+      "handle": "@BendReviewDashcam",
+      "format": "Short",
+      "title": "The Mirror Is EMPTY. Don't Move Over Yet.",
+      "description": "The mirror shows an empty lane. Two seconds ago there was a motorbike in it. Where did it go?\n\nThis is an original driving simulation, not real dashcam footage. Nobody is hurt. The size of a blind spot depends on the car and on how the mirrors are set.\n\n#driving #roadsafety #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "blind spot",
+        "lane change",
+        "motorcycle safety",
+        "hazard perception",
+        "road safety",
+        "simulation",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "mirror_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/the-mirror-is-empty-dont-move-over-yet-7f659f7a.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/the-mirror-is-empty-dont-move-over-yet-thumbnail-ed4bec08.jpg",
+      "duration_seconds": 30.1,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14472528,
+      "sha256": "7f659f7af9ee596b7775444a9425047f9491b95c5b13b3b85284fd02e92831f5",
+      "metadata_path": "deliverables/bend-review/the-mirror-is-empty-dont-move-over-yet/metadata.md",
+      "ready_at": "2026-12-29T23:04:05Z"
     }
   ],
   "uploaded": [
