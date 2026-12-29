@@ -1,0 +1,1615 @@
+1
+00:00:00,000 --> 00:00:00,963
+Gus: Heads. Heads again.
+
+2
+00:00:00,963 --> 00:00:02,973
+Gus: I'm telling you, this is a lucky coin.
+
+3
+00:00:03,023 --> 00:00:04,538
+Vee: How many flips is that?
+
+4
+00:00:04,588 --> 00:00:05,820
+Gus: Three hundred and five.
+
+5
+00:00:05,820 --> 00:00:08,351
+Gus: And two hundred and eleven of them were heads.
+
+6
+00:00:08,601 --> 00:00:11,870
+Vee: Gus. A fair coin should give you about a hundred and fifty.
+
+7
+00:00:11,920 --> 00:00:13,042
+Gus: I know! Lucky!
+
+8
+00:00:13,392 --> 00:00:16,885
+Vee: In twenty twenty, a very famous streamer had exactly that.
+
+9
+00:00:16,885 --> 00:00:20,435
+Vee: Two hundred and eleven out of three hundred and five, live,
+
+10
+00:00:20,435 --> 00:00:22,149
+Vee: in front of everybody.
+
+11
+00:00:22,199 --> 00:00:24,142
+Vee: Then some people did the maths.
+
+12
+00:00:29,092 --> 00:00:30,676
+Vee: October, twenty twenty.
+
+13
+00:00:30,676 --> 00:00:34,315
+Vee: A streamer called Dream is racing through Minecraft, live.
+
+14
+00:00:34,315 --> 00:00:38,086
+Vee: The goal is to finish the whole game as fast as you can.
+
+15
+00:00:38,136 --> 00:00:40,811
+Vee: One of those runs takes about nineteen minutes.
+
+16
+00:00:40,811 --> 00:00:44,156
+Vee: When it's sent in, it's the fifth fastest in the world.
+
+17
+00:00:44,206 --> 00:00:45,034
+Gus: Nineteen minutes?
+
+18
+00:00:45,034 --> 00:00:46,705
+Gus: I'd still be looking for a tree.
+
+19
+00:00:46,955 --> 00:00:48,569
+Vee: Here's what matters for us.
+
+20
+00:00:48,569 --> 00:00:50,653
+Vee: To finish, you need two ingredients,
+
+21
+00:00:50,653 --> 00:00:53,507
+Vee: and the game hands both of them out by chance.
+
+22
+00:00:53,557 --> 00:00:54,820
+Vee: The first is a pearl.
+
+23
+00:00:54,820 --> 00:00:56,385
+Vee: You throw gold at a trader,
+
+24
+00:00:56,385 --> 00:00:58,456
+Vee: and the trader throws something back.
+
+25
+00:00:58,456 --> 00:01:00,171
+Vee: Nearly always, it's junk.
+
+26
+00:01:00,221 --> 00:01:02,309
+Vee: The chance of a pearl is twenty in four
+
+27
+00:01:02,309 --> 00:01:03,718
+Vee: hundred and twenty-three.
+
+28
+00:01:03,718 --> 00:01:05,522
+Vee: A little under five percent.
+
+29
+00:01:05,772 --> 00:01:07,120
+Vee: The second is a rod.
+
+30
+00:01:07,120 --> 00:01:10,545
+Vee: You beat a fiery monster, and half the time it drops one.
+
+31
+00:01:10,545 --> 00:01:12,087
+Vee: That's a coin flip.
+
+32
+00:01:12,337 --> 00:01:13,620
+Gus: So I could be brilliant,
+
+33
+00:01:13,620 --> 00:01:16,023
+Gus: and lose because the trader gave me gravel?
+
+34
+00:01:16,073 --> 00:01:17,088
+Vee: All the time.
+
+35
+00:01:17,088 --> 00:01:20,432
+Vee: A fast run is a good player who also gets good luck.
+
+36
+00:01:20,432 --> 00:01:24,324
+Vee: That's why people start over, again and again, for hours.
+
+37
+00:01:24,374 --> 00:01:27,582
+Vee: So nobody's surprised when a record run looks lucky.
+
+38
+00:01:27,582 --> 00:01:28,556
+Vee: It has to be.
+
+39
+00:01:28,556 --> 00:01:31,269
+Vee: The question is how lucky is too lucky.
+
+40
+00:01:31,719 --> 00:01:34,008
+Vee: And we're bad at judging that by eye.
+
+41
+00:01:34,008 --> 00:01:35,347
+Vee: Here, I'll show you.
+
+42
+00:01:35,347 --> 00:01:36,966
+Vee: Two rows of twenty flips.
+
+43
+00:01:36,966 --> 00:01:38,641
+Vee: One came from a real coin.
+
+44
+00:01:38,641 --> 00:01:41,012
+Vee: The other, I asked Gus to make up.
+
+45
+00:01:41,062 --> 00:01:42,136
+Vee: Which one's real?
+
+46
+00:01:42,136 --> 00:01:43,359
+Vee: Top, or bottom?
+
+47
+00:01:48,309 --> 00:01:49,349
+Vee: It's the top one.
+
+48
+00:01:49,349 --> 00:01:51,432
+Vee: The one with five heads in a row.
+
+49
+00:01:51,482 --> 00:01:53,203
+Gus: I put in some twos and a three.
+
+50
+00:01:53,203 --> 00:01:54,829
+Gus: I didn't dare do a five.
+
+51
+00:01:54,879 --> 00:01:57,853
+Vee: Nobody does. But flip a real coin twenty times,
+
+52
+00:01:57,853 --> 00:02:01,526
+Vee: and you'll get five the same in a row nearly half the time.
+
+53
+00:02:01,526 --> 00:02:04,283
+Vee: Real luck is lumpier than people think.
+
+54
+00:02:04,333 --> 00:02:06,872
+Vee: So a lucky streak on its own proves nothing.
+
+55
+00:02:06,872 --> 00:02:10,084
+Vee: You have to count everything, the bad luck included.
+
+56
+00:02:10,434 --> 00:02:13,046
+Vee: Viewers noticed that the drops looked generous.
+
+57
+00:02:13,046 --> 00:02:16,427
+Vee: So the volunteers who check the runs went back to the streams,
+
+58
+00:02:16,427 --> 00:02:17,496
+Vee: and counted.
+
+59
+00:02:17,546 --> 00:02:19,590
+Vee: They looked at six streams in a row.
+
+60
+00:02:19,590 --> 00:02:21,629
+Vee: Every trade, and every monster.
+
+61
+00:02:21,779 --> 00:02:23,705
+Vee: Two hundred and sixty-two trades.
+
+62
+00:02:23,705 --> 00:02:25,880
+Vee: You'd expect about twelve pearls.
+
+63
+00:02:25,930 --> 00:02:26,932
+Gus: And he got?
+
+64
+00:02:27,382 --> 00:02:28,441
+Vee: Forty-two.
+
+65
+00:02:29,191 --> 00:02:31,114
+Vee: Three hundred and five monsters.
+
+66
+00:02:31,114 --> 00:02:34,141
+Vee: You'd expect about a hundred and fifty-two rods.
+
+67
+00:02:34,191 --> 00:02:36,070
+Vee: He got two hundred and eleven.
+
+68
+00:02:36,620 --> 00:02:37,471
+Gus: That's my coin!
+
+69
+00:02:37,471 --> 00:02:38,930
+Gus: That's exactly my coin.
+
+70
+00:02:38,980 --> 00:02:40,288
+Vee: It is exactly your coin.
+
+71
+00:02:40,288 --> 00:02:42,033
+Vee: We'll get back to your coin.
+
+72
+00:02:42,383 --> 00:02:45,042
+Vee: They did the same count for other top players.
+
+73
+00:02:45,042 --> 00:02:47,701
+Vee: Here's what that looks like with pretend ones.
+
+74
+00:02:47,701 --> 00:02:48,924
+Vee: The more you trade,
+
+75
+00:02:48,924 --> 00:02:51,779
+Vee: the closer everybody gets to the real chance.
+
+76
+00:02:51,829 --> 00:02:53,283
+Gus: That one's wobbling about.
+
+77
+00:02:53,333 --> 00:02:55,279
+Vee: At the start, everybody wobbles.
+
+78
+00:02:55,279 --> 00:02:57,604
+Vee: After five trades, anything can happen.
+
+79
+00:02:57,604 --> 00:03:00,882
+Vee: After two hundred, the wobble should be nearly gone.
+
+80
+00:03:01,032 --> 00:03:02,427
+Vee: Dream finished up here.
+
+81
+00:03:02,427 --> 00:03:04,649
+Vee: After two hundred and sixty-two trades,
+
+82
+00:03:04,649 --> 00:03:07,586
+Vee: he was at more than three times the normal rate.
+
+83
+00:03:08,036 --> 00:03:09,221
+Gus: Does it matter that much?
+
+84
+00:03:09,221 --> 00:03:10,573
+Gus: It's only a few pearls.
+
+85
+00:03:10,623 --> 00:03:11,679
+Vee: It matters a lot.
+
+86
+00:03:11,679 --> 00:03:13,339
+Vee: Say you need two good trades,
+
+87
+00:03:13,339 --> 00:03:15,952
+Vee: and you've only got enough gold for twenty.
+
+88
+00:03:16,002 --> 00:03:17,169
+Vee: At the normal rate,
+
+89
+00:03:17,169 --> 00:03:19,654
+Vee: you'd manage it in about one run out of four.
+
+90
+00:03:19,654 --> 00:03:23,049
+Vee: The other three, you've lost before you've really started.
+
+91
+00:03:23,199 --> 00:03:24,599
+Vee: At the rate he was getting,
+
+92
+00:03:24,599 --> 00:03:26,836
+Vee: it'd be more than eight runs out of ten.
+
+93
+00:03:26,986 --> 00:03:28,073
+Gus: So you're not quicker.
+
+94
+00:03:28,073 --> 00:03:30,080
+Gus: You just get far more goes that count.
+
+95
+00:03:30,130 --> 00:03:31,381
+Vee: That's it exactly.
+
+96
+00:03:31,381 --> 00:03:33,258
+Vee: Nobody has to run any faster.
+
+97
+00:03:33,258 --> 00:03:35,727
+Vee: The bad runs simply stop happening.
+
+98
+00:03:36,177 --> 00:03:38,386
+Vee: So let's find out how strange that is.
+
+99
+00:03:38,386 --> 00:03:40,964
+Vee: We'll flip three hundred and five fair coins,
+
+100
+00:03:40,964 --> 00:03:42,226
+Vee: and count the heads.
+
+101
+00:03:42,226 --> 00:03:43,476
+Vee: That's one try.
+
+102
+00:03:43,526 --> 00:03:44,829
+Vee: Then we do it again.
+
+103
+00:03:44,829 --> 00:03:47,142
+Vee: Every try drops a dot on the pile.
+
+104
+00:03:48,492 --> 00:03:50,564
+Vee: Most of them land near the middle.
+
+105
+00:03:50,564 --> 00:03:51,872
+Vee: A hundred and forty.
+
+106
+00:03:51,872 --> 00:03:53,180
+Vee: A hundred and sixty.
+
+107
+00:03:53,180 --> 00:03:56,178
+Vee: Once in a while you see a hundred and seventy-five,
+
+108
+00:03:56,178 --> 00:03:57,955
+Vee: and it feels like magic.
+
+109
+00:03:58,105 --> 00:03:59,645
+Gus: Where's two hundred and eleven?
+
+110
+00:03:59,695 --> 00:04:00,637
+Vee: Over here.
+
+111
+00:04:01,787 --> 00:04:05,063
+Vee: So how many tries would you need before you saw it once?
+
+112
+00:04:05,063 --> 00:04:06,482
+Vee: A thousand? A million?
+
+113
+00:04:06,482 --> 00:04:08,042
+Vee: A billion? Pick one.
+
+114
+00:04:13,092 --> 00:04:14,691
+Vee: We ran it on a computer.
+
+115
+00:04:14,691 --> 00:04:15,720
+Vee: Not a formula.
+
+116
+00:04:15,720 --> 00:04:18,804
+Vee: Real coin flips, three hundred and five at a time,
+
+117
+00:04:18,804 --> 00:04:20,483
+Vee: thirty billion times.
+
+118
+00:04:20,533 --> 00:04:21,592
+Gus: Thirty billion?
+
+119
+00:04:21,642 --> 00:04:23,213
+Vee: It took about eight minutes.
+
+120
+00:04:23,213 --> 00:04:24,980
+Vee: And out of thirty billion tries,
+
+121
+00:04:24,980 --> 00:04:27,881
+Vee: two hundred and eleven heads or more came up once.
+
+122
+00:04:28,531 --> 00:04:29,687
+Gus: So it can happen!
+
+123
+00:04:29,737 --> 00:04:31,553
+Vee: Once. And we were lucky to get it.
+
+124
+00:04:31,553 --> 00:04:33,416
+Vee: The sums say you'd usually wait for
+
+125
+00:04:33,416 --> 00:04:35,195
+Vee: more than a hundred billion.
+
+126
+00:04:35,545 --> 00:04:37,036
+Vee: Then we did the pearls.
+
+127
+00:04:37,036 --> 00:04:39,632
+Vee: Two hundred and sixty-two trades at a time,
+
+128
+00:04:39,632 --> 00:04:41,124
+Vee: ten billion times over.
+
+129
+00:04:41,124 --> 00:04:42,781
+Vee: Our best was forty pearls.
+
+130
+00:04:42,781 --> 00:04:44,191
+Vee: He had forty-two.
+
+131
+00:04:44,441 --> 00:04:46,818
+Vee: And remember, those are two separate piles.
+
+132
+00:04:46,818 --> 00:04:48,941
+Vee: He was at the far end of both of them,
+
+133
+00:04:48,941 --> 00:04:50,607
+Vee: in the same six streams.
+
+134
+00:04:51,057 --> 00:04:52,978
+Gus: Could the game's own dice be broken?
+
+135
+00:04:52,978 --> 00:04:54,476
+Gus: For everybody, I mean.
+
+136
+00:04:54,526 --> 00:04:56,944
+Vee: Good question, and the report asked it too.
+
+137
+00:04:56,944 --> 00:04:59,928
+Vee: It went through how the game makes its random numbers,
+
+138
+00:04:59,928 --> 00:05:02,287
+Vee: and found nothing that would do this.
+
+139
+00:05:02,337 --> 00:05:05,636
+Vee: And if the dice were broken, they'd be broken for everybody.
+
+140
+00:05:05,636 --> 00:05:08,308
+Vee: The other runners were using the same game.
+
+141
+00:05:08,658 --> 00:05:09,391
+Gus: So that's it.
+
+142
+00:05:09,391 --> 00:05:10,253
+Gus: It's impossible.
+
+143
+00:05:10,253 --> 00:05:11,193
+Gus: Case closed.
+
+144
+00:05:11,243 --> 00:05:13,315
+Vee: Not yet. This is the part I love.
+
+145
+00:05:13,315 --> 00:05:16,897
+Vee: The people checking the run wrote a twenty-nine page report,
+
+146
+00:05:16,897 --> 00:05:20,394
+Vee: and they spent a lot of it arguing for the other side.
+
+147
+00:05:20,444 --> 00:05:22,818
+Vee: Because there are at least four good ways to
+
+148
+00:05:22,818 --> 00:05:24,598
+Vee: make ordinary luck look amazing.
+
+149
+00:05:24,598 --> 00:05:25,586
+Vee: Let's play them.
+
+150
+00:05:25,586 --> 00:05:26,875
+Vee: You be the cheat.
+
+151
+00:05:27,025 --> 00:05:27,947
+Gus: Happily.
+
+152
+00:05:28,197 --> 00:05:29,914
+Vee: One. Paint the target afterwards.
+
+153
+00:05:29,914 --> 00:05:31,602
+Vee: Throw your darts at a wall.
+
+154
+00:05:33,152 --> 00:05:35,539
+Vee: Now draw the target around the best bunch.
+
+155
+00:05:36,489 --> 00:05:37,162
+Gus: Look at that.
+
+156
+00:05:37,162 --> 00:05:38,085
+Gus: I'm a genius.
+
+157
+00:05:38,135 --> 00:05:40,086
+Vee: Dream had streamed eleven times,
+
+158
+00:05:40,086 --> 00:05:42,849
+Vee: and people had looked hardest at the lucky six.
+
+159
+00:05:42,849 --> 00:05:45,396
+Vee: So the report counted every possible run of
+
+160
+00:05:45,396 --> 00:05:47,292
+Vee: streams they could have picked,
+
+161
+00:05:47,292 --> 00:05:50,523
+Vee: sixty-six of them, and marked the odds down for it.
+
+162
+00:05:50,873 --> 00:05:53,282
+Vee: Two. Forget to mention the other people.
+
+163
+00:05:53,282 --> 00:05:54,707
+Vee: If you flip ten coins,
+
+164
+00:05:54,707 --> 00:05:57,695
+Vee: ten heads in a row is about one in a thousand.
+
+165
+00:05:57,745 --> 00:06:01,125
+Vee: But if a thousand people try it, somebody probably does it.
+
+166
+00:06:01,125 --> 00:06:03,789
+Vee: And that's the only one who gets a video.
+
+167
+00:06:04,039 --> 00:06:06,591
+Gus: The other nine hundred and ninety-nine went home.
+
+168
+00:06:06,641 --> 00:06:09,017
+Vee: So the report pretended there were a thousand
+
+169
+00:06:09,017 --> 00:06:11,345
+Vee: streamers this lucky could have happened to,
+
+170
+00:06:11,345 --> 00:06:13,293
+Vee: and marked the odds down again.
+
+171
+00:06:13,643 --> 00:06:15,286
+Vee: Three. Leave when you're winning.
+
+172
+00:06:15,286 --> 00:06:16,841
+Vee: Gus, you're trading for pearls.
+
+173
+00:06:16,841 --> 00:06:18,024
+Vee: When do you stop?
+
+174
+00:06:18,074 --> 00:06:19,394
+Gus: When I've got my pearls.
+
+175
+00:06:19,394 --> 00:06:20,304
+Gus: Obviously.
+
+176
+00:06:20,354 --> 00:06:22,378
+Vee: Right. So every session ends on a win.
+
+177
+00:06:22,378 --> 00:06:25,134
+Vee: Doesn't that make you look luckier than you are?
+
+178
+00:06:25,284 --> 00:06:27,459
+Gus: It must do. I always finish on a high.
+
+179
+00:06:27,509 --> 00:06:29,110
+Vee: That's what I thought, too.
+
+180
+00:06:29,110 --> 00:06:30,091
+Vee: So we tried it.
+
+181
+00:06:30,091 --> 00:06:32,104
+Vee: A hundred thousand pretend players.
+
+182
+00:06:32,104 --> 00:06:35,512
+Vee: Everybody quits as soon as they've got two pearls, comes back,
+
+183
+00:06:35,512 --> 00:06:36,648
+Vee: and does it again,
+
+184
+00:06:36,648 --> 00:06:40,254
+Vee: until they've made at least two hundred and sixty-two trades.
+
+185
+00:06:40,304 --> 00:06:42,912
+Vee: The real chance is four point seven percent.
+
+186
+00:06:42,912 --> 00:06:46,531
+Vee: The players who always quit on a win got four point eight.
+
+187
+00:06:46,881 --> 00:06:48,245
+Gus: That's hardly anything.
+
+188
+00:06:48,295 --> 00:06:50,308
+Vee: Because the next session starts right
+
+189
+00:06:50,308 --> 00:06:51,830
+Vee: where the last one stopped.
+
+190
+00:06:51,830 --> 00:06:54,237
+Vee: The trader doesn't know that you had a break.
+
+191
+00:06:54,237 --> 00:06:56,844
+Vee: You only get a boost from the very last win.
+
+192
+00:06:56,894 --> 00:06:58,378
+Vee: It's small, but it's real.
+
+193
+00:06:58,378 --> 00:07:00,607
+Vee: So the report took that off as well.
+
+194
+00:07:00,957 --> 00:07:04,194
+Vee: And four. Look at everything, and only report the weird bit.
+
+195
+00:07:04,194 --> 00:07:06,369
+Vee: If he'd been lucky with something else,
+
+196
+00:07:06,369 --> 00:07:08,592
+Vee: we'd be talking about that instead.
+
+197
+00:07:08,642 --> 00:07:10,950
+Vee: They allowed for ten different kinds of luck,
+
+198
+00:07:10,950 --> 00:07:13,023
+Vee: and every pair you could make from them.
+
+199
+00:07:13,023 --> 00:07:14,309
+Vee: Marked down again.
+
+200
+00:07:14,759 --> 00:07:15,881
+Vee: Quick one for you.
+
+201
+00:07:15,881 --> 00:07:19,093
+Vee: Which of those four discounts do you think was the biggest?
+
+202
+00:07:19,093 --> 00:07:21,795
+Vee: The streams, the other people, quitting on a win,
+
+203
+00:07:21,795 --> 00:07:23,523
+Vee: or the ten kinds of luck?
+
+204
+00:07:27,473 --> 00:07:28,860
+Vee: It's the other people.
+
+205
+00:07:28,860 --> 00:07:31,048
+Vee: That one alone made his pearls look a
+
+206
+00:07:31,048 --> 00:07:32,755
+Vee: thousand times less strange.
+
+207
+00:07:32,755 --> 00:07:34,836
+Vee: Quitting on a win was the smallest.
+
+208
+00:07:34,836 --> 00:07:37,700
+Vee: For the pearls, it only came to about double.
+
+209
+00:07:37,950 --> 00:07:39,502
+Gus: The one I was surest about.
+
+210
+00:07:39,852 --> 00:07:40,892
+Vee: So what's left?
+
+211
+00:07:40,892 --> 00:07:42,261
+Vee: Before the discounts,
+
+212
+00:07:42,261 --> 00:07:45,765
+Vee: the odds of doing both came out at one in twenty sextillion.
+
+213
+00:07:45,765 --> 00:07:48,151
+Vee: That's a two with twenty-two zeros.
+
+214
+00:07:48,401 --> 00:07:51,090
+Vee: After giving him every discount they could think of,
+
+215
+00:07:51,090 --> 00:07:53,453
+Vee: it was one in seven and a half trillion.
+
+216
+00:07:54,203 --> 00:07:56,283
+Vee: And notice what the discounts are for.
+
+217
+00:07:56,283 --> 00:07:59,403
+Vee: They're the report leaning as hard as it can in his favour.
+
+218
+00:07:59,403 --> 00:08:02,573
+Vee: If your case still stands up after you've pushed against it,
+
+219
+00:08:02,573 --> 00:08:03,962
+Vee: it's a strong case.
+
+220
+00:08:04,212 --> 00:08:05,373
+Gus: How big is that?
+
+221
+00:08:05,423 --> 00:08:08,134
+Vee: If you had one go every second, and never slept,
+
+222
+00:08:08,134 --> 00:08:10,323
+Vee: you'd expect to wait about two hundred
+
+223
+00:08:10,323 --> 00:08:12,085
+Vee: and forty thousand years.
+
+224
+00:08:12,635 --> 00:08:16,404
+Vee: Now, a careful bit, because nearly everybody gets this wrong.
+
+225
+00:08:16,454 --> 00:08:18,556
+Vee: One in seven and a half trillion is not
+
+226
+00:08:18,556 --> 00:08:20,468
+Vee: the chance that he's innocent.
+
+227
+00:08:20,818 --> 00:08:21,769
+Gus: It isn't?
+
+228
+00:08:21,819 --> 00:08:23,878
+Vee: No. It answers a different question.
+
+229
+00:08:23,878 --> 00:08:25,525
+Vee: If nothing had been changed,
+
+230
+00:08:25,525 --> 00:08:27,988
+Vee: how often would you see luck like this?
+
+231
+00:08:28,038 --> 00:08:29,433
+Vee: Think about the lottery.
+
+232
+00:08:29,433 --> 00:08:31,078
+Vee: The odds of winning are tiny.
+
+233
+00:08:31,078 --> 00:08:34,019
+Vee: But when somebody wins, you don't call the police.
+
+234
+00:08:34,069 --> 00:08:35,653
+Gus: Because somebody has to win.
+
+235
+00:08:35,703 --> 00:08:38,460
+Vee: And because cheating at the lottery is rarer still.
+
+236
+00:08:38,460 --> 00:08:40,616
+Vee: You always have to compare two stories,
+
+237
+00:08:40,616 --> 00:08:42,571
+Vee: and ask which one fits better.
+
+238
+00:08:42,721 --> 00:08:45,447
+Vee: Here, story one is that the game was normal,
+
+239
+00:08:45,447 --> 00:08:47,604
+Vee: and the luck was one in trillions.
+
+240
+00:08:47,604 --> 00:08:51,204
+Vee: Story two is that something had changed the drop rates.
+
+241
+00:08:51,254 --> 00:08:53,513
+Vee: Story two doesn't have to be likely.
+
+242
+00:08:53,513 --> 00:08:56,926
+Vee: It only has to be more likely than one in trillions.
+
+243
+00:08:57,276 --> 00:08:59,110
+Gus: How quickly would you spot it, though?
+
+244
+00:08:59,110 --> 00:09:00,801
+Gus: If my coin really was loaded?
+
+245
+00:09:00,851 --> 00:09:02,392
+Vee: Faster than you'd think.
+
+246
+00:09:02,392 --> 00:09:05,307
+Vee: Say it lands heads sixty-nine times in a hundred.
+
+247
+00:09:05,307 --> 00:09:07,507
+Vee: You can keep score after every flip.
+
+248
+00:09:07,507 --> 00:09:10,893
+Vee: How well does loaded fit, and how well does fair fit?
+
+249
+00:09:10,943 --> 00:09:12,546
+Vee: One flip tells you nothing.
+
+250
+00:09:12,546 --> 00:09:14,510
+Vee: Ten flips tell you almost nothing.
+
+251
+00:09:14,510 --> 00:09:17,139
+Vee: But the score keeps creeping the same way.
+
+252
+00:09:17,389 --> 00:09:18,210
+Vee: In our test,
+
+253
+00:09:18,210 --> 00:09:20,879
+Vee: it usually took about eighty flips before loaded
+
+254
+00:09:20,879 --> 00:09:23,440
+Vee: fitted a thousand times better than fair.
+
+255
+00:09:23,490 --> 00:09:25,181
+Gus: I did three hundred and five.
+
+256
+00:09:25,231 --> 00:09:26,128
+Vee: You did.
+
+257
+00:09:26,478 --> 00:09:28,097
+Vee: The report didn't hedge.
+
+258
+00:09:28,097 --> 00:09:28,791
+Vee: It said,
+
+259
+00:09:28,791 --> 00:09:32,433
+Vee: the only sensible conclusion is that the game was modified.
+
+260
+00:09:32,433 --> 00:09:34,996
+Vee: In December, the run was taken down.
+
+261
+00:09:35,446 --> 00:09:37,337
+Gus: Couldn't they just look at his computer?
+
+262
+00:09:37,387 --> 00:09:38,851
+Vee: That was a sore point.
+
+263
+00:09:38,851 --> 00:09:42,286
+Vee: By the time anybody asked, it was ten days after the run.
+
+264
+00:09:42,286 --> 00:09:45,834
+Vee: He did share his files, and a log of what had been running.
+
+265
+00:09:45,834 --> 00:09:48,086
+Vee: But a folder can change in ten days,
+
+266
+00:09:48,086 --> 00:09:51,602
+Vee: and nobody could prove that it had, or that it hadn't.
+
+267
+00:09:51,652 --> 00:09:54,623
+Vee: So the luck itself was the best evidence there was.
+
+268
+00:09:54,623 --> 00:09:57,736
+Vee: It had been recorded live, in front of everybody.
+
+269
+00:09:58,186 --> 00:09:59,995
+Vee: Dream said he hadn't cheated.
+
+270
+00:09:59,995 --> 00:10:01,914
+Vee: He made a video in his defence,
+
+271
+00:10:01,914 --> 00:10:04,492
+Vee: and he hired somebody for a second opinion,
+
+272
+00:10:04,492 --> 00:10:08,087
+Vee: someone described as an astrophysicist, who wasn't named.
+
+273
+00:10:08,137 --> 00:10:09,216
+Gus: Space maths!
+
+274
+00:10:09,266 --> 00:10:11,976
+Vee: The second opinion was nineteen pages long.
+
+275
+00:10:11,976 --> 00:10:14,572
+Vee: It said the first report was too extreme.
+
+276
+00:10:14,572 --> 00:10:17,225
+Vee: It put the odds between one in ten million
+
+277
+00:10:17,225 --> 00:10:19,378
+Vee: and one in a hundred million.
+
+278
+00:10:19,628 --> 00:10:21,847
+Vee: It also said that the first report hadn't
+
+279
+00:10:21,847 --> 00:10:23,672
+Vee: dealt with the quitting properly.
+
+280
+00:10:23,672 --> 00:10:26,930
+Vee: That's Gus's trick, stopping when you've got your pearls.
+
+281
+00:10:26,980 --> 00:10:28,618
+Gus: I'm in a scientific paper!
+
+282
+00:10:28,668 --> 00:10:31,918
+Vee: You are. But you saw how much that trick is really worth.
+
+283
+00:10:31,918 --> 00:10:35,204
+Vee: Four point seven percent turns into four point eight.
+
+284
+00:10:35,554 --> 00:10:37,436
+Gus: Hang on. That's his side's number?
+
+285
+00:10:37,486 --> 00:10:38,923
+Vee: That's his side's number.
+
+286
+00:10:39,373 --> 00:10:41,680
+Vee: And one in ten million is still a lot.
+
+287
+00:10:41,680 --> 00:10:44,702
+Vee: Think of ten million people, all playing for hours.
+
+288
+00:10:44,702 --> 00:10:47,698
+Vee: You'd expect one of them to get there by luck.
+
+289
+00:10:47,748 --> 00:10:51,276
+Vee: So the two sides were arguing about how impossible it was.
+
+290
+00:10:51,276 --> 00:10:54,200
+Vee: Nobody had found a way to make it ordinary.
+
+291
+00:10:54,650 --> 00:10:56,730
+Vee: So how did it get so much smaller?
+
+292
+00:10:56,730 --> 00:10:59,084
+Vee: Partly, by counting all eleven streams,
+
+293
+00:10:59,084 --> 00:11:00,976
+Vee: and not just the last six.
+
+294
+00:11:01,026 --> 00:11:01,877
+Gus: That seems fair.
+
+295
+00:11:01,877 --> 00:11:03,532
+Gus: More data's better, isn't it?
+
+296
+00:11:03,582 --> 00:11:05,684
+Vee: Usually. So here's one for you.
+
+297
+00:11:05,684 --> 00:11:06,946
+Vee: Gus has two dice.
+
+298
+00:11:06,946 --> 00:11:09,048
+Vee: One's normal, and one's loaded.
+
+299
+00:11:09,048 --> 00:11:11,571
+Vee: He rolls the normal one for five days.
+
+300
+00:11:11,571 --> 00:11:15,425
+Vee: Then he quietly swaps, and rolls the loaded one for six.
+
+301
+00:11:15,475 --> 00:11:16,718
+Vee: You want to catch him.
+
+302
+00:11:16,718 --> 00:11:19,263
+Vee: Should you average all eleven days together?
+
+303
+00:11:24,313 --> 00:11:26,967
+Vee: No. The honest days water down the loaded ones.
+
+304
+00:11:26,967 --> 00:11:28,684
+Vee: If something changed halfway,
+
+305
+00:11:28,684 --> 00:11:31,432
+Vee: you have to look at each side of the change.
+
+306
+00:11:31,682 --> 00:11:33,879
+Vee: And the report's authors said that they'd
+
+307
+00:11:33,879 --> 00:11:35,685
+Vee: looked at those six for a reason.
+
+308
+00:11:35,685 --> 00:11:38,859
+Vee: They were the six in a row after he'd come back from a break.
+
+309
+00:11:38,859 --> 00:11:42,087
+Vee: If anything had changed, that's when they thought it had.
+
+310
+00:11:42,437 --> 00:11:44,424
+Vee: For a while, that's where it stayed.
+
+311
+00:11:44,424 --> 00:11:45,766
+Vee: At the end of the year,
+
+312
+00:11:45,766 --> 00:11:48,051
+Vee: Dream said that he respected the decision,
+
+313
+00:11:48,051 --> 00:11:49,492
+Vee: but didn't agree with it.
+
+314
+00:11:49,492 --> 00:11:51,630
+Vee: And plenty of people believed him.
+
+315
+00:11:52,180 --> 00:11:54,126
+Vee: A lot of them made the same argument.
+
+316
+00:11:54,126 --> 00:11:55,739
+Vee: He's really good at this game.
+
+317
+00:11:55,739 --> 00:11:57,460
+Vee: Why would he need to cheat?
+
+318
+00:11:57,510 --> 00:11:58,802
+Gus: That's fair, isn't it?
+
+319
+00:11:58,852 --> 00:12:00,761
+Vee: It might tell you something about him.
+
+320
+00:12:00,761 --> 00:12:02,670
+Vee: It tells you nothing about the trader.
+
+321
+00:12:02,670 --> 00:12:04,534
+Vee: Being good at the game doesn't change
+
+322
+00:12:04,534 --> 00:12:06,148
+Vee: what comes out of the bag.
+
+323
+00:12:06,198 --> 00:12:08,354
+Vee: And it works the other way round as well.
+
+324
+00:12:08,354 --> 00:12:11,239
+Vee: The numbers never said that he was bad at the game.
+
+325
+00:12:11,689 --> 00:12:14,393
+Vee: Then, five months later, on the thirtieth of May,
+
+326
+00:12:14,393 --> 00:12:16,939
+Vee: twenty twenty-one, he posted a statement.
+
+327
+00:12:17,189 --> 00:12:18,993
+Vee: He said that the game he'd been playing
+
+328
+00:12:18,993 --> 00:12:20,418
+Vee: really had been changed.
+
+329
+00:12:21,168 --> 00:12:22,597
+Gus: So the maths was right.
+
+330
+00:12:22,647 --> 00:12:25,278
+Vee: The maths was right that something was loaded.
+
+331
+00:12:25,278 --> 00:12:26,856
+Vee: He makes challenge videos,
+
+332
+00:12:26,856 --> 00:12:29,960
+Vee: and for those he had a tool that raised the drop rates,
+
+333
+00:12:29,960 --> 00:12:32,314
+Vee: so that filming didn't take all day.
+
+334
+00:12:32,364 --> 00:12:33,346
+Vee: By his account,
+
+335
+00:12:33,346 --> 00:12:36,087
+Vee: the same change had ended up inside another tool,
+
+336
+00:12:36,087 --> 00:12:37,689
+Vee: one that he used to record.
+
+337
+00:12:37,689 --> 00:12:39,913
+Vee: So it was running during his speedruns,
+
+338
+00:12:39,913 --> 00:12:41,766
+Vee: and he says he didn't know.
+
+339
+00:12:42,016 --> 00:12:43,318
+Gus: What was it set to?
+
+340
+00:12:43,368 --> 00:12:45,376
+Vee: I haven't found an exact figure.
+
+341
+00:12:45,376 --> 00:12:47,105
+Vee: But you can work backwards.
+
+342
+00:12:47,105 --> 00:12:49,503
+Vee: The numbers that fit best are about one
+
+343
+00:12:49,503 --> 00:12:51,177
+Vee: pearl in every six trades,
+
+344
+00:12:51,177 --> 00:12:53,825
+Vee: and seven rods from every ten monsters.
+
+345
+00:12:54,175 --> 00:12:55,375
+Gus: Do you believe him?
+
+346
+00:12:55,425 --> 00:12:56,310
+Vee: I can't tell you.
+
+347
+00:12:56,310 --> 00:12:57,364
+Vee: And here's the thing.
+
+348
+00:12:57,364 --> 00:12:58,753
+Vee: Neither can the number.
+
+349
+00:12:59,103 --> 00:13:01,363
+Vee: Maths can tell you that the dice were loaded.
+
+350
+00:13:01,363 --> 00:13:03,042
+Vee: It can't tell you who knew.
+
+351
+00:13:03,992 --> 00:13:06,921
+Vee: His own log had said that nothing extra was loaded.
+
+352
+00:13:06,921 --> 00:13:10,046
+Vee: He says he found out later that the log was wrong.
+
+353
+00:13:10,296 --> 00:13:12,488
+Gus: So the numbers knew before the log did.
+
+354
+00:13:12,538 --> 00:13:14,421
+Vee: They did. And that's not magic.
+
+355
+00:13:14,421 --> 00:13:16,842
+Vee: The log only wrote down what it was told.
+
+356
+00:13:16,842 --> 00:13:19,566
+Vee: The drops were what the game actually did.
+
+357
+00:13:20,016 --> 00:13:21,001
+Vee: He did say this.
+
+358
+00:13:21,001 --> 00:13:23,067
+Vee: He'd wondered at the time whether that
+
+359
+00:13:23,067 --> 00:13:24,445
+Vee: tool could be a problem,
+
+360
+00:13:24,445 --> 00:13:25,724
+Vee: and he brushed it off.
+
+361
+00:13:25,724 --> 00:13:28,385
+Vee: He said he was sorry to anyone he'd let down.
+
+362
+00:13:28,435 --> 00:13:31,815
+Vee: His older runs came down as well, and he said that was fair.
+
+363
+00:13:31,815 --> 00:13:32,977
+Vee: And that same day,
+
+364
+00:13:32,977 --> 00:13:35,459
+Vee: he and one of the people who'd investigated
+
+365
+00:13:35,459 --> 00:13:37,769
+Vee: him said that they were cool again.
+
+366
+00:13:38,219 --> 00:13:40,007
+Vee: Which brings me back to your coin.
+
+367
+00:13:40,057 --> 00:13:41,246
+Gus: My lucky coin.
+
+368
+00:13:41,296 --> 00:13:42,553
+Vee: Where did you get it?
+
+369
+00:13:42,603 --> 00:13:43,845
+Gus: My uncle gave it to me.
+
+370
+00:13:43,845 --> 00:13:45,015
+Gus: He's a magician.
+
+371
+00:13:45,965 --> 00:13:46,727
+Gus: Oh.
+
+372
+00:13:47,277 --> 00:13:48,073
+Vee: Turn it over.
+
+373
+00:13:48,073 --> 00:13:49,307
+Vee: Look at the edge.
+
+374
+00:13:49,457 --> 00:13:50,685
+Gus: It's thicker on one side.
+
+375
+00:13:50,685 --> 00:13:52,629
+Gus: It's got a tiny little weight in it.
+
+376
+00:13:52,679 --> 00:13:53,934
+Vee: So did you cheat?
+
+377
+00:13:53,984 --> 00:13:55,190
+Gus: No! I didn't know!
+
+378
+00:13:55,240 --> 00:13:56,130
+Vee: I believe you.
+
+379
+00:13:56,130 --> 00:13:59,297
+Vee: But the two hundred and eleven heads still don't count.
+
+380
+00:13:59,547 --> 00:14:01,568
+Gus: So how do I test a coin properly?
+
+381
+00:14:01,618 --> 00:14:04,073
+Vee: Pick the number of flips before you start.
+
+382
+00:14:04,073 --> 00:14:06,687
+Vee: Count every single one, even the boring ones.
+
+383
+00:14:06,687 --> 00:14:09,072
+Vee: And let somebody else hold the coin.
+
+384
+00:14:09,222 --> 00:14:10,972
+Gus: That's all of your tricks, backwards.
+
+385
+00:14:11,022 --> 00:14:15,048
+Vee: It is. Every way of fooling yourself is also a way to check.
+
+386
+00:14:15,298 --> 00:14:17,156
+Gus: I'm going to have to ring my uncle.
+
+387
+00:14:17,156 --> 00:14:18,849
+Vee: That's the whole story, really.
+
+388
+00:14:18,849 --> 00:14:20,444
+Vee: You can be completely honest,
+
+389
+00:14:20,444 --> 00:14:22,580
+Vee: and still be holding a loaded coin.
+
+390
+00:14:22,630 --> 00:14:25,515
+Vee: So if your luck ever gets too good, do two things.
+
+391
+00:14:25,515 --> 00:14:26,637
+Vee: Check your tools.
+
+392
+00:14:26,637 --> 00:14:29,361
+Vee: And keep a copy of exactly what you were using,
+
+393
+00:14:29,361 --> 00:14:30,947
+Vee: before somebody asks.
+
+394
+00:14:31,297 --> 00:14:34,142
+Vee: You guessed at the start how many tries it'd take.
+
+395
+00:14:34,142 --> 00:14:35,406
+Vee: For the coins alone,
+
+396
+00:14:35,406 --> 00:14:38,251
+Vee: the sums say about a hundred and fourteen billion.
+
+397
+00:14:38,251 --> 00:14:41,135
+Vee: If you said a billion, you weren't even close.
+
+398
+00:14:41,385 --> 00:14:42,824
+Vee: Tell us what you'd have done,
+
+399
+00:14:42,824 --> 00:14:44,742
+Vee: if you'd been the one checking that run.
+
+400
+00:14:44,742 --> 00:14:45,515
+Vee: And Gus?
+
+401
+00:14:45,565 --> 00:14:46,416
+Gus: Yeah?
+
+402
+00:14:46,466 --> 00:14:49,048
+Vee: Heads or tails for who does the washing-up?
+
+403
+00:14:49,098 --> 00:14:49,885
+Gus: Heads!
+
+404
+00:14:49,885 --> 00:14:50,843
+Vee: My coin.

@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:25:43Z",
+  "updated_at": "2026-12-29T18:26:00Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5624,6 +5624,37 @@
       "sha256": "b2c5112191126b11804b56ba8e30621d36072de049bdac89354eacc5c9cca928",
       "metadata_path": "deliverables/game-show-blueprint/she-switched-doors-and-doubled-her-odds/metadata.md",
       "ready_at": "2026-12-29T18:25:42Z"
+    },
+    {
+      "id": "stream-after-hours/one-in-7-5-trillion",
+      "channel": "Stream After Hours",
+      "handle": "@StreamAfterHoursRecaps",
+      "format": "Long",
+      "title": "1 in 7.5 Trillion: The Luck That Ended a Speedrun",
+      "description": "In October 2020, Dream's Minecraft speedruns had item luck so strange that the moderators put a number on it: about 1 in 7.5 trillion. Is that proof of anything? And how do you even work out a number like that?\n\nVee and Gus rebuild the test with coin flips. You can guess along: how many tries does a computer need to get that lucky, what are the four ways a \"lucky\" number can fool you, and what did Dream say changed the game?\n\n0:00 Gus's lucky coin\n0:29 The run\n2:10 Counting it up\n3:36 How strange is that?\n5:08 Four ways to fool yourself\n8:12 What the number does not say\n9:58 The other side\n12:11 The thirtieth of May\n13:38 Back to the coin\n\nWhat's the luckiest thing that ever happened to you in a game? Tell us in the comments.\n\nSources\nMinecraft Speedrunning Team, \"Dream Investigation Results\", December 11, 2020 (the counts, the corrections and the final odds): https://mcspeedrun.com/dream.pdf\nPC Gamer, January 7, 2021, and June 1, 2021 (the timeline, and Dream's May 2021 statement)\nKnow Your Meme, \"Dream Speedrun Cheating Controversy\" (the run, the response video and the second opinion's range)\n\nIn his May 2021 statement Dream said the change to his game was not intentional: a tool made for his challenge videos was still active during the speedruns. This video explains the statistics and does not claim to know more than that.\n\nThe coin-flip and trading simulations are our own. The game scenes and the log file are drawings made for this video. No game or stream footage is used. Fan-made, not affiliated with Dream, Mojang or Microsoft. Vee and Gus are original characters with synthetic voices. Animation, music and sound effects were made for this video.",
+      "tags": [
+        "Dream speedrun",
+        "Minecraft speedrun",
+        "speedrun luck",
+        "probability explained",
+        "1 in 7.5 trillion",
+        "streamer commentary",
+        "statistics",
+        "coin flip simulation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "speedrun-luck.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/one-in-7-5-trillion-4ff6a338.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/one-in-7-5-trillion-thumbnail-40923dfc.jpg",
+      "duration_seconds": 901.0,
+      "width": 1920,
+      "height": 1080,
+      "size_bytes": 93887086,
+      "sha256": "4ff6a338e8a953b450bf92347da0d46d931d3f2c90edf231f147054fc3a1c167",
+      "metadata_path": "deliverables/stream-after-hours/one-in-7-5-trillion/metadata.md",
+      "ready_at": "2026-12-29T18:25:59Z"
     }
   ],
   "uploaded": [
