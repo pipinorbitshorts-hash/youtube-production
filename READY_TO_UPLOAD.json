@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:12:32Z",
+  "updated_at": "2026-12-29T09:13:06Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1442,6 +1442,35 @@
       "sha256": "d1a2c1f28bbd401e24a42e9ff2ae78573a188f7796402a4122561668d5c0bfbb",
       "metadata_path": "deliverables/pip-in-orbit/the-snow-globe-had-a-pip-inside/metadata.md",
       "ready_at": "2026-12-29T09:12:27Z"
+    },
+    {
+      "id": "reef-riddles/which-current-takes-the-baby-turtle-home",
+      "channel": "Reef Riddles",
+      "handle": "@ReefRiddlesShorts",
+      "format": "Short",
+      "title": "Only ONE Current Takes This Baby Turtle Home 🐢",
+      "description": "Pink, yellow or green? Follow the currents with your eyes and pick one before the timer ends.\n\nOriginal 3D animation, music and sound effects. Narration is a computer voice.\n\n#puzzle #turtle #maze #shorts",
+      "tags": [
+        "maze puzzle",
+        "baby turtle",
+        "brain test",
+        "follow the line",
+        "puzzle",
+        "reef riddles"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "which-current-takes-the-baby-turtle-home.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/which-current-takes-the-baby-turtle-home-2377d451.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/which-current-takes-the-baby-turtle-home-thumbnail-02c3ffbc.jpg",
+      "duration_seconds": 33.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 29189509,
+      "sha256": "2377d451519aebf7f3462792dff4e766c3554234cd27d92f66e1991a8ecaf042",
+      "metadata_path": "deliverables/reef-riddles/which-current-takes-the-baby-turtle-home/metadata.md",
+      "ready_at": "2026-12-29T09:13:05Z"
     }
   ],
   "uploaded": [],
