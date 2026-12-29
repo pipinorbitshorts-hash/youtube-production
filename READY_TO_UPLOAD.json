@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:11:45Z",
+  "updated_at": "2026-12-29T13:11:57Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -3591,6 +3591,35 @@
       "sha256": "ed66812f695a201d5657d7a73289f1c0005da6fbc505aeb304505c3cf0b0fcdf",
       "metadata_path": "deliverables/pip-in-orbit/pip-two-doors/metadata.md",
       "ready_at": "2026-12-29T13:11:44Z"
+    },
+    {
+      "id": "reef-riddles/count-the-crabs",
+      "channel": "Reef Riddles",
+      "handle": "@ReefRiddlesShorts",
+      "format": "Short",
+      "title": "How Many Crabs Are Behind The Rock? 🦀 (Watch Closely)",
+      "description": "Three rounds of counting. Round three looks easy. It is not.\n\nHint: go back and watch the rock at 14 seconds.\n\nOriginal 3D animation with original music and sound effects.\n\n#puzzle #counting #crab #shorts",
+      "tags": [
+        "counting puzzle",
+        "brain teaser",
+        "crab",
+        "memory game",
+        "ocean puzzle",
+        "reef riddles"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "count-the-crabs.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/count-the-crabs-399cb4c2.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/count-the-crabs-thumbnail-8e078af8.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 23808242,
+      "sha256": "399cb4c2997a8e557cd5c4e995eac276a35345e3081c36dfd21eee681f37898f",
+      "metadata_path": "deliverables/reef-riddles/count-the-crabs/metadata.md",
+      "ready_at": "2026-12-29T13:11:56Z"
     }
   ],
   "uploaded": [],
