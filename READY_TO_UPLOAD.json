@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:06:50Z",
+  "updated_at": "2026-12-29T18:06:59Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -4867,6 +4867,36 @@
       "sha256": "38c63a7087e35d879782a23c44c8f3e6d76cb019854d1d3ecdecde9fd855314d",
       "metadata_path": "deliverables/stream-after-hours/every-time-twitchs-live-viewer-record-broke-245-000-to-7-7-million/metadata.md",
       "ready_at": "2026-12-29T18:06:50Z"
+    },
+    {
+      "id": "pocket-paws-cinema/the-cat-guards-a-box-until-it-moves",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "The Cat Guards a Box Until It Moves",
+      "description": "Not the ball. Not the vacuum. Nothing gets near this box. Then the box moved.\n\nOriginal 3D animation, music and sound.\n\n#cat #kittens #animation #shorts",
+      "tags": [
+        "cat",
+        "kittens",
+        "cute cat",
+        "animation",
+        "funny cat",
+        "3d animation",
+        "cat animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pocket-paws-cat-guards-box.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-cat-guards-a-box-until-it-moves-ab81b5d1.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-cat-guards-a-box-until-it-moves-thumbnail-46ae718e.jpg",
+      "duration_seconds": 31.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 17974142,
+      "sha256": "ab81b5d16b5eb8d552382465b28afe597b93a9210879451d50175c4e588b635b",
+      "metadata_path": "deliverables/pocket-paws-cinema/the-cat-guards-a-box-until-it-moves/metadata.md",
+      "ready_at": "2026-12-29T18:06:58Z"
     }
   ],
   "uploaded": [
