@@ -1,8 +1,10 @@
 import * as THREE from 'three';
 import {RoundedBoxGeometry} from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import {RoomEnvironment} from 'three/examples/jsm/environments/RoomEnvironment.js';
+import {autoLOD,trimInstances} from './lod.js';
 export {THREE,RoundedBoxGeometry};
-export const W=1080,H=1920;
+// window.FMT='long' gives 1920x1080
+export const LONG=typeof window!=='undefined'&&window.FMT==='long',W=LONG?1920:1080,H=LONG?1080:1920;
 export const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
 export const lerp=(a,b,k)=>a+(b-a)*k;
 export const ease={lin:x=>x,io:x=>x*x*(3-2*x),out:x=>1-(1-x)**3,in:x=>x**3,back:x=>1+2.7*(x-1)**3+1.7*(x-1)**2,bounce:x=>{const n=7.5625,d=2.75;if(x<1/d)return n*x*x;if(x<2/d)return n*(x-=1.5/d)*x+.75;if(x<2.5/d)return n*(x-=2.25/d)*x+.9375;return n*(x-=2.625/d)*x+.984375}};
@@ -24,7 +26,7 @@ export function face(par,{s=1,z=0,y=0,gap=.17,dark='#1b1b26',mouth=true}={}){ //
   let m;if(mouth){m=sph(.05,bm,[0,-.2,.03],g);m.castShadow=false}
   return{g,wm,set({open=1,look=[0,0],mw=1,mh=.35}={}){eyes.forEach(e=>{e.scale.y=Math.max(.08,open);e.pupil.position.set(look[0]*.05,look[1]*.05,.045);e.hi.position.set(look[0]*.05+.025,look[1]*.05+.035,.078)});if(m)m.scale.set(mw,mh,.4)}}}
 export const blink=(t,o=0)=>{const x=(t+o)%2.9;return x<.12?.1:1};
-export function setup({dur,captions=[],env=.45,shadow=2048,exposure=1}){
+export function setup({lod=!window.NOLOD,dur,captions=[],env=.45,shadow=2048,exposure=1}){
   const canvas=document.createElement('canvas');
   const r=new THREE.WebGLRenderer({canvas,antialias:true,preserveDrawingBuffer:true});r.setSize(W,H,false);
   r.shadowMap.enabled=true;r.shadowMap.type=THREE.PCFSoftShadowMap;r.toneMapping=THREE.ACESFilmicToneMapping;r.toneMappingExposure=exposure;
@@ -37,7 +39,7 @@ export function setup({dur,captions=[],env=.45,shadow=2048,exposure=1}){
       const parts=ln.split('*');const wid=parts.map(p=>c.measureText(p).width);let xx=-wid.reduce((a,b)=>a+b,0)/2;c.textAlign='left';
       c.shadowColor='rgba(0,0,0,.45)';c.shadowBlur=18;c.shadowOffsetY=8;c.strokeStyle='#14121f';c.lineWidth=size*.22;let q=xx;parts.forEach((p,j)=>{c.strokeText(p,q,yy);q+=wid[j]});
       c.shadowColor='transparent';q=xx;parts.forEach((p,j)=>{c.fillStyle=j%2?'#ffd23f':color;c.fillText(p,q,yy);q+=wid[j]})});c.restore()}
-  function captionsAt(t){for(const k of captions)if(t>=k.t0&&t<k.t1){const a=clamp((t-k.t0)/.18);text(k.s,W/2,k.y||345,k.size||98,k.color,lerp(.7,1,t===0?1:ease.back(a)))}}
-  function flush(){r.render(scene,cam);c.drawImage(canvas,0,0)}
-  function expose(draw){window.DUR=dur;window.frame=T=>{const t=window.warp?window.warp(T):T;draw(t);flush();window.hud&&window.hud(c,t,text);captionsAt(t);return out.toDataURL('image/jpeg',.93)}}
+  function captionsAt(t){for(const k of captions)if(t>=k.t0&&t<k.t1){const a=clamp((t-k.t0)/.18);text(k.s,W/2,k.y||(LONG?H-135:345),k.size||(LONG?72:98),k.color,lerp(.7,1,t===0?1:ease.back(a)))}}
+  function flush(){lod&&trimInstances(scene);r.render(scene,cam);c.drawImage(canvas,0,0)}
+  function expose(draw){window.DUR=dur;if(lod)window.LOD=autoLOD(scene,cam,T=>draw(window.warp?window.warp(T):T),dur,H);window.frame=T=>{const t=window.warp?window.warp(T):T;draw(t);flush();window.hud&&window.hud(c,t,text);captionsAt(t);return out.toDataURL('image/jpeg',.93)}}
   return{scene,cam,r,sun,text,c,expose}}
