@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:21:50Z",
+  "updated_at": "2026-12-29T13:22:58Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4034,6 +4034,36 @@
       "sha256": "4662ae4264ea6b93e3d68c7c752bc4f147c0df4253b8b6232185cbbd87efbf16",
       "metadata_path": "deliverables/snack-shift/donut-not-a-hoop/metadata.md",
       "ready_at": "2026-12-29T13:21:50Z"
+    },
+    {
+      "id": "snack-shift/sandwich-cannot-agree-on-the-order",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Sandwich Cannot Agree on the Order 🥪 #Shorts",
+      "description": "Everybody wants to be on top. Until they find out about the middle.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "sandwich",
+        "cheese",
+        "tomato",
+        "cartoon",
+        "funny animation",
+        "food",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "sandwich-cannot-agree-on-the-order.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/sandwich-cannot-agree-on-the-order-2f3fbcc6.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/sandwich-cannot-agree-on-the-order-thumbnail-01403ab5.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11322117,
+      "sha256": "2f3fbcc6e20eb10a5f85be22cda487ac89ff0b4b44a3073e6557b4042d976e49",
+      "metadata_path": "deliverables/snack-shift/sandwich-cannot-agree-on-the-order/metadata.md",
+      "ready_at": "2026-12-29T13:22:57Z"
     }
   ],
   "uploaded": [],
