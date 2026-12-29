@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:36:37Z",
+  "updated_at": "2026-12-29T18:37:39Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5983,6 +5983,35 @@
       "sha256": "996e032960eed993e346f8820211a12898fa0f985127b954e331b78fd04c5922",
       "metadata_path": "deliverables/reaction-room-shorts/which-pink-donut-is-bigger/metadata.md",
       "ready_at": "2026-12-29T18:36:36Z"
+    },
+    {
+      "id": "snack-shift/the-alarm-goes-off-if-anyone-moves",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "The Alarm Goes Off If Anyone Moves 🚨🧁 #Shorts",
+      "description": "A golden cupcake, a watching eye, and Soda has the hiccups.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "heist",
+        "dont move",
+        "funny animation",
+        "snacks",
+        "cookie",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-alarm-goes-off-if-anyone-moves.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-alarm-goes-off-if-anyone-moves-fa3680e4.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-alarm-goes-off-if-anyone-moves-thumbnail-ddd4ab93.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 13840891,
+      "sha256": "fa3680e4746555198331cdbaef2ae1ab1289345742d0333073faae1837727964",
+      "metadata_path": "deliverables/snack-shift/the-alarm-goes-off-if-anyone-moves/metadata.md",
+      "ready_at": "2026-12-29T18:37:39Z"
     }
   ],
   "uploaded": [

@@ -264,7 +264,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Race Nobody Ever Won | Pip in Orbit | Long, 15+ min | Claude | Claimed | | |
 | The Floor Is Lava and Nobody Told Lemon 🌋🍋 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-floor-is-lava-and-nobody-told-lemon-c630d887.mp4), [details](deliverables/snack-shift/the-floor-is-lava-and-nobody-told-lemon/metadata.md). Sound checked by levels and timing, not by ear |
 | This Tent Has Other Plans | Snack Shift | Short | Claude | Claimed | | |
-| The Alarm Goes Off If Anyone Moves | Snack Shift | Short | Claude | Claimed | | |
+| The Alarm Goes Off If Anyone Moves 🚨🧁 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-alarm-goes-off-if-anyone-moves-fa3680e4.mp4), [details](deliverables/snack-shift/the-alarm-goes-off-if-anyone-moves/metadata.md). Sound checked by levels and timing, not by ear |
 | She Told Him She Would Steal | Game Show Blueprint | Short | Claude | Claimed | | |
 | One Hamster, Then a Zoo? | Argument Clinic | Short | Claude | Claimed | | |
 | Say the Color, Not the Word. Max Can't. | Reaction Room Shorts | Short | Claude | Claimed | | |
