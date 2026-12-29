@@ -285,6 +285,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Fortune Cookie Is Always Right | Snack Shift | Short | Claude | Claimed | | |
 | The Sandcastle Already Had a King | Snack Shift | Short | Claude | Claimed | | |
 | The Snowball Picked Up Everyone | Snack Shift | Short | Claude | Claimed | | |
+| Two Forks Balancing on One Toothpick | Kitchen Physics | Short | Claude | Claimed | | |
 
 ### Statuses
 
