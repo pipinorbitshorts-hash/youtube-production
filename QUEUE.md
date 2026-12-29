@@ -74,6 +74,13 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Alien Copied Everything Except This | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip Plugged Every Hole in the Ship | Pip in Orbit | Short | Claude | Claimed | | |
 | The Snow Globe Had a Pip Inside | Pip in Orbit | Short | Claude | Claimed | | |
+| This Rocket Took 10 Hours to Go 4 Miles | The Minute Brief | Short | Claude | Claimed | | |
+| This Star Is Stealing a Planet's Air | The Minute Brief | Short | Claude | Claimed | | |
+| How a Chip Bill Becomes Law Without a Signature | The Minute Brief | Short | Claude | Claimed | | |
+| Your 401(k) Limit Is Going Up. One Age Group Gets More. | Finance Stream Desk | Short | Claude | Claimed | | |
+| Gas Fell 8.6%. Why Is It Still Up 22%? | Finance Stream Desk | Short | Claude | Claimed | | |
+| $75 More a Month: Social Security in 2027 | Finance Stream Desk | Short | Claude | Claimed | | |
+| Why Make Loans Cost More on Purpose? | Finance Stream Desk | Short | Claude | Claimed | | |
 
 ### Statuses
 
