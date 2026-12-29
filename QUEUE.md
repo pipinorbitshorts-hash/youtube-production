@@ -172,7 +172,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Which Arm Is Holding the Treasure? | Reef Riddles | Short | Claude | Claimed | | Trace the tangled octopus arm. |
 | One Thing Changes Every Time a Bubble Passes | Reef Riddles | Short | Claude | Claimed | | Spot-the-change riddle, three rounds. |
 | xQc Lost This Chess Game in 6 Moves. Can You Save It? | xQc Game Tape Fan Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-lost-this-chess-game-in-6-moves-can-you-save-it-7f5d0b2a.mp4), [details](deliverables/xqc-game-tape-fan-review/xqc-lost-this-chess-game-in-6-moves-can-you-save-it/metadata.md) |
-| A Million People Shared One Controller. Here's What Happened. | Stream After Hours | Short | Claude | Claimed | | |
+| A Million People Shared One Controller. Here's What Happened. | Stream After Hours | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/a-million-people-shared-one-controller-heres-what-happened-35b53667.mp4), [details](deliverables/stream-after-hours/a-million-people-shared-one-controller-heres-what-happened/metadata.md) |
 | A Court Ordered This Movie Destroyed. You Can Still Watch It. | Worth a Watch | Short | Claude | Claimed | | |
 | He Broke His Neck on This Stunt and Finished the Scene | Worth a Watch | Short | Claude | Claimed | | |
 | 435,000 People Watched This Stream. The Number Is Missing Something. | The Context Cut | Short | Claude | Claimed | | |
