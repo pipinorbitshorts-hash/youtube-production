@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T08:44:29Z",
+  "updated_at": "2026-12-29T08:46:17Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -168,6 +168,36 @@
       "sha256": "694d671cb79a6be9383ccb14895ad5d63772e78773ac2ac05692149853d3a4cc",
       "metadata_path": "deliverables/bend-review/this-road-looks-straight-would-you-spot-the-turn/metadata.md",
       "ready_at": "2026-12-29T08:44:29Z"
+    },
+    {
+      "id": "pocket-paws-cinema/red-dot-had-an-owner",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "Who Keeps Pointing The Red Dot? 🔴🐱",
+      "description": "Every night the red dot comes back. Tonight this cat stops chasing the dot and follows the beam instead.\n\nDid you guess who was holding it?\n\nOriginal 3D animation with original music and sound effects.\n\n#cat #animation #shorts",
+      "tags": [
+        "cat",
+        "laser pointer",
+        "funny cat animation",
+        "goldfish",
+        "cute animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "red-dot-had-an-owner.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/red-dot-had-an-owner-b1a6d5f9.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/red-dot-had-an-owner-thumbnail-671ebd76.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 21499335,
+      "sha256": "b1a6d5f984f8afd0dcb7bd608e838772fdeaa9cbb876154c3cc7af5a2ce10440",
+      "metadata_path": "deliverables/pocket-paws-cinema/red-dot-had-an-owner/metadata.md",
+      "ready_at": "2026-12-29T08:46:16Z"
     }
   ],
   "uploaded": []
