@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:11:56Z",
+  "updated_at": "2026-12-29T09:12:32Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1411,6 +1411,37 @@
       "sha256": "35e3271c0eda501d23c0f4109889ecd5bb4adb9b97fea212ebad7899457ad69a",
       "metadata_path": "deliverables/vertical-replay/4-trains-only-one-can-leave-which/metadata.md",
       "ready_at": "2026-12-29T09:11:56Z"
+    },
+    {
+      "id": "pip-in-orbit/the-snow-globe-had-a-pip-inside",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "The Snow Globe Had a Pip Inside",
+      "description": "Pip shook a snow globe. The whole room shook too.\n\nThere is a tiny Pip in there. So who is outside?\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "Pip in Orbit",
+        "animation",
+        "space",
+        "snow globe",
+        "loop",
+        "robot",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "snow-globe-pip-inside.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-snow-globe-had-a-pip-inside-d1a2c1f2.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/snow-globe-pip-inside.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-snow-globe-had-a-pip-inside-thumbnail-ded790e1.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 28054646,
+      "sha256": "d1a2c1f28bbd401e24a42e9ff2ae78573a188f7796402a4122561668d5c0bfbb",
+      "metadata_path": "deliverables/pip-in-orbit/the-snow-globe-had-a-pip-inside/metadata.md",
+      "ready_at": "2026-12-29T09:12:27Z"
     }
   ],
   "uploaded": [],
