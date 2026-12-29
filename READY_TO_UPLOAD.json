@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:35:04Z",
+  "updated_at": "2026-12-29T09:35:10Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2349,6 +2349,35 @@
       "sha256": "b69aaa9d1e9583ec9e3feae7f68215ccd505d1f03f7370d11a0709519f758600",
       "metadata_path": "deliverables/reef-riddles/name-the-sea-animal-from-one-clue/metadata.md",
       "ready_at": "2026-12-29T09:35:03Z"
+    },
+    {
+      "id": "argument-clinic/get-one-cat-and-you-get-a-lion-says-dad",
+      "channel": "Argument Clinic",
+      "handle": "@ArgumentClinicDebates",
+      "format": "Short",
+      "title": "Get One Cat and You Get a LION, Says Dad",
+      "description": "One cat, two cats, a dog, a pony, a permit, a trailer, a lion. What went wrong with this argument?\n\nThe math: if each of six steps is 80 percent likely, all six together are 0.8 x 0.8 x 0.8 x 0.8 x 0.8 x 0.8, or about 26 percent.\n\nA fictional argument, original animation.\n\n#logic #fallacy #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "slippery slope",
+        "logic",
+        "fallacy",
+        "debate",
+        "critical thinking",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cat_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/get-one-cat-and-you-get-a-lion-says-dad-e4890b02.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/get-one-cat-and-you-get-a-lion-says-dad-thumbnail-9227d6e6.jpg",
+      "duration_seconds": 28.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11524089,
+      "sha256": "e4890b025b9f34caa0a4adaa040f80e212833f16543e7354b7a3eb69536eba3c",
+      "metadata_path": "deliverables/argument-clinic/get-one-cat-and-you-get-a-lion-says-dad/metadata.md",
+      "ready_at": "2026-12-29T09:35:10Z"
     }
   ],
   "uploaded": [],

@@ -104,7 +104,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | 8 Moves From xQc's Real Chess Games: Can You Beat Him? | xQc Game Tape Fan Review | Long, 15+ min | Claude | Claimed | | |
 | She Knows This Illusion. That's Why She's Wrong. | Reaction Room Shorts | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/she-knows-this-illusion-thats-why-shes-wrong-c90fc266.mp4), [details](deliverables/reaction-room-shorts/she-knows-this-illusion-thats-why-shes-wrong/metadata.md) |
 | Waiting Pays DOUBLE. So Why Did Everyone Lose? | Game Show Blueprint | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/waiting-pays-double-so-why-did-everyone-lose-0a7fd978.mp4), [details](deliverables/game-show-blueprint/waiting-pays-double-so-why-did-everyone-lose/metadata.md) |
-| One Cat Leads to a Zoo, Apparently | Argument Clinic | Short | Claude | Claimed | | |
+| Get One Cat and You Get a LION, Says Dad | Argument Clinic | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/get-one-cat-and-you-get-a-lion-says-dad-e4890b02.mp4), [details](deliverables/argument-clinic/get-one-cat-and-you-get-a-lion-says-dad/metadata.md) |
 | Three Mugs, One Is Hot | Vertical Replay | Short | Claude | Claimed | | |
 | Don't Jump at This Gap | Checkpoint Chaos | Short | Claude | Claimed | | |
 | One of These Parked Cars Is About to Move | Bend Review | Short | Claude | Claimed | | |
