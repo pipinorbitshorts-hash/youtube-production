@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:33:07Z",
+  "updated_at": "2026-12-29T18:34:03Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5835,6 +5835,35 @@
       "sha256": "5b71e94a8ae0e29e29779cd8823d526546097b7cfd343a40dc25911d78121a14",
       "metadata_path": "deliverables/snack-shift/the-shopping-cart-has-no-brakes/metadata.md",
       "ready_at": "2026-12-29T18:33:07Z"
+    },
+    {
+      "id": "snack-shift/candy-magnifying-glass",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Candy Found a Magnifying Glass 🍬🔍 #Shorts",
+      "description": "Nobody notices Candy. Then Candy finds a magnifying glass, and everybody notices Candy.\n\nSnack Shift: what the snacks get up to when the kitchen closes. Original animation, music and sound effects.\n\n#animation #funny #shorts",
+      "tags": [
+        "snack shift",
+        "animation",
+        "funny",
+        "candy",
+        "magnifying glass",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "candy-magnifying-glass.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/candy-magnifying-glass-e98c8780.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Snack Shift/candy-magnifying-glass.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/candy-magnifying-glass-thumbnail-46d5de06.jpg",
+      "duration_seconds": 33.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6805831,
+      "sha256": "e98c87801031057a20b4773ca2c7749e37c5112796f1527fc584958ff1db2c1d",
+      "metadata_path": "deliverables/snack-shift/candy-magnifying-glass/metadata.md",
+      "ready_at": "2026-12-29T18:34:02Z"
     }
   ],
   "uploaded": [
