@@ -1,0 +1,68 @@
+{
+ "voice": 6,
+ "speed": 1.0,
+ "tail": 1.1,
+ "lead": 1.6,
+ "lines": [
+  {
+   "id": "g1",
+   "text": "Five weeks later, Ninja does it again. This time, on purpose.",
+   "say": "Five weeks later, Ninja does it again. This time, on purpose.",
+   "gap": 0.32
+  },
+  {
+   "id": "g2",
+   "text": "April 2018. A new esports arena opens inside the Luxor hotel in Las Vegas. Thirty thousand square feet, with Ninja as the headline act.",
+   "say": "April twenty eighteen. A new esports arena opens inside the Luxor hotel in Las Vegas. Thirty thousand square feet, with Ninja as the headline act.",
+   "gap": 0.32
+  },
+  {
+   "id": "g3",
+   "text": "The peak is 667,000. He's beaten his own record.",
+   "say": "The peak is six hundred and sixty-seven thousand. He's beaten his own record.",
+   "gap": 0.32
+  },
+  {
+   "id": "g4",
+   "text": "The month before, ESPN had looked at which people in sports got the most reaction online. Number one, Cristiano Ronaldo. Number two, LeBron James. Number three, Ninja.",
+   "say": "The month before, ESPN had looked at which people in sports got the most reaction online. Number one, Cristiano Ronaldo. Number two, LeBron James. Number three, Ninja.",
+   "gap": 0.32
+  },
+  {
+   "id": "g5",
+   "text": "And he told them, “I don't feel famous.”",
+   "say": "And he told them, I don't feel famous.",
+   "gap": 0.32
+  },
+  {
+   "id": "g6",
+   "text": "Now notice how small that step was. From 628 to 667. An arena, a crowd, and months of planning bought him six percent more than one phone notification did.",
+   "say": "Now notice how small that step was. From six hundred and twenty-eight to six hundred and sixty-seven. An arena, a crowd, and months of planning bought him six percent more than one phone notification did.",
+   "gap": 0.32
+  },
+  {
+   "id": "g7",
+   "text": "You can plan a show. It's very hard to plan a surprise.",
+   "say": "You can plan a show. It's very hard to plan a surprise.",
+   "gap": 0.32
+  },
+  {
+   "id": "g8",
+   "text": "And then the record just sits there. A year goes by. Then two. Streaming gets much bigger, and nobody on their own channel gets past him.",
+   "say": "And then the record just sits there. A year goes by. Then two. Streaming gets much bigger, and nobody on their own channel gets past him.",
+   "gap": 0.32
+  },
+  {
+   "id": "g9",
+   "text": "In October 2020, Congresswoman Alexandria Ocasio-Cortez plays Among Us, and more than 435,000 people watch. One of the biggest streams ever, and still not close.",
+   "say": "In October twenty twenty, Congresswoman Alexandria Oh-cassio Cortez plays Among Us, and more than four hundred and thirty-five thousand people watch. One of the biggest streams ever, and still not close.",
+   "gap": 0.32
+  },
+  {
+   "id": "g10",
+   "text": "It starts to look like the number is stuck. It wasn't stuck. It was moving to another country.",
+   "say": "It starts to look like the number is stuck. It wasn't stuck. It was moving to another country.",
+   "gap": 0.32
+  }
+ ]
+}

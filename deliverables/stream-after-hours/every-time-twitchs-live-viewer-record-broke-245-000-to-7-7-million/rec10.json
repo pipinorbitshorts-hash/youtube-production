@@ -1,0 +1,68 @@
+{
+ "voice": 6,
+ "speed": 1.0,
+ "tail": 1.1,
+ "lead": 1.6,
+ "lines": [
+  {
+   "id": "j1",
+   "text": "Ibai Llanos started at nineteen, as a commentator for League of Legends in Spain. His job was to make other people's matches exciting.",
+   "say": "Eebye Yahnos started at nineteen, as a commentator for League of Legends in Spain. His job was to make other people's matches exciting.",
+   "gap": 0.32
+  },
+  {
+   "id": "j2",
+   "text": "In 2020 he quit, and started streaming as himself. And he turned out to be very good at one thing: taking a silly idea completely seriously.",
+   "say": "In twenty twenty he quit, and started streaming as himself. And he turned out to be very good at one thing: taking a silly idea completely seriously.",
+   "gap": 0.32
+  },
+  {
+   "id": "j3",
+   "text": "There was a viral clip of people trying to keep a balloon from touching the floor. So he and the footballer Gerard Piqué turned it into a World Cup.",
+   "say": "There was a viral clip of people trying to keep a balloon from touching the floor. So he and the footballer Gerard Peekay turned it into a World Cup.",
+   "gap": 0.32
+  },
+  {
+   "id": "j4",
+   "text": "In May 2021, he tries another one. What if streamers boxed each other? Real gloves, a real ring, and real decisions at the end.",
+   "say": "In May twenty twenty-one, he tries another one. What if streamers boxed each other? Real gloves, a real ring, and real decisions at the end.",
+   "gap": 0.32
+  },
+  {
+   "id": "j5",
+   "text": "The first one is tiny. Three fights, in a closed venue in Barcelona, with no crowd because of the pandemic. More than 1.5 million people watch at once, and Twitch struggles to keep up.",
+   "say": "The first one is tiny. Three fights, in a closed venue in Barcelona, with no crowd because of the pandemic. More than one point five million people watch at once, and Twitch struggles to keep up.",
+   "gap": 0.32
+  },
+  {
+   "id": "j6",
+   "text": "He calls it La Velada del Año. The evening of the year.",
+   "say": "He calls it La Vellahda del Ahnyo. The evening of the year.",
+   "gap": 0.32
+  },
+  {
+   "id": "j7",
+   "text": "In June 2022, he does it again, in an arena. And it passes 3.3 million. The record has a new owner.",
+   "say": "In June twenty twenty-two, he does it again, in an arena. And it passes three point three million. The record has a new owner.",
+   "gap": 0.32
+  },
+  {
+   "id": "j8",
+   "text": "And there's one detail I really like. TheGrefg was there. He came on, in person, to hand the record over.",
+   "say": "And there's one detail I really like. The Gref G was there. He came on, in person, to hand the record over.",
+   "gap": 0.32
+  },
+  {
+   "id": "j9",
+   "text": "No screenshots. No arm wrestling. Just one streamer passing it to another.",
+   "say": "No screenshots. No arm wrestling. Just one streamer passing it to another.",
+   "gap": 0.32
+  },
+  {
+   "id": "j10",
+   "text": "That's the fourth way. Don't sell a moment. Sell an evening, with several different moments in it, and make people pick a side.",
+   "say": "That's the fourth way. Don't sell a moment. Sell an evening, with several different moments in it, and make people pick a side.",
+   "gap": 0.32
+  }
+ ]
+}

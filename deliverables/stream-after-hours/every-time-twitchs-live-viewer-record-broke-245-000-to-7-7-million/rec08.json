@@ -1,0 +1,62 @@
+{
+ "voice": 6,
+ "speed": 1.0,
+ "tail": 1.1,
+ "lead": 1.6,
+ "lines": [
+  {
+   "id": "h1",
+   "text": "To see it coming, you have to look at something odd about Fortnite.",
+   "say": "To see it coming, you have to look at something odd about Fortnite.",
+   "gap": 0.32
+  },
+  {
+   "id": "h2",
+   "text": "In the summer of 2020, the game holds a live event. One time only. If you miss it, it's gone.",
+   "say": "In the summer of twenty twenty, the game holds a live event. One time only. If you miss it, it's gone.",
+   "gap": 0.32
+  },
+  {
+   "id": "h3",
+   "text": "But there's only so much space inside the game. So people who can't get in go and watch a streamer who did.",
+   "say": "But there's only so much space inside the game. So people who can't get in go and watch a streamer who did.",
+   "gap": 0.32
+  },
+  {
+   "id": "h4",
+   "text": "That day, Fortnite reaches about 2.3 million viewers on Twitch. But they're spread across many different channels.",
+   "say": "That day, Fortnite reaches about two point three million viewers on Twitch. But they're spread across many different channels.",
+   "gap": 0.32
+  },
+  {
+   "id": "h5",
+   "text": "Think of a stadium that's full, with every seat facing a different screen.",
+   "say": "Think of a stadium that's full, with every seat facing a different screen.",
+   "gap": 0.32
+  },
+  {
+   "id": "h6",
+   "text": "So the crowd already exists. Millions of people, ready to show up at one minute. They just haven't all picked the same door.",
+   "say": "So the crowd already exists. Millions of people, ready to show up at one minute. They just haven't all picked the same door.",
+   "gap": 0.32
+  },
+  {
+   "id": "h7",
+   "text": "In December, a streamer in Spain gets close. He covers another one of these events, and pulls in around 650,000 people. Depending on who was counting, that may already have been the record.",
+   "say": "In December, a streamer in Spain gets close. He covers another one of these events, and pulls in around six hundred and fifty thousand people. Depending on who was counting, that may already have been the record.",
+   "gap": 0.32
+  },
+  {
+   "id": "h8",
+   "text": "His name is David Cánovas. Online, he's TheGrefg. He started on YouTube at fourteen, from a small town in Murcia.",
+   "say": "His name is David Cánovas. Online, he's The Gref G. He started on You Tube at fourteen, from a small town in Murcia.",
+   "gap": 0.32
+  },
+  {
+   "id": "h9",
+   "text": "And in January, he's going to give those millions of people one single door.",
+   "say": "And in January, he's going to give those millions of people one single door.",
+   "gap": 0.32
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "voice": 6,
+ "speed": 1.0,
+ "tail": 1.1,
+ "lead": 1.6,
+ "lines": [
+  {
+   "id": "e1",
+   "text": "February 5th, 2018. Dr Disrespect comes back to Twitch after two months away. The count shoots past 350,000 almost at once.",
+   "say": "February fifth, twenty eighteen. Dr Disrespect comes back to Twitch after two months away. The count shoots past three hundred and fifty thousand almost at once.",
+   "gap": 0.32
+  },
+  {
+   "id": "e2",
+   "text": "A Twitch representative tells reporters the peak: over 388,000. The highest ever for an individual.",
+   "say": "A Twitch representative tells reporters the peak: over three hundred and eighty-eight thousand. The highest ever for an individual.",
+   "gap": 0.32
+  },
+  {
+   "id": "e3",
+   "text": "Case closed? Not quite. Some sites had put Tyler1's peak at over 400,000. Screenshots were going around, and nobody could prove which ones were real.",
+   "say": "Case closed? Not quite. Some sites had put Tyler One's peak at over four hundred thousand. Screenshots were going around, and nobody could prove which ones were real.",
+   "gap": 0.32
+  },
+  {
+   "id": "e4",
+   "text": "Then fans found a tracking site with numbers for both. It had Tyler1 at 379,678, and Dr Disrespect at 365,123. The other way around.",
+   "say": "Then fans found a tracking site with numbers for both. It had Tyler One at three hundred and seventy-nine thousand, six hundred and seventy-eight, and Dr Disrespect at three hundred and sixty-five thousand, one hundred and twenty-three. The other way around.",
+   "gap": 0.32
+  },
+  {
+   "id": "e5",
+   "text": "So who's right? The person who ran that site explained it. It only checked every ten minutes.",
+   "say": "So who's right? The person who ran that site explained it. It only checked every ten minutes.",
+   "gap": 0.32
+  },
+  {
+   "id": "e6",
+   "text": "Think about what that means. If the fullest second happens between two checks, the site never sees it.",
+   "say": "Think about what that means. If the fullest second happens between two checks, the site never sees it.",
+   "gap": 0.32
+  },
+  {
+   "id": "e7",
+   "text": "It's like measuring the highest wave of the day by looking out of the window six times an hour.",
+   "say": "It's like measuring the highest wave of the day by looking out of the window six times an hour.",
+   "gap": 0.32
+  },
+  {
+   "id": "e8",
+   "text": "Twitch's own count probably updates much more often. But it gave no exact figure for Tyler1, so outsiders couldn't compare the two.",
+   "say": "Twitch's own count probably updates much more often. But it gave no exact figure for Tyler One, so outsiders couldn't compare the two.",
+   "gap": 0.32
+  },
+  {
+   "id": "e9",
+   "text": "The two streamers did what you'd expect. They argued about arm wrestling.",
+   "say": "The two streamers did what you'd expect. They argued about arm wrestling.",
+   "gap": 0.32
+  },
+  {
+   "id": "e10",
+   "text": "And Tyler1 said the smartest thing anyone said all week. “380k viewers, 383k, 400k viewers. What does it really matter, honestly, Doc?”",
+   "say": "And Tyler One said the smartest thing anyone said all week. 380k viewers, 383k, 400k viewers. What does it really matter, honestly, Doc?",
+   "gap": 0.32
+  },
+  {
+   "id": "e11",
+   "text": "Five weeks later, it didn't matter at all. Because somebody checked his Instagram.",
+   "say": "Five weeks later, it didn't matter at all. Because somebody checked his Instagram.",
+   "gap": 0.32
+  }
+ ]
+}
