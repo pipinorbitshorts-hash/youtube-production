@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:02,222
+The truck warned you.
+Did you see it?
+
+2
+00:00:02,822 --> 00:00:05,109
+The wall hides
+the junction
+
+3
+00:00:07,109 --> 00:00:08,218
+Freeze!
+What do you see?
+
+4
+00:00:11,418 --> 00:00:12,593
+Not the truck.
+Its shadow.
+
+5
+00:00:12,793 --> 00:00:15,762
+Low sun behind it:
+shadow gets here first
+
+6
+00:00:15,912 --> 00:00:18,681
+Watch the road,
+not the wall
+
+7
+00:00:18,881 --> 00:00:21,904
+Same road.
+Ease off early
+
+8
+00:00:25,504 --> 00:00:27,395
+Two extra seconds.
+No drama.

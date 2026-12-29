@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:22:25Z",
+  "updated_at": "2026-12-29T09:22:58Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1805,6 +1805,35 @@
       "sha256": "b02a1df217f6b77cee0212082c38259549f0c2e22ba1839dda21dcff3239f5c4",
       "metadata_path": "deliverables/pip-in-orbit/pips-shadow-waved-first/metadata.md",
       "ready_at": "2026-12-29T09:22:25Z"
+    },
+    {
+      "id": "bend-review/the-truck-was-hidden-its-shadow-was-not",
+      "channel": "Bend Review",
+      "handle": "@BendReviewDashcam",
+      "format": "Short",
+      "title": "The Truck Was Hidden. Its Shadow Was Not.",
+      "description": "A wall hides the junction. What gives the truck away before it pulls out?\n\nThis is an original driving simulation, not real dashcam footage.\n\n#driving #roadsafety #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "driving",
+        "hazard perception",
+        "blind junction",
+        "road safety",
+        "dashcam simulation",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "shadow_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/the-truck-was-hidden-its-shadow-was-not-842604c6.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/the-truck-was-hidden-its-shadow-was-not-thumbnail-f959e247.jpg",
+      "duration_seconds": 29.2,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 9097578,
+      "sha256": "842604c6bd780b68c58e15e94b21918af5bb863e4f9743594f6f25b45e850f31",
+      "metadata_path": "deliverables/bend-review/the-truck-was-hidden-its-shadow-was-not/metadata.md",
+      "ready_at": "2026-12-29T09:22:57Z"
     }
   ],
   "uploaded": [],
