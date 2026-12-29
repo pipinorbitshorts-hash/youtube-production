@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:24:31Z",
+  "updated_at": "2026-12-29T13:24:46Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4158,6 +4158,35 @@
       "sha256": "256b00c2292f51d8a7812596e524828cd646a5adf5854e8f21692413c9be8193",
       "metadata_path": "deliverables/pip-in-orbit/the-tiny-cloud-that-followed-pip-home/metadata.md",
       "ready_at": "2026-12-29T13:24:31Z"
+    },
+    {
+      "id": "reaction-room-shorts/these-2-squares-are-the-same-color",
+      "channel": "Reaction Room Shorts",
+      "handle": "@ReactionRoomShortsTV",
+      "format": "Short",
+      "title": "These 2 Squares Are the SAME Color",
+      "description": "Square A and square B are the exact same gray. Watch the bridge appear and prove it.\n\nOriginal animation of the checker shadow illusion, first published by Edward H. Adelson in 1995. The reactions are played by animated characters.\n\n#opticalillusion #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "optical illusion",
+        "checker shadow",
+        "color illusion",
+        "reaction",
+        "brain",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "shade_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/these-2-squares-are-the-same-color-be574f65.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/these-2-squares-are-the-same-color-thumbnail-b631425b.jpg",
+      "duration_seconds": 30.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 15570737,
+      "sha256": "be574f651927e2bf4019a126156e58d591d59a79f9586f499644555e59c66220",
+      "metadata_path": "deliverables/reaction-room-shorts/these-2-squares-are-the-same-color/metadata.md",
+      "ready_at": "2026-12-29T13:24:45Z"
     }
   ],
   "uploaded": [],
