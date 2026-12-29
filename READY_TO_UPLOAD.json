@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:18:36Z",
+  "updated_at": "2026-12-29T13:19:37Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -3944,6 +3944,37 @@
       "sha256": "be1119666abc67c8ffa9d587319e6a95c75e8a51fc675dd52290d1eb77a005c4",
       "metadata_path": "deliverables/snack-shift/ketchup-has-the-hiccups/metadata.md",
       "ready_at": "2026-12-29T13:18:35Z"
+    },
+    {
+      "id": "pip-in-orbit/gravity-kept-changing-its-mind",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Gravity Kept Changing Its Mind",
+      "description": "Pip just wants lunch. Gravity has other plans.\nUp is down, down is left, and somebody is running the show.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "gravity",
+        "hamster",
+        "robot",
+        "space",
+        "animation",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "gravity-kept-changing-its-mind.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/gravity-kept-changing-its-mind-c25d2f04.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/gravity-kept-changing-its-mind.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/gravity-kept-changing-its-mind-thumbnail-f4e49a76.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 18579298,
+      "sha256": "c25d2f04b26a7da470674d7db1da5df2b79f5db054d90bf7899879fa1915aacd",
+      "metadata_path": "deliverables/pip-in-orbit/gravity-kept-changing-its-mind/metadata.md",
+      "ready_at": "2026-12-29T13:19:36Z"
     }
   ],
   "uploaded": [],
