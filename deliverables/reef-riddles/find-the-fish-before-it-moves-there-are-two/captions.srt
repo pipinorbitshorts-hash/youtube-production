@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:03,010
+Find the fish
+before it moves
+
+2
+00:00:03,160 --> 00:00:04,192
+Five seconds
+
+3
+00:00:08,792 --> 00:00:10,399
+Hint: it's
+looking at you
+
+4
+00:00:12,299 --> 00:00:12,939
+THERE!
+
+5
+00:00:13,739 --> 00:00:17,073
+It copies the rock's
+colour and lumps
+
+6
+00:00:17,193 --> 00:00:18,822
+Only the eye
+gives it away
+
+7
+00:00:18,972 --> 00:00:21,517
+It waits here for
+dinner to swim by
+
+8
+00:00:21,867 --> 00:00:23,378
+Did you spot
+the other one?
+
+9
+00:00:25,378 --> 00:00:27,186
+Under the sand
+the whole time
+
+10
+00:00:27,536 --> 00:00:29,651
+Found 0, 1
+or 2?

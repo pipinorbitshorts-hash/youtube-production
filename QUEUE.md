@@ -38,7 +38,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | This Horror Movie Shows You the Monster First | Worth a Watch | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/this-horror-movie-shows-you-the-monster-first-fc4e9718.mp4), [details](deliverables/worth-a-watch/this-horror-movie-shows-you-the-monster-first/metadata.md) |
 | Which Door Opens First? 🚪 Only One Pipe Works | Vertical Replay | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/which-door-opens-first-only-one-pipe-works-aad5025d.mp4), [details](deliverables/vertical-replay/which-door-opens-first-only-one-pipe-works/metadata.md) |
 | The Shortcut That Skips the Checkpoint | Checkpoint Chaos | Short | Claude | Claimed | | |
-| Find the Fish Before It Moves | Reef Riddles | Short | Claude | Claimed | | |
+| Find the Fish Before It Moves 👀 (There Are Two) | Reef Riddles | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/find-the-fish-before-it-moves-there-are-two-cee8c0ae.mp4), [details](deliverables/reef-riddles/find-the-fish-before-it-moves-there-are-two/metadata.md) |
 | The Antenna That Only Works in Shadow | Orbit Repair Live | Short | Claude | In production | | |
 | The Elevator Opens Into Yesterday | Odd Scene Studio | Short | Claude | In production | | |
 | The Cat Guards a Box Until It Moves | Pocket Paws Cinema | Short | Claude | In production | | |

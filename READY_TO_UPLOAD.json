@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T08:49:46Z",
+  "updated_at": "2026-12-29T08:51:13Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -455,6 +455,35 @@
       "sha256": "54e767f4c7031d5d498b417f4c97742355f4598b5665247a75e5a5a89551b3fc",
       "metadata_path": "deliverables/pip-in-orbit/this-tiny-planet-has-the-hiccups-shorts/metadata.md",
       "ready_at": "2026-12-29T08:49:45Z"
+    },
+    {
+      "id": "reef-riddles/find-the-fish-before-it-moves-there-are-two",
+      "channel": "Reef Riddles",
+      "handle": "@ReefRiddlesShorts",
+      "format": "Short",
+      "title": "Find the Fish Before It Moves 👀 (There Are Two)",
+      "description": "You have five seconds to find the fish. Then look again, because there is a second one. Did you get 0, 1 or 2?\n\nThe reef and both fish are original animated designs, inspired by animals that hide on rock and under sand.\n\n#camouflage #ocean #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "find the fish",
+        "camouflage",
+        "hidden object",
+        "ocean",
+        "puzzle",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "reef_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/find-the-fish-before-it-moves-there-are-two-cee8c0ae.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/find-the-fish-before-it-moves-there-are-two-thumbnail-20794b1e.jpg",
+      "duration_seconds": 30.8,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 35176964,
+      "sha256": "cee8c0aed97cb1cea806ea082eb74519465765225b6289465c4de9bb906e9bdc",
+      "metadata_path": "deliverables/reef-riddles/find-the-fish-before-it-moves-there-are-two/metadata.md",
+      "ready_at": "2026-12-29T08:51:13Z"
     }
   ],
   "uploaded": []
