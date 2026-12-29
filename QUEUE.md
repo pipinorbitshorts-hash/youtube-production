@@ -141,7 +141,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | These Two Squares Are the Same Color. He Refused to Believe It. | Reaction Room Shorts | Short | Claude | Claimed | | |
 | He Paid 11 Points for a 10 Point Prize | Game Show Blueprint | Short | Claude | Claimed | | |
 | The Average Person in This Room Is a Millionaire | Argument Clinic | Short | Claude | Claimed | | |
-| Turn the Crank. Which Way Does the Last Gear Spin? | Vertical Replay | Short | Claude | Claimed | | |
+| Which Way Does the LAST Gear Spin? | Vertical Replay | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/which-way-does-the-last-gear-spin-a8671766.mp4), [details](deliverables/vertical-replay/which-way-does-the-last-gear-spin/metadata.md) |
 | The Floor Lies Every Third Step | Checkpoint Chaos | Short | Claude | Claimed | | |
 | First the Ball, Then What? | Bend Review | Short | Claude | Claimed | | |
 | Who Bit the Birthday Cake? | Snack Shift | Long, 15+ min | Claude | Claimed | | Long story 3: a pickle detective and a missing bite of cake. |

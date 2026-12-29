@@ -1,0 +1,48 @@
+1
+00:00:00,400 --> 00:00:02,819
+Turn it right:
+lunch comes down
+
+2
+00:00:03,069 --> 00:00:04,828
+Turn it wrong:
+the bucket
+
+3
+00:00:05,228 --> 00:00:07,259
+The last gear must
+spin clockwise
+
+4
+00:00:07,559 --> 00:00:10,488
+Touching gears flip.
+Watch the belt.
+
+5
+00:00:10,788 --> 00:00:12,269
+Crank left,
+or crank right?
+
+6
+00:00:17,569 --> 00:00:18,282
+It's RIGHT!
+
+7
+00:00:20,182 --> 00:00:22,058
+Right, left,
+right, left…
+
+8
+00:00:22,408 --> 00:00:24,827
+The belt doesn't flip.
+Still left.
+
+9
+00:00:25,177 --> 00:00:27,363
+One more touch:
+right!
+
+10
+00:00:27,863 --> 00:00:30,671
+Counted the belt?
+This one's yours
