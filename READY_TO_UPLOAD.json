@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:10:48Z",
+  "updated_at": "2026-12-29T13:11:45Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -3562,6 +3562,35 @@
       "sha256": "783a9b58294ca16b493c16b375a5dda9eb990f6af195f0f32dc1cad52d545525",
       "metadata_path": "deliverables/snack-shift/the-snacks-make-a-movie/metadata.md",
       "ready_at": "2026-12-29T13:10:47Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-two-doors",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Found Two Doors and One Bad Idea 🚪🌙 #Shorts",
+      "description": "Pip found two doors on the Moon. In one, out the other. Then Pip had one bad idea.\n\nPip in Orbit: small astronaut, big ideas. Original animation, music and sound effects.\n\n#animation #space #shorts",
+      "tags": [
+        "pip in orbit",
+        "animation",
+        "funny",
+        "space",
+        "portal",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-two-doors.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-two-doors-ed66812f.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-two-doors.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-two-doors-thumbnail-7b380fce.jpg",
+      "duration_seconds": 33.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6681054,
+      "sha256": "ed66812f695a201d5657d7a73289f1c0005da6fbc505aeb304505c3cf0b0fcdf",
+      "metadata_path": "deliverables/pip-in-orbit/pip-two-doors/metadata.md",
+      "ready_at": "2026-12-29T13:11:44Z"
     }
   ],
   "uploaded": [],

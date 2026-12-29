@@ -160,7 +160,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Built a Snowman on a Hot Planet | Pip in Orbit | Short | Claude | Claimed | | |
 | Gravity Kept Changing Its Mind | Pip in Orbit | Short | Claude | Claimed | | |
 | The Tiny Cloud That Followed Pip Home | Pip in Orbit | Short | Claude | Claimed | | |
-| Pip Found Two Doors and One Bad Idea | Pip in Orbit | Short | Claude | In production | | |
+| Pip Found Two Doors and One Bad Idea 🚪🌙 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-two-doors-ed66812f.mp4), [details](deliverables/pip-in-orbit/pip-two-doors/metadata.md). Sound checked by levels and timing, not by ear. |
 | The Snacks Found Themselves in the Box | Snack Shift | Short | Claude | In production | | |
 | Cookie Hired a Bodyguard 🕶️🍪 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-hired-a-bodyguard-b9305281.mp4), [details](deliverables/snack-shift/cookie-hired-a-bodyguard/metadata.md). Sound checked by levels and timing, not by ear |
 | Gum Blew a Bubble Too Big 🎈 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/gum-blew-a-bubble-too-big-6ed1e60b.mp4), [details](deliverables/snack-shift/gum-blew-a-bubble-too-big/metadata.md). Sound checked by levels and timing, not by ear |
