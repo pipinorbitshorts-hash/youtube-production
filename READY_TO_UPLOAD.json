@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:05:44Z",
+  "updated_at": "2026-12-29T13:06:42Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -3240,6 +3240,36 @@
       "sha256": "1fbe7c59ed8a5e352d899d2e1169307eabc522a29ef21a1c67ce2d9565991599",
       "metadata_path": "deliverables/pip-in-orbit/the-star-that-wouldnt-stay-hung/metadata.md",
       "ready_at": "2026-12-29T13:05:43Z"
+    },
+    {
+      "id": "snack-shift/popcorn-picked-the-wrong-movie",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Popcorn Picked the Wrong Movie 🍿🎬 #Shorts",
+      "description": "Popcorn picked a movie. It was about popcorn.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "popcorn",
+        "movie night",
+        "cinema",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "popcorn-picked-the-wrong-movie.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/popcorn-picked-the-wrong-movie-1efdf9bf.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/popcorn-picked-the-wrong-movie-thumbnail-72b8ae8d.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11734498,
+      "sha256": "1efdf9bf65aa169bc84cd9a16d68b16662ffc02df82ab663127d9e4ff5243a77",
+      "metadata_path": "deliverables/snack-shift/popcorn-picked-the-wrong-movie/metadata.md",
+      "ready_at": "2026-12-29T13:06:41Z"
     }
   ],
   "uploaded": [],
