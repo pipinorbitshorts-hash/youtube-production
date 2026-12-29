@@ -137,7 +137,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Needs One Bar of Signal | Pip in Orbit | Short | Claude | In production | | |
 | The Note Says EAT ME FIRST 🍪📝 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/eat-me-first-note-299e37bc.mp4), [details](deliverables/snack-shift/eat-me-first-note/metadata.md). Sound checked by levels and timing, not by ear. |
 | Pip's New Pet Is a Black Hole 🕳️🐾 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-pet-black-hole-2609f1bf.mp4), [details](deliverables/pip-in-orbit/pip-pet-black-hole/metadata.md). Sound checked by levels and timing, not by ear. |
-| Cookie Has Five Seconds | Snack Shift | Short | Claude | In production | | |
+| Cookie Has Five Seconds 🍪⏱️ #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-five-seconds-c276fed4.mp4), [details](deliverables/snack-shift/cookie-five-seconds/metadata.md). Sound checked by levels and timing, not by ear. |
 | These Two Squares Are the Same Color. He Refused to Believe It. | Reaction Room Shorts | Short | Claude | Claimed | | |
 | He Paid 11 Points for a 10 Point Prize | Game Show Blueprint | Short | Claude | Claimed | | |
 | The Average Person in This Room Is a Millionaire | Argument Clinic | Short | Claude | Claimed | | |

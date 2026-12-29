@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:46:19Z",
+  "updated_at": "2026-12-29T09:46:47Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2939,6 +2939,35 @@
       "sha256": "25d4a0143084431cd219b549170d70289d0543ed8b328a7353f28f5ce213b65e",
       "metadata_path": "deliverables/pip-in-orbit/pip-will-not-blink-first/metadata.md",
       "ready_at": "2026-12-29T09:46:19Z"
+    },
+    {
+      "id": "snack-shift/cookie-five-seconds",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Cookie Has Five Seconds 🍪⏱️ #Shorts",
+      "description": "Cookie is on the floor. The five-second rule is running. So is the robot vacuum.\n\nSnack Shift: what the snacks get up to when the kitchen closes. Original animation, music and sound effects.\n\n#animation #funny #shorts",
+      "tags": [
+        "snack shift",
+        "animation",
+        "funny",
+        "cookie",
+        "five second rule",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cookie-five-seconds.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-five-seconds-c276fed4.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Snack Shift/cookie-five-seconds.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-five-seconds-thumbnail-6a3691f6.jpg",
+      "duration_seconds": 33.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6654492,
+      "sha256": "c276fed4794476ec311ef284ed84868c682f70faf6e11502c19abced0203f8d6",
+      "metadata_path": "deliverables/snack-shift/cookie-five-seconds/metadata.md",
+      "ready_at": "2026-12-29T09:46:46Z"
     }
   ],
   "uploaded": [],
