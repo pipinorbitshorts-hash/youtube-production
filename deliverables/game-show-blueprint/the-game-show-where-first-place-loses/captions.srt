@@ -1,0 +1,58 @@
+1
+00:00:00,080 --> 00:00:01,785
+First place
+LOSES
+
+2
+00:00:01,935 --> 00:00:04,736
+90  ·  70  ·  45
+
+3
+00:00:04,886 --> 00:00:07,591
+One question.
+One buzz.
+
+4
+00:00:07,691 --> 00:00:09,536
+Right +30
+Wrong −30
+
+5
+00:00:09,736 --> 00:00:13,558
+Normal rules:
+Theo buzzes in
+
+6
+00:00:14,158 --> 00:00:17,038
+New rule: 2nd place
+takes the prize
+
+7
+00:00:17,238 --> 00:00:20,007
+Theo is already 2nd.
+Hands off!
+
+8
+00:00:20,127 --> 00:00:22,132
+Rix needs to be
+right
+
+9
+00:00:22,252 --> 00:00:23,312
+What should
+Maya do?
+
+10
+00:00:25,712 --> 00:00:27,200
+Buzz first…
+and miss on purpose
+
+11
+00:00:27,700 --> 00:00:30,409
+90 drops to 60.
+Theo is stuck in 1st
+
+12
+00:00:30,529 --> 00:00:32,088
+Maya wins by
+getting it wrong

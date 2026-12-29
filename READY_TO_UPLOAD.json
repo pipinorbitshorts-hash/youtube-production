@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T08:53:13Z",
+  "updated_at": "2026-12-29T08:55:43Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -601,6 +601,35 @@
       "sha256": "9af56ec9efabcdb5bc3f8b2b612665a8b9d5e2533af23d4dfe0fb60abe163a86",
       "metadata_path": "deliverables/snack-shift/one-kernel-refused-to-pop/metadata.md",
       "ready_at": "2026-12-29T08:53:13Z"
+    },
+    {
+      "id": "game-show-blueprint/the-game-show-where-first-place-loses",
+      "channel": "Game Show Blueprint",
+      "handle": "@LudwigFormatFanReview",
+      "format": "Short",
+      "title": "The Game Show Where First Place LOSES",
+      "description": "One question left, one buzz, 30 points up or down. Change a single rule and the smartest move is to get it wrong.\n\nMaya, Theo, Rix and this game are fictional. Scores: 90, 70, 45. A right answer adds 30 and a wrong one takes 30.\n\n#gameshow #gametheory #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "game show",
+        "game design",
+        "game theory",
+        "strategy",
+        "rules",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "show_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/the-game-show-where-first-place-loses-0357c286.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/the-game-show-where-first-place-loses-thumbnail-2ebf4abd.jpg",
+      "duration_seconds": 33.8,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 21471432,
+      "sha256": "0357c2860cfa431dc65d51786fb7b841d3be515f403e59caddd6a36edc317e1f",
+      "metadata_path": "deliverables/game-show-blueprint/the-game-show-where-first-place-loses/metadata.md",
+      "ready_at": "2026-12-29T08:55:43Z"
     }
   ],
   "uploaded": []
