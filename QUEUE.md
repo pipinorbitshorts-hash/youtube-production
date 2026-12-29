@@ -132,7 +132,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Popcorn Picked the Wrong Movie | Snack Shift | Short | Claude | Claimed | | |
 | The Star That Wouldn't Stay Hung | Pip in Orbit | Short | Claude | Claimed | | |
 | Something Keeps Photobombing Pip | Pip in Orbit | Short | Claude | Claimed | | |
-| Pip Went Fishing in a Black Hole | Pip in Orbit | Short | Claude | Claimed | | |
+| Pip Went Fishing in a Black Hole | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-went-fishing-in-a-black-hole-44d0cc1c.mp4), [details](deliverables/pip-in-orbit/pip-went-fishing-in-a-black-hole/metadata.md) |
 | Pip's Vacuum Cleaned Up Too Much | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip Needs One Bar of Signal 📶🌙 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-one-bar-signal-00326014.mp4), [details](deliverables/pip-in-orbit/pip-one-bar-signal/metadata.md). Sound checked by levels and timing, not by ear. |
 | The Note Says EAT ME FIRST 🍪📝 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/eat-me-first-note-299e37bc.mp4), [details](deliverables/snack-shift/eat-me-first-note/metadata.md). Sound checked by levels and timing, not by ear. |

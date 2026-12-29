@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:04:28Z",
+  "updated_at": "2026-12-29T13:04:39Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -3055,6 +3055,37 @@
       "sha256": "a8671766bd37d44a6af0b95966db3b6e59eea1150ed87a2d05183287664cf526",
       "metadata_path": "deliverables/vertical-replay/which-way-does-the-last-gear-spin/metadata.md",
       "ready_at": "2026-12-29T13:04:27Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-went-fishing-in-a-black-hole",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Went Fishing in a Black Hole",
+      "description": "Pip caught a sock, a lamp and a whole sofa.\nThen the black hole wrote back.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "black hole",
+        "fishing",
+        "robot",
+        "space",
+        "animation",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "fishing-in-a-black-hole.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-went-fishing-in-a-black-hole-44d0cc1c.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/fishing-in-a-black-hole.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-went-fishing-in-a-black-hole-thumbnail-6947eb0b.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 28879443,
+      "sha256": "44d0cc1cc7e38f9020ea97f84e4014178cb7d387a99960ca86b3c39cbc5c001e",
+      "metadata_path": "deliverables/pip-in-orbit/pip-went-fishing-in-a-black-hole/metadata.md",
+      "ready_at": "2026-12-29T13:04:38Z"
     }
   ],
   "uploaded": [],
