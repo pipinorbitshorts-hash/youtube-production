@@ -165,6 +165,12 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Cookie Hired a Bodyguard | Snack Shift | Short | Claude | Claimed | | |
 | Gum Blew a Bubble Too Big | Snack Shift | Short | Claude | Claimed | | |
 | This Candle Will Not Go Out | Snack Shift | Short | Claude | Claimed | | |
+| The Hedgehog Just Wants a Balloon | Pocket Paws Cinema | Short | Claude | Claimed | | Marshmallows on the spines, then a duckling gets hungry. |
+| Which Puppy Is Real? | Pocket Paws Cinema | Short | Claude | Claimed | | Spot the real puppy among the plush toys. |
+| Five Penguins, One Umbrella | Pocket Paws Cinema | Short | Claude | Claimed | | Squeezing in from the rain. |
+| The Cow Thinks It Is a Lap Cat | Pocket Paws Cinema | Short | Claude | Claimed | | A cow copies the cat all day. |
+| Which Arm Is Holding the Treasure? | Reef Riddles | Short | Claude | Claimed | | Trace the tangled octopus arm. |
+| One Thing Changes Every Time a Bubble Passes | Reef Riddles | Short | Claude | Claimed | | Spot-the-change riddle, three rounds. |
 
 ### Statuses
 
