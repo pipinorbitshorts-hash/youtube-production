@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:15:25Z",
+  "updated_at": "2026-12-29T18:16:01Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5204,6 +5204,37 @@
       "sha256": "4d654c63a4ce8d6774f5f8833ba710dfb951a879a1c91f34381fe0f81b2940cc",
       "metadata_path": "deliverables/snack-shift/nobody-touch-the-wet-paint/metadata.md",
       "ready_at": "2026-12-29T18:15:25Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-runs-the-lighthouse",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Long",
+      "title": "Never Answer the Bell: Pip Runs a Space Lighthouse for One Night / Pip in Orbit Full Adventure",
+      "description": "Pip has one job: run a lighthouse for one night. Keep the light turning. Never answer the bell. Feed Gerald.\n\nNobody said who Gerald is.\n\nForty ships are drifting toward a wall of ice, the lamp is out, and Pip is down to two matches. A full Pip in Orbit story in seven parts, with clues hidden from the very first scene.\n\nChapters\n0:00 The light goes out\n0:25 Part 1: The Handover\n2:16 Part 2: Keep It Turning\n5:00 Part 3: Never Answer the Bell\n6:53 Part 4: A Very Attractive Guest\n8:40 Part 5: Two Matches\n10:24 Part 6: Gerald\n13:12 Part 7: Morning\n\nWhen did you work out who Gerald was?\n\nStory, animation and music are original. Character voices are computer generated.\n\n#PipInOrbit #Animation #Space",
+      "tags": [
+        "pip in orbit",
+        "space cartoon",
+        "animated story",
+        "lighthouse",
+        "moon",
+        "cute robot",
+        "full episode",
+        "family animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-runs-the-lighthouse.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-runs-the-lighthouse-4e9ab790.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-runs-the-lighthouse-thumbnail-363f1167.jpg",
+      "duration_seconds": 924.7,
+      "width": 1920,
+      "height": 1080,
+      "size_bytes": 91726278,
+      "sha256": "4e9ab790805fdc0afcff5459e20f03c170c32d2e7559d7cf4a99e1a2970d3db9",
+      "metadata_path": "deliverables/pip-in-orbit/pip-runs-the-lighthouse/metadata.md",
+      "ready_at": "2026-12-29T18:16:00Z"
     }
   ],
   "uploaded": [
