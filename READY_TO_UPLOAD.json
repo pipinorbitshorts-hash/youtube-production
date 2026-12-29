@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:28:03Z",
+  "updated_at": "2026-12-29T09:29:18Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2109,6 +2109,37 @@
       "sha256": "d8524d5ad3b35bd7aa7b65aed17bb48da3e31d70960cd2cd47bf5e9a8f33bde8",
       "metadata_path": "deliverables/game-show-blueprint/five-links/metadata.md",
       "ready_at": "2026-12-29T09:28:02Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-planted-a-ball-and-waited",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Planted a Ball and Waited",
+      "description": "Pip planted a ball on the Moon. Day 2, nothing. Day 5, nothing. Day 9, still a ball.\n\nDay 10 was different. Somebody left footprints.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "Pip in Orbit",
+        "animation",
+        "space",
+        "moon",
+        "hamster",
+        "star",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "planted-a-ball.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-planted-a-ball-and-waited-8a59a2fd.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/planted-a-ball.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-planted-a-ball-and-waited-thumbnail-790efcb2.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 16050579,
+      "sha256": "8a59a2fd858b68c927f4d9a05b76ede90302880310ce773e046409141032073f",
+      "metadata_path": "deliverables/pip-in-orbit/pip-planted-a-ball-and-waited/metadata.md",
+      "ready_at": "2026-12-29T09:29:18Z"
     }
   ],
   "uploaded": [],
