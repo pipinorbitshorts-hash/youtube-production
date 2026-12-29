@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:45:41Z",
+  "updated_at": "2026-12-29T09:46:19Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2909,6 +2909,36 @@
       "sha256": "2c7ce5bb8b22a518a680f1bf605babe50e0c9d2e1396850e477cbc6285870f98",
       "metadata_path": "deliverables/orbit-repair-live/the-antenna-that-only-works-in-shadow/metadata.md",
       "ready_at": "2026-12-29T09:45:41Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-will-not-blink-first",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Will Not Blink First",
+      "description": "Pip meets a very big eye and refuses to lose a staring contest.\nRule one: do not blink.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "staring contest",
+        "robot",
+        "space",
+        "animation",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "will-not-blink-first.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-will-not-blink-first-25d4a014.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/will-not-blink-first.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-will-not-blink-first-thumbnail-9e41575e.jpg",
+      "duration_seconds": 33.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 23302969,
+      "sha256": "25d4a0143084431cd219b549170d70289d0543ed8b328a7353f28f5ce213b65e",
+      "metadata_path": "deliverables/pip-in-orbit/pip-will-not-blink-first/metadata.md",
+      "ready_at": "2026-12-29T09:46:19Z"
     }
   ],
   "uploaded": [],
