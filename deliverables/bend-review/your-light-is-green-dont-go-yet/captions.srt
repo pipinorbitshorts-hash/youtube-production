@@ -1,0 +1,49 @@
+1
+00:00:00,350 --> 00:00:02,020
+Your light is green.
+Don't go yet.
+
+2
+00:00:02,470 --> 00:00:05,234
+2 lanes, 1 green light.
+A truck on your right
+
+3
+00:00:05,584 --> 00:00:08,089
+Same green. But the
+truck isn't moving
+
+4
+00:00:08,439 --> 00:00:09,935
+Freeze! Why is
+the truck waiting?
+
+5
+00:00:13,635 --> 00:00:14,982
+Someone is
+still crossing
+
+6
+00:00:15,432 --> 00:00:17,428
+The truck driver
+sees him. You can't.
+
+7
+00:00:17,778 --> 00:00:18,718
+And he can't
+see you
+
+8
+00:00:19,068 --> 00:00:21,925
+Green means go…
+if it's clear
+
+9
+00:00:22,275 --> 00:00:24,495
+The car beside you waits?
+Borrow its eyes
+
+10
+00:00:24,995 --> 00:00:26,599
+3 seconds.
+And a thank you

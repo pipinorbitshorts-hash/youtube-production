@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:10:03Z",
+  "updated_at": "2026-12-29T18:10:52Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5052,6 +5052,36 @@
       "sha256": "3190036ad9e6ebebfb3b468b3c92e0ef73212b7c9c36e31b67b1739690f08ea6",
       "metadata_path": "deliverables/checkpoint-chaos/this-door-runs-away-from-you/metadata.md",
       "ready_at": "2026-12-29T18:10:03Z"
+    },
+    {
+      "id": "bend-review/your-light-is-green-dont-go-yet",
+      "channel": "Bend Review",
+      "handle": "@BendReviewDashcam",
+      "format": "Short",
+      "title": "Your Light Is GREEN. Don't Go Yet.",
+      "description": "Same green light, but the truck beside you is not moving. What does its driver know that you do not?\n\nThis is an original driving simulation, not real dashcam footage. Nobody is hurt.\n\n#driving #roadsafety #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "hazard perception",
+        "driving",
+        "crosswalk",
+        "road safety",
+        "defensive driving",
+        "simulation",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "green_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/your-light-is-green-dont-go-yet-65ae5955.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/your-light-is-green-dont-go-yet-thumbnail-1b94bbb5.jpg",
+      "duration_seconds": 29.4,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14877640,
+      "sha256": "65ae59559a3ac1db863abbef38d5b1932730cbb74b150ad277a5e4ff0c8d25e6",
+      "metadata_path": "deliverables/bend-review/your-light-is-green-dont-go-yet/metadata.md",
+      "ready_at": "2026-12-29T18:10:52Z"
     }
   ],
   "uploaded": [
