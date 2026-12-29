@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:03:45Z",
+  "updated_at": "2026-12-29T18:03:56Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -4681,6 +4681,35 @@
       "sha256": "8cadf61c27f54666bc37ec81a322e7a331e2135959891332575e899998f1214f",
       "metadata_path": "deliverables/snack-shift/gummy-stuck-honey/metadata.md",
       "ready_at": "2026-12-29T18:03:45Z"
+    },
+    {
+      "id": "argument-clinic/no-sardine-cake-so-you-hate-food",
+      "channel": "Argument Clinic",
+      "handle": "@ArgumentClinicDebates",
+      "format": "Short",
+      "title": "No Sardine Cake? So You HATE Food!",
+      "description": "Two boxes, and neither one fits. Here is how to spot a false choice before you answer it.\n\nOriginal animated debate with made-up characters.\n\n#logic #debate #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "false dilemma",
+        "false choice",
+        "logic",
+        "argument",
+        "critical thinking",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cake_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/no-sardine-cake-so-you-hate-food-3ed90b29.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/no-sardine-cake-so-you-hate-food-thumbnail-26e60eea.jpg",
+      "duration_seconds": 37.3,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14850685,
+      "sha256": "3ed90b291dca221dab8cbf66a79a39e362867127a70e33c60dbb503bca7a8ac0",
+      "metadata_path": "deliverables/argument-clinic/no-sardine-cake-so-you-hate-food/metadata.md",
+      "ready_at": "2026-12-29T18:03:55Z"
     }
   ],
   "uploaded": [
