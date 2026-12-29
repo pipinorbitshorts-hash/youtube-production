@@ -179,6 +179,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Goal or No Goal? The Camera Is Lying to You. | Clip Court | Short | Claude | Claimed | | |
 | Grandma's Great Escape | Snack Shift | Long, 15+ min | Claude | Claimed | | Long story 4: a rescue from the cookie jar, and a sunrise. |
 | Donut Is Not a Basketball Hoop | Snack Shift | Short | Claude | Claimed | | |
+| The Countdown Got Stuck on One | Pip in Orbit | Short | Claude | Claimed | | |
 
 ### Statuses
 
