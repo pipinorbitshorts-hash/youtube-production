@@ -16,7 +16,7 @@ def thud(d=.35,f=110):return sweep(f,38,d,.5)*env(d,.002,6)+.35*filt(noise(d),No
 def boing(d=.55,f=190):t=T(d);return np.sin(2*np.pi*np.cumsum(f*(1+.9*t/d)+45*np.sin(2*np.pi*16*t)*np.exp(-3*t/d))/SR)*env(d,.004,4)
 def pop(d=.09,f=420):return sweep(f,f*2.6,d)*env(d,.002,4)
 def click(d=.05):return filt(noise(d),1800,9000)*env(d,.0005,14)
-def snap(d=.4):return np.clip(filt(noise(d),700,12000)*env(d,.0005,24)*1.8+sweep(1400,150,d,.4)*env(d,.001,16),-1,1)
+def snap(d=.4):return .8*filt(np.clip(filt(noise(d),700,12000)*env(d,.0005,24)*1.8+sweep(1400,150,d,.4)*env(d,.001,16),-1,1),None,7000)
 def bell(f=1320,d=1.1):t=T(d);return sum(a*np.sin(2*np.pi*f*r*t)*np.exp(-t*k) for a,r,k in[(1,1,4),(.5,2.01,6),(.3,2.99,8),(.15,4.2,12)])*.6
 def fizz(d,lo=1800,hi=11000,trem=0):x=filt(noise(d),lo,hi);t=T(d);e=np.minimum(1,t/.04)*np.minimum(1,(d-t)/.25);return x*e*(1+trem*np.sin(2*np.pi*13*t))
 def squeak(d=.22,a=900,b=1500):t=T(d);return filt(np.sign(sweep(a,b,d))*.5+sweep(a,b,d),500,5000)*env(d,.01,3)*(1+.5*np.sin(2*np.pi*50*t))*.6
@@ -53,13 +53,14 @@ class Mix:
         x=np.tanh((m+sx+v+rv*.6)*1.05);x[-int(.12*SR):]*=np.linspace(1,0,int(.12*SR))[:,None]
         sf.write(f'out/{name}.wav',x,SR)
         import subprocess
-        subprocess.run(['ffmpeg','-y','-loglevel','error','-i',video,'-i',f'out/{name}.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-14:TP=-1.5:LRA=9','-ar','48000','-c:a','aac','-b:a','192k','-movflags','+faststart','-shortest',final],check=True)
+        subprocess.run(['ffmpeg','-y','-loglevel','error','-i',video,'-i',f'out/{name}.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-14.5:TP=-2:LRA=9,alimiter=limit=0.68:level=false','-ar','48000','-c:a','aac','-b:a','192k','-movflags','+faststart','-shortest',final],check=True)
 MAJ=[0,4,7];MIN=[0,3,7]
 def pip():
     iv=lambda x:np.interp(x,[0,3,12,16.1,25],[0,3,9.6,13.9,22.8]);M=Mix(22.8);S=lambda x,t,g=.5,p=0:M.s(x,iv(t),g,p)
     P=[(57,MIN),(53,MAJ),(48,MAJ),(55,MAJ)];pat=[[0,None,1,2,None,1,3,None],[2,None,1,0,None,2,1,None]]
-    M.song(104,P,iv(1.5),iv(12.4),pat,g=.75,hatg=.07);M.song(150,P,iv(16.1),iv(19.4),pat,g=1.1);M.song(150,P,iv(21.9),22.8,pat,g=1.1)
-    S(squeak(.28,500,900),0,.25);S(snap(),.3,1.0);S(whoosh(.9),.35,.6);S(pop(.12,300),1.5,.3)
+    M.song(104,P,iv(1.5),iv(12.4),pat,g=.75,hatg=.07);M.song(120,[(57,MIN)],iv(12.5),iv(16.0),[[0,None,0,None,1,None,0,None],[0,1,0,1,2,1,0,1]],g=.75,hatg=.09);M.song(150,P,iv(16.1),iv(19.4),pat,g=.75);M.song(150,P,iv(21.9),22.8,pat,g=.75)
+    d=22.8;tt=T(d);M.s((np.sin(2*np.pi*55*tt)+.6*np.sin(2*np.pi*82.6*tt)+.3*np.sin(2*np.pi*110.4*tt))*(.8+.2*np.sin(2*np.pi*.2*tt))+filt(noise(d),100,500)*.25,0,.045)
+    S(squeak(.28,500,900),0,.25);S(snap(),.3,.7);S(whoosh(.9),.35,.6);S(pop(.12,300),1.5,.3)
     for i in range(5):S(whoosh(.3,1600),3.7+i*.5,.28,(-1)**i*.4)
     S(pop(),6.65,.4);S(whoosh(.35),8.2,.8,-.3);S(bell(700,.4),8.32,.15,-.6)
     for t in(10.4,11.2,12.0):S(np.sin(2*np.pi*880*T(.12))*env(.12,.004,2),t,.18)
@@ -67,11 +68,11 @@ def pip():
     t0,t1=iv(14),iv(16.1)
     k=t0;i=0
     while k<t1-.05:M.s(filt(noise(.07),900,5000)*env(.07,.01,4),k,.25+.35*(k-t0)/(t1-t0),(-1)**i*.2);M.s(sweep(200+i*22,260+i*26,.08)*env(.08,.01,3),k,.18);k+=.105;i+=1
-    S(snap(.3),16.1,.8);M.s(fizz(3.3,700,9000,.3),iv(16.1),.3);M.s(sweep(180,700,3.2)*swell(np.ones(int(3.2*SR)),.8),iv(16.1),.12)
+    S(snap(.3),16.1,.8);M.s(fizz(3.3,700,9000,.3),iv(16.1),.17);M.s(sweep(180,700,3.2)*swell(np.ones(int(3.2*SR)),.8),iv(16.1),.12)
     for t,p in((16.9,.5),(17.6,.3),(18.3,-.5),(18.9,-.2)):S(whoosh(.45),t,.7,p)
     S(thud(.5,120),19.4,1.1);S(bell(500,.5),19.42,.25);S(thud(.2,200),19.85,.5);S(click(),19.9,.6);S(bell(1320),20.05,.35);S(bell(1760),20.2,.3)
     for i in range(4):S(squeak(.1,300+i*50,380+i*60),21.1+i*.14,.22)
-    S(snap(.4),21.7,1.0);S(thud(.5,150),21.7,.8);M.s(fizz(3.0,500,8000,.3),iv(21.7),.42);M.s(sweep(900,160,2.6)*env(2.6,.05,2),iv(21.95),.2)
+    S(snap(.4),21.7,.6);S(thud(.5,150),21.7,.8);M.s(fizz(3.0,500,8000,.3),iv(21.7),.22);M.s(sweep(900,160,2.6)*env(2.6,.05,2),iv(21.95),.2)
     M.out('pip','out/pip_video.mp4','out/pip_final.mp4')
 def kitchen():
     M=Mix(27.4);sh=lambda t:t+2.4 if t>=10.7 else t;S=lambda x,t,g=.5,p=0:M.s(x,sh(t),g,p)

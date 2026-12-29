@@ -1,0 +1,33 @@
+{
+  "note": "Finished, playable MP4s waiting for upload. Files are in Google Drive under YouTube Production/Ready to Upload/<Channel>/. No Drive links here: this repository is public.",
+  "videos": [
+    {
+      "id": "chips-got-stuck",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "title": "The Chips Got Stuck, So the Night Shift Took Over 🍩 #Shorts",
+      "file": "chips-got-stuck.mp4",
+      "thumbnail": "chips-got-stuck-thumbnail.jpg",
+      "duration_seconds": 22.8,
+      "format": "Short 1080x1920",
+      "metadata": "deliverables/snack-shift/chips-got-stuck/metadata.md",
+      "location": "Google Drive: YouTube Production/Ready to Upload/Snack Shift/",
+      "status": "Ready to upload",
+      "owner": "Claude"
+    },
+    {
+      "id": "broth-wins-ramp-race",
+      "channel": "Kitchen Physics",
+      "handle": "@KitchenPhysicsExperiments",
+      "title": "Which Food Rolls Fastest? Nobody Picks the Winner 🥫 #Shorts",
+      "file": "broth-wins-ramp-race.mp4",
+      "thumbnail": "broth-wins-ramp-race-thumbnail.jpg",
+      "duration_seconds": 27.4,
+      "format": "Short 1080x1920",
+      "metadata": "deliverables/kitchen-physics/broth-wins-ramp-race/metadata.md",
+      "location": "Google Drive: YouTube Production/Ready to Upload/Kitchen Physics/",
+      "status": "Ready to upload",
+      "owner": "Claude"
+    }
+  ]
+}
