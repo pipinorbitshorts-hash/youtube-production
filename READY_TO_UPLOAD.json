@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T23:04:09Z",
+  "updated_at": "2026-12-29T23:04:28Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -6282,6 +6282,36 @@
       "sha256": "7f659f7af9ee596b7775444a9425047f9491b95c5b13b3b85284fd02e92831f5",
       "metadata_path": "deliverables/bend-review/the-mirror-is-empty-dont-move-over-yet/metadata.md",
       "ready_at": "2026-12-29T23:04:05Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-built-a-robot-to-do-the-chores",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Built a Robot to Do the Chores",
+      "description": "Pip built a robot to do the chores. The robot had the same idea.\nSo who is doing the cleaning?\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "robot",
+        "chores",
+        "animation",
+        "space",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-built-a-robot-to-do-the-chores.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-built-a-robot-to-do-the-chores-626fec9e.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-built-a-robot-to-do-the-chores.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-built-a-robot-to-do-the-chores-thumbnail-a2f9fa5d.jpg",
+      "duration_seconds": 33.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 19523402,
+      "sha256": "626fec9eb65ed09ab801bfd023c355e14f3487acd0329813668ac34b29db8c8c",
+      "metadata_path": "deliverables/pip-in-orbit/pip-built-a-robot-to-do-the-chores/metadata.md",
+      "ready_at": "2026-12-29T23:04:19Z"
     }
   ],
   "uploaded": [
