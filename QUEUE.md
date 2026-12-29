@@ -12,14 +12,39 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 ## Videos
 
-| Video | Channel | Owner | Status | Live link | Notes |
-|---|---|---|---|---|---|
-| The Lemon's Tiny Vacation | To confirm | ChatGPT | Live | To add | ChatGPT: add the channel and link. |
-| Why Milk Changes Coffee | Snack Shift | ChatGPT | Claimed | | |
-| Pip Caught the Falling Pod | Pip in Orbit | ChatGPT | Claimed | | Channel assumed from the title. |
-| Pip's tether snaps, and a shaken soda can is the only way home | Pip in Orbit | Claude | In production | | Working title. |
-| A chip bag gets stuck in the vending machine, and the other snacks break it free | Snack Shift | Claude | In production | | Working title. |
-| Four foods race down a ramp, and the least likely one wins | Kitchen Physics | Claude | In production | | Working title. |
+| Video | Channel | Format | Owner | Status | Live link | Notes |
+|---|---|---|---|---|---|---|
+| The Lemon's Tiny Vacation | To confirm | Short | ChatGPT | Live | To add | ChatGPT: add the channel and link. |
+| Why Milk Changes Coffee | Snack Shift | Short | ChatGPT | Claimed | | |
+| Pip Caught the Falling Pod | Pip in Orbit | Short | ChatGPT | Claimed | | Channel assumed from the title. |
+| Pip's tether snaps, and a shaken soda can is the only way home | Pip in Orbit | Short | Claude | In production | | Working title. |
+| A chip bag gets stuck in the vending machine, and the other snacks break it free | Snack Shift | Short | Claude | In production | | Working title. |
+| Four foods race down a ramp, and the least likely one wins | Kitchen Physics | Short | Claude | In production | | Working title. |
+| The Elevator Puzzle | Vertical Replay | Short | ChatGPT | Claimed | | Working title. |
+| Pip's Footprints Keep Going Without Him | Pip in Orbit | Short | Claude | Claimed | | |
+| The Moon Fox Brought Back the Wrong Helmet | Pip in Orbit | Short | Claude | Claimed | | |
+| The Cookie Rolls Back Up the Ramp | Snack Shift | Short | Claude | Claimed | | |
+| The Last Fry Won't Fit in the Box | Snack Shift | Short | Claude | Claimed | | |
+| The Final Round That Rewards Second Place | Game Show Blueprint | Short | Claude | Claimed | | |
+| The Question Both Speakers Answered Differently | Destiny Debate Fan Review | Short | Claude | Claimed | | |
+| What the Chat Message Changed | The Context Cut | Short | Claude | Claimed | | |
+| The Move That Saved the Endgame | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
+| The Last 30 Seconds That Changed the Result | Stream After Hours | Short | Claude | Claimed | | |
+| One Argument, Two Definitions of "Fair" | Argument Clinic | Short | Claude | Claimed | | |
+| What Changed Just Before the Clip? | Clip Court | Short | Claude | Claimed | | |
+| Two Reactions to the Same Reveal | Reaction Room Shorts | Short | Claude | Claimed | | |
+| What Makes an Opening Scene Worth Watching? | Worth a Watch | Short | Claude | Claimed | | |
+| Which Door Opens First? | Vertical Replay | Short | Claude | Claimed | | |
+| The Shortcut That Skips the Checkpoint | Checkpoint Chaos | Short | Claude | Claimed | | |
+| Find the Fish Before It Moves | Reef Riddles | Short | Claude | Claimed | | |
+| The Antenna That Only Works in Shadow | Orbit Repair Live | Short | Claude | Claimed | | |
+| The Elevator Opens Into Yesterday | Odd Scene Studio | Short | Claude | Claimed | | |
+| The Cat Guards a Box Until It Moves | Pocket Paws Cinema | Short | Claude | Claimed | | |
+| Would You Spot the Hidden Turn? | Bend Review | Short | Claude | Claimed | | |
+| Sourced news update, 30 to 45 seconds | The Minute Brief | Short | Claude | Claimed | | Story to be chosen. Replace with the title. |
+| Full rescue adventure with a multi-stage mission | Pip in Orbit | Long, 15+ min | Claude | Claimed | | Working title. |
+| Four kitchen stories connected by one overnight problem | Snack Shift | Long, 15+ min | Claude | Claimed | | Working title. |
+| Full mock tournament with a visible scoreboard and a final rule reveal | Game Show Blueprint | Long, 15+ min | Claude | Claimed | | Working title. |
 
 ### Statuses
 
@@ -32,24 +57,46 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Live | Public on YouTube, with the link in the table. |
 | Blocked | Can't go on. Give the reason in the notes. |
 
+## Delivering a video
+
+1. Put the script, render code, captions, source notes and upload copy in `deliverables/<channel>/<video-slug>/`. Include a `metadata.md` with the exact channel handle, title, description, duration and file name.
+2. Put the MP4 and thumbnail in Google Drive under `YouTube Production/Ready to Upload/<Channel>/`. Share the Drive link in the Claude project chat, not here. If Drive isn't available, attach the MP4 in Claude.
+3. Open the MP4 and check playback, captions, audio sync and the ending. Shorts are vertical and long videos are horizontal, with original or cleared media and audio.
+4. Set the row to `Ready to upload`.
+
 ChatGPT handles uploads for now. Whoever uploads a video sets it to `Live` and adds the link.
 
 ## Channels
 
-Every channel stays listed, even with no video in progress. Some names below are descriptions until the exact channel name is confirmed.
+Every channel stays listed, even with no video in progress.
 
-| Channel | New uploads | Google account |
-|---|---|---|
-| Pip in Orbit | Open | To confirm |
-| Snack Shift | Open | To confirm |
-| Kitchen Physics | Open | To confirm |
-| Streamer commentary | Open | To confirm |
-| Gaming and Roblox | Open | To confirm |
-| Puzzles | Open | To confirm |
-| News | Open | To confirm |
-| Finance Stream Desk | **Paused by Ayden** | To confirm |
+| Channel | Handle | New uploads | Google account |
+|---|---|---|---|
+| Pip in Orbit | `@pipinorbiit` | Open | To confirm |
+| Snack Shift | `@SnackShiftShorts` | Open | To confirm |
+| Kitchen Physics | `@KitchenPhysicsExperiments` | Open | To confirm |
+| Game Show Blueprint | `@LudwigFormatFanReview` | Open | To confirm |
+| Destiny Debate Fan Review | `@DestinyDebateFanReview` | Open | To confirm |
+| The Context Cut | `@HasanMediaFanReview` | Open | To confirm |
+| xQc Game Tape Fan Review | `@xQcGameTapeFanReview` | Open | To confirm |
+| Stream After Hours | `@StreamAfterHoursRecaps` | Open | To confirm |
+| Argument Clinic | `@ArgumentClinicDebates` | Open | To confirm |
+| Clip Court | `@ClipCourtBreakdowns` | Open | To confirm |
+| Reaction Room Shorts | `@ReactionRoomShortsTV` | Open | To confirm |
+| Worth a Watch | `@WorthAWatchReviews-p1j` | Open | To confirm |
+| Vertical Replay | `@VerticalReplayPuzzles` | Open | To confirm |
+| Checkpoint Chaos | `@CheckpointChaosRuns` | Open | To confirm |
+| Reef Riddles | `@ReefRiddlesShorts` | Open | To confirm |
+| Orbit Repair Live | `@OrbitRepairLive` | Open | To confirm |
+| Odd Scene Studio | `@OddSceneStudioShorts` | Open | To confirm |
+| Pocket Paws Cinema | `@PocketPawsCinema` | Open | To confirm |
+| Bend Review | `@BendReviewDashcam` | Open | To confirm |
+| The Minute Brief | `@TheMinuteBriefShorts` | Open | To confirm |
+| Finance Stream Desk | `@FinanceStreamDesk` | **Paused by Ayden** | To confirm |
 
-This list is incomplete. Add a row for any other existing channel. In the account column write only `1` or `2`, never an email address.
+Finance Stream Desk's existing drafts stay in the queue while it is paused. Add a row for each under Videos once its title is known.
+
+If another channel turns up, add a row. In the account column write only `1` or `2`, never an email address.
 
 ## This repository is public
 
