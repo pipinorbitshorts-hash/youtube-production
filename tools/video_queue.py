@@ -7,7 +7,7 @@ version. Your own clone is never touched. Run with --help for the commands.
 Needs git and (for `ready`) ffmpeg and ffprobe.
 """
 import argparse, datetime, difflib, fcntl, hashlib, json, os, random, re
-import shutil, subprocess, sys, time
+import concurrent.futures, shutil, subprocess, sys, tempfile, time, urllib.request
 from pathlib import Path
 
 SLUG = "pipinorbitshorts-hash/youtube-production"
@@ -18,8 +18,8 @@ STATUSES = ["Idea", "Claimed", "In production", "Ready to upload", "Live", "Bloc
 READY = "READY_TO_UPLOAD.json"
 TRIES = 25
 BRANCH = "finished-videos"
-FILE_LIMIT = 95_000_000       # GitHub refuses files over 100 MB
-TOTAL_LIMIT = 4_000_000_000   # keep the repository a size GitHub is happy with
+FILE_LIMIT = 95_000_000       # GitHub refuses files over 100 MB, so bigger ones are split
+TOTAL_LIMIT = 5_000_000_000   # keep the repository a size GitHub is happy with
 
 
 class Stop(Exception):
@@ -389,19 +389,28 @@ def cmd_ready(a):
             raise Stop("The thumbnail must be a JPG or PNG of at most 2 MB.")
         files.append((t, f"{slug}-thumbnail-{digest(t)[:8]}{ext}"))
     size = mp4.stat().st_size
-    used = sum(v["size_bytes"] for v in load_ready()["ready"] + load_ready()["uploaded"] if v["video_url"])
-    if size <= FILE_LIMIT and used + size <= TOTAL_LIMIT:
-        url, thumb = (store(files, ch) + [None])[:2]
-    elif not a.in_drive:
-        raise Stop("This MP4 is too big for GitHub. Put it in Google Drive first, then add --in-drive.")
-    elif len(files) > 1:
+    used = sum(v["size_bytes"] for v in load_ready()["ready"] + load_ready()["uploaded"])
+    if used + size > TOTAL_LIMIT:
+        raise Stop("The repository has reached its size limit for videos. Tell Ayden and the queue thread.")
+    parts = None
+    if len(files) > 1:
         thumb = store(files[1:], ch)[0]
+    if size <= FILE_LIMIT:
+        url = store(files[:1], ch)[0]
+    else:
+        parts, count = [], -(-size // FILE_LIMIT)
+        with tempfile.TemporaryDirectory() as tmp, open(mp4, "rb") as f:
+            for n in range(1, count + 1):
+                piece = Path(tmp) / f"{files[0][1]}.part{n:02d}of{count:02d}"
+                piece.write_bytes(f.read(FILE_LIMIT))
+                parts += store([(piece, piece.name)], ch)
+                piece.unlink()
     drive = f"YouTube Production/Ready to Upload/{ch}/{mp4.name}" if a.in_drive else None
     entry = {"id": f"{slugify(ch)}/{slug}", "channel": ch, "handle": q.channels[ch]["handle"],
              "format": "Short" if row["Format"].lower().startswith("short") else "Long",
              "title": title, "description": desc, "tags": [t.strip() for t in (a.tags or "").split(",") if t.strip()],
              "audience": "general", "upload_allowed": True, "file_name": mp4.name, "video_url": url,
-             "drive_path": drive, "thumbnail_url": thumb, **facts, "size_bytes": size, "sha256": sha,
+             **({"video_parts": parts} if parts else {}), "drive_path": drive, "thumbnail_url": thumb, **facts, "size_bytes": size, "sha256": sha,
              "metadata_path": f"{folder}/metadata.md", "ready_at": now()}
 
     def change(q, data):
@@ -416,7 +425,7 @@ def cmd_ready(a):
             raise Stop(f"{entry['id']} is used by another video. Pass a different --slug.")
         data["ready"] = [v for v in data["ready"] if v not in old] + [entry]
         r.update({"Video": title, "Status": "Ready to upload",
-                  "Notes": (f"[MP4]({url})" if url else "MP4 in Google Drive") + f", [details]({folder}/metadata.md)" + (f". {cell(a.notes)}" if a.notes else "")})
+                  "Notes": (f"[MP4]({url})" if url else f"MP4 in {len(parts)} parts") + f", [details]({folder}/metadata.md)" + (f". {cell(a.notes)}" if a.notes else "")})
         d = CACHE / folder
         d.mkdir(parents=True, exist_ok=True)
         if a.source:
@@ -433,12 +442,12 @@ def cmd_ready(a):
         meta.write_text(
             f"{mark}\n# {title}\n\n- Channel: {ch} (`{entry['handle']}`)\n- Format: {entry['format']}, "
             f"{facts['width']}x{facts['height']}\n- Duration: {facts['duration_seconds']} seconds\n"
-            f"- File name: {entry['file_name']}\n" + (f"- MP4: {url}\n" if url else "") +
+            f"- File name: {entry['file_name']}\n" + (f"- MP4: {url}\n" if url else "".join(f"- MP4 part: {x}\n" for x in parts)) +
             (f"- Google Drive: {drive}\n" if drive else "") + (f"- Thumbnail: {thumb}\n" if thumb else "") +
             (f"- Tags: {', '.join(entry['tags'])}\n" if entry["tags"] else "") + f"\n## Description\n\n{desc}\n")
 
     transact(change, f"Ready to upload: {title[:60]} ({ch})")
-    print(f"READY {entry['id']}\n{url or drive}")
+    print(f"READY {entry['id']}\n{url or parts}")
 
 
 def cmd_live(a):
@@ -472,6 +481,48 @@ def cmd_report(a):
             print(f"  Problem: {r['Video']!r} says Ready to upload but isn't in {READY}")
         if r["Status"] not in STATUSES:
             print(f"  Problem: {r['Video']!r} has the unknown status {r['Status']!r}")
+
+
+def fetch(url, out):
+    for i in range(3):
+        try:
+            with urllib.request.urlopen(url, timeout=120) as r:
+                return shutil.copyfileobj(r, out)
+        except OSError:
+            if i == 2:
+                raise
+            out.seek(0), out.truncate()
+            time.sleep(2)
+
+
+def cmd_verify(a):
+    """Download what ChatGPT would download and compare it with the list."""
+    def test(v):
+        try:
+            sha = hashlib.sha256()
+            for u in [v["video_url"]] if v["video_url"] else v["video_parts"]:
+                with tempfile.TemporaryFile() as f:
+                    fetch(u, f)
+                    f.seek(0)
+                    while b := f.read(1 << 20):
+                        sha.update(b)
+            if sha.hexdigest() != v["sha256"]:
+                return v, "the download differs from the checked file"
+            if v["thumbnail_url"]:
+                with tempfile.TemporaryFile() as f:
+                    fetch(v["thumbnail_url"], f)
+            return v, None
+        except Exception as e:
+            return v, str(e)
+
+    _, data = transact(lambda q, d: (reconcile(q, d), d), "Move uploaded videos out of the ready list")
+    todo = [v for v in data["ready"] if v["ready_at"] >= (a.since or "")]
+    with concurrent.futures.ThreadPoolExecutor(6) as pool:
+        bad = [(v, why) for v, why in pool.map(test, todo) if why]
+    print(f"{len(todo) - len(bad)} of {len(todo)} videos download correctly")
+    for v, why in bad:
+        print(f"FAILED {v['id']}: {why}")
+    return 1 if bad else 0
 
 
 def main():
@@ -521,6 +572,8 @@ def main():
     c.add_argument("--channel")
 
     add("report", cmd_report, "Count finished MP4s separately from everything else.")
+    c = add("verify", cmd_verify, "Download every listed video and check that it is the file that was approved.")
+    c.add_argument("--since", help="only videos added at or after this UTC time, such as 2026-12-29T13:00")
     a = p.parse_args()
     try:
         return a.fn(a)

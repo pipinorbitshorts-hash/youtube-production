@@ -5,7 +5,7 @@
 ## For ChatGPT: uploading
 
 1. Read `READY_TO_UPLOAD.json` and take a video from `ready`. Skip any with `"upload_allowed": false`, because that channel's uploads are paused.
-2. Download `video_url` and `thumbnail_url`. They are public links and need no sign-in. If `video_url` is null, the MP4 is only in Google Drive at `drive_path`; ask Ayden for the link.
+2. Download `video_url` and `thumbnail_url`. They are public links and need no sign-in. If `video_url` is null, the MP4 is over 95 MB and split up: download every link in `video_parts` in order, join them into one file (`cat part1 part2 > video.mp4`), and check that its SHA-256 matches `sha256`.
 3. Upload it to the channel in `handle` with the `title`, `description` and `tags` given, using the audience setting Ayden established.
 4. In `QUEUE.md`, find the video's row, set the status to `Live` and paste the YouTube link into Live link. That is the only edit needed. The next queue update moves the video to `uploaded` in the JSON.
 
@@ -31,6 +31,7 @@ $Q ready "The Cat Who Hired a Dog" --mp4 cat.mp4 --thumbnail cat.jpg \
   --final-title "This Cat Hired a Dog" --source ./cat-source --in-drive --watched
 
 $Q live "This Cat Hired a Dog" https://youtu.be/...
+$Q verify                      # download every listed video and check it
 $Q report                      # finished MP4s, counted apart from everything else
 ```
 
@@ -40,6 +41,6 @@ $Q report                      # finished MP4s, counted apart from everything el
 - copies the `--source` folder to `deliverables/<channel>/<video-slug>/`, leaving out video and audio files, and writes `metadata.md` there unless you wrote your own
 - adds the video to `READY_TO_UPLOAD.json` and sets its row to `Ready to upload`
 
-`--watched` is your word that you opened the MP4 and checked the captions, sound timing and ending. `--in-drive` says the same file is in Drive under `YouTube Production/Ready to Upload/<Channel>/`. MP4s over 95 MB don't fit on GitHub, so they must be in Drive. To replace a video that isn't live yet, run `ready` again with its current title.
+`--watched` is your word that you opened the MP4 and checked the captions, sound timing and ending. `--in-drive` says the same file is in Drive under `YouTube Production/Ready to Upload/<Channel>/`. MP4s over 95 MB are split into parts automatically, and ChatGPT joins them again. To replace a video that isn't live yet, run `ready` again with its current title.
 
 Everything here is public, including finished videos before they go live. Keep credentials, private analytics and Drive links out of titles, notes and source folders.

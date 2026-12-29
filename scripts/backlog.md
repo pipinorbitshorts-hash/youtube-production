@@ -2,7 +2,7 @@
 
 Dec 29, 2026 · Ayden
 
-Each script below is written to be animated as it stands. None is claimed yet: check QUEUE.md and add a row there before starting one.
+Each script below is written to be animated as it stands. On this tab, only A5 and A6 were still free at 2:05 AM on December 29. QUEUE.md has the current state, so claim a script there before starting it.
 
 ## What the public data says
 
@@ -394,7 +394,7 @@ Description: Every heist needs one quiet member. And one dog.
 
 # Other channels
 
-Nine original scripts for the puzzle, game, story and physics channels. None is claimed yet, so check QUEUE.md first. Quoted lines are narration unless marked as captions. The streamer, review, news and finance channels are left out here, because each of those needs a checked source per video.
+Nine original scripts for the puzzle, game, story and physics channels. All of these are already claimed or in production except R1, which is dropped because it repeats a finished video. See “Other channels, round 2” for free scripts. Quoted lines are narration unless marked as captions. The streamer, review, news and finance channels are left out here, because each of those needs a checked source per video.
 
 ## Kitchen Physics (@KitchenPhysicsExperiments)
 
@@ -444,7 +444,7 @@ Description: A fictional argument where the claim changes every time it loses.
 
 ## Reaction Room Shorts (@ReactionRoomShortsTV)
 
-### R1. It’s a Circle. It’s a Square.
+### R1. Dropped: do not make (repeats “It’s a Ball. No, It’s a Box.”)
 
 33 seconds. Two fictional commentators: Max, who is loud, and Bea, who is careful. Set: an object behind a screen, with one lamp in front and one above, throwing two shadows.
 
@@ -530,6 +530,144 @@ Description: Six guests, seven chairs, and someone who forgot to eat.
 - **25–32s:** The same drive, with the driver easing off as the shadow appears. The truck passes and the driver gets a wave. “Same road. Two extra seconds.”
 
 Set the sun low on the right so the shadow falls the right way. Label it as a simulation. Description: The truck was hidden. Its shadow wasn’t.
+
+# Other channels, second round
+
+Nine more scripts for the puzzle, game, story, repair and physics channels, checked by title and story against the queue of 2:05 AM on December 29. Claim one before starting it. Quoted lines are narration unless marked as captions.
+
+## Reaction Room Shorts (@ReactionRoomShortsTV)
+
+### R2. They Know This Trick. That’s the Problem.
+
+33 seconds. Two fictional commentators: Max, who is loud, and Bea, who is careful. Set: two horizontal lines on a board, one with arrowheads pointing in and one pointing out.
+
+- **0–3s:** Two lines slam onto the board. MAX: “The top one’s longer!” BEA, smug: “Classic trick. They’re equal.”
+- **3–10s:** BEA: “The arrows fool your eye. Everyone knows this one.” MAX: “I’m telling you, it’s longer.”
+- **10–16s:** Captions: “Max: longer. Bea: equal.” Three-second countdown on the two lines alone.
+- **16–22s:** The arrowheads fall off. A ruler slides in. The top line really is longer. Bea’s smile drops.
+- **22–28s:** BEA: “But it’s always equal.” MAX: “Did you measure it?” BEA: “I recognized it.”
+- **28–33s:** A new pair of lines drops in. Bea dives for the ruler. MAX: “These are equal.” BEA, measuring: “They’re equal.” Max bows.
+
+Draw the first pair about 10% different in length, so the ruler settles it. Description: One of them knows this trick. The other one looked.
+
+## Game Show Blueprint (@LudwigFormatFanReview)
+
+### G2. Waiting Paid Double. Waiting Also Lost.
+
+36 seconds. Set: four fictional contestants with buzzers, one ten-second clock and an original scoreboard.
+
+- **0–3s:** The clock hits zero. Three players groan. Dot, who buzzed long ago, is eating a sandwich. “The only one who didn’t wait is the one who scored.”
+- **3–11s:** “Everyone knows the answer. Buzz in the first nine seconds for 10 points. Buzz in the last second for 20.”
+- **11–16s:** “One more rule. If two people buzz together, both get nothing.” Caption: “When would you buzz?” Three-second countdown.
+- **16–24s:** The round plays. Dot buzzes at five seconds: 10 points. The other three stare at each other over their buzzers. Three hands slam down in the last second: 0, 0, 0.
+- **24–31s:** “Twenty was the better prize until everyone wanted it. The rule didn’t reward patience. It punished company.”
+- **31–36s:** Round two. All four buzz at once at five seconds. Zero for everyone. Dot looks at the sandwich.
+
+Description: An original mock round where the bigger prize is the trap.
+
+## Argument Clinic (@ArgumentClinicDebates)
+
+### C2. One Cat Leads to a Zoo, Apparently
+
+36 seconds. Set: a living room with a staircase of six labeled steps. Nia and her dad, both fictional.
+
+- **0–3s:** A lion sits on the sofa. DAD: “And that is why we can’t get a cat.” Rewind.
+- **3–12s:** NIA: “Can we get a cat?” DAD: “One cat becomes two. Then a dog. Then a pony. Then a permit. Then a lion.” With each line he climbs down one step, and each animal appears.
+- **12–18s:** Freeze. “This is a slippery slope. Each step sounds possible, so the end sounds certain.”
+- **18–26s:** “Say every step is 80 percent likely. That’s generous. Six in a row is about 26 percent.” The steps fade one at a time as the number falls: 80, 64, 51, 41, 33, 26.
+- **26–31s:** NIA: “So could we argue about the first step?” DAD: “The cat.” NIA: “Just the cat.”
+- **31–36s:** A cat sits on the sofa where the lion was. The doorbell rings. A man with a pony: “Is this the right house?”
+
+The math is 0.8 multiplied by itself six times. Description: A fictional argument that got out of hand in six steps.
+
+## Vertical Replay (@VerticalReplayPuzzles)
+
+### V2. Three Mugs, One Is Hot
+
+34 seconds. Set: three identical mugs, A, B and C, stacked on three shelves. A square of chocolate leans against each one.
+
+- **0–3s:** A hand reaches for a mug and pulls back. “One of these is hot. Don’t touch it.”
+- **3–10s:** Pan down the shelves. Steam seems to rise from A. B has a “HOT” label. C looks plain.
+- **10–16s:** “Same mug, same drink. Two clues are lying.” The chocolate beside C is already sagging, in plain sight.
+- **16–21s:** Five-second countdown over all three shelves.
+- **21–27s:** The camera swings sideways. A’s steam comes from a kettle behind it. B’s label is printed on every mug, turned to the back on the other two.
+- **27–34s:** Replay, zoomed on C. “Steam can come from anywhere, and a label is just ink. Chocolate only melts for a reason.” It slides down the mug and leaves a smile.
+
+The sag has to be visible through the whole countdown. Description: Two of the clues are lying. One is melting.
+
+## Checkpoint Chaos (@CheckpointChaosRuns)
+
+### X2. Don’t Jump at This Gap
+
+32 seconds. Set: an original obstacle course with a wide gap, a low ceiling above it and a blue glow coming from below the edge.
+
+- **0–3s:** Red jumps, bonks the ceiling and drops. Counter: “Attempt 11”. “Everyone jumps here. Everyone falls here.”
+- **3–10s:** Attempts 12 and 13: a longer run-up, then a double jump. *Bonk. Bonk.*
+- **10–17s:** Blue arrives, stops at the edge and looks around. “There are two clues. One is above you. One is below.” Three-second countdown.
+- **17–23s:** Blue simply walks off the edge, drops a short way and lands on a hidden ledge with a glowing checkpoint. A tunnel leads under the gap.
+- **23–28s:** Side view of the whole course. “The ceiling says don’t jump. The light says there’s a floor.”
+- **28–32s:** Red watches, nods, walks confidently off the *other* side. Counter: “Attempt 14”.
+
+Description: The gap isn’t a jump. The course tells you so twice.
+
+## Bend Review (@BendReviewDashcam)
+
+### B2. One of These Parked Cars Is About to Move
+
+33 seconds. Set: a simulated city street with four parked cars on the right, seen from the dashboard.
+
+- **0–3s:** A parked car swings out and the brakes bite. “It told you it was coming.”
+- **3–10s:** Rewind. “Four parked cars. One will pull out. You have the same view the driver had.”
+- **10–18s:** The street plays at half speed, then freezes with the cars numbered 1 to 4. “Which one?” Three-second countdown. Car 1 has a door mirror folded in. Car 2 has its hazard lights on and nobody inside. Car 3’s front wheels are turned toward the road, and there’s a driver’s head at the window. Car 4 is under a cover.
+- **18–24s:** Car 3 moves. Its wheels are outlined. “Lights can blink on an empty car. Wheels turned toward you, with someone behind them, are a plan.”
+- **24–33s:** Replay with the clue spotted early. The driver eases off and leaves room, and car 3 pulls out in front. A hand waves from its window. “Look at the wheels first.”
+
+Label it as a simulation. Description: Four parked cars. One is already leaving.
+
+## Orbit Repair Live (@OrbitRepairLive)
+
+### O2. The Robot Arm Won’t Stop Waving
+
+36 seconds. Set: a fictional station hull with one large robot arm and an astronaut on a tether.
+
+- **0–3s:** A giant robot arm waves at the camera. The astronaut in front of it is not amused. “It’s supposed to be holding a panel.”
+- **3–10s:** The astronaut points at the panel. The arm points at the astronaut’s boot. The astronaut scratches their helmet. The arm scratches the station. *Screech.*
+- **10–17s:** “Control says nobody’s driving it.” The astronaut folds their arms, and the arm ties itself in a knot trying to do the same. They stop. It stops.
+- **17–23s:** They slowly raise one glove. The arm rises. Close-up: the glove has a tiny blinking light. “It’s paired to the wrong glove.”
+- **23–31s:** A hand hovers over the “UNPAIR” button, then moves away. The astronaut mimes picking up a panel. Outside, the arm picks up the real one and sets it perfectly in place.
+- **31–36s:** They give a thumbs-up. The arm has no thumb. It thinks, then holds up a wrench.
+
+Fictional repair, so label it as one. Description: Nobody was driving the arm. Somebody was.
+
+## Odd Scene Studio (@OddSceneStudioShorts)
+
+### D2. The Streetlight Followed Someone Home
+
+37 seconds. Set: an empty street at night. Cast: person. Props: lamp, door. No narration.
+
+- **0–3s:** A person walks out of a pool of light. The streetlight takes one step after them.
+- **3–10s:** They stop. It stops. They look back, and it is standing very straight, like any streetlight. They walk faster. *Clank, clank, clank.*
+- **10–17s:** They run, turn a corner and hide. The lamp clanks past, stops, and looks around. Its light droops. The person sees that it is lost too.
+- **17–24s:** The street ahead is completely dark. The person takes a step into it, then hesitates. Warm light slides over their shoulder and lights the way, one step at a time.
+- **24–30s:** They reach the front door. The person waves goodnight. The lamp stays at the gate, alone, and looks at the long dark road back.
+- **30–37s:** The door closes. A moment later, the porch light comes on. The streetlight stands a little taller. The two lights blink at each other.
+
+Description: It followed them for six streets. It only wanted one thing.
+
+## Kitchen Physics (@KitchenPhysicsExperiments)
+
+### K2. Flat Paper vs. Paper Ball
+
+35 seconds. Set: a tall clear tube on a kitchen counter, two identical sheets of paper and a pump.
+
+- **0–3s:** Two sheets drop. One lands with a tap, and the other is still drifting. “Same paper. Same weight. Not even close.”
+- **3–9s:** Rewind. One sheet crumples itself into a ball. “I didn’t add anything. I only changed the shape.”
+- **9–17s:** Both go into the tube. The pump runs and the air drains out. “Now I take the air away. Which one lands first?” Three-second countdown.
+- **17–23s:** They drop. The flat sheet doesn’t flutter at all. Both land at the same instant. Slow-motion replay with a level line across the two.
+- **23–30s:** “Gravity was never the difference. The air was.” Arrows show air pushing up on the flat sheet, then the arrows vanish.
+- **30–35s:** A simple drawing of an astronaut on the Moon with a hammer and a feather. “On Apollo 15, David Scott tried it with a hammer and a feather. It was a tie.”
+
+Label it as an animated model. Draw the Moon scene rather than using mission footage. Source: [NASA Space Science Data Coordinated Archive](https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html). Description: Same paper, same weight, one obvious winner. Then the air goes away.
 
 # Long videos
 
