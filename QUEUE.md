@@ -137,7 +137,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Needs One Bar of Signal | Pip in Orbit | Short | Claude | In production | | |
 | The Note Says EAT ME FIRST | Snack Shift | Short | Claude | In production | | |
 | Pip's New Pet Is a Black Hole | Pip in Orbit | Short | Claude | In production | | |
-| Cookie Has Five Seconds | Snack Shift | Short | Claude | Claimed | | |
+| Cookie Has Five Seconds | Snack Shift | Short | Claude | In production | | |
 | These Two Squares Are the Same Color. He Refused to Believe It. | Reaction Room Shorts | Short | Claude | Claimed | | |
 | He Paid 11 Points for a 10 Point Prize | Game Show Blueprint | Short | Claude | Claimed | | |
 | The Average Person in This Room Is a Millionaire | Argument Clinic | Short | Claude | Claimed | | |
