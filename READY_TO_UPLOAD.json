@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:06:53Z",
+  "updated_at": "2026-12-29T09:07:03Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -198,34 +198,6 @@
       "sha256": "b1a6d5f984f8afd0dcb7bd608e838772fdeaa9cbb876154c3cc7af5a2ce10440",
       "metadata_path": "deliverables/pocket-paws-cinema/red-dot-had-an-owner/metadata.md",
       "ready_at": "2026-12-29T08:46:16Z"
-    },
-    {
-      "id": "the-minute-brief/the-space-station-has-a-new-cooling-pump-its-not-fixed-yet",
-      "channel": "The Minute Brief",
-      "handle": "@TheMinuteBriefShorts",
-      "format": "Short",
-      "title": "The Space Station Has a New Cooling Pump. It's Not Fixed Yet.",
-      "description": "Information as of December 28, 2026. One of the International Space Station's two external cooling loops shut down on December 21. Astronauts installed a spare pump on December 27. Four fluid lines still had to be connected on a third spacewalk, planned for no earlier than December 29.\n\nConfirmed: the spare pump is installed, the crew is safe and Loop A is working.\nStill open: when Loop B returns to service.\n\nSources:\nNASA, spacewalk coverage: https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/\nNASA, second spacewalk: https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/\nCBS News: https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/\n\nIllustration is original and not to scale. Narration is a synthetic voice.\n#space #nasa #news",
-      "tags": [
-        "space station",
-        "NASA",
-        "ISS",
-        "spacewalk",
-        "news"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "brief_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/the-space-station-has-a-new-cooling-pump-its-not-fixed-yet-67ef6acb.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/the-space-station-has-a-new-cooling-pump-its-not-fixed-yet-thumbnail-7a224ae3.jpg",
-      "duration_seconds": 37.1,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 6346751,
-      "sha256": "67ef6acbaa0169dffa3b7b38fbb270d6bb2a410ac11098501a1ee65e55d2aea3",
-      "metadata_path": "deliverables/the-minute-brief/the-space-station-has-a-new-cooling-pump-its-not-fixed-yet/metadata.md",
-      "ready_at": "2026-12-29T08:48:03Z"
     },
     {
       "id": "xqc-game-tape-fan-review/four-moves-lose-xqc-found-the-one-that-wins",
@@ -944,7 +916,8 @@
       "size_bytes": 4733581,
       "sha256": "e6a780fa137cdcf33d299cc7c2853ac58ecb1a4fd2396c0d23dda2b04a689f48",
       "metadata_path": "deliverables/the-minute-brief/this-rocket-took-10-hours-to-go-4-miles/metadata.md",
-      "ready_at": "2026-12-29T09:04:06Z"
+      "ready_at": "2026-12-29T09:04:06Z",
+      "note": "Facts as of Dec 28, 2026. Best uploaded before NASA finishes the tanking test."
     },
     {
       "id": "the-minute-brief/this-star-is-stealing-a-planets-air",
@@ -1000,7 +973,9 @@
       "size_bytes": 5575738,
       "sha256": "f2a852b338c0f98da7400c9c794cccace550a951790d166370ccb8a4a71f0beb",
       "metadata_path": "deliverables/the-minute-brief/how-a-bill-becomes-law-with-no-signature/metadata.md",
-      "ready_at": "2026-12-29T09:04:23Z"
+      "ready_at": "2026-12-29T09:04:23Z",
+      "upload_before": "2027-01-01",
+      "note": "Time sensitive: upload before January 1, 2027. After that the wording is out of date."
     },
     {
       "id": "finance-stream-desk/gas-fell-8-6-why-is-it-still-up-22",
@@ -1263,5 +1238,36 @@
       "ready_at": "2026-12-29T09:06:52Z"
     }
   ],
-  "uploaded": []
+  "uploaded": [],
+  "held": [
+    {
+      "id": "the-minute-brief/the-space-station-has-a-new-cooling-pump-its-not-fixed-yet",
+      "channel": "The Minute Brief",
+      "handle": "@TheMinuteBriefShorts",
+      "format": "Short",
+      "title": "The Space Station Has a New Cooling Pump. It's Not Fixed Yet.",
+      "description": "Information as of December 28, 2026. One of the International Space Station's two external cooling loops shut down on December 21. Astronauts installed a spare pump on December 27. Four fluid lines still had to be connected on a third spacewalk, planned for no earlier than December 29.\n\nConfirmed: the spare pump is installed, the crew is safe and Loop A is working.\nStill open: when Loop B returns to service.\n\nSources:\nNASA, spacewalk coverage: https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/\nNASA, second spacewalk: https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/\nCBS News: https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/\n\nIllustration is original and not to scale. Narration is a synthetic voice.\n#space #nasa #news",
+      "tags": [
+        "space station",
+        "NASA",
+        "ISS",
+        "spacewalk",
+        "news"
+      ],
+      "audience": "general",
+      "upload_allowed": false,
+      "file_name": "brief_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/the-space-station-has-a-new-cooling-pump-its-not-fixed-yet-67ef6acb.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/the-space-station-has-a-new-cooling-pump-its-not-fixed-yet-thumbnail-7a224ae3.jpg",
+      "duration_seconds": 37.1,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6346751,
+      "sha256": "67ef6acbaa0169dffa3b7b38fbb270d6bb2a410ac11098501a1ee65e55d2aea3",
+      "metadata_path": "deliverables/the-minute-brief/the-space-station-has-a-new-cooling-pump-its-not-fixed-yet/metadata.md",
+      "ready_at": "2026-12-29T08:48:03Z",
+      "hold_reason": "ON HOLD: do not upload at the 5:30 AM Dec 29 pickup. A spacewalk is planned at that time. Claude checks NASA at 6:45 AM Denver and releases it, updated if needed, before 7:15 AM."
+    }
+  ]
 }
