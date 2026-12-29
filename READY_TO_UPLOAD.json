@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:38:29Z",
+  "updated_at": "2026-12-29T09:38:41Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2579,6 +2579,37 @@
       "sha256": "786ceb29b8d4d03c7e4aa0d07c8b9d73ab517fa1c5f4381b8ca5488cd068bd15",
       "metadata_path": "deliverables/vertical-replay/3-mugs-1-is-hot-which-one/metadata.md",
       "ready_at": "2026-12-29T09:38:28Z"
+    },
+    {
+      "id": "pip-in-orbit/pips-tiny-neighbor-baked-a-pie",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip's Tiny Neighbor Baked a Pie",
+      "description": "Behind the door is another door. And another. Behind the smallest one is somebody very small, with a pie.\n\nThen Pip's own doorbell rings.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "Pip in Orbit",
+        "animation",
+        "space",
+        "neighbor",
+        "pie",
+        "robot",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "doorbell-tiny-neighbor.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pips-tiny-neighbor-baked-a-pie-1e661726.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/doorbell-tiny-neighbor.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pips-tiny-neighbor-baked-a-pie-thumbnail-a06f3a2a.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 18794937,
+      "sha256": "1e661726127e159774fb1413f288f1bd9e1f831370f1915c5eb16a39736c201e",
+      "metadata_path": "deliverables/pip-in-orbit/pips-tiny-neighbor-baked-a-pie/metadata.md",
+      "ready_at": "2026-12-29T09:38:41Z"
     }
   ],
   "uploaded": [],
