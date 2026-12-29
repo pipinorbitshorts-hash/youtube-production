@@ -179,7 +179,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Goal or No Goal? The Camera Is Lying to You. | Clip Court | Short | Claude | Claimed | | |
 | Grandma's Great Escape | Snack Shift | Long, 15+ min | Claude | Claimed | | Long story 4: a rescue from the cookie jar, and a sunrise. |
 | Donut Is Not a Basketball Hoop | Snack Shift | Short | Claude | Claimed | | |
-| The Countdown Got Stuck on One | Pip in Orbit | Short | Claude | Claimed | | |
+| The Countdown Got Stuck on One | Pip in Orbit | Short | Claude | In production | | |
 | The Genius Picked Zero and Lost | Game Show Blueprint | Short | Claude | Claimed | | |
 | No Sardine Cake? So You Hate Food! | Argument Clinic | Short | Claude | Claimed | | |
 | It Spins Left. It Spins Right. Same Picture. | Reaction Room Shorts | Short | Claude | Claimed | | |
