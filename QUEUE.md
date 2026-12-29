@@ -90,6 +90,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Parrot Learned the Doorbell | Pocket Paws Cinema | Short | Claude | Claimed | | |
 | Someone Keeps Taking One Sock | Pocket Paws Cinema | Short | Claude | Claimed | | |
 | The Goat Is on the Roof Again | Pocket Paws Cinema | Short | Claude | Claimed | | |
+| The Glass Is Full and the Ice Is Melting | Kitchen Physics | Short | Claude | Claimed | | |
 
 ### Statuses
 
