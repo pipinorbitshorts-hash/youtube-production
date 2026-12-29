@@ -196,6 +196,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Slipped and Never Landed | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip Babysat the Wrong Egg | Pip in Orbit | Short | Claude | Claimed | | |
 | Moon Fox Does Not Understand Fetch | Pip in Orbit | Short | Claude | In production | | |
+| Pantry vs. Fridge: The Midnight Games | Snack Shift | Long, 15+ min | Claude | Claimed | | Long story 5: a snack sports night, a golden cup, and the juice box on neither team. |
 
 ### Statuses
 
