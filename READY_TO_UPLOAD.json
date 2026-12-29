@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:35:59Z",
+  "updated_at": "2026-12-29T18:36:30Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5925,6 +5925,35 @@
       "sha256": "280e4107532e8f1e8376efdb264062d4977bd8940cc6e251bdb2a289bf8686d6",
       "metadata_path": "deliverables/pip-in-orbit/pip-baked-a-cake-in-zero-gravity/metadata.md",
       "ready_at": "2026-12-29T18:35:58Z"
+    },
+    {
+      "id": "snack-shift/the-floor-is-lava-and-nobody-told-lemon",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "The Floor Is Lava and Nobody Told Lemon 🌋🍋 #Shorts",
+      "description": "Three snacks, one long room, and a very serious game. Then Lemon walks in.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "floor is lava",
+        "funny animation",
+        "snacks",
+        "cookie",
+        "lemon",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-floor-is-lava-and-nobody-told-lemon.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-floor-is-lava-and-nobody-told-lemon-c630d887.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-floor-is-lava-and-nobody-told-lemon-thumbnail-b977b7b8.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 10525196,
+      "sha256": "c630d887abeaa397c1a6518f3f1a1be812d4de6987ea8de4eab41808033a1151",
+      "metadata_path": "deliverables/snack-shift/the-floor-is-lava-and-nobody-told-lemon/metadata.md",
+      "ready_at": "2026-12-29T18:36:29Z"
     }
   ],
   "uploaded": [
