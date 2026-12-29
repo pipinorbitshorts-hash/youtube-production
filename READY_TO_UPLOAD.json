@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:28:53Z",
+  "updated_at": "2026-12-29T13:29:12Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4310,6 +4310,36 @@
       "sha256": "53f7a1cdf1ed7b7748d6a60702c7fe9f69d437441ac8b92a2d1c375d02ee4f93",
       "metadata_path": "deliverables/snack-shift/popsicle-is-waiting-in-line/metadata.md",
       "ready_at": "2026-12-29T13:28:52Z"
+    },
+    {
+      "id": "reef-riddles/who-ate-the-octopus-lunch",
+      "channel": "Reef Riddles",
+      "handle": "@ReefRiddlesShorts",
+      "format": "Short",
+      "title": "Who Ate The Octopus's LUNCH? 🐙🥪 (3 Suspects)",
+      "description": "Three suspects, two clues, one very surprised octopus. Lock in your guess before the reveal.\n\nMost of an octopus's neurons really are in its arms.\n\nOriginal 3D animation with original music and sound effects.\n\n#octopus #riddle #whodunit #shorts",
+      "tags": [
+        "octopus",
+        "whodunit",
+        "riddle",
+        "mystery",
+        "ocean facts",
+        "pufferfish",
+        "reef riddles"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "who-ate-the-octopus-lunch.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/who-ate-the-octopus-lunch-0861044b.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/who-ate-the-octopus-lunch-thumbnail-49514e7e.jpg",
+      "duration_seconds": 36.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 35390435,
+      "sha256": "0861044b95a9908f604a3a3ab2083ff59bbc688f2eff31543a32124f7675638c",
+      "metadata_path": "deliverables/reef-riddles/who-ate-the-octopus-lunch/metadata.md",
+      "ready_at": "2026-12-29T13:29:11Z"
     }
   ],
   "uploaded": [],
