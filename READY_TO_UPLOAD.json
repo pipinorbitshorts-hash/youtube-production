@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:09:41Z",
+  "updated_at": "2026-12-29T13:09:57Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -3414,6 +3414,36 @@
       "sha256": "7f5d0b2a6a724dbb9dfc8f7847e0ea9fb9a82b0eb683d97a59f609bdafe44f50",
       "metadata_path": "deliverables/xqc-game-tape-fan-review/xqc-lost-this-chess-game-in-6-moves-can-you-save-it/metadata.md",
       "ready_at": "2026-12-29T13:09:40Z"
+    },
+    {
+      "id": "snack-shift/cookie-hired-a-bodyguard",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Cookie Hired a Bodyguard 🕶️🍪 #Shorts",
+      "description": "Nobody gets near Cookie now. Nobody.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "cookie",
+        "bodyguard",
+        "jawbreaker",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cookie-hired-a-bodyguard.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-hired-a-bodyguard-b9305281.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-hired-a-bodyguard-thumbnail-68cb5238.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 10083024,
+      "sha256": "b93052812b5f2d1352dbd7aece35673ee7bd547d8ee6a9d23359883d22d1b0c0",
+      "metadata_path": "deliverables/snack-shift/cookie-hired-a-bodyguard/metadata.md",
+      "ready_at": "2026-12-29T13:09:57Z"
     }
   ],
   "uploaded": [],

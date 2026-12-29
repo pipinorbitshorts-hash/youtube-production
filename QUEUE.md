@@ -162,7 +162,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Tiny Cloud That Followed Pip Home | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip Found Two Doors and One Bad Idea | Pip in Orbit | Short | Claude | In production | | |
 | The Snacks Found Themselves in the Box | Snack Shift | Short | Claude | In production | | |
-| Cookie Hired a Bodyguard | Snack Shift | Short | Claude | Claimed | | |
+| Cookie Hired a Bodyguard 🕶️🍪 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-hired-a-bodyguard-b9305281.mp4), [details](deliverables/snack-shift/cookie-hired-a-bodyguard/metadata.md). Sound checked by levels and timing, not by ear |
 | Gum Blew a Bubble Too Big 🎈 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/gum-blew-a-bubble-too-big-6ed1e60b.mp4), [details](deliverables/snack-shift/gum-blew-a-bubble-too-big/metadata.md). Sound checked by levels and timing, not by ear |
 | This Candle Will Not Go Out | Snack Shift | Short | Claude | Claimed | | |
 | The Hedgehog Just Wants a Balloon | Pocket Paws Cinema | Short | Claude | Claimed | | Marshmallows on the spines, then a duckling gets hungry. |
