@@ -203,6 +203,9 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Kitten Disappears in the Snow | Pocket Paws Cinema | Short | Claude | Claimed | | First snow day, only the ears show. |
 | Whose Shadow Is This? | Reef Riddles | Short | Claude | Claimed | | Four shadows, with a trick at the end. |
 | One Turtle Taxi, Three Bad Passengers | Reef Riddles | Short | Claude | Claimed | | A crossing puzzle: who can be left alone with whom? |
+| Chips Went to the Library | Snack Shift | Short | Claude | Claimed | | |
+| Popsicle Is Waiting in Line | Snack Shift | Short | Claude | Claimed | | |
+| Cookie Has a Very Late Reflection | Snack Shift | Short | Claude | Claimed | | |
 
 ### Statuses
 
