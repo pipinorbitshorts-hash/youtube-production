@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:24:46Z",
+  "updated_at": "2026-12-29T13:24:54Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4187,6 +4187,36 @@
       "sha256": "be574f651927e2bf4019a126156e58d591d59a79f9586f499644555e59c66220",
       "metadata_path": "deliverables/reaction-room-shorts/these-2-squares-are-the-same-color/metadata.md",
       "ready_at": "2026-12-29T13:24:45Z"
+    },
+    {
+      "id": "snack-shift/chips-went-to-the-library",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Chips Went to the Library 🤫📚 #Shorts",
+      "description": "A bag of chips walks into a very quiet library.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "chips",
+        "library",
+        "quiet",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "chips-went-to-the-library.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/chips-went-to-the-library-b039f6c0.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/chips-went-to-the-library-thumbnail-1beea194.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 13221869,
+      "sha256": "b039f6c09bb880805390244fbaafa2005c3066329a181b11d7946a24317f0df4",
+      "metadata_path": "deliverables/snack-shift/chips-went-to-the-library/metadata.md",
+      "ready_at": "2026-12-29T13:24:53Z"
     }
   ],
   "uploaded": [],
