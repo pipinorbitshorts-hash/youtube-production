@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:06:59Z",
+  "updated_at": "2026-12-29T18:07:08Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -4897,6 +4897,38 @@
       "sha256": "ab81b5d16b5eb8d552382465b28afe597b93a9210879451d50175c4e588b635b",
       "metadata_path": "deliverables/pocket-paws-cinema/the-cat-guards-a-box-until-it-moves/metadata.md",
       "ready_at": "2026-12-29T18:06:58Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-gave-a-planet-a-haircut",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Gave a Planet a Haircut",
+      "description": "This planet has not seen anything in years.\nPip has scissors, clippers and no training.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "haircut",
+        "planet",
+        "barber",
+        "robot",
+        "space",
+        "animation",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "gave-a-planet-a-haircut.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-gave-a-planet-a-haircut-eda62e55.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/gave-a-planet-a-haircut.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-gave-a-planet-a-haircut-thumbnail-edce9d2a.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 53932171,
+      "sha256": "eda62e55bd5853323c90df2d63a2be498c130e565b8881f4e138abf8330cd1ea",
+      "metadata_path": "deliverables/pip-in-orbit/pip-gave-a-planet-a-haircut/metadata.md",
+      "ready_at": "2026-12-29T18:07:08Z"
     }
   ],
   "uploaded": [
