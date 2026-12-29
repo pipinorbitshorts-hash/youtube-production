@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T08:58:23Z",
+  "updated_at": "2026-12-29T08:58:37Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -714,6 +714,37 @@
       "sha256": "da7363168ddc1eb9331feaeeef1270896c3ede52ebe8b3cb88242840581c2dae",
       "metadata_path": "deliverables/pocket-paws-cinema/the-dog-taught-him-to-fetch/metadata.md",
       "ready_at": "2026-12-29T08:58:23Z"
+    },
+    {
+      "id": "snack-shift/nobody-stand-near-the-shaken-soda",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Nobody Stand Near the Shaken Soda 🥤 #Shorts",
+      "description": "They wanted to reach the top shelf. Pop had an idea, sort of.\n\nFirst rule of the snack counter: nobody stands near a shaken soda. Second rule: watch out for falling mints.\n\nWho called the ending before the mint dropped?\n\n#SnackShift #Soda #Animation #Shorts",
+      "tags": [
+        "snack shift",
+        "soda",
+        "mint and soda",
+        "animation",
+        "funny animation",
+        "3d animation",
+        "cartoon",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "nobody-stand-near-the-shaken-soda.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/nobody-stand-near-the-shaken-soda-e2b69399.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/nobody-stand-near-the-shaken-soda-thumbnail-20994bb9.jpg",
+      "duration_seconds": 33.4,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 25599413,
+      "sha256": "e2b69399827b2671b85c5500d56fe40087328fb7994edbaba676e1c2230ea29f",
+      "metadata_path": "deliverables/snack-shift/nobody-stand-near-the-shaken-soda/metadata.md",
+      "ready_at": "2026-12-29T08:58:36Z"
     }
   ],
   "uploaded": []
