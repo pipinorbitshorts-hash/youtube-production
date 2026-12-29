@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T23:04:41Z",
+  "updated_at": "2026-12-29T23:04:59Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -6375,6 +6375,34 @@
       "sha256": "4d88a18043b1d371a5804620f85079a57a8603f864d7a8bb6a62b7066b3410f7",
       "metadata_path": "deliverables/pip-in-orbit/the-moon-is-winning-at-hide-and-seek/metadata.md",
       "ready_at": "2026-12-29T23:04:40Z"
+    },
+    {
+      "id": "the-minute-brief/it-took-3-spacewalks-to-fix-the-space-stations-cooling",
+      "channel": "The Minute Brief",
+      "handle": "@TheMinuteBriefShorts",
+      "format": "Short",
+      "title": "It Took 3 Spacewalks to Fix the Space Station's Cooling",
+      "description": "Information as of December 29, 2026. One of the International Space Station's two external cooling loops shut down on December 21. Astronauts installed a spare pump on December 27 and connected its four coolant lines on December 29. Mission Control then started the pump, and the loop is back in service.\n\nStill open: why the old pump's circuit breaker tripped.\n\nSources:\nNASA, December 29: https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/\nSpaceQ, December 29: https://spaceq.ca/kutryk-fifth-spacewalk-iss-cooling-pump/\nNASA, December 27: https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/\n\nIllustration is original and not to scale. Narration is a synthetic voice.\n#space #nasa #news",
+      "tags": [
+        "space station",
+        "NASA",
+        "ISS",
+        "spacewalk",
+        "news"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "brief_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/it-took-3-spacewalks-to-fix-the-space-stations-cooling-b5ae8f5a.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/it-took-3-spacewalks-to-fix-the-space-stations-cooling-thumbnail-b99b4772.jpg",
+      "duration_seconds": 35.3,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6064222,
+      "sha256": "b5ae8f5a13d6b43159908c84ee99b7c709894ded7724861b2eee2e575ab2763a",
+      "metadata_path": "deliverables/the-minute-brief/it-took-3-spacewalks-to-fix-the-space-stations-cooling/metadata.md",
+      "ready_at": "2026-12-29T23:04:58Z"
     }
   ],
   "uploaded": [
