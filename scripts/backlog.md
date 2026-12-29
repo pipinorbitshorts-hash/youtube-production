@@ -239,18 +239,18 @@ Sound: slow clock, purring that cuts out when the sun does and comes back double
 
 Sound: tiptoe pizzicato, then four tiny snores in harmony. Description: Every pair in the house is missing one.
 
-### A5. The Octopus Is Already on Screen
+### A5. The Hermit Crab Needs a Bigger Shell
 
-32 seconds. Set: busy reef floor with a round rock, a jar, a red coral, a shell and a patch of rippled sand.
+33 seconds. Set: open sand with three empty-looking shells, labeled 1, 2 and 3, and a hermit crab bulging out of a tiny one.
 
-- **0–3s:** Close on a fish that bolts away from nothing. Caption: “An octopus is in this picture.”
-- **3–9s:** The full scene in a steady current. Seaweed, bubbles and loose sand all drift left.
-- **9–16s:** “You have 7 seconds.” A countdown ring runs. The round rock looks suspicious because a small crab under it makes it wobble. The real clue: one patch of sand ripples to the right.
-- **16–20s:** “The rock?” The rock lifts. It’s the crab, annoyed.
-- **20–26s:** The patch of sand opens two eyes, stands up and turns from sand to deep red.
-- **26–32s:** Replay of the guess scene with arrows: everything drifts left, and one patch drifts right. Caption: “The sand moved the wrong way.” The octopus flattens into sand again on the last frame.
+- **0–3s:** The crab tries to tuck itself in, and its shell pops off like a cork. Caption: “Time to move.”
+- **3–10s:** The crab walks past all three shells. Caption: “It needs room, no holes and no neighbors.”
+- **10–18s:** “Which one?” A countdown ring runs over the full scene. Shell 1 is large and glossy, with two thin feelers just showing. Shell 2 is striped, and a thread of bubbles leaks from its back. Shell 3 is plain, chipped at the lip and big enough.
+- **18–23s:** The crab knocks on shell 1. A bigger crab leans out and politely shuts the door with its claw.
+- **23–27s:** Replay of the guess scene with circles on the feelers and the bubbles. Caption: “Taken. Leaking. Yours.”
+- **27–33s:** The crab backs into shell 3 and sighs. A much smaller crab hurries up to the tiny shell it left behind, tries it on, and spins with joy.
 
-Sound: soft tick for each second, a warm *whoomp* for the reveal. Description: Watch the current. One thing doesn’t follow it.
+Sound: cork pop, a soft bubble tick through the whole guess, two hollow knocks. Description: Three shells, one good home. The clues are all on screen.
 
 ### A6. One Fish in This School Is Fake
 
@@ -265,24 +265,151 @@ Sound: soft tick for each second, a warm *whoomp* for the reveal. Description: W
 
 Sound: faint clockwork ticking is mixed under the music from the first second. Description: Eleven are real. Watch how they turn.
 
+# Quick to animate
+
+Nine scripts written for the characters, props, sets and poses listed in deliverables/shared-engine/STORY.md. Each has at most four characters and stays in one set, except A7, which uses two. A few small extras aren’t on that list: S7 needs a cake and a yellow hat, S9 needs large wall shadows, and P9 needs a glow under the ground. None is claimed or checked against the queue yet. There is no narration, and captions are in quotes.
+
+## Pip in Orbit (@pipinorbiit)
+
+### P7. Pip Put Up a No Landing Sign
+
+34 seconds. Set: moon. Cast: pip, moonfox, penguin. Props: sign, rocket.
+
+- **0–3s:** Pip is asleep on the moon. A rocket lands inches away, and Pip bounces awake (*shock*).
+- **3–8s:** Pip plants a sign, “NO LANDING”, and lies down again. A second rocket lands on the sign. Moonfox steps out and waves.
+- **8–14s:** New sign: “PLEASE”. A third rocket lands. Penguin steps out and dances. Pip lies awake (*angry*).
+- **14–20s:** Pip gets an idea (*smug*) and writes a new sign: “HELP WANTED: CHORES”. Moonfox and Penguin read it, freeze and tiptoe away. Both rockets take off.
+- **20–27s:** Silence. Pip lies down, smiles, then opens one eye. It is very quiet. Pip sits up (*sad*).
+- **27–34s:** Pip flips the sign: “SOUP”. The sky fills with rocket lights. Pip looks at us (*shock*). There is no soup.
+
+Description: Pip wanted one quiet night. Pip got it.
+
+### P8. Pip Will Not Blink First
+
+31 seconds. Set: ship. Cast: pip, moonfox, hamster. Props: table, sign, ball.
+
+- **0–3s:** Extreme close-up of Pip and Moonfox, nose to nose. “Nobody blinks.”
+- **3–9s:** Hamster holds up a sign: “1 MINUTE”. Pip trembles (*focus*). Moonfox is perfectly still.
+- **9–16s:** Hamster tries to break them. It dances on the table, then bounces a ball off Pip’s head. Pip’s face twitches. Moonfox doesn’t move.
+- **16–22s:** Sign: “1 HOUR”. Pip leans, sways and drips with sweat. Moonfox is still a statue. Hamster is asleep.
+- **22–27s:** Pip blinks, falls over backward and slaps the floor in defeat. Hamster wakes and raises Moonfox’s paw as the winner.
+- **27–31s:** The paw drops. Moonfox snores, eyes wide open. Sign: “ASLEEP SINCE 0:04”. Pip stares at it (*shock*).
+
+Description: One minute became one hour. Only one of them noticed.
+
+### P9. Pip Planted a Ball and Waited
+
+37 seconds. Set: moon. Cast: pip, hamster. Props: ball, star, biscuit, footprint.
+
+- **0–3s:** Pip drops a ball in a hole, covers it and stands over it, beaming. “It’ll grow.”
+- **3–10s:** “Day 2.” “Day 5.” “Day 9.” Pip waters it, reads to it, and dances for it. Nothing grows.
+- **10–16s:** Pip digs the ball up. It is still a ball. Pip pats it, puts it back, and falls asleep beside the mound (*sad*).
+- **16–24s:** Hamster has been watching from behind a rock. It sneaks over, digs out the ball and buries a glowing star in its place. It leaves small footprints.
+- **24–30s:** Pip wakes to light pouring out of the ground and lifts out the star (*joy*). Then Pip sees the footprints and looks toward the rock.
+- **30–37s:** Pip pretends not to know, digs a second hole and loudly plants a biscuit. That night, Hamster digs it up and hugs it. Pip has one eye open.
+
+Description: Nothing grows on the moon. Somebody made sure something did.
+
+## Snack Shift (@SnackShiftShorts)
+
+### S7. Egg Read the Recipe and Ran
+
+34 seconds. Set: kitchen. Cast: egg, cookie, lemon, toast. Props: sign, table, box, ball.
+
+- **0–3s:** Egg reads a sign, “CAKE: 1 EGG”, and screams (*scared*).
+- **3–9s:** Egg hides in a row of white balls. Cookie counts them, counts again, and picks up Egg. Egg squeaks and runs.
+- **9–15s:** Egg stands beside Lemon in a lemon-yellow hat, trying to look sour. Lemon shuffles one step away.
+- **15–21s:** Cornered against the table by Cookie, Lemon and Toast, Egg shuts its eyes (*tremble*). Cookie reaches out.
+- **21–28s:** Cookie turns the sign over. The back reads “BIRTHDAY”. The full message is “BIRTHDAY CAKE: 1 EGG”. The cake is for one egg. Egg opens an eye.
+- **28–34s:** They cheer beside a cake. Egg hugs it, then freezes and checks the ingredients on the box. They read “FLOUR, SUGAR, BANANAS. NO EGGS.” Egg takes a huge bite.
+
+Description: The recipe needed one egg. Egg read it too fast.
+
+### S8. The Door Won’t Open for Candy
+
+33 seconds. Set: plain, light blue. Cast: candy, donut, chips, fry. Props: door, sign.
+
+- **0–3s:** An automatic door slides open for Donut and shuts in Candy’s face.
+- **3–9s:** Chips walks through, and it opens. Candy walks up, and nothing happens. Candy waves (*wave*), jumps and shouts.
+- **9–16s:** Candy tries to dance for the sensor, then sneaks in behind Fry. The door closes between them.
+- **16–22s:** Candy sits down, beaten. Donut, Chips and Fry come back out, look at each other and crouch. Candy climbs up on top of the pile.
+- **22–27s:** The wobbling tower reaches the sensor. The door opens with a fanfare. Candy leaps through alone (*joy*).
+- **27–33s:** The door shuts behind Candy. It won’t open from inside either. Through the glass, Candy and the others look at each other. A sign on the wall reads “PUSH”.
+
+Description: It opens for everyone else.
+
+### S9. Something Huge Is in the Kitchen
+
+35 seconds. Set: kitchen at night. Cast: chips, popcorn, gummy, cat. Props: lamp, button.
+
+- **0–3s:** A giant shadow with claws rises up the kitchen wall. Chips and Popcorn grab each other (*scared*).
+- **3–10s:** They back away. The shadow stretches, twists and grows a second head. Popcorn loses a piece from pure fright.
+- **10–17s:** Chips is pushed forward, inches along the counter toward the button, shuts its eyes and hits it. The light comes on.
+- **17–22s:** It’s Gummy, doing morning stretches in front of a lamp. Gummy waves. Everyone falls over with relief.
+- **22–28s:** A real cat drops onto the counter, sniffing. The snacks freeze. Chips looks at the lamp, then at Gummy (*smug*).
+- **28–35s:** The light goes off. A monster three times as big fills the wall, made of all three of them. The cat flees. The shadow monster high-fives itself.
+
+Description: The shadow had claws. Then it had a second head.
+
+## Pocket Paws Cinema (@PocketPawsCinema)
+
+### A7. The Hamster Moved In With the Bear
+
+36 seconds. Set: snow at night, then park. Cast: bear, hamster. Props: biscuit, lamp, table, sign, box.
+
+- **0–3s:** A tiny hamster knocks on the side of an enormous sleeping bear. The bear doesn’t wake.
+- **3–10s:** The hamster leans on the warm fur, looks around, and drags over a box. Then it drags over a lamp.
+- **10–17s:** The bear rolls over in its sleep. Everything slides. The hamster patiently carries it all to the other side and sets it up again.
+- **17–23s:** Quick cuts through the winter: a table, a biscuit on the table, and a second biscuit placed beside the bear’s nose.
+- **23–29s:** Spring, in the park. The bear wakes, yawns and finds a furnished home against its side, and a sign: “HOME”. The hamster stops, mid-bite.
+- **29–36s:** The bear looks at everything for a long time. It eats its biscuit in one bite. Then it lies back down, very carefully, on the side with no furniture.
+
+Description: The bear slept all winter. A lot happened.
+
+### A8. The Raccoon Keeps Washing Its Biscuit
+
+32 seconds. Set: park. Cast: raccoon, bunny. Props: bowl, biscuit, table, sign.
+
+- **0–3s:** A raccoon dips a biscuit in a bowl of water, lifts its paws, and they’re empty (*shock*).
+- **3–10s:** It searches the bowl, looks under it, and looks at the bunny. The bunny shrugs. It dips a second biscuit. Gone.
+- **10–17s:** Third biscuit. This time the raccoon washes it very, very slowly, never looking away. It melts anyway. The raccoon lies flat on its back (*sad*).
+- **17–23s:** The bunny sniffs the cloudy water, dips a paw and tastes it. Its ears shoot up (*joy*). It drinks half the bowl.
+- **23–27s:** The raccoon sits up slowly (*smug*).
+- **27–32s:** The raccoon stands behind a table with a sign: “SOUP”. The bunny is first in line. The raccoon dips another biscuit without blinking.
+
+Description: The first biscuit vanished. So did the second.
+
+### A9. The Cat Teaches the Dog to Sneak
+
+34 seconds. Set: living room at night. Cast: cat, dog, person. Props: fishTreat, bone, table.
+
+- **0–3s:** A cat glides past a sleeping person without a sound. A dog follows, and its tail knocks everything off the table.
+- **3–10s:** The cat looks at the dog. “Lesson 1.” The cat lifts one paw and sets it down in silence. The dog copies it. *Creak.*
+- **10–17s:** “Lesson 2.” The cat lies flat. The dog lies flat, and its tail goes on thumping by itself. The dog tries to hold it down.
+- **17–23s:** “The plan.” The cat points one way and sends the dog the other. The dog gallops through the room as loudly as possible. The person sits up and follows the noise.
+- **23–28s:** The table is unguarded. The cat strolls over and takes the fish treat, then picks up the bone as well.
+- **28–34s:** Under the table, the cat slides the bone to the dog. The dog’s tail thumps. The person’s feet stop beside them. Both stop breathing. *Thump.*
+
+Description: Every heist needs one quiet member. And one dog.
+
 # Other channels
 
 Nine original scripts for the puzzle, game, story and physics channels. None is claimed yet, so check QUEUE.md first. Quoted lines are narration unless marked as captions. The streamer, review, news and finance channels are left out here, because each of those needs a checked source per video.
 
 ## Kitchen Physics (@KitchenPhysicsExperiments)
 
-### K1. Raw Egg vs. Boiled Egg
+### K1. The Glass Is Full and the Ice Is Melting
 
-33 seconds. Set: countertop with two identical eggs, seen from above and from the side.
+34 seconds. Set: a glass of fresh water filled exactly to the brim, with a big ice cube floating above the rim. It stands on a dry red napkin.
 
-- **0–3s:** Two eggs spin side by side. A finger taps both to a stop. One starts spinning again by itself. “One of these is raw.”
-- **3–9s:** Reset, with labels A and B. “Same shape. Same shell. No cracking allowed.”
-- **9–16s:** Both spin again. A turns smoothly and B wobbles. “Pick the raw one.” Three-second countdown.
-- **16–22s:** The finger stops both, then lifts. A stays still. B creeps back into a spin.
-- **22–29s:** Cutaway view of B. “I stopped the shell. I didn’t stop the liquid. It was still turning inside, and it dragged the shell along.”
-- **29–33s:** Both are cracked over bowls. A is solid and B pours. “B. Still moving.”
+- **0–3s:** The last drop lands and the water trembles at the brim. “This glass can’t hold one more drop.”
+- **3–9s:** The camera circles the ice, which sticks up well above the rim. “And all of that is about to melt.”
+- **9–16s:** “Does the napkin get wet?” Captions: “Spills or stays?” Three-second countdown.
+- **16–22s:** Time-lapse. The ice shrinks, tips over and vanishes. The waterline never moves. Close-up of the napkin: dry.
+- **22–30s:** Rewind to a cutaway. “Floating ice pushes aside its own weight in water. Melt it, and it fills exactly the space it was already pushing aside.” The outline of the pushed-aside water turns solid blue and matches.
+- **30–34s:** “So nothing spills.” A hand sets a coin down beside the glass, and the bump sends one drop over the edge. “Almost nothing.”
 
-Label it as an animated model, not filmed footage. Source for the physics: [NASA JPL](https://www.jpl.nasa.gov/edu/teach/activity/planetary-egg-wobble-and-newtons-first-law/). Description: Two eggs, one raw. You can tell without cracking either.
+Label it as an animated model, not filmed footage. The source notes that temperature shifts the level very slightly, so don’t call it exact to the drop. Source: [University of Illinois Physics](https://van.physics.illinois.edu/ask/listing/1650). Description: The glass is full to the brim. The ice hasn’t melted yet.
 
 ## Game Show Blueprint (@LudwigFormatFanReview)
 
@@ -301,33 +428,34 @@ Description: An original mock round where one extra rule changes the best move.
 
 ## Argument Clinic (@ArgumentClinicDebates)
 
-### C1. They Were Both Right About “Busy”
+### C1. He Moved the Goalposts Four Times
 
-36 seconds. Set: a fictional café. Rosa works there and Theo is a customer. Two word balloons hold each speaker’s private picture of the word.
+37 seconds. Set: a soccer field. Dev, who is fictional, guards a real goal. Mina, also fictional, has a pile of balls. Each ball is a counterexample.
 
-- **0–3s:** Theo points at empty tables. “This place is dead.” Rosa, behind a wall of cups: “We are slammed.”
-- **3–12s:** THEO: “There are two people in here.” ROSA: “There are forty orders in here.” THEO: “I can count.” ROSA: “So can I.”
-- **12–19s:** Freeze. NARRATOR: “They both sound sure. Look at what each one is counting.” Theo’s balloon fills with chairs, and Rosa’s fills with paper tickets.
-- **19–27s:** “Theo means customers in the room. Rosa means work in the queue. Same word, two measurements, and neither number is wrong.”
-- **27–33s:** Rewind to the first line. THEO: “The tables are empty. Are you busy?” ROSA: “Forty online orders.” THEO: “Oh.”
-- **33–36s:** Theo picks up a tray. A delivery rider walks in, looks around and says, “Quiet today.” Both turn slowly.
+- **0–3s:** Mina shoots. Dev picks up the whole goal and steps aside, and the ball rolls past. DEV: “Doesn’t count.”
+- **3–9s:** Rewind. DEV: “Nobody reads anymore.” MINA: “My sister reads every day.” She shoots. The goal moves. DEV: “I mean books.”
+- **9–15s:** MINA: “She reads books.” Shot. The goal moves. DEV: “For fun, though.”
+- **15–21s:** MINA: “Mysteries. For fun.” Shot. The goal moves. DEV: “And finishes them.” Counter on screen: “Moves: 3”.
+- **21–28s:** MINA: “Forty last year.” Shot. Dev drags the goal out of the stadium: “Moves: 4”. NARRATOR: “Each answer beat the claim, so the claim changed. That’s moving the goalposts.”
+- **28–33s:** The original line stands alone on the empty field. NARRATOR: “The fair move is to say it out loud: ‘I was wrong about nobody. Here’s what I meant.’”
+- **33–37s:** Dev trudges back with the goal and sets it down. DEV: “Fine. What’s she reading?” Mina scores.
 
-Description: A fictional argument, paused at the exact word that broke it.
+Description: A fictional argument where the claim changes every time it loses.
 
 ## Reaction Room Shorts (@ReactionRoomShortsTV)
 
-### R1. The Last Domino Is Too Far Away
+### R1. It’s a Circle. It’s a Square.
 
-34 seconds. Two fictional commentators: Max, who is loud, and Bea, who is careful. Set: a curved line of dominoes with one wide gap before the last.
+33 seconds. Two fictional commentators: Max, who is loud, and Bea, who is careful. Set: an object behind a screen, with one lamp in front and one above, throwing two shadows.
 
-- **0–3s:** The first domino tips. MAX: “It’ll make it!” BEA: “It won’t.” The picture freezes.
-- **3–11s:** A slow camera pass along the line. BEA: “That gap is wider than a domino is tall.” On screen, a normal domino is laid across the gap and falls short.
-- **11–17s:** MAX: “I just have a feeling.” Captions: “Max: falls. Bea: stays.” Three-second countdown. The domino before the gap is visibly taller than all the others.
-- **17–24s:** The line runs. The tall domino swings down across the gap and clips the last one. It wobbles for a full second, then falls.
-- **24–30s:** Replay with a height line. BEA: “The one before it is taller.” MAX: “I saw that.” BEA: “You did not see that.”
-- **30–34s:** The last domino lands on a switch. The studio lights go out. MAX, in the dark: “I didn’t see that.”
+- **0–3s:** Split screen, both pointing at shadows. MAX: “That’s a circle!” BEA: “That’s a square.”
+- **3–10s:** We see both shadows are real. The one on the floor is round, and the one on the wall is square. MAX: “She needs glasses.” BEA: “He’s looking at the floor.”
+- **10–17s:** “One object makes both. What is it?” Three-second countdown with the two shadows side by side.
+- **17–23s:** They swap seats. MAX: “Oh. It is a square.” BEA: “And it’s a circle.” They look at the screen together.
+- **23–28s:** The screen drops. It’s a tin can, exactly as tall as it is wide. The camera moves from the top view to the side view in one shot.
+- **28–33s:** MAX: “So we were both right.” BEA: “We were both half right.” The can opens by itself, and a paper snake hits Max. Both, together: “Didn’t see that.”
 
-Description: One of them has a theory. The other has a feeling.
+Use lamps with parallel light, or the wall shadow won’t be a true square. Description: Same object, two shadows, one argument.
 
 ## Vertical Replay (@VerticalReplayPuzzles)
 
@@ -361,18 +489,18 @@ Build the course to these timings, so the clocks are true. Description: The fast
 
 ## Orbit Repair Live (@OrbitRepairLive)
 
-### O1. The Alarm That Only Rings When Someone Sleeps
+### O1. One Spare Fuse, Two Dead Systems
 
-38 seconds. Set: a fictional station module with a sleeping bag on the wall, an air vent and a carbon dioxide alarm.
+37 seconds. Set: a fictional station module with three labeled panels: HEAT, RADIO and COFFEE. The coffee machine’s fuse window is visible from the start.
 
-- **0–3s:** Red light and a siren. An astronaut thrashes out of a sleeping bag. “Third night in a row.”
-- **3–10s:** “The alarm says the air is bad. By the time anyone checks, the air is fine.” The meter falls back to green.
-- **10–17s:** “First fix: a new sensor.” It is swapped, tested and passed. Night falls and the siren rings again.
-- **17–25s:** The camera turns to the wall. The sleeping bag bulges over a vent. “On Earth, warm breath rises away from your face. Up here it can hang where you left it, unless moving air clears it.”
-- **25–32s:** The astronaut slides the bag one meter to the left. A ribbon tied to the vent starts to flutter. “The sensor was never broken. Somebody was sleeping on the wind.”
-- **32–38s:** Night. Silence. The ribbon flutters. Then a second alarm goes: it’s the wake-up clock.
+- **0–3s:** *Bang.* Two panels go dark: HEAT and RADIO. An astronaut opens a drawer and finds one fuse. “Two dead systems. One spare.”
+- **3–10s:** Frost creeps across the window. “Heat keeps her warm. The radio calls for help. Which one gets the fuse?”
+- **10–15s:** Caption: “HEAT or RADIO?” Three-second countdown. Behind her, the coffee machine burbles cheerfully.
+- **15–22s:** She picks the radio. “A warm station that nobody can hear is still in trouble.” Static, then a voice: “Station, go ahead.”
+- **22–29s:** “I’ve got no heat and no fuses.” A pause. “Station, what does your coffee machine run on?” She turns around very slowly. The same fuse glows in its little window.
+- **29–37s:** HEAT comes back on and the frost retreats. She floats beside the dark coffee machine with her hand on its lid. “Radio first. It knew something she didn’t.” The radio: “Sorry about the coffee.”
 
-Fictional repair. Source for lingering breath: [Springer Nature Research Communities](https://communities.springernature.com/posts/gravity-and-human-respiration-biophysical-limitations-in-mass-transport-and-exchange-in-spaceflight-environments). Description: They replaced the sensor. The alarm came back.
+Fictional repair, so label it as one. Description: She had one fuse and had to choose. The answer was already in the room.
 
 ## Odd Scene Studio (@OddSceneStudioShorts)
 
