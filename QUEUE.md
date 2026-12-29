@@ -83,6 +83,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Why Make Loans Cost More on Purpose? | Finance Stream Desk | Short | Claude | Claimed | | |
 | The Snacks Make a Movie Before Sunrise | Snack Shift | Long, 15+ min | Claude | Claimed | | |
 | One Spare Fuse, Two Dead Systems | Orbit Repair Live | Short | Claude | Claimed | | |
+| The Painting Had One Empty Chair | Odd Scene Studio | Short | Claude | Claimed | | |
 
 ### Statuses
 
