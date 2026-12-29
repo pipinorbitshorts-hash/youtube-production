@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T23:02:48Z",
+  "updated_at": "2026-12-29T23:02:59Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -6015,6 +6015,35 @@
       "sha256": "8e0d82bd170b14a622235ef11fe6fa86d4c7fca5059f06cb327630f8c3252b4c",
       "metadata_path": "deliverables/vertical-replay/fold-this-box-in-your-head/metadata.md",
       "ready_at": "2026-12-29T23:02:48Z"
+    },
+    {
+      "id": "snack-shift/somebody-found-the-remote",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Somebody Found the Remote ⏯️🍪 #Shorts",
+      "description": "Pause. Fast forward. Rewind. Please nobody press the red one.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "shorts",
+        "animation",
+        "remote",
+        "funny",
+        "snacks",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "somebody-found-the-remote.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/somebody-found-the-remote-a0f37d6a.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/somebody-found-the-remote-thumbnail-fc498ebc.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 9547191,
+      "sha256": "a0f37d6afef1bfc244e620ed5d442eb661918e6be409fb01509ade88539ed526",
+      "metadata_path": "deliverables/snack-shift/somebody-found-the-remote/metadata.md",
+      "ready_at": "2026-12-29T23:02:55Z"
     }
   ],
   "uploaded": [
