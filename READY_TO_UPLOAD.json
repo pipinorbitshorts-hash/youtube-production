@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:35:10Z",
+  "updated_at": "2026-12-29T09:35:13Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2378,6 +2378,34 @@
       "sha256": "e4890b025b9f34caa0a4adaa040f80e212833f16543e7354b7a3eb69536eba3c",
       "metadata_path": "deliverables/argument-clinic/get-one-cat-and-you-get-a-lion-says-dad/metadata.md",
       "ready_at": "2026-12-29T09:35:10Z"
+    },
+    {
+      "id": "destiny-debate-fan-review/destiny-and-shapiro-agreed-3-times-did-you-catch-it",
+      "channel": "Destiny Debate Fan Review",
+      "handle": "@DestinyDebateFanReview",
+      "format": "Short",
+      "title": "Destiny and Shapiro Agreed 3 Times. Did You Catch It?",
+      "description": "Two men who are famous for disagreeing sat down in January 2024 and agreed on schools, politicians and taxes. The split came afterwards, on what to do about it. Which agreement surprised you?\n\nSource: Lex Fridman Podcast #410, agreements around 10:02, 21:10 and 39:09.\nhttps://lexfridman.com/ben-shapiro-destiny-debate-transcript/\n\nLines marked as paraphrase are our short versions; the lines in quotation marks are from the transcript. Fan commentary. Not affiliated with or endorsed by Destiny, Ben Shapiro or Lex Fridman. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#debate #politics #destiny",
+      "tags": [
+        "destiny",
+        "ben shapiro",
+        "lex fridman",
+        "debate",
+        "politics"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "agree_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/destiny-debate-fan-review/destiny-and-shapiro-agreed-3-times-did-you-catch-it-1f37a708.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/destiny-debate-fan-review/destiny-and-shapiro-agreed-3-times-did-you-catch-it-thumbnail-6e18c4c4.jpg",
+      "duration_seconds": 49.7,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 4980775,
+      "sha256": "1f37a708b7fc2e6fc6ad463b3cffc624c5156d47dd2dd104d8bb2ed848ee25a2",
+      "metadata_path": "deliverables/destiny-debate-fan-review/destiny-and-shapiro-agreed-3-times-did-you-catch-it/metadata.md",
+      "ready_at": "2026-12-29T09:35:13Z"
     }
   ],
   "uploaded": [],

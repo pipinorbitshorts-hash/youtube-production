@@ -1,0 +1,45 @@
+{
+ "voice": 9,
+ "speed": 1.12,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "a1",
+   "text": "Two men who disagree about almost everything. Watch the scoreboard. It counts every time they agree.",
+   "gap": 0.26
+  },
+  {
+   "id": "a2",
+   "text": "January 2024. Destiny, the liberal, debates Ben Shapiro, the conservative.",
+   "gap": 0.26,
+   "say": "January, twenty twenty-four. Destiny, the liberal, debates Ben Shapiro, the conservative."
+  },
+  {
+   "id": "a3",
+   "text": "Schools. Destiny says no change to schools will create two-parent households. Shapiro: “I totally agree with you.” One.",
+   "gap": 0.26
+  },
+  {
+   "id": "a4",
+   "text": "Politicians. Shapiro says they look for problems government can solve. Destiny: “I 1 billion percent agree.” Two.",
+   "gap": 0.26,
+   "say": "Politicians. Shapiro says they look for problems government can solve. Destiny: I one billion percent agree. Two."
+  },
+  {
+   "id": "a5",
+   "text": "Taxes. Shapiro says you'd have to tax people who make 40, 50, 60,000 dollars. Destiny doesn't want that. “I agree with that.” Three.",
+   "gap": 0.26,
+   "say": "Taxes. Shapiro says you'd have to tax people who make forty, fifty, sixty thousand dollars. Destiny doesn't want that. I agree with that. Three."
+  },
+  {
+   "id": "a6",
+   "text": "Here's the trick. Each time, they agree on the problem, and split on what to do about it.",
+   "gap": 0.26
+  },
+  {
+   "id": "a7",
+   "text": "So next debate, don't score the insults. Score the agreements. What's left over is the real argument.",
+   "gap": 0.26
+  }
+ ]
+}

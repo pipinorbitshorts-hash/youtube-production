@@ -122,7 +122,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Raccoon Keeps Washing Its Biscuit | Pocket Paws Cinema | Short | Claude | Claimed | | |
 | The Penguin Wants That Exact Pebble | Pocket Paws Cinema | Short | Claude | Claimed | | Pebble theft goes around in a circle. |
 | Pip Runs the Lighthouse for One Night | Pip in Orbit | Long, 15+ min | Claude | Claimed | | |
-| Destiny and Shapiro Agreed 3 Times. Did You Catch It? | Destiny Debate Fan Review | Short | Claude | Claimed | | |
+| Destiny and Shapiro Agreed 3 Times. Did You Catch It? | Destiny Debate Fan Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/destiny-debate-fan-review/destiny-and-shapiro-agreed-3-times-did-you-catch-it-1f37a708.mp4), [details](deliverables/destiny-debate-fan-review/destiny-and-shapiro-agreed-3-times-did-you-catch-it/metadata.md) |
 | 9.3 Million People Watched One Twitch Stream | Stream After Hours | Short | Claude | Claimed | | |
 | This Streamer Went Live in 2021 and Never Hung Up | Stream After Hours | Short | Claude | Claimed | | |
 | This 1926 Train Crash Is Completely Real | Worth a Watch | Short | Claude | Claimed | | |
