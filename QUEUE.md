@@ -223,7 +223,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Only One Crab Tells the Truth | Reef Riddles | Short | Claude | Claimed | | Three crabs, one treasure, two lies. |
 | Which Two Fish Are Twins? | Reef Riddles | Short | Claude | Claimed | | Find the exact matching pair, three rounds. |
 | Which Fish Is Bigger? | Reef Riddles | Short | Claude | Claimed | | Size illusions, checked with a ruler. |
-| Pip Found a Zipper on the Moon | Pip in Orbit | Short | Claude | In production | | |
+| Pip Found a Zipper on the Moon 🤐🌙 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-moon-zipper-e41c58bc.mp4), [details](deliverables/pip-in-orbit/pip-moon-zipper/metadata.md). Sound checked by levels and timing, not by ear. |
 | Gummy Got Stuck to Everything | Snack Shift | Short | Claude | In production | | |
 | Toast Will Not Get Out of Bed 🍞😴 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/toast-will-not-pop-up-6058f017.mp4), [details](deliverables/snack-shift/toast-will-not-pop-up/metadata.md). Sound checked by levels and timing, not by ear |
 | The Vending Machine Dropped the Wrong Snack 🦆 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-vending-machine-dropped-the-wrong-snack-c4a4058d.mp4), [details](deliverables/snack-shift/the-vending-machine-dropped-the-wrong-snack/metadata.md). Sound checked by levels and timing, not by ear |

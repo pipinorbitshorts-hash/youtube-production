@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:03:02Z",
+  "updated_at": "2026-12-29T18:03:31Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -4623,6 +4623,35 @@
       "sha256": "c4a4058d59645f26b8e8d0d566bd97fd5d2f257815f5c686cf0d9dc75e1490d4",
       "metadata_path": "deliverables/snack-shift/the-vending-machine-dropped-the-wrong-snack/metadata.md",
       "ready_at": "2026-12-29T18:03:01Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-moon-zipper",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Found a Zipper on the Moon 🤐🌙 #Shorts",
+      "description": "Pip found a zipper on the Moon. Pip had to know. The Moon would like some privacy.\n\nPip in Orbit: small astronaut, big ideas. Original animation, music and sound effects.\n\n#animation #space #shorts",
+      "tags": [
+        "pip in orbit",
+        "animation",
+        "funny",
+        "space",
+        "moon",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-moon-zipper.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-moon-zipper-e41c58bc.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-moon-zipper.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-moon-zipper-thumbnail-5007ab3d.jpg",
+      "duration_seconds": 33.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6671505,
+      "sha256": "e41c58bc4a6793a3dd7a96d345101e7209af0da825340ef2907f60311b00fe02",
+      "metadata_path": "deliverables/pip-in-orbit/pip-moon-zipper/metadata.md",
+      "ready_at": "2026-12-29T18:03:31Z"
     }
   ],
   "uploaded": [
