@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:13:06Z",
+  "updated_at": "2026-12-29T09:14:48Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1471,6 +1471,38 @@
       "sha256": "2377d451519aebf7f3462792dff4e766c3554234cd27d92f66e1991a8ecaf042",
       "metadata_path": "deliverables/reef-riddles/which-current-takes-the-baby-turtle-home/metadata.md",
       "ready_at": "2026-12-29T09:13:05Z"
+    },
+    {
+      "id": "snack-shift/egg-read-the-recipe-and-ran",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Egg Read the Recipe and Ran 🥚🎂 #Shorts",
+      "description": "The recipe needed one egg. Egg read it too fast.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "egg",
+        "cake",
+        "birthday",
+        "funny animation",
+        "snacks",
+        "3d animation",
+        "cartoon",
+        "snack shift",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "egg-read-the-recipe-and-ran.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/egg-read-the-recipe-and-ran-1679cd63.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/egg-read-the-recipe-and-ran-thumbnail-4fb7f5d1.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 9513623,
+      "sha256": "1679cd63a91a36d839ef0913b3d9938be6456cefec7baccaef119f3bc4b613c2",
+      "metadata_path": "deliverables/snack-shift/egg-read-the-recipe-and-ran/metadata.md",
+      "ready_at": "2026-12-29T09:14:48Z"
     }
   ],
   "uploaded": [],

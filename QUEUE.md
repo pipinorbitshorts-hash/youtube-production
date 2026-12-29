@@ -92,7 +92,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Goat Is on the Roof Again | Pocket Paws Cinema | Short | Claude | Claimed | | |
 | The Glass Is Full and the Ice Is Melting 🧊 #Shorts | Kitchen Physics | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/full-glass-melting-ice-3019c732.mp4), [details](deliverables/kitchen-physics/full-glass-melting-ice/metadata.md). Sound checked by levels and timing, not by ear. AI voice narration. |
 | Nobody Wake the Cat 🐱🫧 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/nobody-wake-the-cat-baa1b7d5.mp4), [details](deliverables/snack-shift/nobody-wake-the-cat/metadata.md). Sound checked by levels and timing, not by ear |
-| Egg Read the Recipe and Ran | Snack Shift | Short | Claude | Claimed | | |
+| Egg Read the Recipe and Ran 🥚🎂 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/egg-read-the-recipe-and-ran-1679cd63.mp4), [details](deliverables/snack-shift/egg-read-the-recipe-and-ran/metadata.md). Sound checked by levels and timing, not by ear |
 | The Door Won't Open for Candy | Snack Shift | Short | Claude | Claimed | | |
 | Something Huge Is in the Kitchen | Snack Shift | Short | Claude | Claimed | | |
 | How One Countdown Clock Kept Breaking Twitch: The Subathon Record, 2021 to Now | Stream After Hours | Long, 15+ min | Claude | Claimed | | |
