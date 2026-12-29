@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:12:21Z",
+  "updated_at": "2026-12-29T18:12:38Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -4933,6 +4933,38 @@
       "sha256": "65ae59559a3ac1db863abbef38d5b1932730cbb74b150ad277a5e4ff0c8d25e6",
       "metadata_path": "deliverables/bend-review/your-light-is-green-dont-go-yet/metadata.md",
       "ready_at": "2026-12-29T18:10:52Z"
+    },
+    {
+      "id": "pip-in-orbit/the-quietest-planet-in-space",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "The Quietest Planet in Space",
+      "description": "Pip packed lunch for the quietest planet in space.\nThe locals have one rule, and they are very loud about it.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "quiet",
+        "shh",
+        "aliens",
+        "robot",
+        "space",
+        "animation",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-quietest-planet.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-quietest-planet-in-space-091df444.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/the-quietest-planet.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-quietest-planet-in-space-thumbnail-41e1cd84.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 21779333,
+      "sha256": "091df4443452293e5c68d30de904f39a06d463f98b5b0cdec1a63b3ecb97b47e",
+      "metadata_path": "deliverables/pip-in-orbit/the-quietest-planet-in-space/metadata.md",
+      "ready_at": "2026-12-29T18:12:38Z"
     }
   ],
   "uploaded": [
