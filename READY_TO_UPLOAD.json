@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:00:47Z",
+  "updated_at": "2026-12-29T18:02:39Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -4563,6 +4563,36 @@
       "sha256": "95de9528d9925760eb7873cd932e2903779d38649e7641fb8e1973439b595381",
       "metadata_path": "deliverables/pocket-paws-cinema/hedgehog-just-wants-a-balloon/metadata.md",
       "ready_at": "2026-12-29T13:42:28Z"
+    },
+    {
+      "id": "snack-shift/toast-will-not-pop-up",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Toast Will Not Get Out of Bed 🍞😴 #Shorts",
+      "description": "Just five more minutes. What could go wrong?\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "toast",
+        "toaster",
+        "sleepy",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "toast-will-not-pop-up.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/toast-will-not-pop-up-6058f017.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/toast-will-not-pop-up-thumbnail-1b704a8e.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 7233323,
+      "sha256": "6058f01783d67f6fb5e99759db9ab8b70746be360c2bc05c16219650192c8e0f",
+      "metadata_path": "deliverables/snack-shift/toast-will-not-pop-up/metadata.md",
+      "ready_at": "2026-12-29T18:02:38Z"
     }
   ],
   "uploaded": [

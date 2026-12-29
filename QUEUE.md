@@ -225,7 +225,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Which Fish Is Bigger? | Reef Riddles | Short | Claude | Claimed | | Size illusions, checked with a ruler. |
 | Pip Found a Zipper on the Moon | Pip in Orbit | Short | Claude | In production | | |
 | Gummy Got Stuck to Everything | Snack Shift | Short | Claude | In production | | |
-| Toast Will Not Pop Up | Snack Shift | Short | Claude | Claimed | | |
+| Toast Will Not Get Out of Bed 🍞😴 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/toast-will-not-pop-up-6058f017.mp4), [details](deliverables/snack-shift/toast-will-not-pop-up/metadata.md). Sound checked by levels and timing, not by ear |
 | The Vending Machine Dropped the Wrong Snack | Snack Shift | Short | Claude | Claimed | | |
 | Musical Chairs, but the Chair Quits | Snack Shift | Short | Claude | Claimed | | |
 
