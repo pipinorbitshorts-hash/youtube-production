@@ -44,7 +44,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Sourced news update, 30 to 45 seconds | The Minute Brief | Short | Claude | In production | | Story to be chosen. Replace with the title. |
 | Pip and the Falling Station (full rescue adventure) | Pip in Orbit | Long, 15+ min | Claude | In production | | Five-stage rescue. Working title. |
 | The Fridge Won't Close (four kitchen stories, one overnight problem) | Snack Shift | Long, 15+ min | Claude | In production | | |
-| Full mock tournament with a visible scoreboard and a final rule reveal | Game Show Blueprint | Long, 15+ min | Claude | Claimed | | Working title. |
+| Five Links: a full mock tournament with one sealed rule | Game Show Blueprint | Long, 15+ min | Claude | In production | | Working title. The best worst round wins, not second place. |
 
 ### Statuses
 
