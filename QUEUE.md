@@ -192,7 +192,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Every Time Twitch's Live Viewer Record Broke: 382,000 to 7.7 Million | Stream After Hours | Long, 15+ min | Claude | Claimed | | |
 | Pip Ordered a Planet by Mail | Pip in Orbit | Short | Claude | Claimed | | |
 | The Moon Rolled Away From Pip | Pip in Orbit | Short | Claude | Claimed | | |
-| The Sun Slept In | Pip in Orbit | Short | Claude | Claimed | | |
+| The Sun Slept In | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-sun-slept-in-241563d6.mp4), [details](deliverables/pip-in-orbit/the-sun-slept-in/metadata.md) |
 | Pip Slipped and Never Landed | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip Babysat the Wrong Egg | Pip in Orbit | Short | Claude | Claimed | | |
 | Moon Fox Does Not Understand Fetch 🦊🌍 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/moon-fox-fetch-01f09961.mp4), [details](deliverables/pip-in-orbit/moon-fox-fetch/metadata.md). Sound checked by levels and timing, not by ear. |

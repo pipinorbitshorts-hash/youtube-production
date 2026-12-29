@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:30:15Z",
+  "updated_at": "2026-12-29T13:30:25Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4399,6 +4399,38 @@
       "sha256": "a392681322815682b69138251da23544adeb2eabd6a6443ff1bdff7f053f756a",
       "metadata_path": "deliverables/snack-shift/cookie-has-a-very-late-reflection/metadata.md",
       "ready_at": "2026-12-29T13:30:15Z"
+    },
+    {
+      "id": "pip-in-orbit/the-sun-slept-in",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "The Sun Slept In",
+      "description": "It is 7:00 and the sun is still in bed.\nPip tries an alarm clock, a horn, a feather and pancakes.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "sun",
+        "alarm clock",
+        "pancakes",
+        "robot",
+        "space",
+        "animation",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-sun-slept-in.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-sun-slept-in-241563d6.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/the-sun-slept-in.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-sun-slept-in-thumbnail-02aef585.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 22755844,
+      "sha256": "241563d696231d40d30ceb0f45ba21a63cf53a6eee43b4e663f41064d34c9b51",
+      "metadata_path": "deliverables/pip-in-orbit/the-sun-slept-in/metadata.md",
+      "ready_at": "2026-12-29T13:30:24Z"
     }
   ],
   "uploaded": [],
