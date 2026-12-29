@@ -1,0 +1,83 @@
+1
+00:00:00,120 --> 00:00:01,880
+This Moon rocket took ten hours to
+
+2
+00:00:01,880 --> 00:00:02,832
+go four miles.
+
+3
+00:00:03,131 --> 00:00:05,372
+On December 28th, NASA rolled the first
+
+4
+00:00:05,372 --> 00:00:07,371
+big pieces of Artemis 3 to its
+
+5
+00:00:07,371 --> 00:00:08,616
+launch pad in Florida.
+
+6
+00:00:08,836 --> 00:00:11,636
+Top speed: 0.82 miles per hour. You
+
+7
+00:00:11,636 --> 00:00:13,249
+walk about three times faster.
+
+8
+00:00:13,599 --> 00:00:15,679
+But look closer. There's no upper stage,
+
+9
+00:00:15,679 --> 00:00:17,599
+and no crew capsule. This isn't a
+
+10
+00:00:17,599 --> 00:00:18,119
+launch.
+
+11
+00:00:18,339 --> 00:00:20,499
+It's a leak test. The hydrogen fuel
+
+12
+00:00:20,499 --> 00:00:22,419
+line leaked on Artemis 1, and again
+
+13
+00:00:22,419 --> 00:00:23,313
+on Artemis 2.
+
+14
+00:00:23,533 --> 00:00:25,933
+So NASA redesigned the connection. Now it
+
+15
+00:00:25,933 --> 00:00:27,373
+needs to fill the rocket and see
+
+16
+00:00:27,373 --> 00:00:28,121
+if it holds.
+
+17
+00:00:28,471 --> 00:00:30,231
+NASA says that practice comes in the
+
+18
+00:00:30,231 --> 00:00:32,631
+coming days. As of December 28th, we
+
+19
+00:00:32,631 --> 00:00:33,509
+don't know the result.
+
+20
+00:00:33,729 --> 00:00:35,409
+Ten hours on the road, for one
+
+21
+00:00:35,409 --> 00:00:36,811
+question. Does it leak?
