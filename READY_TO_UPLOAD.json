@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:29:18Z",
+  "updated_at": "2026-12-29T09:29:45Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2140,6 +2140,35 @@
       "sha256": "8a59a2fd858b68c927f4d9a05b76ede90302880310ce773e046409141032073f",
       "metadata_path": "deliverables/pip-in-orbit/pip-planted-a-ball-and-waited/metadata.md",
       "ready_at": "2026-12-29T09:29:18Z"
+    },
+    {
+      "id": "snack-shift/the-claw-keeps-picking-cookie",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "The Claw Keeps Picking Cookie 🍪 #Shorts",
+      "description": "Everyone wants out of the machine. The claw only wants Cookie.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "claw machine",
+        "cookie",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-claw-keeps-picking-cookie.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-claw-keeps-picking-cookie-eb6eb350.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-claw-keeps-picking-cookie-thumbnail-cf2858a2.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 12746318,
+      "sha256": "eb6eb350d5a3ecc0cd168fe66353655cb27525000a7a01f966642010dd0f5264",
+      "metadata_path": "deliverables/snack-shift/the-claw-keeps-picking-cookie/metadata.md",
+      "ready_at": "2026-12-29T09:29:41Z"
     }
   ],
   "uploaded": [],
