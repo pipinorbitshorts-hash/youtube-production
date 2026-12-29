@@ -154,7 +154,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | They Used Pretzel for Tug of War | Snack Shift | Short | Claude | Claimed | | |
 | Three Peas, One Very Small Pod | Snack Shift | Short | Claude | Claimed | | |
 | 1 Million Players, 1 Controller: How a Crowd Beat a Game | Stream After Hours | Long, 15+ min | Claude | Claimed | | Twitch Plays Pokemon 2014, retold with original crowd simulations. No game art. |
-| The Moon Has a Light Switch | Pip in Orbit | Short | Claude | In production | | |
+| The Moon Has a Light Switch 💡🌙 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/moon-light-switch-186a7cb1.mp4), [details](deliverables/pip-in-orbit/moon-light-switch/metadata.md). Sound checked by levels and timing, not by ear. The black screen at the end is intentional. |
 | The Spoon Turned Gummy Upside Down | Snack Shift | Short | Claude | In production | | |
 | Pip Got Stuck Behind a Space Turtle | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip Built a Snowman on a Hot Planet | Pip in Orbit | Short | Claude | Claimed | | |

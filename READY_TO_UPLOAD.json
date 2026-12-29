@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:03:48Z",
+  "updated_at": "2026-12-29T13:04:21Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2997,6 +2997,35 @@
       "sha256": "003260140f37b2d5ad0be173ac3880139beb238701eb3070b22b114269f080ab",
       "metadata_path": "deliverables/pip-in-orbit/pip-one-bar-signal/metadata.md",
       "ready_at": "2026-12-29T13:03:47Z"
+    },
+    {
+      "id": "pip-in-orbit/moon-light-switch",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "The Moon Has a Light Switch 💡🌙 #Shorts",
+      "description": "Pip found a light switch on the Moon. It does not only do lights.\n\nPip in Orbit: small astronaut, big ideas. Original animation, music and sound effects. The black screen at the end is part of the joke.\n\n#animation #space #shorts",
+      "tags": [
+        "pip in orbit",
+        "animation",
+        "funny",
+        "space",
+        "moon",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "moon-light-switch.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/moon-light-switch-186a7cb1.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/moon-light-switch.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/moon-light-switch-thumbnail-e9c0873c.jpg",
+      "duration_seconds": 33.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6762289,
+      "sha256": "186a7cb1ad79f35b9c15a871531eadf8c1bb03734ae03fe81c845d13cb03c2fb",
+      "metadata_path": "deliverables/pip-in-orbit/moon-light-switch/metadata.md",
+      "ready_at": "2026-12-29T13:04:21Z"
     }
   ],
   "uploaded": [],
