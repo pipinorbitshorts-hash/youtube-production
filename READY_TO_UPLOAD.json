@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:36:58Z",
+  "updated_at": "2026-12-29T13:37:53Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4671,6 +4671,36 @@
       "sha256": "030dff7589f9f8d40d54faa96b35eda4f0212db7013ce87a05cd0a3fa19f03c0",
       "metadata_path": "deliverables/game-show-blueprint/the-genius-picked-zero-and-lost/metadata.md",
       "ready_at": "2026-12-29T13:36:58Z"
+    },
+    {
+      "id": "pocket-paws-cinema/dog-versus-robot-vacuum",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "The Vacuum Took His Bone... Then The CAT Drove It Back 😹",
+      "description": "It ate his crumbs. It took his bone. Then it came back with a driver.\n\nWatch for the vacuum's new look at the end.\n\nOriginal 3D animation with original music and sound effects.\n\n#dog #cat #robotvacuum #funnydog #shorts",
+      "tags": [
+        "dog vs vacuum",
+        "robot vacuum",
+        "cat riding vacuum",
+        "funny dog",
+        "funny cat",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "dog-versus-robot-vacuum.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/dog-versus-robot-vacuum-56125613.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/dog-versus-robot-vacuum-thumbnail-dfb5bbc1.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 24389836,
+      "sha256": "56125613a0ba0f278e52b14ca2b06615662c857b1e75c725d6553bb92a19150a",
+      "metadata_path": "deliverables/pocket-paws-cinema/dog-versus-robot-vacuum/metadata.md",
+      "ready_at": "2026-12-29T13:37:52Z"
     }
   ],
   "uploaded": [],
