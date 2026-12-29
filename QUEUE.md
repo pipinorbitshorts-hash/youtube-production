@@ -102,6 +102,12 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Finished Painting the Half Moon | Pip in Orbit | Short | Claude | Claimed | | |
 | Flat Paper vs. Paper Ball | Kitchen Physics | Short | Claude | In production | | |
 | 8 Moves From xQc's Real Chess Games: Can You Beat Him? | xQc Game Tape Fan Review | Long, 15+ min | Claude | Claimed | | |
+| They Know This Trick. That's the Problem. | Reaction Room Shorts | Short | Claude | Claimed | | |
+| Waiting Paid Double. Waiting Also Lost. | Game Show Blueprint | Short | Claude | Claimed | | |
+| One Cat Leads to a Zoo, Apparently | Argument Clinic | Short | Claude | Claimed | | |
+| Three Mugs, One Is Hot | Vertical Replay | Short | Claude | Claimed | | |
+| Don't Jump at This Gap | Checkpoint Chaos | Short | Claude | Claimed | | |
+| One of These Parked Cars Is About to Move | Bend Review | Short | Claude | Claimed | | |
 
 ### Statuses
 
