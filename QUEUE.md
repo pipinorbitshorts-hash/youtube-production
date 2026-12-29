@@ -237,6 +237,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | One Phone Notification Beat a Las Vegas Arena | Stream After Hours | Short | Claude | Claimed | | |
 | Nobody Knows Who Really Won This Twitch Record | Stream After Hours | Short | Claude | Claimed | | |
 | Pip Pulled the Plug on a Planet | Pip in Orbit | Short | Claude | In production | | |
+| Candy Found a Magnifying Glass | Snack Shift | Short | Claude | Claimed | | |
 
 ### Statuses
 
