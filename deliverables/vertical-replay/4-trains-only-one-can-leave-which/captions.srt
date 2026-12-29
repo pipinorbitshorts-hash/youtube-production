@@ -1,0 +1,45 @@
+1
+00:00:00,080 --> 00:00:01,953
+Only one train
+can leave
+
+2
+00:00:02,103 --> 00:00:06,044
+Green signal, closed
+doors, driver on board
+
+3
+00:00:06,244 --> 00:00:08,058
+Which one goes?
+
+4
+00:00:13,258 --> 00:00:13,937
+It's D!
+
+5
+00:00:15,637 --> 00:00:18,708
+A: door is open
+
+6
+00:00:18,828 --> 00:00:20,795
+B: signal is red
+
+7
+00:00:20,915 --> 00:00:23,887
+C: driver is
+buying coffee
+
+8
+00:00:24,037 --> 00:00:26,263
+D: signal
+faces away
+
+9
+00:00:26,413 --> 00:00:28,882
+But the wet floor
+glows GREEN
+
+10
+00:00:29,382 --> 00:00:30,607
+Did you check
+the floor?

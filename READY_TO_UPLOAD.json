@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:11:15Z",
+  "updated_at": "2026-12-29T09:11:56Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1382,6 +1382,35 @@
       "sha256": "3019c7329e61b2c4d36307f4f567ecfafef49e3e7255b3faa95d0a25d46be1d0",
       "metadata_path": "deliverables/kitchen-physics/full-glass-melting-ice/metadata.md",
       "ready_at": "2026-12-29T09:11:15Z"
+    },
+    {
+      "id": "vertical-replay/4-trains-only-one-can-leave-which",
+      "channel": "Vertical Replay",
+      "handle": "@VerticalReplayPuzzles",
+      "format": "Short",
+      "title": "4 Trains. Only ONE Can Leave. Which?",
+      "description": "A green signal, closed doors and a driver on board. Only one train has all three, and every clue is on screen before the timer ends.\n\n#puzzle #brainteaser #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "puzzle",
+        "brain teaser",
+        "train puzzle",
+        "riddle",
+        "spot the clue",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "trains_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/4-trains-only-one-can-leave-which-35e3271c.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/4-trains-only-one-can-leave-which-thumbnail-229e923c.jpg",
+      "duration_seconds": 32.1,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 18593721,
+      "sha256": "35e3271c0eda501d23c0f4109889ecd5bb4adb9b97fea212ebad7899457ad69a",
+      "metadata_path": "deliverables/vertical-replay/4-trains-only-one-can-leave-which/metadata.md",
+      "ready_at": "2026-12-29T09:11:56Z"
     }
   ],
   "uploaded": [],
