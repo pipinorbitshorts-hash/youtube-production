@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:35:13Z",
+  "updated_at": "2026-12-29T09:35:22Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2406,6 +2406,36 @@
       "sha256": "1f37a708b7fc2e6fc6ad463b3cffc624c5156d47dd2dd104d8bb2ed848ee25a2",
       "metadata_path": "deliverables/destiny-debate-fan-review/destiny-and-shapiro-agreed-3-times-did-you-catch-it/metadata.md",
       "ready_at": "2026-12-29T09:35:13Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-put-up-a-no-landing-sign",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Put Up a No Landing Sign",
+      "description": "Rockets keep landing next to Pip's bed. Pip tried a sign. Then a nicer sign. Then a very clever one.\n\nThere is no soup.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "Pip in Orbit",
+        "animation",
+        "space",
+        "rockets",
+        "robot",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "no-landing-sign.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-put-up-a-no-landing-sign-8e3ea9ef.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/no-landing-sign.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-put-up-a-no-landing-sign-thumbnail-82309150.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 17809468,
+      "sha256": "8e3ea9effa1d777cdad1349fcbf40f190ac212e1703f5d274d978add831935c3",
+      "metadata_path": "deliverables/pip-in-orbit/pip-put-up-a-no-landing-sign/metadata.md",
+      "ready_at": "2026-12-29T09:35:20Z"
     }
   ],
   "uploaded": [],

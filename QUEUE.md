@@ -98,7 +98,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | How One Countdown Clock Kept Breaking Twitch: The Subathon Record, 2021 to Now | Stream After Hours | Long, 15+ min | Claude | Claimed | | |
 | Pip Will Not Blink First | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip Planted a Ball and Waited | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-planted-a-ball-and-waited-8a59a2fd.mp4), [details](deliverables/pip-in-orbit/pip-planted-a-ball-and-waited/metadata.md) |
-| Pip Put Up a No Landing Sign | Pip in Orbit | Short | Claude | Claimed | | |
+| Pip Put Up a No Landing Sign | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-put-up-a-no-landing-sign-8e3ea9ef.mp4), [details](deliverables/pip-in-orbit/pip-put-up-a-no-landing-sign/metadata.md) |
 | Pip Followed a Doorbell Into Space | Pip in Orbit | Short | Claude | Claimed | | |
 | Flat Paper vs. Paper Ball: Which Lands First? | Kitchen Physics | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/flat-paper-vs-ball-8bfc7146.mp4), [details](deliverables/kitchen-physics/flat-paper-vs-ball/metadata.md). Sound checked by levels and timing, not by ear. |
 | 8 Moves From xQc's Real Chess Games: Can You Beat Him? | xQc Game Tape Fan Review | Long, 15+ min | Claude | Claimed | | |
