@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:25:02Z",
+  "updated_at": "2026-12-29T09:25:44Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1957,6 +1957,36 @@
       "sha256": "50640c2b2301cf9c790f61390514e32e8dd4824b2eb1adffb54d3fd6721afa12",
       "metadata_path": "deliverables/pip-in-orbit/the-alien-copied-everything-except-this/metadata.md",
       "ready_at": "2026-12-29T09:25:01Z"
+    },
+    {
+      "id": "pocket-paws-cinema/someone-keeps-taking-one-sock",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "Why Does He Only Steal ONE Sock? 🧦🐶",
+      "description": "Four pairs of socks. Four missing halves. One very innocent dog.\n\nWait until you see where the socks go.\n\nOriginal 3D animation with original music and sound effects.\n\n#dog #hedgehog #animation #shorts",
+      "tags": [
+        "dog",
+        "funny dog",
+        "hedgehog",
+        "sock thief",
+        "cute animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "someone-keeps-taking-one-sock.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/someone-keeps-taking-one-sock-60b34cb0.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/someone-keeps-taking-one-sock-thumbnail-0d8bf776.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 34961021,
+      "sha256": "60b34cb0b431df57f3209da48e778bc8678df3d10a7af483ce9c9bf8b97fd8b0",
+      "metadata_path": "deliverables/pocket-paws-cinema/someone-keeps-taking-one-sock/metadata.md",
+      "ready_at": "2026-12-29T09:25:43Z"
     }
   ],
   "uploaded": [],
