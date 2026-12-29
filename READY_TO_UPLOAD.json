@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:04:30Z",
+  "updated_at": "2026-12-29T09:04:36Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1029,6 +1029,34 @@
       "sha256": "731f49c8342df7c3520d8dda254a5d6407e7ec472b2ab20d5fe226256d3f478c",
       "metadata_path": "deliverables/finance-stream-desk/your-401-k-limit-is-going-up-one-age-group-gets-more/metadata.md",
       "ready_at": "2026-12-29T09:04:30Z"
+    },
+    {
+      "id": "finance-stream-desk/gas-fell-8-6-why-is-it-still-up-22",
+      "channel": "Finance Stream Desk",
+      "handle": "@FinanceStreamDesk",
+      "format": "Short",
+      "title": "Gas Fell 8.6%. Why Is It Still Up 22%?",
+      "description": "Both numbers come from the same November 2026 report. The trick is asking: since when?\n\nSources:\nBureau of Labor Statistics: https://www.bls.gov/news.release/cpi.nr0.htm\n\nInformation, not financial advice. Original illustrations. Narration is a synthetic voice.\n#gasprices #inflation #economy",
+      "tags": [
+        "gas prices",
+        "inflation",
+        "cpi",
+        "economy",
+        "groceries"
+      ],
+      "audience": "general",
+      "upload_allowed": false,
+      "file_name": "gas_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/finance-stream-desk/gas-fell-8-6-why-is-it-still-up-22-f3cbf82f.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/finance-stream-desk/gas-fell-8-6-why-is-it-still-up-22-thumbnail-8a66931e.jpg",
+      "duration_seconds": 37.8,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 3821024,
+      "sha256": "f3cbf82f065d46822feb3202678a128accb31fc85de06680dfb7ec2989d4345f",
+      "metadata_path": "deliverables/finance-stream-desk/gas-fell-8-6-why-is-it-still-up-22/metadata.md",
+      "ready_at": "2026-12-29T09:04:36Z"
     }
   ],
   "uploaded": []
