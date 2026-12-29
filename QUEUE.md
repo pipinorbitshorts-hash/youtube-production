@@ -112,7 +112,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pizza to the Moon: 30 Minutes or It's Free 🍕🌙 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pizza-to-the-moon-2c77885e.mp4), [details](deliverables/pip-in-orbit/pizza-to-the-moon/metadata.md). Sound checked by levels and timing, not by ear. |
 | The Claw Keeps Picking Cookie | Snack Shift | Short | Claude | Claimed | | |
 | Juice Is Terrible at Hide and Seek | Snack Shift | Short | Claude | Claimed | | |
-| Baguette Won't Fit in the Photo | Snack Shift | Short | Claude | Claimed | | |
+| Baguette Won't Fit in the Photo 🥖📸 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/baguette-wont-fit-in-the-photo-07d738eb.mp4), [details](deliverables/snack-shift/baguette-wont-fit-in-the-photo/metadata.md). Sound checked by levels and timing, not by ear |
 | Everyone Makes a Face at Lemon | Snack Shift | Short | Claude | Claimed | | |
 | Does the Fridge Light Really Turn Off? | Snack Shift | Short | Claude | In production | | |
 | Something Is in Every One of Pip's Selfies | Pip in Orbit | Short | Claude | In production | | |

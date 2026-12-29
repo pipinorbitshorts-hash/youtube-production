@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:23:59Z",
+  "updated_at": "2026-12-29T09:24:29Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1863,6 +1863,37 @@
       "sha256": "2c77885ec35b310fc2d1781ef8b6b4b04033125cc792fcda7b46fd2b9b1f97c8",
       "metadata_path": "deliverables/pip-in-orbit/pizza-to-the-moon/metadata.md",
       "ready_at": "2026-12-29T09:23:59Z"
+    },
+    {
+      "id": "snack-shift/baguette-wont-fit-in-the-photo",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Baguette Won't Fit in the Photo 🥖📸 #Shorts",
+      "description": "Four friends. One photo. One of them is a baguette.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "baguette",
+        "group photo",
+        "funny animation",
+        "snacks",
+        "3d animation",
+        "cartoon",
+        "snack shift",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "baguette-wont-fit-in-the-photo.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/baguette-wont-fit-in-the-photo-07d738eb.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/baguette-wont-fit-in-the-photo-thumbnail-c6a056ac.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 8566560,
+      "sha256": "07d738ebb21969a99d10f3cffcbe3c3f670cf515af0568c521256d102aff6f9f",
+      "metadata_path": "deliverables/snack-shift/baguette-wont-fit-in-the-photo/metadata.md",
+      "ready_at": "2026-12-29T09:24:28Z"
     }
   ],
   "uploaded": [],
