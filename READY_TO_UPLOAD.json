@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:06:37Z",
+  "updated_at": "2026-12-29T09:06:53Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1230,6 +1230,37 @@
       "sha256": "bed0c3d58e2d735c46ed365a18004027d9613a56a44fd0b070e91a8f867df3a8",
       "metadata_path": "deliverables/snack-shift/cookie-left-behind/metadata.md",
       "ready_at": "2026-12-29T09:06:36Z"
+    },
+    {
+      "id": "snack-shift/choco-sat-in-the-sun-too-long",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Choco Sat in the Sun Too Long 🍫☀️ #Shorts",
+      "description": "A chocolate bar. A sunny windowsill. No shade that works.\n\nGummy tries a leaf, a slice of cheese and a spoon. The spoon was the worst idea.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "chocolate",
+        "melting",
+        "funny animation",
+        "snacks",
+        "3d animation",
+        "cartoon",
+        "snack shift",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "choco-sat-in-the-sun-too-long.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/choco-sat-in-the-sun-too-long-174b705b.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/choco-sat-in-the-sun-too-long-thumbnail-08fcd02b.jpg",
+      "duration_seconds": 34.2,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 16093721,
+      "sha256": "174b705b0bc0735fb4f62db29f2f491023d443cf22c7d1e12eccbc7da2b624ea",
+      "metadata_path": "deliverables/snack-shift/choco-sat-in-the-sun-too-long/metadata.md",
+      "ready_at": "2026-12-29T09:06:52Z"
     }
   ],
   "uploaded": []
