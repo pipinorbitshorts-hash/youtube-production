@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:21:06Z",
+  "updated_at": "2026-12-29T13:21:50Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4005,6 +4005,35 @@
       "sha256": "c835b82880223cfd069ec8ea33e758fd9b413a0abfe63d3ebd81a9d7e033798f",
       "metadata_path": "deliverables/snack-shift/donut-joined-the-wheel-race/metadata.md",
       "ready_at": "2026-12-29T13:21:05Z"
+    },
+    {
+      "id": "snack-shift/donut-not-a-hoop",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Donut Is Not a Basketball Hoop 🍩🏀 #Shorts",
+      "description": "Donut has a hole in the middle. The other snacks have a ball. Donut would like everyone to stop.\n\nSnack Shift: what the snacks get up to when the kitchen closes. Original animation, music and sound effects.\n\n#animation #funny #shorts",
+      "tags": [
+        "snack shift",
+        "animation",
+        "funny",
+        "donut",
+        "basketball",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "donut-not-a-hoop.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/donut-not-a-hoop-4662ae42.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Snack Shift/donut-not-a-hoop.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/donut-not-a-hoop-thumbnail-bde3a232.jpg",
+      "duration_seconds": 33.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6652330,
+      "sha256": "4662ae4264ea6b93e3d68c7c752bc4f147c0df4253b8b6232185cbbd87efbf16",
+      "metadata_path": "deliverables/snack-shift/donut-not-a-hoop/metadata.md",
+      "ready_at": "2026-12-29T13:21:50Z"
     }
   ],
   "uploaded": [],
