@@ -195,7 +195,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Sun Slept In | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip Slipped and Never Landed | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip Babysat the Wrong Egg | Pip in Orbit | Short | Claude | Claimed | | |
-| Moon Fox Does Not Understand Fetch | Pip in Orbit | Short | Claude | In production | | |
+| Moon Fox Does Not Understand Fetch 🦊🌍 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/moon-fox-fetch-01f09961.mp4), [details](deliverables/pip-in-orbit/moon-fox-fetch/metadata.md). Sound checked by levels and timing, not by ear. |
 | Pantry vs. Fridge: The Midnight Games | Snack Shift | Long, 15+ min | Claude | Claimed | | Long story 5: a snack sports night, a golden cup, and the juice box on neither team. |
 | The Stick Does Not Fit Through the Door | Pocket Paws Cinema | Short | Claude | Claimed | | A dog, a very long stick, and a kitten with a better idea. |
 | The Goldfish Goes for a Walk | Pocket Paws Cinema | Short | Claude | Claimed | | A bowl on wheels and a helpful cat. |

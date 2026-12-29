@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:25:03Z",
+  "updated_at": "2026-12-29T13:25:11Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4251,6 +4251,35 @@
       "sha256": "7ba0f55ddd8f7244541ad23b288fc32344b4f658217f58a8311acf1499f8f1e7",
       "metadata_path": "deliverables/snack-shift/who-bit-the-birthday-cake/metadata.md",
       "ready_at": "2026-12-29T13:25:03Z"
+    },
+    {
+      "id": "pip-in-orbit/moon-fox-fetch",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Moon Fox Does Not Understand Fetch 🦊🌍 #Shorts",
+      "description": "Pip threw a stick. Moon Fox brought back something else. Then something bigger.\n\nPip in Orbit: small astronaut, big ideas. Original animation, music and sound effects.\n\n#animation #space #shorts",
+      "tags": [
+        "pip in orbit",
+        "animation",
+        "funny",
+        "space",
+        "fox",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "moon-fox-fetch.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/moon-fox-fetch-01f09961.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/moon-fox-fetch.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/moon-fox-fetch-thumbnail-fc533082.jpg",
+      "duration_seconds": 33.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6592827,
+      "sha256": "01f099610658a101bcc495344a99cf27b870031f698f4b712b0c25899cc7e051",
+      "metadata_path": "deliverables/pip-in-orbit/moon-fox-fetch/metadata.md",
+      "ready_at": "2026-12-29T13:25:10Z"
     }
   ],
   "uploaded": [],
