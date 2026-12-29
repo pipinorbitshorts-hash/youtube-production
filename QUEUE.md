@@ -37,9 +37,9 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Which Door Opens First? | Vertical Replay | Short | Claude | Claimed | | |
 | The Shortcut That Skips the Checkpoint | Checkpoint Chaos | Short | Claude | Claimed | | |
 | Find the Fish Before It Moves | Reef Riddles | Short | Claude | Claimed | | |
-| The Antenna That Only Works in Shadow | Orbit Repair Live | Short | Claude | Claimed | | |
-| The Elevator Opens Into Yesterday | Odd Scene Studio | Short | Claude | Claimed | | |
-| The Cat Guards a Box Until It Moves | Pocket Paws Cinema | Short | Claude | Claimed | | |
+| The Antenna That Only Works in Shadow | Orbit Repair Live | Short | Claude | In production | | |
+| The Elevator Opens Into Yesterday | Odd Scene Studio | Short | Claude | In production | | |
+| The Cat Guards a Box Until It Moves | Pocket Paws Cinema | Short | Claude | In production | | |
 | Would You Spot the Hidden Turn? | Bend Review | Short | Claude | Claimed | | |
 | Sourced news update, 30 to 45 seconds | The Minute Brief | Short | Claude | Claimed | | Story to be chosen. Replace with the title. |
 | Full rescue adventure with a multi-stage mission | Pip in Orbit | Long, 15+ min | Claude | Claimed | | Working title. |
