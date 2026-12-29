@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:03:31Z",
+  "updated_at": "2026-12-29T18:03:45Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -4652,6 +4652,35 @@
       "sha256": "e41c58bc4a6793a3dd7a96d345101e7209af0da825340ef2907f60311b00fe02",
       "metadata_path": "deliverables/pip-in-orbit/pip-moon-zipper/metadata.md",
       "ready_at": "2026-12-29T18:03:31Z"
+    },
+    {
+      "id": "snack-shift/gummy-stuck-honey",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Gummy Got Stuck to Everything 🍯🐻 #Shorts",
+      "description": "Gummy stepped in honey. Just a little sticky. Then the cookie got stuck. Then everybody did.\n\nSnack Shift: what the snacks get up to when the kitchen closes. Original animation, music and sound effects.\n\n#animation #funny #shorts",
+      "tags": [
+        "snack shift",
+        "animation",
+        "funny",
+        "gummy bear",
+        "honey",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "gummy-stuck-honey.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/gummy-stuck-honey-8cadf61c.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Snack Shift/gummy-stuck-honey.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/gummy-stuck-honey-thumbnail-77a7386b.jpg",
+      "duration_seconds": 33.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6689292,
+      "sha256": "8cadf61c27f54666bc37ec81a322e7a331e2135959891332575e899998f1214f",
+      "metadata_path": "deliverables/snack-shift/gummy-stuck-honey/metadata.md",
+      "ready_at": "2026-12-29T18:03:45Z"
     }
   ],
   "uploaded": [
