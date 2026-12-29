@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:10:19Z",
+  "updated_at": "2026-12-29T13:10:33Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -3500,6 +3500,34 @@
       "sha256": "b6560a5e3a706427987010c44b330529211044f46a6f0cb1127d41d9d372903c",
       "metadata_path": "deliverables/worth-a-watch/a-court-ordered-this-movie-destroyed-you-can-still-watch-it/metadata.md",
       "ready_at": "2026-12-29T13:10:19Z"
+    },
+    {
+      "id": "the-context-cut/435-000-people-watched-this-stream-the-number-is-missing-something",
+      "channel": "The Context Cut",
+      "handle": "@HasanMediaFanReview",
+      "format": "Short",
+      "title": "435,000 People Watched This Stream. The Number Is Missing Something.",
+      "description": "In October 2020, Representative Alexandria Ocasio-Cortez played Among Us on Twitch with streamers including Pokimane, DrLupo and HasanAbi. The famous viewer count covers one channel. Here's what it leaves out.\n\nSources:\nTechCrunch: https://techcrunch.com/2020/10/21/aocs-among-us-stream-topped-435000-concurrent-viewers/\nKnow Your Meme: https://knowyourmeme.com/memes/events/aocs-among-us-twitch-stream\n\nThis video is about how viewers are counted and takes no political side. Fan commentary. Not affiliated with or endorsed by anyone shown or by Twitch. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#twitch #hasanabi #context",
+      "tags": [
+        "hasanabi",
+        "among us",
+        "twitch",
+        "pokimane",
+        "viewer count"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "crowd_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-context-cut/435-000-people-watched-this-stream-the-number-is-missing-something-37fb1f3c.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-context-cut/435-000-people-watched-this-stream-the-number-is-missing-something-thumbnail-10c894cc.jpg",
+      "duration_seconds": 47.2,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 12902737,
+      "sha256": "37fb1f3c1f7a56babdfa074846aa7b35b25df682036d70281ec33b9056e50cce",
+      "metadata_path": "deliverables/the-context-cut/435-000-people-watched-this-stream-the-number-is-missing-something/metadata.md",
+      "ready_at": "2026-12-29T13:10:33Z"
     }
   ],
   "uploaded": [],
