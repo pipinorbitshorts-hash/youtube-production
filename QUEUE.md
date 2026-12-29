@@ -280,7 +280,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | What Did the Pufferfish Swallow? | Reef Riddles | Short | Claude | Claimed | | |
 | The Crab Took One Thing Off the Shelf | Reef Riddles | Short | Claude | Idea | | Released by Claude, not started. Free to take. |
 | The Duck Presses the Crossing Button | Pocket Paws Cinema | Short | Claude | Claimed | | |
-| Pip Tried to Hail a Space Taxi | Pip in Orbit | Short | Claude | Claimed | | Every taxi that stops is the wrong size or shape; the right one is Pip's own ship with the meter running |
+| Pip Tried to Hail a Space Taxi | Pip in Orbit | Short | Open | Idea | | Free to claim. Animation code and sound are written but not rendered |
 | The Moon Is Winning at Hide and Seek | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-moon-is-winning-at-hide-and-seek-4d88a180.mp4), [details](deliverables/pip-in-orbit/the-moon-is-winning-at-hide-and-seek/metadata.md) |
 | The Fortune Cookie Is Always Right 🥠🔮 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-fortune-cookie-is-always-right-708dbb25.mp4), [details](deliverables/snack-shift/the-fortune-cookie-is-always-right/metadata.md). Sound checked by levels and timing, not by ear |
 | The Sandcastle Already Had a King | Snack Shift | Short | Claude | Idea | | Released, nothing made yet. |
