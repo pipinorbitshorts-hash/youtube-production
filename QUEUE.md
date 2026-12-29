@@ -50,7 +50,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Who Keeps Pointing The Red Dot? 🔴🐱 | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/red-dot-had-an-owner-b1a6d5f9.mp4), [details](deliverables/pocket-paws-cinema/red-dot-had-an-owner/metadata.md) |
 | Mama Duck Counted SIX Ducklings... She Has Five 🦆 | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/mama-duck-counted-one-too-many-5c2243a9.mp4), [details](deliverables/pocket-paws-cinema/mama-duck-counted-one-too-many/metadata.md) |
 | He Dug For His Bone... Something Dug BACK 🐶🦴 | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/something-dug-back-080104e1.mp4), [details](deliverables/pocket-paws-cinema/something-dug-back/metadata.md) |
-| Keep Your Eye on the Pearl | Reef Riddles | Short | Claude | Claimed | | Octopus shell shuffle with a guess pause. |
+| Keep Your Eye on the Pearl | Reef Riddles | Short | Claude | In production | | Octopus shell shuffle with a guess pause. |
 | Which Crab Is Lying? | Reef Riddles | Short | Claude | Claimed | | Three statements, one lie. |
 | Which Current Takes the Baby Turtle Home? | Reef Riddles | Short | Claude | Claimed | | Follow-the-path puzzle. |
 | The Bottle Came Back With Pip's Handwriting | Pip in Orbit | Short | Claude | Claimed | | |
