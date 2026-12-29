@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T23:03:36Z",
+  "updated_at": "2026-12-29T23:03:40Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -6162,6 +6162,36 @@
       "sha256": "fbd37c3f3832d73e2f6405f1eb1db2cc39ca5a441cb743dda47ace71f4e0a065",
       "metadata_path": "deliverables/pocket-paws-cinema/duckling-picked-the-wrong-mom/metadata.md",
       "ready_at": "2026-12-29T23:03:35Z"
+    },
+    {
+      "id": "snack-shift/gummy-has-one-job-in-the-band",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Gummy Has One Job in the Band 🎶🐻 #Shorts",
+      "description": "Two hundred bars of waiting. One tiny ding.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "shorts",
+        "animation",
+        "music",
+        "band",
+        "funny",
+        "snacks",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "gummy-has-one-job-in-the-band.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/gummy-has-one-job-in-the-band-a37b4ffa.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/gummy-has-one-job-in-the-band-thumbnail-837d8c17.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 18371014,
+      "sha256": "a37b4ffa45a1315dab68c16a392dcda9e241d1a1d7646e26fc3a4fc30f2bd79a",
+      "metadata_path": "deliverables/snack-shift/gummy-has-one-job-in-the-band/metadata.md",
+      "ready_at": "2026-12-29T23:03:40Z"
     }
   ],
   "uploaded": [
