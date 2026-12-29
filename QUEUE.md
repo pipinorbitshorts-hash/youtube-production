@@ -208,7 +208,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Cookie Has a Very Late Reflection 🍪🪞 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-has-a-very-late-reflection-a3926813.mp4), [details](deliverables/snack-shift/cookie-has-a-very-late-reflection/metadata.md). Sound checked by levels and timing, not by ear |
 | The Fridge Magnets Are Writing Back | Snack Shift | Short | Claude | In production | | |
 | Pip Bought a Planet. Some Assembly Required 🪐🔧 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-planet-kit-e095e6ba.mp4), [details](deliverables/pip-in-orbit/pip-planet-kit/metadata.md). Upload several days apart from Pip Ordered a Planet by Mail: different story, similar opening. Sound checked by levels and timing, not by ear. |
-| Grape Wants to Ride the Seesaw | Snack Shift | Short | Claude | Claimed | | |
+| Grape Wants to Ride the Seesaw 🍇🍉 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/grape-wants-to-ride-the-seesaw-276081d9.mp4), [details](deliverables/snack-shift/grape-wants-to-ride-the-seesaw/metadata.md). Sound checked by levels and timing, not by ear |
 | The Elevator Is Too Heavy | Snack Shift | Short | Claude | Claimed | | |
 | Nobody Beats This Can at Staring | Snack Shift | Short | Claude | Claimed | | |
 
