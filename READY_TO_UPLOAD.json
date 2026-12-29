@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:22:20Z",
+  "updated_at": "2026-12-29T18:23:27Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5537,6 +5537,35 @@
       "sha256": "b70e7165c6deac6f24e6ba2b41726539d24555b18134eaa3207a8a1fb452f2ef",
       "metadata_path": "deliverables/snack-shift/everybody-sneezed-except-donut/metadata.md",
       "ready_at": "2026-12-29T18:22:19Z"
+    },
+    {
+      "id": "snack-shift/the-snack-photo-booth-has-a-fifth-face",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "The Photo Booth Has a Fifth Face 📸😱 #Shorts",
+      "description": "Four snacks went into the photo booth. Count the faces.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "photo booth",
+        "funny animation",
+        "snacks",
+        "cookie",
+        "donut",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-snack-photo-booth-has-a-fifth-face.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-snack-photo-booth-has-a-fifth-face-3bc17ea0.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-snack-photo-booth-has-a-fifth-face-thumbnail-beaf6b8f.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11578080,
+      "sha256": "3bc17ea07e96730196ab2601d4d5e504719a6fcb46bdc3527cba26548d17cc95",
+      "metadata_path": "deliverables/snack-shift/the-snack-photo-booth-has-a-fifth-face/metadata.md",
+      "ready_at": "2026-12-29T18:23:26Z"
     }
   ],
   "uploaded": [
