@@ -95,6 +95,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Egg Read the Recipe and Ran | Snack Shift | Short | Claude | Claimed | | |
 | The Door Won't Open for Candy | Snack Shift | Short | Claude | Claimed | | |
 | Something Huge Is in the Kitchen | Snack Shift | Short | Claude | Claimed | | |
+| How One Countdown Clock Kept Breaking Twitch: The Subathon Record, 2021 to Now | Stream After Hours | Long, 15+ min | Claude | Claimed | | |
 
 ### Statuses
 
