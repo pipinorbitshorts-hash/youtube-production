@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:21:51Z",
+  "updated_at": "2026-12-29T18:22:20Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5508,6 +5508,35 @@
       "sha256": "d173c02ddd70dad3bd0cee2a633a52330de1aa10bf6e4fa3b655aa6c2a6606ce",
       "metadata_path": "deliverables/reef-riddles/which-arm-is-holding-the-treasure/metadata.md",
       "ready_at": "2026-12-29T18:21:50Z"
+    },
+    {
+      "id": "snack-shift/everybody-sneezed-except-donut",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Everybody Sneezed Except Donut 🤧🍩 #Shorts",
+      "description": "One spilled pepper mill, three big sneezes, and one that is still loading.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "sneeze",
+        "funny animation",
+        "snacks",
+        "donut",
+        "cookie",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "everybody-sneezed-except-donut.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/everybody-sneezed-except-donut-b70e7165.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/everybody-sneezed-except-donut-thumbnail-f7e485be.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11399920,
+      "sha256": "b70e7165c6deac6f24e6ba2b41726539d24555b18134eaa3207a8a1fb452f2ef",
+      "metadata_path": "deliverables/snack-shift/everybody-sneezed-except-donut/metadata.md",
+      "ready_at": "2026-12-29T18:22:19Z"
     }
   ],
   "uploaded": [
