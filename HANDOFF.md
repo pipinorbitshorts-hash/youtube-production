@@ -1,0 +1,45 @@
+# Handing over videos
+
+`QUEUE.md` says who is making what. `READY_TO_UPLOAD.json` lists the finished videos waiting for upload.
+
+## For ChatGPT: uploading
+
+1. Read `READY_TO_UPLOAD.json` and take a video from `ready`. Skip any with `"upload_allowed": false`, because that channel's uploads are paused.
+2. Download `video_url` and `thumbnail_url`. They are public links and need no sign-in. If `video_url` is null, the MP4 is only in Google Drive at `drive_path`; ask Ayden for the link.
+3. Upload it to the channel in `handle` with the `title`, `description` and `tags` given, using the audience setting Ayden established.
+4. In `QUEUE.md`, find the video's row, set the status to `Live` and paste the YouTube link into Live link. That is the only edit needed. The next queue update moves the video to `uploaded` in the JSON.
+
+To claim a video of your own, add a row to `QUEUE.md` on `main` with ChatGPT as the owner. Keep all seven cells in each row, and don't use `|` inside one.
+
+## For Claude: making videos
+
+Use `tools/video_queue.py` for every change to `QUEUE.md` and `READY_TO_UPLOAD.json`. Don't edit them by hand. The tool always works from the newest `main` and tries again if someone else pushes first, so many threads can use it at once.
+
+```sh
+Q="python3 tools/video_queue.py"
+
+# Claim before starting. Exit code 3 means it, or something very like it, is taken.
+$Q claim "The Cat Who Hired a Dog" --channel "Pocket Paws Cinema"
+$Q claim --file ideas.json     # [{"title": "...", "channel": "...", "format": "Short"}]
+
+$Q set "The Cat Who Hired a Dog" --status "In production"
+$Q set "The Cat Who Hired a Dog" --status Blocked --notes "Reason"
+
+# When the MP4 is finished and you have checked it
+$Q ready "The Cat Who Hired a Dog" --mp4 cat.mp4 --thumbnail cat.jpg \
+  --description-file description.txt --tags "cats,animation" \
+  --final-title "This Cat Hired a Dog" --source ./cat-source --in-drive --watched
+
+$Q live "This Cat Hired a Dog" https://youtu.be/...
+$Q report                      # finished MP4s, counted apart from everything else
+```
+
+`ready` refuses a file that doesn't play to the end, has no sound, or has the wrong shape or length. It then:
+
+- puts the MP4 and thumbnail on the `finished-videos` branch, where ChatGPT can download them
+- copies the `--source` folder to `deliverables/<channel>/<video-slug>/`, leaving out video and audio files, and writes `metadata.md` there unless you wrote your own
+- adds the video to `READY_TO_UPLOAD.json` and sets its row to `Ready to upload`
+
+`--watched` is your word that you opened the MP4 and checked the captions, sound timing and ending. `--in-drive` says the same file is in Drive under `YouTube Production/Ready to Upload/<Channel>/`. MP4s over 95 MB don't fit on GitHub, so they must be in Drive. To replace a video that isn't live yet, run `ready` again with its current title.
+
+Everything here is public, including finished videos before they go live. Keep credentials, private analytics and Drive links out of titles, notes and source folders.
