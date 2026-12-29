@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T23:03:27Z",
+  "updated_at": "2026-12-29T23:03:36Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -6132,6 +6132,36 @@
       "sha256": "7848923007d6d9bcaa85382ed57e479797b2c9922623a9b57383c8c9b91f753f",
       "metadata_path": "deliverables/checkpoint-chaos/the-flood-is-the-elevator/metadata.md",
       "ready_at": "2026-12-29T23:03:23Z"
+    },
+    {
+      "id": "pocket-paws-cinema/duckling-picked-the-wrong-mom",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "She Hatched And Picked HIM As Her Mom 🐥🐶",
+      "description": "The first face she saw was a dog. That settles it.\n\nThen the bush started moving.\n\nOriginal 3D animation with original music and sound effects.\n\n#duckling #dog #cuteanimals #wholesome #shorts",
+      "tags": [
+        "duckling and dog",
+        "duckling thinks dog is mom",
+        "cute animals",
+        "wholesome",
+        "funny dog",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "duckling-picked-the-wrong-mom.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/duckling-picked-the-wrong-mom-fbd37c3f.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/duckling-picked-the-wrong-mom-thumbnail-59e4ab97.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 23033713,
+      "sha256": "fbd37c3f3832d73e2f6405f1eb1db2cc39ca5a441cb743dda47ace71f4e0a065",
+      "metadata_path": "deliverables/pocket-paws-cinema/duckling-picked-the-wrong-mom/metadata.md",
+      "ready_at": "2026-12-29T23:03:35Z"
     }
   ],
   "uploaded": [
