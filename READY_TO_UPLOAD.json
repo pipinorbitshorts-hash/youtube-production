@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:06:17Z",
+  "updated_at": "2026-12-29T09:06:23Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1173,6 +1173,35 @@
       "sha256": "ab2ebb43bd90ae167c9bb8109ed427571d49f29c81b338c2bcd7d4bc84f93678",
       "metadata_path": "deliverables/pip-in-orbit/pip-pressed-a-button-that-does-nothing-shorts/metadata.md",
       "ready_at": "2026-12-29T09:06:16Z"
+    },
+    {
+      "id": "game-show-blueprint/lowest-number-wins-unless-somebody-else-picked-it",
+      "channel": "Game Show Blueprint",
+      "handle": "@LudwigFormatFanReview",
+      "format": "Short",
+      "title": "Lowest Number Wins, Unless Somebody Else Picked It",
+      "description": "Pick a number from 1 to 5. The lowest one wins, but only if nobody else chose it. What would you play in round two?\n\nAn original mock round with five fictional players.\n\n#gametheory #gameshow #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "game show",
+        "game theory",
+        "number game",
+        "strategy",
+        "party game",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "low_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/lowest-number-wins-unless-somebody-else-picked-it-9200f957.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/lowest-number-wins-unless-somebody-else-picked-it-thumbnail-55233949.jpg",
+      "duration_seconds": 29.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 19943623,
+      "sha256": "9200f9573e77efa56259a1a309470810adbbb3b21aa0b3917df2f53fb3d3f93f",
+      "metadata_path": "deliverables/game-show-blueprint/lowest-number-wins-unless-somebody-else-picked-it/metadata.md",
+      "ready_at": "2026-12-29T09:06:22Z"
     }
   ],
   "uploaded": []

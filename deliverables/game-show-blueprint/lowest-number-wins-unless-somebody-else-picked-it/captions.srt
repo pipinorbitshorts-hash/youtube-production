@@ -1,0 +1,51 @@
+1
+00:00:00,080 --> 00:00:01,121
+THREE just
+beat one
+
+2
+00:00:01,471 --> 00:00:03,983
+Pick a number
+1 to 5
+
+3
+00:00:04,103 --> 00:00:07,075
+Lowest wins… if
+nobody else picked it
+
+4
+00:00:07,325 --> 00:00:08,283
+The 1s cancel
+
+5
+00:00:08,633 --> 00:00:09,570
+The 2s cancel
+
+6
+00:00:09,920 --> 00:00:11,567
+3 is the lowest
+number left
+
+7
+00:00:12,017 --> 00:00:13,992
+Round two.
+What would you pick?
+
+8
+00:00:18,192 --> 00:00:18,845
+CARDS UP!
+
+9
+00:00:19,345 --> 00:00:20,976
+3s cancel.
+4s cancel.
+
+10
+00:00:21,276 --> 00:00:23,934
+Dot wins with 1.
+Nobody else dared.
+
+11
+00:00:24,234 --> 00:00:27,670
+The best number is the
+one others avoid
