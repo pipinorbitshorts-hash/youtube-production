@@ -189,6 +189,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Sandwich Cannot Agree on the Order | Snack Shift | Short | Claude | Claimed | | |
 | Ketchup Has the Hiccups | Snack Shift | Short | Claude | Claimed | | |
 | Donut Joined the Wheel Race | Snack Shift | Short | Claude | Claimed | | |
+| Every Time Twitch's Live Viewer Record Broke: 382,000 to 9.3 Million | Stream After Hours | Long, 15+ min | Claude | Claimed | | |
 
 ### Statuses
 
