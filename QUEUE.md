@@ -238,6 +238,8 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Nobody Knows Who Really Won This Twitch Record | Stream After Hours | Short | Claude | Claimed | | |
 | Pip Pulled the Plug on a Planet | Pip in Orbit | Short | Claude | In production | | |
 | Candy Found a Magnifying Glass | Snack Shift | Short | Claude | In production | | |
+| Pip Sneezed and Broke the Sky | Pip in Orbit | Short | Claude | Claimed | | |
+| The Rocket Was Afraid of Heights | Pip in Orbit | Short | Claude | Claimed | | |
 
 ### Statuses
 
