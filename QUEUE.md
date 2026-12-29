@@ -186,6 +186,9 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | One Laser, Three Bells, One Sleeping Cat | Vertical Replay | Short | Claude | Claimed | | |
 | This Door Runs Away From You | Checkpoint Chaos | Short | Claude | Claimed | | |
 | Your Light Is Green. Don't Go Yet. | Bend Review | Short | Claude | Claimed | | |
+| Sandwich Cannot Agree on the Order | Snack Shift | Short | Claude | Claimed | | |
+| Ketchup Has the Hiccups | Snack Shift | Short | Claude | Claimed | | |
+| Donut Joined the Wheel Race | Snack Shift | Short | Claude | Claimed | | |
 
 ### Statuses
 
