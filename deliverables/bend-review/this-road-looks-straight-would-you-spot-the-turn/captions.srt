@@ -1,0 +1,46 @@
+1
+00:00:00,100 --> 00:00:01,235
+This road looks
+straight
+
+2
+00:00:01,685 --> 00:00:02,328
+It isn't.
+
+3
+00:00:04,028 --> 00:00:05,350
+Which way
+does it go?
+
+4
+00:00:08,450 --> 00:00:09,173
+HARD LEFT!
+
+5
+00:00:12,773 --> 00:00:13,595
+Watch it again
+
+6
+00:00:14,095 --> 00:00:16,620
+The power lines
+run straight…
+
+7
+00:00:16,770 --> 00:00:18,367
+But look at the
+roadside markers
+
+8
+00:00:18,467 --> 00:00:19,781
+They're already
+bending left
+
+9
+00:00:19,981 --> 00:00:22,753
+Clues disagree?
+Trust the roadside
+
+10
+00:00:23,003 --> 00:00:26,798
+Can't see the road?
+Slow down early

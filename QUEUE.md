@@ -42,7 +42,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Antenna That Only Works in Shadow | Orbit Repair Live | Short | Claude | In production | | |
 | The Elevator Opens Into Yesterday | Odd Scene Studio | Short | Claude | In production | | |
 | The Cat Guards a Box Until It Moves | Pocket Paws Cinema | Short | Claude | In production | | |
-| Would You Spot the Hidden Turn? | Bend Review | Short | Claude | Claimed | | |
+| This Road Looks Straight. Would You Spot the Turn? | Bend Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/this-road-looks-straight-would-you-spot-the-turn-694d671c.mp4), [details](deliverables/bend-review/this-road-looks-straight-would-you-spot-the-turn/metadata.md) |
 | Sourced news update, 30 to 45 seconds | The Minute Brief | Short | Claude | In production | | Story to be chosen. Replace with the title. |
 | Pip and the Falling Station (full rescue adventure) | Pip in Orbit | Long, 15+ min | Claude | In production | | Five-stage rescue. Working title. |
 | The Fridge Won't Close (four kitchen stories, one overnight problem) | Snack Shift | Long, 15+ min | Claude | In production | | |

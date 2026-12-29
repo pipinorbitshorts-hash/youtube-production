@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T08:42:57Z",
+  "updated_at": "2026-12-29T08:44:29Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -139,6 +139,35 @@
       "sha256": "0cc34672d0c1895a5919300383855c7922bcc827a2aeb72d3a25a53a3d6fd599",
       "metadata_path": "deliverables/reaction-room-shorts/its-a-ball-no-its-a-box-whos-right/metadata.md",
       "ready_at": "2026-12-29T08:42:57Z"
+    },
+    {
+      "id": "bend-review/this-road-looks-straight-would-you-spot-the-turn",
+      "channel": "Bend Review",
+      "handle": "@BendReviewDashcam",
+      "format": "Short",
+      "title": "This Road Looks Straight. Would You Spot the Turn?",
+      "description": "Left, right or straight? The clue is on screen before the road disappears over the hill.\n\nThis is an original driving simulation, not real dashcam footage.\n\n#driving #roadsafety #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "driving",
+        "hidden turn",
+        "dashcam simulation",
+        "road safety",
+        "hazard perception",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "bend_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/this-road-looks-straight-would-you-spot-the-turn-694d671c.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/this-road-looks-straight-would-you-spot-the-turn-thumbnail-6066fe2a.jpg",
+      "duration_seconds": 28.4,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 13020586,
+      "sha256": "694d671cb79a6be9383ccb14895ad5d63772e78773ac2ac05692149853d3a4cc",
+      "metadata_path": "deliverables/bend-review/this-road-looks-straight-would-you-spot-the-turn/metadata.md",
+      "ready_at": "2026-12-29T08:44:29Z"
     }
   ],
   "uploaded": []
