@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:14:11Z",
+  "updated_at": "2026-12-29T18:14:27Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5080,6 +5080,38 @@
       "sha256": "1cc6d6deb68c9a0d73ff6c9203799d18d11b1c42ae84090d0c6e4732d6ac34b0",
       "metadata_path": "deliverables/stream-after-hours/nobody-knows-who-really-won-this-twitch-record/metadata.md",
       "ready_at": "2026-12-29T18:14:10Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-got-the-wrong-legs",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Got the Wrong Legs",
+      "description": "Pip stepped out of the teleporter on somebody else's legs.\nThen the owners came looking for them.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "teleporter",
+        "chicken legs",
+        "octopus",
+        "robot",
+        "space",
+        "animation",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-got-the-wrong-legs.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-got-the-wrong-legs-2f1c0022.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-got-the-wrong-legs.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-got-the-wrong-legs-thumbnail-2ff6c94d.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 13606649,
+      "sha256": "2f1c002234d4376e64dcb2d4d98da7ac1163368449bc08242caf55aa1391bea9",
+      "metadata_path": "deliverables/pip-in-orbit/pip-got-the-wrong-legs/metadata.md",
+      "ready_at": "2026-12-29T18:14:26Z"
     }
   ],
   "uploaded": [
