@@ -26,14 +26,14 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Cookie Rolls Back Up the Ramp | Snack Shift | Short | Claude | Claimed | | |
 | The Last Fry Won't Fit in the Box | Snack Shift | Short | Claude | Claimed | | |
 | The Final Round That Rewards Second Place | Game Show Blueprint | Short | Claude | Claimed | | |
-| The Question Both Speakers Answered Differently | Destiny Debate Fan Review | Short | Claude | Claimed | | |
-| What the Chat Message Changed | The Context Cut | Short | Claude | Claimed | | |
-| The Move That Saved the Endgame | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
-| The Last 30 Seconds That Changed the Result | Stream After Hours | Short | Claude | Claimed | | |
+| The Question Both Speakers Answered Differently | Destiny Debate Fan Review | Short | Claude | In production | | |
+| What the Chat Message Changed | The Context Cut | Short | Claude | In production | | |
+| The Move That Saved the Endgame | xQc Game Tape Fan Review | Short | Claude | In production | | |
+| The Last 30 Seconds That Changed the Result | Stream After Hours | Short | Claude | In production | | |
 | One Argument, Two Definitions of "Fair" | Argument Clinic | Short | Claude | Claimed | | |
-| What Changed Just Before the Clip? | Clip Court | Short | Claude | Claimed | | |
+| What Changed Just Before the Clip? | Clip Court | Short | Claude | In production | | |
 | Two Reactions to the Same Reveal | Reaction Room Shorts | Short | Claude | Claimed | | |
-| What Makes an Opening Scene Worth Watching? | Worth a Watch | Short | Claude | Claimed | | |
+| What Makes an Opening Scene Worth Watching? | Worth a Watch | Short | Claude | In production | | |
 | Which Door Opens First? | Vertical Replay | Short | Claude | Claimed | | |
 | The Shortcut That Skips the Checkpoint | Checkpoint Chaos | Short | Claude | Claimed | | |
 | Find the Fish Before It Moves | Reef Riddles | Short | Claude | Claimed | | |
@@ -41,7 +41,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Elevator Opens Into Yesterday | Odd Scene Studio | Short | Claude | In production | | |
 | The Cat Guards a Box Until It Moves | Pocket Paws Cinema | Short | Claude | In production | | |
 | Would You Spot the Hidden Turn? | Bend Review | Short | Claude | Claimed | | |
-| Sourced news update, 30 to 45 seconds | The Minute Brief | Short | Claude | Claimed | | Story to be chosen. Replace with the title. |
+| Sourced news update, 30 to 45 seconds | The Minute Brief | Short | Claude | In production | | Story to be chosen. Replace with the title. |
 | Pip and the Falling Station (full rescue adventure) | Pip in Orbit | Long, 15+ min | Claude | In production | | Five-stage rescue. Working title. |
 | The Fridge Won't Close (four kitchen stories, one overnight problem) | Snack Shift | Long, 15+ min | Claude | In production | | |
 | Full mock tournament with a visible scoreboard and a final rule reveal | Game Show Blueprint | Long, 15+ min | Claude | Claimed | | Working title. |
