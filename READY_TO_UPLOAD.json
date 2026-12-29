@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:42:18Z",
+  "updated_at": "2026-12-29T09:42:43Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2727,6 +2727,36 @@
       "sha256": "b2674423375f11b8865fb57c4f161b2f6f1b376d6851693df1d77521f241038d",
       "metadata_path": "deliverables/checkpoint-chaos/dont-jump-at-this-gap/metadata.md",
       "ready_at": "2026-12-29T09:42:17Z"
+    },
+    {
+      "id": "reef-riddles/one-fish-is-fake",
+      "channel": "Reef Riddles",
+      "handle": "@ReefRiddlesShorts",
+      "format": "Short",
+      "title": "One Of These Fish Is FAKE 🐟 Can You Find It?",
+      "description": "Three schools, three fakes. The last one has a secret.\n\nHow many did you catch?\n\nOriginal 3D animation with original music and sound effects.\n\n#puzzle #fish #oddoneout #shorts",
+      "tags": [
+        "find the fake",
+        "odd one out",
+        "fish puzzle",
+        "octopus",
+        "spot the difference",
+        "reef riddles",
+        "brain teaser"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "one-fish-is-fake.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/one-fish-is-fake-daa40231.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/one-fish-is-fake-thumbnail-6df48e35.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 38101300,
+      "sha256": "daa40231a887ab7d364b262973cc64d7be8ae44792007dae0fd7637223b1f6c8",
+      "metadata_path": "deliverables/reef-riddles/one-fish-is-fake/metadata.md",
+      "ready_at": "2026-12-29T09:42:43Z"
     }
   ],
   "uploaded": [],
