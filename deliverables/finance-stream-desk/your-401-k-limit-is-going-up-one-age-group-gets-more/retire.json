@@ -1,0 +1,47 @@
+{
+ "voice": 1,
+ "lines": [
+  {
+   "id": "r1",
+   "text": "In 2027, one birthday could let you save thousands more for retirement.",
+   "say": "In twenty twenty-seven, one birthday could let you save thousands more for retirement.",
+   "gap": 0.3
+  },
+  {
+   "id": "r2",
+   "text": "Start with the basic 401(k) limit. It goes from $24,500 to $25,500.",
+   "say": "Start with the basic four oh one K limit. It goes from twenty-four thousand five hundred dollars, to twenty-five thousand five hundred.",
+   "gap": 0.3
+  },
+  {
+   "id": "r3",
+   "text": "Turn 50, and you can add a catch-up of $8,500. That's $34,000 in total.",
+   "say": "Turn fifty, and you can add a catch-up of eighty-five hundred dollars. That's thirty-four thousand in total.",
+   "gap": 0.3
+  },
+  {
+   "id": "r4",
+   "text": "Now the odd one. At ages 60 to 63, the catch-up jumps to $11,750. That's $37,250.",
+   "say": "Now the odd one. At ages sixty to sixty-three, the catch-up jumps to eleven thousand, seven hundred fifty dollars. That's thirty-seven thousand, two hundred fifty.",
+   "gap": 0.35
+  },
+  {
+   "id": "r5",
+   "text": "Then you turn 64, and the extra room disappears.",
+   "say": "Then you turn sixty-four, and the extra room disappears.",
+   "gap": 0.5
+  },
+  {
+   "id": "r6",
+   "text": "IRAs don't move. That limit stays at $7,500.",
+   "say": "I R A's don't move. That limit stays at seventy-five hundred dollars.",
+   "gap": 0.3
+  },
+  {
+   "id": "r7",
+   "text": "Four birthdays, one bigger jar. Check that your own plan allows it."
+  }
+ ],
+ "speed": 1.1,
+ "tail": 1.0
+}
