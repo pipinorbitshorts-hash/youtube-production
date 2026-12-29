@@ -223,7 +223,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Only One Crab Tells the Truth | Reef Riddles | Short | Claude | Claimed | | Three crabs, one treasure, two lies. |
 | Which Two Fish Are Twins? | Reef Riddles | Short | Claude | Claimed | | Find the exact matching pair, three rounds. |
 | Which Fish Is Bigger? | Reef Riddles | Short | Claude | Claimed | | Size illusions, checked with a ruler. |
-| Pip Found a Zipper on the Moon | Pip in Orbit | Short | Claude | Claimed | | |
+| Pip Found a Zipper on the Moon | Pip in Orbit | Short | Claude | In production | | |
 
 ### Statuses
 
