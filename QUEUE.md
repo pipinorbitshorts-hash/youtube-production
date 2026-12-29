@@ -55,7 +55,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Which Current Takes the Baby Turtle Home? | Reef Riddles | Short | Claude | Claimed | | Follow-the-path puzzle. |
 | The Bottle Came Back With Pip's Handwriting | Pip in Orbit | Short | Claude | Claimed | | |
 | Pip Pressed the Button 14 Times | Pip in Orbit | Short | Claude | Claimed | | |
-| The Tiny Planet Had the Hiccups | Pip in Orbit | Short | Claude | Claimed | | |
+| This Tiny Planet Has the Hiccups 🪐 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/this-tiny-planet-has-the-hiccups-shorts-54e767f4.mp4), [details](deliverables/pip-in-orbit/this-tiny-planet-has-the-hiccups-shorts/metadata.md) |
 | Pip's Shadow Waved First | Pip in Orbit | Short | Claude | Claimed | | |
 | Gummy Lost Every Round to the Toaster 🍞 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/gummy-vs-the-toaster-fff34ea1.mp4), [details](deliverables/snack-shift/gummy-vs-the-toaster/metadata.md) |
 | One Kernel Refused to Pop | Snack Shift | Short | Claude | Claimed | | |

@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T08:49:05Z",
+  "updated_at": "2026-12-29T08:49:46Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -425,6 +425,36 @@
       "sha256": "fff34ea1b5a67c771a47801eecebb58c48fea1e535fbf40df95e9481dddcd719",
       "metadata_path": "deliverables/snack-shift/gummy-vs-the-toaster/metadata.md",
       "ready_at": "2026-12-29T08:49:05Z"
+    },
+    {
+      "id": "pip-in-orbit/this-tiny-planet-has-the-hiccups-shorts",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "This Tiny Planet Has the Hiccups 🪐 #Shorts",
+      "description": "ny planet at the worst possible moment. Every hiccup is bigger than the last, and Pip has three cures to try.\n\nWhich cure works for you?\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "animation",
+        "space",
+        "cartoon",
+        "funny",
+        "hiccups",
+        "planet"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "tiny-planet-hiccups.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/this-tiny-planet-has-the-hiccups-shorts-54e767f4.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/this-tiny-planet-has-the-hiccups-shorts-thumbnail-5b4da993.jpg",
+      "duration_seconds": 33.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 18245745,
+      "sha256": "54e767f4c7031d5d498b417f4c97742355f4598b5665247a75e5a5a89551b3fc",
+      "metadata_path": "deliverables/pip-in-orbit/this-tiny-planet-has-the-hiccups-shorts/metadata.md",
+      "ready_at": "2026-12-29T08:49:45Z"
     }
   ],
   "uploaded": []
