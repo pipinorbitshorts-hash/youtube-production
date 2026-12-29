@@ -81,6 +81,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Gas Fell 8.6%. Why Is It Still Up 22%? | Finance Stream Desk | Short | Claude | Claimed | | |
 | $75 More a Month: Social Security in 2027 | Finance Stream Desk | Short | Claude | Claimed | | |
 | Why Make Loans Cost More on Purpose? | Finance Stream Desk | Short | Claude | Claimed | | |
+| The Snacks Make a Movie Before Sunrise | Snack Shift | Long, 15+ min | Claude | Claimed | | |
 
 ### Statuses
 
