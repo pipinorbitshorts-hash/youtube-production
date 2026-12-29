@@ -1,0 +1,29 @@
+{
+  "name": "studio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/alfa-slab-one": "^6.0.1",
+    "@fontsource/anton": "^6.0.1",
+    "@fontsource/archivo-black": "^6.0.0",
+    "@fontsource/barlow-condensed": "^6.0.1",
+    "@fontsource/bebas-neue": "^6.0.0",
+    "@fontsource/chakra-petch": "^6.0.1",
+    "@fontsource/inter": "^6.0.1",
+    "@fontsource/lilita-one": "^6.0.0",
+    "@fontsource/orbitron": "^6.0.0",
+    "@fontsource/space-grotesk": "^6.0.1",
+    "@fontsource/special-elite": "^6.0.0",
+    "cannon-es": "^0.20.0",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "three": "^0.188.0"
+  }
+}
