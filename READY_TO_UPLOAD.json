@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:04:33Z",
+  "updated_at": "2026-12-29T18:05:38Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -4740,6 +4740,35 @@
       "sha256": "390b996adb5d9dd167db937508b7fce32e5d75e7087b1e0ca0bc8ac902411556",
       "metadata_path": "deliverables/snack-shift/musical-chairs-but-the-chair-quits/metadata.md",
       "ready_at": "2026-12-29T18:04:30Z"
+    },
+    {
+      "id": "game-show-blueprint/he-paid-11-points-for-a-10-point-prize",
+      "channel": "Game Show Blueprint",
+      "handle": "@LudwigFormatFanReview",
+      "format": "Short",
+      "title": "He Paid 11 Points for a 10-Point Prize",
+      "description": "The highest bidder wins the prize. The second highest pays too. Would you ever stop bidding?\n\nAn original animated game show. The game is based on the dollar auction, described by Martin Shubik in 1971.\n\n#gameshow #gametheory #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "game theory",
+        "dollar auction",
+        "game show",
+        "sunk cost",
+        "strategy",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "bid_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/he-paid-11-points-for-a-10-point-prize-8d199319.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/he-paid-11-points-for-a-10-point-prize-thumbnail-20fda4d4.jpg",
+      "duration_seconds": 36.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 20723541,
+      "sha256": "8d199319fe836ad9f3470364d1e33485ab612e28636809b5eeab1ac29b4088a8",
+      "metadata_path": "deliverables/game-show-blueprint/he-paid-11-points-for-a-10-point-prize/metadata.md",
+      "ready_at": "2026-12-29T18:05:37Z"
     }
   ],
   "uploaded": [

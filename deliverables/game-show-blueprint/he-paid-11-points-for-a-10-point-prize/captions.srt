@@ -1,0 +1,56 @@
+1
+00:00:00,400 --> 00:00:03,156
+11 points… for a
+10 point prize
+
+2
+00:00:03,606 --> 00:00:06,081
+Prize: 10 points.
+Highest bid wins
+
+3
+00:00:06,331 --> 00:00:08,932
+The catch: second place
+pays too, gets nothing
+
+4
+00:00:09,282 --> 00:00:09,972
+GUS: One point!
+
+5
+00:00:10,172 --> 00:00:10,626
+IVY: Two.
+
+6
+00:00:11,326 --> 00:00:13,634
+A bargain! Until…
+9 and 10
+
+7
+00:00:13,984 --> 00:00:17,688
+Quit now: lose 9.
+Or bid again?
+
+8
+00:00:21,288 --> 00:00:21,814
+GUS: Eleven!
+
+9
+00:00:22,114 --> 00:00:27,494
+Win at 11: lose 1.
+Stop at 9: lose 9.
+
+10
+00:00:27,894 --> 00:00:29,830
+Every bid makes sense.
+The game doesn't.
+
+11
+00:00:30,230 --> 00:00:32,510
+It ends when somebody
+agrees to lose
+
+12
+00:00:33,010 --> 00:00:34,459
+Next prize!
+20 points!
