@@ -271,6 +271,8 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Nine Coins, One Fake, Two Weighings | Vertical Replay | Short | Claude | Claimed | | |
 | Run Toward the Giant Ball | Checkpoint Chaos | Short | Claude | Claimed | | |
 | 30 Stops in Time. 40 Is Still Doing 32. | Bend Review | Short | Claude | Claimed | | |
+| This Planet Is Ticklish | Pip in Orbit | Short | Claude | Claimed | | Pip plants a flag and the planet giggles; every step tickles it |
+| Pip Built a Robot to Do the Chores | Pip in Orbit | Short | Claude | Claimed | | The helper builds its own smaller helper, and so on; the last tiny one hands the broom back to Pip |
 
 ### Statuses
 
