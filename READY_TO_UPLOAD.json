@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:16:05Z",
+  "updated_at": "2026-12-29T13:16:57Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -3825,6 +3825,38 @@
       "sha256": "91f9d84b817c177c4ec6f64d318f1b1c513a625d299efa59360e884ceba9c25f",
       "metadata_path": "deliverables/stream-after-hours/7-7-million-people-watched-one-twitch-stream/metadata.md",
       "ready_at": "2026-12-29T13:16:04Z"
+    },
+    {
+      "id": "xqc-game-tape-fan-review/eight-moves-xqc-real-chess-games",
+      "channel": "xQc Game Tape Fan Review",
+      "handle": "@xQcGameTapeFanReview",
+      "format": "Long",
+      "title": "8 Moves From xQc's Real Chess Games: Can You Beat Him?",
+      "description": "Eight real positions from xQc's public chess games. The tape stops, you get three moves, and the clock runs. Then a chess engine picks its favorite and you see what xQc actually played. One of these ended in the only draw out of 65 games, one move away from a win.\n\nKeep your own score out of eight and post it in the comments. xQc's score on these positions is at the end.\n\n0:00 One draw\n0:33 How this works\n1:42 Move 1: The five-move game\n3:03 Move 2: Check, and something else\n4:30 Move 3: The free knight\n5:57 Move 4: Thirty-six seconds\n7:09 Move 5: Two moves later\n8:23 Halftime: 65 games by the numbers\n9:31 Move 6: Just kings and pawns\n10:46 Move 7: Less than a second\n12:27 Move 8: The only draw\n14:07 What the misses have in common\n\nFan review. Not affiliated with, endorsed by or sponsored by xQc or Chess.com. No stream footage is used. Every board is redrawn from public Chess.com game records (account xQcow1, March to June 2026), and the answers were checked with the Stockfish engine. The eight positions were picked because they were sharp, so they aren't his average.\n\nSam and Depth are original characters with synthetic voices. Animation, music and sound effects were made for this video.",
+      "tags": [
+        "xqc",
+        "chess",
+        "xqc chess",
+        "chess puzzles",
+        "chess quiz",
+        "streamer",
+        "fan review",
+        "chess analysis",
+        "guess the move"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "xqc-final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/eight-moves-xqc-real-chess-games-351dd2e0.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/eight-moves-xqc-real-chess-games-thumbnail-988f4bfd.jpg",
+      "duration_seconds": 919.2,
+      "width": 1920,
+      "height": 1080,
+      "size_bytes": 93295173,
+      "sha256": "351dd2e0b1393d0dfa6c834ef5a03101ffed477739fd94c858666b75b871717f",
+      "metadata_path": "deliverables/xqc-game-tape-fan-review/eight-moves-xqc-real-chess-games/metadata.md",
+      "ready_at": "2026-12-29T13:16:53Z"
     }
   ],
   "uploaded": [],
