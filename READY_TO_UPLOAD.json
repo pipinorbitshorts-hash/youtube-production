@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:12:38Z",
+  "updated_at": "2026-12-29T18:13:14Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -4965,6 +4965,37 @@
       "sha256": "091df4443452293e5c68d30de904f39a06d463f98b5b0cdec1a63b3ecb97b47e",
       "metadata_path": "deliverables/pip-in-orbit/the-quietest-planet-in-space/metadata.md",
       "ready_at": "2026-12-29T18:12:38Z"
+    },
+    {
+      "id": "pocket-paws-cinema/five-penguins-one-umbrella",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "5 Penguins. 1 Umbrella. ☔🐧 Somebody Forgot Something",
+      "description": "One umbrella, five penguins, and one very important thing they forgot about penguins.\n\nOriginal 3D animation with original music and sound effects.\n\n#penguin #rain #cuteanimals #animation #shorts",
+      "tags": [
+        "penguins",
+        "umbrella",
+        "rain",
+        "puddle",
+        "funny animals",
+        "cute penguins",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "five-penguins-one-umbrella.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/five-penguins-one-umbrella-d575edec.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/five-penguins-one-umbrella-thumbnail-b2c852e5.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 30862611,
+      "sha256": "d575edec1d78cef70596eb3b576fadc6a7a335049d91ec212b8e4403e9543426",
+      "metadata_path": "deliverables/pocket-paws-cinema/five-penguins-one-umbrella/metadata.md",
+      "ready_at": "2026-12-29T18:13:13Z"
     }
   ],
   "uploaded": [
