@@ -1,0 +1,68 @@
+{
+ "voice": 9,
+ "speed": 1.02,
+ "lead": 1.6,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "g1",
+   "text": "The next person to take the record did it without showing her face, or leaving her bed.",
+   "gap": 0.42
+  },
+  {
+   "id": "g2",
+   "text": "Ironmouse is a VTuber. That means she performs through an animated character that copies her movements.",
+   "gap": 0.42
+  },
+  {
+   "id": "g3",
+   "text": "She has spoken openly about living with an immune deficiency that keeps her at home, and mostly in bed.",
+   "gap": 0.42
+  },
+  {
+   "id": "g4",
+   "text": "And she didn't come out of nowhere. She climbed for three years.",
+   "gap": 0.42
+  },
+  {
+   "id": "g5",
+   "text": "In 2022, she ran a 31-day subathon and reached almost 172,000. That made her the most-subscribed woman on Twitch.",
+   "gap": 0.42,
+   "say": "In twenty twenty-two, she ran a thirty-one day subathon, and reached almost a hundred and seventy-two thousand. That made her the most-subscribed woman on Twitch."
+  },
+  {
+   "id": "g6",
+   "text": "In 2023, she did it again, and reached about 205,000. This time, half the money went to the Immune Deficiency Foundation.",
+   "gap": 0.42,
+   "say": "In twenty twenty-three, she did it again, and reached about two hundred and five thousand. This time, half the money went to the Immune Deficiency Foundation."
+  },
+  {
+   "id": "g7",
+   "text": "Then, September 2024. Same idea, same charity, same half. And on day 30, the counter goes past 306,621.",
+   "gap": 0.42,
+   "say": "Then, September twenty twenty-four. Same idea, same charity, same half. And on day thirty, the counter goes past three hundred and six thousand, six hundred and twenty-one."
+  },
+  {
+   "id": "g8",
+   "text": "She keeps going, to more than 326,000. She said she cried a lot.",
+   "gap": 0.42,
+   "say": "She keeps going, to more than three hundred and twenty-six thousand. She said she cried a lot."
+  },
+  {
+   "id": "g9",
+   "text": "Look at what she changed. She gave the clock a second reason. If you were tired of watching, you were still helping someone.",
+   "gap": 0.42
+  },
+  {
+   "id": "g10",
+   "text": "Then a reporter asked how she'd feel if Cenat came back and took it. Her answer: \"Records are meant to be broken.\"",
+   "gap": 0.42,
+   "say": "Then a reporter asked how she'd feel if Sennat came back and took it. Her answer. Records are meant to be broken."
+  },
+  {
+   "id": "g11",
+   "text": "The same words Ninja used, three years earlier. I love that. It might be the only tradition this record has.",
+   "gap": 0.42
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "voice": 9,
+ "speed": 1.02,
+ "lead": 1.6,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "j1",
+   "text": "September 1st, 2025. Mafiathon 3. Cenat says this one is the last.",
+   "gap": 0.42,
+   "say": "September first, twenty twenty-five. Mafiathon three. Sennat says this one is the last."
+  },
+  {
+   "id": "j2",
+   "text": "The target is a number no channel has ever reached. One million, at the same time.",
+   "gap": 0.42
+  },
+  {
+   "id": "j3",
+   "text": "He puts his own hair on the line. If they get there, LeBron James will shave his head, live.",
+   "gap": 0.42
+  },
+  {
+   "id": "j4",
+   "text": "On day 24, he breaks his own record.",
+   "gap": 0.42,
+   "say": "On day twenty-four, he breaks his own record."
+  },
+  {
+   "id": "j5",
+   "text": "On September 28th, with two days to spare, the counter turns over. One million.",
+   "gap": 0.42,
+   "say": "On September twenty-eighth, with two days to spare, the counter turns over. One million."
+  },
+  {
+   "id": "j6",
+   "text": "LeBron keeps the appointment. The hair comes off. And at that moment, more than a million people are watching, too.",
+   "gap": 0.42
+  },
+  {
+   "id": "j7",
+   "text": "The month ends at 1,112,947.",
+   "gap": 0.42,
+   "say": "The month ends at one million, one hundred and twelve thousand, nine hundred and forty-seven."
+  },
+  {
+   "id": "j8",
+   "text": "Fifteen percent was pledged to that same school. It's worth saying that reports described construction delays, and the project drew some scrutiny. A promise made on stream is still a promise.",
+   "gap": 0.42
+  },
+  {
+   "id": "j9",
+   "text": "Let's use the machine from the start of this video. If each of those subs had bought ten seconds, the clock would have shown 128 days.",
+   "gap": 0.42,
+   "say": "Let's use the machine from the start of this video. If each of those subs had bought ten seconds, the clock would have shown a hundred and twenty-eight days."
+  },
+  {
+   "id": "j10",
+   "text": "He stopped it after thirty. That might be the smartest thing in the whole story. He chose the ending, instead of waiting for zero.",
+   "gap": 0.42
+  }
+ ]
+}

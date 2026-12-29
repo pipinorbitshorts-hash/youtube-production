@@ -1,0 +1,88 @@
+{
+ "voice": 9,
+ "speed": 1.02,
+ "lead": 1.6,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "So, what does this record measure? Let's test it.",
+   "gap": 0.42
+  },
+  {
+   "id": "l2",
+   "text": "It isn't fans. Ninja had a whole planet watching, and the count still drained away.",
+   "gap": 0.42
+  },
+  {
+   "id": "l3",
+   "text": "It isn't even always a clock. Second place on the all-time list is evelone2004. He reached about 460,000 in December 2024, while commentating a Counter-Strike tournament. More than ninety percent of those subs were gifts.",
+   "gap": 0.42,
+   "say": "It isn't even always a clock. Second place on the all-time list is Evelone. He reached about four hundred and sixty thousand in December twenty twenty-four, while commentating a Counter-Strike tournament. More than ninety percent of those subs were gifts."
+  },
+  {
+   "id": "l4",
+   "text": "It isn't time. The longest clock on Twitch belongs to a channel that is a tiny fraction of the size.",
+   "gap": 0.42
+  },
+  {
+   "id": "l5",
+   "text": "Try speed. Take each final number, and divide it by the days it took. It's rough, because everyone started with some subs already.",
+   "gap": 0.42
+  },
+  {
+   "id": "l6",
+   "text": "Ludwig: about 9,100 for every day. Cenat's second run: about 24,000. His third: about 37,000.",
+   "gap": 0.42,
+   "say": "Ludwig: about nine thousand, one hundred for every day. Sennat's second run: about twenty-four thousand. His third: about thirty-seven thousand."
+  },
+  {
+   "id": "l7",
+   "text": "That's four times Ludwig's pace. So I think the record measures urgency. How many people can you convince that it has to be tonight?",
+   "gap": 0.42
+  },
+  {
+   "id": "l8",
+   "text": "Now my scorecard. This is opinion, so argue with me.",
+   "gap": 0.42
+  },
+  {
+   "id": "l9",
+   "text": "Best use of the clock: Ludwig. Nobody else made one second feel that long.",
+   "gap": 0.42
+  },
+  {
+   "id": "l10",
+   "text": "Best reason to subscribe: Ironmouse. The money had somewhere good to go, every single year.",
+   "gap": 0.42
+  },
+  {
+   "id": "l11",
+   "text": "Best show: Cenat, by a mile. And best ending, because he picked it.",
+   "gap": 0.42,
+   "say": "Best show: Sennat, by a mile. And best ending, because he picked it."
+  },
+  {
+   "id": "l12",
+   "text": "The one I think about most is still emilycc. No finale, no celebrities. Just a light that nobody has turned off.",
+   "gap": 0.42,
+   "say": "The one I think about most is still Emily C C. No finale, no celebrities. Just a light that nobody has turned off."
+  },
+  {
+   "id": "l13",
+   "text": "As far as I can find, nobody has passed 1,112,947 since. Maybe nobody will for years. But we know what the holder is supposed to say when it happens.",
+   "gap": 0.42,
+   "say": "As far as I can find, nobody has passed one million, one hundred and twelve thousand, nine hundred and forty-seven since. Maybe nobody will for years. But we know what the holder is supposed to say when it happens."
+  },
+  {
+   "id": "l14",
+   "text": "Records are meant to be broken.",
+   "gap": 0.42
+  },
+  {
+   "id": "l15",
+   "text": "So here's my question for you. If your favorite streamer had one second left, would you buy the ten seconds? Or would you let them sleep?",
+   "gap": 0.42
+  }
+ ]
+}

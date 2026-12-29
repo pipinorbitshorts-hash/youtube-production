@@ -1,0 +1,69 @@
+{
+ "voice": 9,
+ "speed": 1.02,
+ "lead": 1.6,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "c1",
+   "text": "But the record didn't start with a clock. It started with a video game.",
+   "gap": 0.42
+  },
+  {
+   "id": "c2",
+   "text": "April 2018. Tyler Blevins, known as Ninja, is playing Fortnite at the exact moment the whole world is playing Fortnite.",
+   "gap": 0.42,
+   "say": "April twenty eighteen. Tyler Blevins, known as Ninja, is playing Fortnite at the exact moment the whole world is playing Fortnite."
+  },
+  {
+   "id": "c3",
+   "text": "The month before, he had streamed with Drake, and more than 600,000 people watched at once.",
+   "gap": 0.42,
+   "say": "The month before, he had streamed with Drake, and more than six hundred thousand people watched at once."
+  },
+  {
+   "id": "c4",
+   "text": "His subscriber count peaks at 269,154. No countdown. No gimmick. Just the biggest game on Earth.",
+   "gap": 0.42,
+   "say": "His subscriber count peaks at two hundred sixty-nine thousand, one hundred and fifty-four. No countdown. No gimmick. Just the biggest game on Earth."
+  },
+  {
+   "id": "c5",
+   "text": "Now watch how fragile that number is. In June, he goes to a gaming show, and stops streaming for less than 48 hours.",
+   "gap": 0.42,
+   "say": "Now watch how fragile that number is. In June, he goes to a gaming show, and stops streaming for less than forty-eight hours."
+  },
+  {
+   "id": "c6",
+   "text": "He says he lost 40,000 subscribers.",
+   "gap": 0.42,
+   "say": "He says he lost forty thousand subscribers."
+  },
+  {
+   "id": "c7",
+   "text": "Why? Because a subscription lasts about a month. Many of his were free ones that came with Amazon Prime, and those don't renew by themselves.",
+   "gap": 0.42
+  },
+  {
+   "id": "c8",
+   "text": "So the count is always leaking. If you stop streaming, nobody refills it.",
+   "gap": 0.42
+  },
+  {
+   "id": "c9",
+   "text": "By February 2019, one report had him at about 26,000. Ninety percent gone in ten months.",
+   "gap": 0.42,
+   "say": "By February twenty nineteen, one report had him at about twenty-six thousand. Ninety percent gone, in ten months."
+  },
+  {
+   "id": "c10",
+   "text": "Keep that in mind, because it explains everything that comes next. This record isn't a trophy you keep on a shelf. It's a high-water mark.",
+   "gap": 0.42
+  },
+  {
+   "id": "c11",
+   "text": "To beat it, you don't need more fans than Ninja. You need a way to fill the tub faster than it drains.",
+   "gap": 0.42
+  }
+ ]
+}
