@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:03:56Z",
+  "updated_at": "2026-12-29T18:04:33Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -4710,6 +4710,36 @@
       "sha256": "3ed90b291dca221dab8cbf66a79a39e362867127a70e33c60dbb503bca7a8ac0",
       "metadata_path": "deliverables/argument-clinic/no-sardine-cake-so-you-hate-food/metadata.md",
       "ready_at": "2026-12-29T18:03:55Z"
+    },
+    {
+      "id": "snack-shift/musical-chairs-but-the-chair-quits",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Musical Chairs, but the Chair Quits 🪑🎵 #Shorts",
+      "description": "Two snacks, one chair, and nobody asked the chair.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "musical chairs",
+        "chair",
+        "donut",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "musical-chairs-but-the-chair-quits.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/musical-chairs-but-the-chair-quits-390b996a.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/musical-chairs-but-the-chair-quits-thumbnail-5b3600af.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 9788111,
+      "sha256": "390b996adb5d9dd167db937508b7fce32e5d75e7087b1e0ca0bc8ac902411556",
+      "metadata_path": "deliverables/snack-shift/musical-chairs-but-the-chair-quits/metadata.md",
+      "ready_at": "2026-12-29T18:04:30Z"
     }
   ],
   "uploaded": [
