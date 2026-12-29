@@ -86,7 +86,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Painting Had One Empty Chair | Odd Scene Studio | Short | Claude | Claimed | | |
 | Pip Painted the Wrong Half of the Moon 🎨🌕 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-painted-moon-54ed491f.mp4), [details](deliverables/pip-in-orbit/pip-painted-moon/metadata.md). Sound checked by levels and timing, not by ear. |
 | Cookie Got Left Out of the Lunchbox 🍪💌 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-left-behind-bed0c3d5.mp4), [details](deliverables/snack-shift/cookie-left-behind/metadata.md). Sound checked by levels and timing, not by ear. |
-| Two Cats, One Sunbeam | Pocket Paws Cinema | Short | Claude | In production | | |
+| Two Cats. ONE Sunbeam. ☀️🐱 | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/two-cats-one-sunbeam-66d74d6c.mp4), [details](deliverables/pocket-paws-cinema/two-cats-one-sunbeam/metadata.md) |
 | The Parrot Learned the Doorbell | Pocket Paws Cinema | Short | Claude | Claimed | | |
 | Someone Keeps Taking One Sock | Pocket Paws Cinema | Short | Claude | Claimed | | |
 | The Goat Is on the Roof Again | Pocket Paws Cinema | Short | Claude | Claimed | | |

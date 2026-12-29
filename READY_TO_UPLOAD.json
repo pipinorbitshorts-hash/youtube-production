@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:16:32Z",
+  "updated_at": "2026-12-29T09:16:53Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1594,6 +1594,36 @@
       "sha256": "4ee829ee11347ef14ecf4444fdbb64338ad5be4e07d41a6c8b89822cf6b4f471",
       "metadata_path": "deliverables/snack-shift/the-door-wont-open-for-candy/metadata.md",
       "ready_at": "2026-12-29T09:16:32Z"
+    },
+    {
+      "id": "pocket-paws-cinema/two-cats-one-sunbeam",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "Two Cats. ONE Sunbeam. ☀️🐱",
+      "description": "There was only enough sun for one of them.\n\nWatch what the dog does when the sun goes out.\n\nOriginal 3D animation with original music and sound effects.\n\n#cats #funnycats #animation #shorts",
+      "tags": [
+        "cats",
+        "funny cats",
+        "sunbeam",
+        "dog and cat",
+        "cute animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "two-cats-one-sunbeam.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/two-cats-one-sunbeam-66d74d6c.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/two-cats-one-sunbeam-thumbnail-28b7d389.jpg",
+      "duration_seconds": 33.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 16929395,
+      "sha256": "66d74d6c55a87f9808735203454e0fd5054e2d5120a9aa17bd89035e62b924a4",
+      "metadata_path": "deliverables/pocket-paws-cinema/two-cats-one-sunbeam/metadata.md",
+      "ready_at": "2026-12-29T09:16:52Z"
     }
   ],
   "uploaded": [],
