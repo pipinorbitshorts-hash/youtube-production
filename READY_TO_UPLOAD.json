@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:07:49Z",
+  "updated_at": "2026-12-29T18:09:49Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -4994,6 +4994,35 @@
       "sha256": "3c570d65a241b305c3bdfb7240aac06f10da445fe6ca89b9be34576df43be1f5",
       "metadata_path": "deliverables/snack-shift/grandmas-great-escape/metadata.md",
       "ready_at": "2026-12-29T18:07:49Z"
+    },
+    {
+      "id": "vertical-replay/1-laser-3-bells-which-one-rings",
+      "channel": "Vertical Replay",
+      "handle": "@VerticalReplayPuzzles",
+      "format": "Short",
+      "title": "1 Laser, 3 Bells. Which One RINGS?",
+      "description": "Trace the beam before the timer ends. Careful: one of the mirrors is not a mirror.\n\nOriginal animated puzzle. There is a second question at the end.\n\n#puzzle #brainteaser #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "laser puzzle",
+        "mirror puzzle",
+        "brain teaser",
+        "logic puzzle",
+        "cat",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "laser_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/1-laser-3-bells-which-one-rings-a60763a9.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/1-laser-3-bells-which-one-rings-thumbnail-b716f97b.jpg",
+      "duration_seconds": 33.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 15765350,
+      "sha256": "a60763a902cb7a6b16b5ca1fc0da346d1d70c117652aec07cb17518df039d57f",
+      "metadata_path": "deliverables/vertical-replay/1-laser-3-bells-which-one-rings/metadata.md",
+      "ready_at": "2026-12-29T18:09:48Z"
     }
   ],
   "uploaded": [
