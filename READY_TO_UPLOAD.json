@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:25:44Z",
+  "updated_at": "2026-12-29T09:26:28Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1987,6 +1987,37 @@
       "sha256": "60b34cb0b431df57f3209da48e778bc8678df3d10a7af483ce9c9bf8b97fd8b0",
       "metadata_path": "deliverables/pocket-paws-cinema/someone-keeps-taking-one-sock/metadata.md",
       "ready_at": "2026-12-29T09:25:43Z"
+    },
+    {
+      "id": "snack-shift/the-fridge-wont-close",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Long",
+      "title": "The Fridge Won't Close / 4 Snack Stories, 1 Very Long Night",
+      "description": "The fridge door won't stay shut, the milk turns at fifty degrees, and one very nervous popsicle is already dripping. Four teams of snacks each think they know why. They are all wrong, and they are all a little bit right.\n\nOne night, one kitchen, four stories that turn out to be the same story.\n\n0:00 The fridge won't close\n0:30 The plan\n1:33 Story one: Keep Icy Cold\n4:39 Story two: The Thing That Eats Crumbs\n7:24 Story three: Do Not Shake Pop\n9:48 Story four: The Last Slice\n11:41 Everybody push\n14:06 Morning\n\nWhich snack would you want on your team? Tell us in the comments.\n\nNew night shifts on @SnackShiftShorts.\n\nOriginal animated story. Characters, music and sound effects made for this channel. Voices are computer generated.\n\n#SnackShift #Animation #FunnyFood",
+      "tags": [
+        "snack shift",
+        "animated short film",
+        "funny food animation",
+        "talking snacks",
+        "kitchen story",
+        "fridge",
+        "cartoon",
+        "family animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "fridge.final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-fridge-wont-close-91eaf275.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-fridge-wont-close-thumbnail-ecd8f91d.jpg",
+      "duration_seconds": 914.8,
+      "width": 1920,
+      "height": 1080,
+      "size_bytes": 91044462,
+      "sha256": "91eaf2752fb9876286c0939e99060b19dbf9f0e80d8791b7f6af2df1c90a0e2a",
+      "metadata_path": "deliverables/snack-shift/the-fridge-wont-close/metadata.md",
+      "ready_at": "2026-12-29T09:26:27Z"
     }
   ],
   "uploaded": [],
