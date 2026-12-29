@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:37:39Z",
+  "updated_at": "2026-12-29T18:39:06Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -6012,6 +6012,36 @@
       "sha256": "fa3680e4746555198331cdbaef2ae1ab1289345742d0333073faae1837727964",
       "metadata_path": "deliverables/snack-shift/the-alarm-goes-off-if-anyone-moves/metadata.md",
       "ready_at": "2026-12-29T18:37:39Z"
+    },
+    {
+      "id": "pip-in-orbit/the-echo-answered-pip-back",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "The Echo Answered Pip Back",
+      "description": "Pip found an echo. Then the echo said no thanks.\nSomebody else heard them too.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "robot",
+        "echo",
+        "animation",
+        "space",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-echo-answered-pip-back.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-echo-answered-pip-back-14e31888.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/the-echo-answered-pip-back.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-echo-answered-pip-back-thumbnail-29282263.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 16982461,
+      "sha256": "14e3188835d06133737519d7547eacbcea1c4edec84571c6eb0bcf95132900a8",
+      "metadata_path": "deliverables/pip-in-orbit/the-echo-answered-pip-back/metadata.md",
+      "ready_at": "2026-12-29T18:39:02Z"
     }
   ],
   "uploaded": [
