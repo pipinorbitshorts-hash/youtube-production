@@ -226,7 +226,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Found a Zipper on the Moon | Pip in Orbit | Short | Claude | In production | | |
 | Gummy Got Stuck to Everything | Snack Shift | Short | Claude | In production | | |
 | Toast Will Not Get Out of Bed 🍞😴 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/toast-will-not-pop-up-6058f017.mp4), [details](deliverables/snack-shift/toast-will-not-pop-up/metadata.md). Sound checked by levels and timing, not by ear |
-| The Vending Machine Dropped the Wrong Snack | Snack Shift | Short | Claude | Claimed | | |
+| The Vending Machine Dropped the Wrong Snack 🦆 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-vending-machine-dropped-the-wrong-snack-c4a4058d.mp4), [details](deliverables/snack-shift/the-vending-machine-dropped-the-wrong-snack/metadata.md). Sound checked by levels and timing, not by ear |
 | Musical Chairs, but the Chair Quits | Snack Shift | Short | Claude | Claimed | | |
 
 ### Statuses

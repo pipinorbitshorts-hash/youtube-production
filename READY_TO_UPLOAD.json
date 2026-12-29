@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:02:39Z",
+  "updated_at": "2026-12-29T18:03:02Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -4593,6 +4593,36 @@
       "sha256": "6058f01783d67f6fb5e99759db9ab8b70746be360c2bc05c16219650192c8e0f",
       "metadata_path": "deliverables/snack-shift/toast-will-not-pop-up/metadata.md",
       "ready_at": "2026-12-29T18:02:38Z"
+    },
+    {
+      "id": "snack-shift/the-vending-machine-dropped-the-wrong-snack",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "The Vending Machine Dropped the Wrong Snack 🦆 #Shorts",
+      "description": "Cookie wanted the candy. The machine had other ideas.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "vending machine",
+        "duck",
+        "candy",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-vending-machine-dropped-the-wrong-snack.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-vending-machine-dropped-the-wrong-snack-c4a4058d.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-vending-machine-dropped-the-wrong-snack-thumbnail-f6e283cf.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 12465787,
+      "sha256": "c4a4058d59645f26b8e8d0d566bd97fd5d2f257815f5c686cf0d9dc75e1490d4",
+      "metadata_path": "deliverables/snack-shift/the-vending-machine-dropped-the-wrong-snack/metadata.md",
+      "ready_at": "2026-12-29T18:03:01Z"
     }
   ],
   "uploaded": [
