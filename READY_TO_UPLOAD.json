@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:17:02Z",
+  "updated_at": "2026-12-29T18:17:36Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5323,6 +5323,38 @@
       "sha256": "d8a261246f8c1ae44bfb5feea35272c0c5c293d532ec0c3f7e90184c62d38c25",
       "metadata_path": "deliverables/snack-shift/the-box-keeps-getting-smaller/metadata.md",
       "ready_at": "2026-12-29T18:16:58Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-lost-a-pip-lookalike-contest",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Lost a Pip Lookalike Contest",
+      "description": "There is a Pip lookalike contest, and Pip enters it.\nThe judges are very hard to convince.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "lookalike contest",
+        "cactus",
+        "costume",
+        "robot",
+        "space",
+        "animation",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-lost-a-pip-lookalike-contest.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-lost-a-pip-lookalike-contest-10ea210c.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-lost-a-pip-lookalike-contest.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-lost-a-pip-lookalike-contest-thumbnail-1ebff824.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 17767149,
+      "sha256": "10ea210ce4bf0e47923ac75cba446752cd19030806a31a31ef094fe5088c6312",
+      "metadata_path": "deliverables/pip-in-orbit/pip-lost-a-pip-lookalike-contest/metadata.md",
+      "ready_at": "2026-12-29T18:17:35Z"
     }
   ],
   "uploaded": [
