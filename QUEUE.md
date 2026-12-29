@@ -190,7 +190,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Ketchup Has the Hiccups 🍅 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/ketchup-has-the-hiccups-be111966.mp4), [details](deliverables/snack-shift/ketchup-has-the-hiccups/metadata.md). Sound checked by levels and timing, not by ear |
 | Donut Joined the Wheel Race 🍩🏁 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/donut-joined-the-wheel-race-c835b828.mp4), [details](deliverables/snack-shift/donut-joined-the-wheel-race/metadata.md). Sound checked by levels and timing, not by ear |
 | Every Time Twitch's Live Viewer Record Broke: 382,000 to 7.7 Million | Stream After Hours | Long, 15+ min | Claude | Claimed | | |
-| Pip Ordered a Planet by Mail | Pip in Orbit | Short | Claude | Claimed | | |
+| Pip Ordered a Planet by Mail | Pip in Orbit | Short | Claude | Claimed | | Opening is close to Pip Bought a Planet. Some Assembly Required: upload the two several days apart. |
 | The Moon Rolled Away From Pip | Pip in Orbit | Short | Claude | Claimed | | |
 | The Sun Slept In | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-sun-slept-in-241563d6.mp4), [details](deliverables/pip-in-orbit/the-sun-slept-in/metadata.md) |
 | Pip Slipped and Never Landed | Pip in Orbit | Short | Claude | Claimed | | |
