@@ -70,6 +70,10 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Slow Belt Beat the Fast Platforms | Checkpoint Chaos | Short | Claude | Claimed | | |
 | The Shadow Got There First | Bend Review | Short | Claude | Claimed | | |
 | The Ball That Rolled Uphill | Reaction Room Shorts | Short | Claude | Claimed | | |
+| Pip Parked on Something That Blinked | Pip in Orbit | Short | Claude | Claimed | | |
+| The Alien Copied Everything Except This | Pip in Orbit | Short | Claude | Claimed | | |
+| Pip Plugged Every Hole in the Ship | Pip in Orbit | Short | Claude | Claimed | | |
+| The Snow Globe Had a Pip Inside | Pip in Orbit | Short | Claude | Claimed | | |
 
 ### Statuses
 
