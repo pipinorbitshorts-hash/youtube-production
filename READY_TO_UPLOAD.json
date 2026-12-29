@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:07:08Z",
+  "updated_at": "2026-12-29T18:07:23Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -4929,6 +4929,36 @@
       "sha256": "eda62e55bd5853323c90df2d63a2be498c130e565b8881f4e138abf8330cd1ea",
       "metadata_path": "deliverables/pip-in-orbit/pip-gave-a-planet-a-haircut/metadata.md",
       "ready_at": "2026-12-29T18:07:08Z"
+    },
+    {
+      "id": "pocket-paws-cinema/which-puppy-is-real",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "Only ONE Of These Puppies Is Real 🐶👀 (Or Is It?)",
+      "description": "Nine toy puppies on a shelf. One is alive. Can you spot him before the timer runs out?\n\nRound 3 has a surprise.\n\nOriginal 3D animation with original music and sound effects.\n\n#puppy #spotthedifference #riddle #dog #shorts",
+      "tags": [
+        "find the real puppy",
+        "puppy riddle",
+        "spot it",
+        "brain teaser",
+        "cute puppies",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "which-puppy-is-real.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/which-puppy-is-real-7e7013ab.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/which-puppy-is-real-thumbnail-c48f1bc4.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 23894958,
+      "sha256": "7e7013ab94c5137c8469459bfe4b58bb20e0c75ede05fcdc78c2ae74e3c37838",
+      "metadata_path": "deliverables/pocket-paws-cinema/which-puppy-is-real/metadata.md",
+      "ready_at": "2026-12-29T18:07:21Z"
     }
   ],
   "uploaded": [
