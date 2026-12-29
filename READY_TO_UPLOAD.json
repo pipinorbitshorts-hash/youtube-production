@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:13:57Z",
+  "updated_at": "2026-12-29T18:14:11Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5052,6 +5052,34 @@
       "sha256": "2e5c9d79b9fd852649514eca58dfcd8ca091cf41b2ed795a84d4bfaba53a1753",
       "metadata_path": "deliverables/stream-after-hours/one-phone-notification-did-more-than-a-las-vegas-arena/metadata.md",
       "ready_at": "2026-12-29T18:13:57Z"
+    },
+    {
+      "id": "stream-after-hours/nobody-knows-who-really-won-this-twitch-record",
+      "channel": "Stream After Hours",
+      "handle": "@StreamAfterHoursRecaps",
+      "format": "Short",
+      "title": "Nobody Knows Who Really Won This Twitch Record",
+      "description": "In early 2018, Tyler1 and Dr Disrespect both looked like the most-watched streamer ever. One tracking site only checked every ten minutes, and Twitch gave an exact figure for only one of them.\n\nSource:\nKotaku: https://kotaku.com/two-of-twitchs-biggest-streamers-are-fighting-over-a-vi-1822851806\n\nFan commentary. Not affiliated with or endorsed by Tyler1, Dr Disrespect or Twitch. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#tyler1 #drdisrespect #twitch",
+      "tags": [
+        "tyler1",
+        "dr disrespect",
+        "twitch",
+        "twitch record",
+        "streamer"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "checks_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/nobody-knows-who-really-won-this-twitch-record-1cc6d6de.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/nobody-knows-who-really-won-this-twitch-record-thumbnail-ac0313ec.jpg",
+      "duration_seconds": 48.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11273713,
+      "sha256": "1cc6d6deb68c9a0d73ff6c9203799d18d11b1c42ae84090d0c6e4732d6ac34b0",
+      "metadata_path": "deliverables/stream-after-hours/nobody-knows-who-really-won-this-twitch-record/metadata.md",
+      "ready_at": "2026-12-29T18:14:10Z"
     }
   ],
   "uploaded": [
