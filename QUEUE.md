@@ -156,6 +156,10 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | 1 Million Players, 1 Controller: How a Crowd Beat a Game | Stream After Hours | Long, 15+ min | Claude | Claimed | | Twitch Plays Pokemon 2014, retold with original crowd simulations. No game art. |
 | The Moon Has a Light Switch | Pip in Orbit | Short | Claude | In production | | |
 | The Spoon Turned Gummy Upside Down | Snack Shift | Short | Claude | Claimed | | |
+| Pip Got Stuck Behind a Space Turtle | Pip in Orbit | Short | Claude | Claimed | | |
+| Pip Built a Snowman on a Hot Planet | Pip in Orbit | Short | Claude | Claimed | | |
+| Gravity Kept Changing Its Mind | Pip in Orbit | Short | Claude | Claimed | | |
+| The Tiny Cloud That Followed Pip Home | Pip in Orbit | Short | Claude | Claimed | | |
 
 ### Statuses
 
