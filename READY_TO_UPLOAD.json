@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T18:28:49Z",
+  "updated_at": "2026-12-29T18:29:13Z",
   "ready": [
     {
       "id": "pip-in-orbit/pip-soda-rescue",
@@ -5715,6 +5715,36 @@
       "sha256": "be6c7194c1d8bb058c301ca0c91b4ff473ddfd6f2129d4d388e01904e49b276e",
       "metadata_path": "deliverables/snack-shift/the-robot-vacuum-wants-every-crumb/metadata.md",
       "ready_at": "2026-12-29T18:28:48Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-shrank-the-spaceship-in-the-wash",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Shrank the Spaceship in the Wash",
+      "description": "Pip washed the ship on extra hot. Big mistake.\nThe fix worked perfectly, on the wrong laundry.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "robot",
+        "laundry",
+        "animation",
+        "space",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-shrank-the-spaceship-in-the-wash.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-shrank-the-spaceship-in-the-wash-9b7a5fae.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-shrank-the-spaceship-in-the-wash.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-shrank-the-spaceship-in-the-wash-thumbnail-d2595502.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 17716663,
+      "sha256": "9b7a5fae0de70cca723e8739eee29fb6f9e63ab17a724544f46aa5ff4fc3e2c4",
+      "metadata_path": "deliverables/pip-in-orbit/pip-shrank-the-spaceship-in-the-wash/metadata.md",
+      "ready_at": "2026-12-29T18:29:12Z"
     }
   ],
   "uploaded": [
