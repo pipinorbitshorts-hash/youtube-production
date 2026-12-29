@@ -128,7 +128,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | This 1926 Train Crash Is Completely Real | Worth a Watch | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/this-1926-train-crash-is-completely-real-c3246d49.mp4), [details](deliverables/worth-a-watch/this-1926-train-crash-is-completely-real/metadata.md) |
 | Fry Asked for a Small Trim ✂️🍟 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/fry-asked-for-a-small-trim-e9cf722f.mp4), [details](deliverables/snack-shift/fry-asked-for-a-small-trim/metadata.md). Sound checked by levels and timing, not by ear |
 | Cookie Is Not Ready for the Milk | Snack Shift | Short | Claude | Claimed | | |
-| Marshmallow Sat Too Close to the Campfire | Snack Shift | Short | Claude | Claimed | | |
+| Marshmallow Sat Too Close to the Campfire 🔥 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/marshmallow-sat-too-close-to-the-campfire-32813c15.mp4), [details](deliverables/snack-shift/marshmallow-sat-too-close-to-the-campfire/metadata.md). Sound checked by levels and timing, not by ear |
 | Popcorn Picked the Wrong Movie | Snack Shift | Short | Claude | Claimed | | |
 | The Star That Wouldn't Stay Hung | Pip in Orbit | Short | Claude | Claimed | | |
 | Something Keeps Photobombing Pip | Pip in Orbit | Short | Claude | Claimed | | |

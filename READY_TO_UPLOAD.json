@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:35:48Z",
+  "updated_at": "2026-12-29T09:37:53Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2520,6 +2520,36 @@
       "sha256": "c3246d499545e428600a168280008206a0c39b348fd2d1739ad9cc07dbadbd76",
       "metadata_path": "deliverables/worth-a-watch/this-1926-train-crash-is-completely-real/metadata.md",
       "ready_at": "2026-12-29T09:35:48Z"
+    },
+    {
+      "id": "snack-shift/marshmallow-sat-too-close-to-the-campfire",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Marshmallow Sat Too Close to the Campfire 🔥 #Shorts",
+      "description": "Marshmallow was cold. Then warm. Then on fire.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "marshmallow",
+        "campfire",
+        "smores",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "marshmallow-sat-too-close-to-the-campfire.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/marshmallow-sat-too-close-to-the-campfire-32813c15.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/marshmallow-sat-too-close-to-the-campfire-thumbnail-e6012769.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 15559060,
+      "sha256": "32813c153a48ec4311f6eb1f0d730e667386b8711245ce4b9a603fad45b59bd2",
+      "metadata_path": "deliverables/snack-shift/marshmallow-sat-too-close-to-the-campfire/metadata.md",
+      "ready_at": "2026-12-29T09:37:53Z"
     }
   ],
   "uploaded": [],
