@@ -25,6 +25,10 @@ F=dict(pop=lambda a:pop(.1,380+70*(a or 0)),bell=lambda a:bell(a or 1046),thud=l
  ratchet=lambda a:ratchet(a or .4),snap=lambda a:snap(),click=lambda a:click(),engine=lambda a:engine(a),skid=lambda a:skid(a or 1.2),bubbles=lambda a:bubbles(a),rewind=lambda a:rewind(a or .5),crowd=lambda a:crowd(a or 1.6),
  buzz=lambda a:filt(np.sign(np.sin(2*np.pi*(a or 130)*T(.55))),80,1800)*env(.55,.01,2)*.6,ding=lambda a:np.pad(bell(1318,.9),(0,int(.12*SR)))+np.concatenate([np.zeros(int(.12*SR)),bell(1760,.9)]),step=lambda a:thud(.09,190)*.8,jump=lambda a:sweep(260,620,.18)*env(.18,.01,2.5),
  fall=lambda a:sweep(900,140,.8)*env(.8,.02,1.2),respawn=lambda a:np.concatenate([pluck(hz(60+k),.09) for k in(0,4,7,12)]),coin=lambda a:np.concatenate([tone(988,.07,1.5),tone(1318,.4,5)]),bonk=lambda a:thud(.25,260)+np.pad(boing(.2,240)*.5,(0,int(.25*SR)-int(.2*SR))),reveal=lambda a:sum(np.pad(bell(f,1.0),(int(i*.07*SR),int((3-i)*.07*SR))) for i,f in enumerate((784,988,1175,1568)))*.6,
+
+ horn=lambda a:filt(sum(np.sign(np.sin(2*np.pi*f*T(.7))) for f in(311,370,466))/3,150,1800)*np.minimum(1,T(.7)/.04)*np.minimum(1,(.7-T(.7))/.15),
+ train=lambda a:(filt(noise(a),60,1400)*.6+.5*np.sin(2*np.pi*np.cumsum(90+120*T(a)/a)/SR))*(.6+.4*np.sign(np.sin(2*np.pi*np.cumsum(3+7*T(a)/a)/SR)))*np.minimum(1,T(a)/.2)*np.minimum(1,(a-T(a))/.4),
+ truck=lambda a:swell(engine(a,44),.4)*1.3,beep=lambda a:np.concatenate([tone(520,.12,1.2)+tone(660,.12,1.2),np.zeros(3000),tone(520,.16,1.5)+tone(660,.16,1.5)])*.6,
  tape=lambda a:sweep(700,60,.45)*env(.45,.005,1.5),hush=lambda a:filt(noise(a or 1),200,1200)*.4,splash=lambda a:swell(filt(noise(.7),500,7000),.12)*.9)
 A=[(57,MIN),(53,MAJ),(48,MAJ),(55,MAJ)];B=[(60,MAJ),(57,MIN),(53,MAJ),(55,MAJ)];C_=[(50,MIN),(50,MIN),(53,MAJ),(48,MAJ)]
 p1=[[0,2,None,1,3,None,2,1],[1,None,2,3,None,2,0,None]];p2=[[0,None,None,2,None,None,1,None],[2,None,None,0,None,1,None,None]]

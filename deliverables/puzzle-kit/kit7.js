@@ -3,7 +3,7 @@ import {THREE,setup,mat,mesh,sph,box,cyl,cap,face,kf,clamp,lerp,ease,rng,shake,t
 export * from './common.js';
 export const V=(...a)=>new THREE.Vector3(...a);
 export function scene7(TL,o={}){ // captions come straight from the narration timing
-  const k=Object.entries(TL.L),caps=k.map(([id,x],i)=>({t0:i?x.t0:0,t1:Math.min(k[i+1]?k[i+1][1].t0:TL.dur,x.t1+(o.hold||.7)),s:x.s,...(o.cap?.[id]||{})}));
+  const k=Object.entries(TL.L),caps=k.map(([id,x],i)=>({t0:i?x.t0:0,t1:Math.min(k[i+1]?k[i+1][1].t0:TL.dur,x.t1+(id==='q'?.12:o.hold||.7)),s:x.s,...(o.cap?.[id]||{})}));
   window.SFX=[];window.MUSIC=[];
   const K=setup({dur:TL.dur,captions:caps,shadow:1024,...o});
   K.T=Object.fromEntries(k.map(([i,x])=>[i,x.t0]));K.E=Object.fromEntries(k.map(([i,x])=>[i,x.t1]));K.dur=TL.dur;
@@ -33,3 +33,8 @@ export function confetti(scene,n=130,colors=['#ffd23f','#ff6b5a','#5ff0a0','#6ab
 export class Poly extends THREE.Curve{ // rounded polyline, arc-length parameterised
   constructor(p,r=.22){super();const P=p.map(q=>V(...q)),o=[P[0]];for(let i=1;i<P.length-1;i++){const a=P[i-1],b=P[i],c=P[i+1],rr=Math.min(r,a.distanceTo(b)/2,c.distanceTo(b)/2),s=b.clone().add(a.clone().sub(b).setLength(rr)),e=b.clone().add(c.clone().sub(b).setLength(rr));for(let k=0;k<=8;k++){const u=k/8;o.push(s.clone().multiplyScalar((1-u)**2).addScaledVector(b,2*u*(1-u)).addScaledVector(e,u*u))}}o.push(P[P.length-1]);this.p=o.filter((q,i)=>!i||q.distanceTo(o[i-1])>1e-5);this.d=[0];for(let i=1;i<this.p.length;i++)this.d.push(this.d[i-1]+this.p[i].distanceTo(this.p[i-1]));this.len=this.d[this.d.length-1]}
   getPoint(u,t=new THREE.Vector3()){const s=u*this.len;let i=1;while(i<this.d.length-1&&this.d[i]<s)i++;return t.lerpVectors(this.p[i-1],this.p[i],clamp((s-this.d[i-1])/(this.d[i]-this.d[i-1])))}}
+export const stud=col=>mat('#fff',{roughness:.55,map:tex(256,256,(c,w,h)=>{c.fillStyle=col;c.fillRect(0,0,w,h);c.strokeStyle='rgba(255,255,255,.4)';c.lineWidth=14;c.strokeRect(7,7,w-14,h-14);c.fillStyle='rgba(0,0,0,.08)';for(let i=0;i<4;i++)c.fillRect(i*64,i%2?0:128,64,128)})});
+export const runner=(scene,col,hat,crest)=>{const A=new THREE.Group();scene.add(A);const body=new THREE.Group();A.add(body);const tm=mat(col,{roughness:.5}),pm=mat('#2d3268',{roughness:.6}),hm=mat('#ffd7a8',{roughness:.5});box(.62,.62,.36,.08,tm,[0,.88,0],body);const hd=new THREE.Group();hd.position.set(0,1.5,0);body.add(hd);box(.56,.54,.52,.13,hm,null,hd);box(.6,.2,.56,.08,mat(hat),[0,.24,0],hd);box(.1,.28,.62,.04,mat(crest),[0,.38,-.02],hd);const fc=face(hd,{z:.27,y:0,s:.75,gap:.17});
+ const lim=(x,y,w,h,m)=>{const g=new THREE.Group();g.position.set(x,y,0);body.add(g);box(w,h,w,.06,m,[0,-h/2+.05,0],g);return g};const r={A,body,hd,fc,la:lim(-.42,1.12,.2,.6,hm),ra:lim(.42,1.12,.2,.6,hm),ll:lim(-.17,.58,.25,.6,pm),rl:lim(.17,.58,.25,.6,pm)};
+ // pose: run/walk phase, air, arms up
+ r.pose=({t,run=0,air=0,arms=0,seed=0,look=[0,.1],open=1,mw=1,mh=.4,nod=0,turn=0})=>{const sw=Math.sin(t*(run>1?17:10))*Math.min(run,1)*(run>1?1:.6);r.ll.rotation.x=air?-.7:sw;r.rl.rotation.x=air?.6:-sw;r.la.rotation.set(air?-2.5:-sw,0,-.06-arms*2.4);r.ra.rotation.set(air?-2.5:sw,0,.06+arms*2.4);r.hd.rotation.set(nod,turn,0);r.fc.set({open:open*blink(t,seed),look,mw,mh})};return r};
