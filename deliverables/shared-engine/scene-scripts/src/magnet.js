@@ -5,7 +5,7 @@ const K=setup({dur:34.8,env:.42,exposure:1.0,captions:[
  {t0:0,t1:2.2,s:'The magnets *moved*',size:108},
  {t0:3.2,t1:5.0,s:'Gummy wrote *back*',size:112},
  {t0:6.9,t1:8.6,s:'*Rude!*',size:140,y:215},
- {t0:15.6,t1:17.2,s:'…*nothing* there',size:112},
+ {t0:15.6,t1:17.2,s:'…*nothing* there',size:112,y:1610},
  {t0:19.0,t1:20.6,s:'*Very* funny',size:120,y:1120},
  {t0:27.2,t1:28.6,s:'Oh. *Hi,* Fridge',size:116,y:1190},
  {t0:31.2,t1:32.4,s:'*RUN!*',size:150,y:1350}]});
