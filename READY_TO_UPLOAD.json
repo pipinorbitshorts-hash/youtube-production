@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T13:30:25Z",
+  "updated_at": "2026-12-29T13:30:46Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -4431,6 +4431,35 @@
       "sha256": "241563d696231d40d30ceb0f45ba21a63cf53a6eee43b4e663f41064d34c9b51",
       "metadata_path": "deliverables/pip-in-orbit/the-sun-slept-in/metadata.md",
       "ready_at": "2026-12-29T13:30:24Z"
+    },
+    {
+      "id": "pip-in-orbit/pip-planet-kit",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Bought a Planet. Some Assembly Required 🪐🔧 #Shorts",
+      "description": "Pip bought a planet. Some assembly required. One piece was left over. It was probably nothing.\n\nPip in Orbit: small astronaut, big ideas. Original animation, music and sound effects.\n\n#animation #space #shorts",
+      "tags": [
+        "pip in orbit",
+        "animation",
+        "funny",
+        "space",
+        "planet",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-planet-kit.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-planet-kit-e095e6ba.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-planet-kit.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-planet-kit-thumbnail-1a2a9588.jpg",
+      "duration_seconds": 33.8,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6666256,
+      "sha256": "e095e6baa71c7a7d051d50eb2118d8947a73b5ff75c5d92575df75813edecef5",
+      "metadata_path": "deliverables/pip-in-orbit/pip-planet-kit/metadata.md",
+      "ready_at": "2026-12-29T13:30:46Z"
     }
   ],
   "uploaded": [],
