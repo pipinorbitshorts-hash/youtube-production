@@ -287,7 +287,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Snowball Picked Up Everyone | Snack Shift | Short | Claude | Idea | | Released. Animation drafted, not rendered. |
 | Two Forks Balancing on One Toothpick | Kitchen Physics | Short | Claude | In production | | Animated, not rendered. Paused to save credits. |
 | Pull the Tablecloth: Slow or Fast? | Kitchen Physics | Short | Claude | In production | | Animated, not rendered. Paused to save credits. |
-| They're Replacing the Microwave! | Snack Shift | Long, 15+ min | Claude | Idea | | Paused. Outline: deliverables/snack-shift/long-video-engine/next-story.md |
+| They're Replacing the Microwave! | Snack Shift | Long, 15+ min | Open | Idea | | Paused. Outline: deliverables/snack-shift/long-video-engine/next-story.md |
 
 ### Statuses
 
