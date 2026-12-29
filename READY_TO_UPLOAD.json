@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:35:25Z",
+  "updated_at": "2026-12-29T09:35:35Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -2464,6 +2464,34 @@
       "sha256": "7a71e05d6eb05a0eeb247ece6b3e831a952ef7b05e8a3f600f26e69193b41055",
       "metadata_path": "deliverables/stream-after-hours/9-3-million-people-watched-one-twitch-stream/metadata.md",
       "ready_at": "2026-12-29T09:35:25Z"
+    },
+    {
+      "id": "stream-after-hours/this-streamer-went-live-in-2021-and-never-hung-up",
+      "channel": "Stream After Hours",
+      "handle": "@StreamAfterHoursRecaps",
+      "format": "Short",
+      "title": "This Streamer Went Live in 2021 and Never Hung Up",
+      "description": "In November 2021, emilycc started a countdown clock that viewers can add time to. It still hasn't hit zero. Most loyal audience on the internet, or the hardest job to quit?\n\nSources:\nTubefilter: https://www.tubefilter.com/2024/11/27/kai-cenat-emilycc-twitch-longest-stream-subathon/\nDexerto: https://dexerto.com/entertainment/biggest-twitch-records-most-subs-longest-subathon-longest-twitch-stream-1710953\n\nClock readings on screen are illustrative. Fan commentary. Not affiliated with or endorsed by emilycc, Kai Cenat or Twitch. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#twitch #subathon #streamer",
+      "tags": [
+        "emilycc",
+        "subathon",
+        "twitch",
+        "kai cenat",
+        "longest stream"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "emily_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/this-streamer-went-live-in-2021-and-never-hung-up-dda556b9.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/this-streamer-went-live-in-2021-and-never-hung-up-thumbnail-f7e1e2fa.jpg",
+      "duration_seconds": 44.8,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 9587924,
+      "sha256": "dda556b9fa4bd8de3dd330a7524e3ee9adbf0891a2088538151feb0991f4b154",
+      "metadata_path": "deliverables/stream-after-hours/this-streamer-went-live-in-2021-and-never-hung-up/metadata.md",
+      "ready_at": "2026-12-29T09:35:35Z"
     }
   ],
   "uploaded": [],

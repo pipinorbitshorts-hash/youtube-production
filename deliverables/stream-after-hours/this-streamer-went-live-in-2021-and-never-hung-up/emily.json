@@ -1,0 +1,47 @@
+{
+ "voice": 7,
+ "speed": 1.1,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "e1",
+   "text": "In November 2021, a streamer started a countdown clock. It still hasn't reached zero.",
+   "gap": 0.26,
+   "say": "In November, twenty twenty-one, a streamer started a countdown clock. It still hasn't reached zero."
+  },
+  {
+   "id": "e2",
+   "text": "Her name on Twitch is emilycc. The rule is simple. Every sub or donation adds time. If the clock runs out, she's done.",
+   "gap": 0.26,
+   "say": "Her name on Twitch is Emily C C. The rule is simple. Every sub or donation adds time. If the clock runs out, she's done."
+  },
+  {
+   "id": "e3",
+   "text": "But people kept adding time. So she plays, talks, and even sleeps with the camera on.",
+   "gap": 0.26
+  },
+  {
+   "id": "e4",
+   "text": "For three years, hardly anyone noticed. Then in 2024, the biggest streamer on Twitch, Kai Cenat, clicked on her channel.",
+   "gap": 0.26,
+   "say": "For three years, hardly anyone noticed. Then in twenty twenty-four, the biggest streamer on Twitch, Kai Sennat, clicked on her channel."
+  },
+  {
+   "id": "e5",
+   "text": "He found out she'd been live for 1,116 days. He called her, live. His viewers poured in.",
+   "gap": 0.26,
+   "say": "He found out she'd been live for one thousand, one hundred and sixteen days. He called her, live. His viewers poured in."
+  },
+  {
+   "id": "e6",
+   "text": "Any normal story ends there. Hers didn't. The latest count I found is more than 1,850 days.",
+   "gap": 0.26,
+   "say": "Any normal story ends there. Hers didn't. The latest count I found is more than one thousand, eight hundred and fifty days."
+  },
+  {
+   "id": "e7",
+   "text": "So, honest question. Is that the most loyal audience on the internet? Or the hardest job to quit?",
+   "gap": 0.26
+  }
+ ]
+}
