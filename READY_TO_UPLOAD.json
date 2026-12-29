@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
-  "updated_at": "2026-12-29T09:09:19Z",
+  "updated_at": "2026-12-29T09:10:16Z",
   "ready": [
     {
       "id": "snack-shift/chips-got-stuck",
@@ -1323,6 +1323,37 @@
       "sha256": "f6dd5eafb7fe22408d1e62fa4acb6bd26cb51db79136f9bda0e7b2803691e5aa",
       "metadata_path": "deliverables/argument-clinic/he-moved-the-goalposts-4-times-in-one-argument/metadata.md",
       "ready_at": "2026-12-29T09:09:19Z"
+    },
+    {
+      "id": "snack-shift/nobody-wake-the-cat",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Nobody Wake the Cat 🐱🫧 #Shorts",
+      "description": "One sheet of bubble wrap. One sleeping cat. Home is on the other side.\n\nDonut was no help. Neither was Popcorn.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "cat",
+        "bubble wrap",
+        "funny animation",
+        "snacks",
+        "3d animation",
+        "cartoon",
+        "snack shift",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "nobody-wake-the-cat.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/nobody-wake-the-cat-baa1b7d5.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/nobody-wake-the-cat-thumbnail-c0c5d6c1.jpg",
+      "duration_seconds": 35.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 26904101,
+      "sha256": "baa1b7d5f7c27cc3247c3140d4d05cd6ae297d9aa4c2b800a5a5e317fee6145f",
+      "metadata_path": "deliverables/snack-shift/nobody-wake-the-cat/metadata.md",
+      "ready_at": "2026-12-29T09:10:16Z"
     }
   ],
   "uploaded": [],
