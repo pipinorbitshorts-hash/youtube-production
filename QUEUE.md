@@ -121,6 +121,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Name the Sea Animal From One Tiny Clue | Reef Riddles | Short | Claude | Claimed | | Close-up zoom-out guessing game. |
 | The Raccoon Keeps Washing Its Biscuit | Pocket Paws Cinema | Short | Claude | Claimed | | |
 | The Penguin Wants That Exact Pebble | Pocket Paws Cinema | Short | Claude | Claimed | | Pebble theft goes around in a circle. |
+| Pip Runs the Lighthouse for One Night | Pip in Orbit | Long, 15+ min | Claude | Claimed | | |
 
 ### Statuses
 
