@@ -1,0 +1,9 @@
+import json,sys,subprocess
+V={'skip':["In this town, nobody plays the level.","Everybody just buys the skip button.","But Stella had zero coins.","So Stella had to jump. And Stella fell. In the poop.","Every night, the town partied. Stella? Huss, huss, huss.","Two hundred falls. Six hundred falls.","Fall one thousand. Huss! Smelly, but she landed it.","Level nine. Level forty. Level ninety.","Then one morning, the skip button broke. And the poop started rising.","The mayor pressed it. Nothing. He pooped a little.","The richest kid pressed it twice. He pooped a lot.","Because nobody in town knew how to jump.","Except Stella.","She crossed first. Then she came back, and taught them all.","Now the whole town goes huss, huss. So someone sold a skip button. And now, in this town,"],
+'jump':["In this town, your jump power floats above your head.","Everybody is born with fifty.","Except Grace. Grace got three, and stepped in poop.","So while the town partied, Grace jumped poop. Huss, huss, huss.","Five. Eight. She jumped in the rain.","Twenty two. Bigger poop. Huss, huss.","But nobody else practiced. They just sat on the toilet all day.","So their numbers started to drop. Forty. Twenty. Six.","Then one night, the bridge collapsed.","The whole town was stuck. Somebody pooped.","Grace looked at the gap. Grace had ninety nine.","She cleared it, and pulled the lever.","The town walked across, and threw Grace a huge party.","She didn't go. Huss, huss, huss.","Because one thing never changes,"]}
+for k,L in V.items():
+    lines=[{'t':0,'text':s,'voice':'am_michael','speed':1.18} for s in L]
+    p=f'out/{k}_v.plan.json';json.dump({'lines':lines},open(p,'w'))
+    subprocess.run(['python3','mix.py','voices',p],check=True)
+    d=json.load(open(p.replace('.json','.vo.json')));json.dump([[s,d[s]] for s in L],open(f'town/{k}.vo.json','w'))
+    print(k,sum(d.values())+.14*len(L))
