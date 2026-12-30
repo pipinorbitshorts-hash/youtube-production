@@ -1,0 +1,55 @@
+{
+ "voice": 6,
+ "speed": 1.1,
+ "tail": 1.0,
+ "lines": [
+  {
+   "id": "x1",
+   "text": "One quiet move here wins a whole bishop. And xQc misses it.",
+   "gap": 0.3,
+   "say": "One quiet move here wins a whole bishop. And X Q C misses it."
+  },
+  {
+   "id": "x2",
+   "text": "He's Black, at the bottom. White's bishop just grabbed a pawn.",
+   "gap": 0.25
+  },
+  {
+   "id": "x3",
+   "text": "Find the move. Hint: it isn't a capture.",
+   "gap": 3.1
+  },
+  {
+   "id": "x4",
+   "text": "xQc traded bishops. It's not terrible. But he's still a pawn down.",
+   "gap": 0.5,
+   "say": "X Q C traded bishops. It's not terrible. But he's still a pawn down."
+  },
+  {
+   "id": "x5",
+   "text": "Rewind. The answer is a pawn. One square, to d6.",
+   "gap": 0.5
+  },
+  {
+   "id": "x6",
+   "text": "Look what it hits. The queen, and the bishop, at the same time.",
+   "gap": 0.45
+  },
+  {
+   "id": "x7",
+   "text": "White can only save one. The queen runs, and the pawn eats the bishop.",
+   "gap": 0.55
+  },
+  {
+   "id": "x8",
+   "text": "That's a fork. xQc went on to lose this game.",
+   "gap": 0.4,
+   "say": "That's a fork. X Q C went on to lose this game."
+  },
+  {
+   "id": "x9",
+   "text": "Did you spot the little guy?",
+   "gap": 0.2
+  }
+ ]
+}

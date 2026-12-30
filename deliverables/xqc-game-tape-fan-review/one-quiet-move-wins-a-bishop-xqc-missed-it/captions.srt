@@ -1,0 +1,67 @@
+1
+00:00:00,120 --> 00:00:01,880
+One quiet move here wins a whole
+
+2
+00:00:01,880 --> 00:00:03,822
+bishop. And xQc misses it.
+
+3
+00:00:04,122 --> 00:00:06,282
+He's Black, at the bottom. White's bishop
+
+4
+00:00:06,282 --> 00:00:07,418
+just grabbed a pawn.
+
+5
+00:00:07,668 --> 00:00:09,508
+Find the move. Hint: it isn't a
+
+6
+00:00:09,508 --> 00:00:10,026
+capture.
+
+7
+00:00:13,126 --> 00:00:16,166
+xQc traded bishops. It's not terrible. But
+
+8
+00:00:16,166 --> 00:00:17,419
+he's still a pawn down.
+
+9
+00:00:17,919 --> 00:00:20,319
+Rewind. The answer is a pawn. One
+
+10
+00:00:20,319 --> 00:00:21,583
+square, to d6.
+
+11
+00:00:22,083 --> 00:00:23,843
+Look what it hits. The queen, and
+
+12
+00:00:23,843 --> 00:00:25,372
+the bishop, at the same time.
+
+13
+00:00:25,822 --> 00:00:27,902
+White can only save one. The queen
+
+14
+00:00:27,902 --> 00:00:29,852
+runs, and the pawn eats the bishop.
+
+15
+00:00:30,402 --> 00:00:32,722
+That's a fork. xQc went on to
+
+16
+00:00:32,722 --> 00:00:33,511
+lose this game.
+
+17
+00:00:33,911 --> 00:00:35,169
+Did you spot the little guy?
