@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T10:57:01Z",
+  "updated_at": "2026-12-30T10:57:08Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -4086,37 +4086,6 @@
       "sha256": "c72ff1261967dfd3c238cce48574bf4f367c736dc5be9213691bb51cb82d1957",
       "metadata_path": "deliverables/bend-review/3-dangers-5-seconds-can-you-spot-them/metadata.md",
       "ready_at": "2026-12-30T05:44:44Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "clip-court/red-or-purple-this-finish-is-too-close",
-      "channel": "Clip Court",
-      "handle": "@ClipCourtBreakdowns",
-      "format": "Short",
-      "title": "Red or Purple? This Finish Is TOO Close",
-      "description": "Pick a marble before the gate drops. Two of them hit the line three hundredths of a second apart. Which one did you have?\n\nThis is a real physics simulation: nobody chose the winner.\n\n#marblerace #photofinish #simulation #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
-      "tags": [
-        "marble race",
-        "photo finish",
-        "marble run",
-        "simulation",
-        "who won",
-        "satisfying",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "race5_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/clip-court/red-or-purple-this-finish-is-too-close-32a8ff41.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/clip-court/red-or-purple-this-finish-is-too-close-thumbnail-7db6686b.jpg",
-      "duration_seconds": 25.5,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 57120778,
-      "sha256": "32a8ff41d37714ad283126e093d34047d87b0bd25fc9ddbbc94e82801fd299e0",
-      "metadata_path": "deliverables/clip-court/red-or-purple-this-finish-is-too-close/metadata.md",
-      "ready_at": "2026-12-30T05:59:42Z",
       "uploader": "Claude"
     },
     {
@@ -8906,6 +8875,38 @@
       "ready_at": "2026-12-29T18:39:08Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/tQGBX5_SuIQ"
+    },
+    {
+      "id": "clip-court/red-or-purple-this-finish-is-too-close",
+      "channel": "Clip Court",
+      "handle": "@ClipCourtBreakdowns",
+      "format": "Short",
+      "title": "Red or Purple? This Finish Is TOO Close",
+      "description": "Pick a marble before the gate drops. Two of them hit the line three hundredths of a second apart. Which one did you have?\n\nThis is a real physics simulation: nobody chose the winner.\n\n#marblerace #photofinish #simulation #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "marble race",
+        "photo finish",
+        "marble run",
+        "simulation",
+        "who won",
+        "satisfying",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "race5_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/clip-court/red-or-purple-this-finish-is-too-close-32a8ff41.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/clip-court/red-or-purple-this-finish-is-too-close-thumbnail-7db6686b.jpg",
+      "duration_seconds": 25.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 57120778,
+      "sha256": "32a8ff41d37714ad283126e093d34047d87b0bd25fc9ddbbc94e82801fd299e0",
+      "metadata_path": "deliverables/clip-court/red-or-purple-this-finish-is-too-close/metadata.md",
+      "ready_at": "2026-12-30T05:59:42Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/ITgka6gI2Fs"
     }
   ],
   "held": []
