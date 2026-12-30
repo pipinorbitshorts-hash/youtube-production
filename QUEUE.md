@@ -37,7 +37,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Every Room Costs One Second | Checkpoint Chaos | Short | ChatGPT | Claimed | | Why enter the room with no exit sign? [Reference](https://youtube.com/shorts/grIWJpe34es) |
 | The Stair That Only Exists Once | Checkpoint Chaos | Short | ChatGPT | Claimed | | Remember the missing step on the way back. [Reference](https://youtube.com/shorts/Ma7fowsW6HI) |
 | Did You Hear It Land Too Early? 🍬 #Shorts | Reaction Room Shorts | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/candy-32b0f2f2.mp4), [details](deliverables/reaction-room-shorts/candy/metadata.md). 3D animation of a ChatGPT draft script. Sound checked by levels and speech recognition, not by ear |
-| The Robot Copies the Wrong Hand | Reaction Room Shorts | Short | ChatGPT | Claimed | | Which hand did it actually copy? [Reference](https://youtube.com/shorts/KS9IRD4fZ6s) Original animation submitted via inbox/mirror-bot. Awaiting live URL. |
+| The Robot Copies the Wrong Hand | Reaction Room Shorts | Short | ChatGPT | Live | https://www.youtube.com/shorts/wujTohUOiDg | inbox 2026-12-30 |
 | Freeze Before the Splash | Reaction Room Shorts | Short | ChatGPT | Claimed | | Where will the first drop land? [Reference](https://youtube.com/shorts/eTxM_icSqOs) |
 | The Clap That Looks Late | Reaction Room Shorts | Short | ChatGPT | Live | https://www.youtube.com/shorts/01BCZURZZUE | inbox 2026-12-30 |
 | Guess the Drink From One Bubble | Reaction Room Shorts | Short | ChatGPT | Claimed | | Which glass just got shaken? [Reference](https://youtube.com/shorts/v1BBZ67UXpE) |
