@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T03:38:46Z",
+  "updated_at": "2026-12-30T03:41:03Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -1163,7 +1163,7 @@
       "sha256": "7e7013ab94c5137c8469459bfe4b58bb20e0c75ede05fcdc78c2ae74e3c37838",
       "metadata_path": "deliverables/pocket-paws-cinema/which-puppy-is-real/metadata.md",
       "ready_at": "2026-12-29T18:07:21Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pips-vacuum-cleaned-up-too-much",
@@ -1320,7 +1320,7 @@
       "sha256": "d575edec1d78cef70596eb3b576fadc6a7a335049d91ec212b8e4403e9543426",
       "metadata_path": "deliverables/pocket-paws-cinema/five-penguins-one-umbrella/metadata.md",
       "ready_at": "2026-12-29T18:13:13Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/this-candle-will-not-go-out",
@@ -1443,7 +1443,7 @@
       "sha256": "4ff17458f03b90a0f8b618f498d37a359379c4df190d8406d5a05dcd86f752c7",
       "metadata_path": "deliverables/pocket-paws-cinema/cow-thinks-she-is-a-cat/metadata.md",
       "ready_at": "2026-12-29T18:16:49Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-stuck-countdown",
@@ -1599,7 +1599,7 @@
       "sha256": "c1250ef65e88c445fb9e174e9b204eec461a0d2251f01219934f2f2343179685",
       "metadata_path": "deliverables/pocket-paws-cinema/hamster-hid-everything-in-his-cheeks/metadata.md",
       "ready_at": "2026-12-29T18:29:21Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/chips-went-to-the-library",
@@ -1724,7 +1724,7 @@
       "sha256": "69dbda3897e78942b101df0bf13fcbd0c1a6a5ee7df29ceb6f4c9a6ab169350d",
       "metadata_path": "deliverables/pocket-paws-cinema/stick-does-not-fit-through-the-door/metadata.md",
       "ready_at": "2026-12-29T18:35:30Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/the-tiny-cloud-that-followed-pip-home",
@@ -1879,7 +1879,7 @@
       "sha256": "df81fa34fe6b9fb34ace262309b35b2d63edcddafc09c9904624edab04833faa",
       "metadata_path": "deliverables/pocket-paws-cinema/goldfish-goes-for-a-walk/metadata.md",
       "ready_at": "2026-12-29T18:39:20Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/fridge-magnets",
@@ -2004,7 +2004,7 @@
       "sha256": "fbd37c3f3832d73e2f6405f1eb1db2cc39ca5a441cb743dda47ace71f4e0a065",
       "metadata_path": "deliverables/pocket-paws-cinema/duckling-picked-the-wrong-mom/metadata.md",
       "ready_at": "2026-12-29T23:03:35Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/the-moon-rolled-away-from-pip",
