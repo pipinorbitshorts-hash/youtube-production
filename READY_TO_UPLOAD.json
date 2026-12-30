@@ -1,38 +1,7 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T02:55:24Z",
+  "updated_at": "2026-12-30T02:55:52Z",
   "ready": [
-    {
-      "id": "pip-in-orbit/pip-mixed-red-and-green-light",
-      "channel": "Pip in Orbit",
-      "handle": "@pipinorbiit",
-      "format": "Short",
-      "title": "Red + Green Light Is NOT Brown 🔴🟢 #Shorts",
-      "description": "Red light plus green light makes... brown? Pip was very sure.\n\nPaint and light mix in opposite ways. Watch what happens when all three lamps hit the same spot, then look at Pip's shadows.\n\nOriginal 3D animation with original music and sound effects.\n\n#pip #robot #light #colors #animation #shorts",
-      "tags": [
-        "color mixing",
-        "light mixing",
-        "red and green",
-        "robot",
-        "science",
-        "3d animation",
-        "pip in orbit"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "pip-mixed-red-and-green-light.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-mixed-red-and-green-light-2b28afb6.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-mixed-red-and-green-light-thumbnail-2371aefb.jpg",
-      "duration_seconds": 35.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 6989264,
-      "sha256": "2b28afb62334cd3ad96541e516e445ff73475bb3dc1a4beaf9caab63f1fe107b",
-      "metadata_path": "deliverables/pip-in-orbit/pip-mixed-red-and-green-light/metadata.md",
-      "ready_at": "2026-12-30T02:19:45Z",
-      "uploader": "Claude"
-    },
     {
       "id": "snack-shift/three-slides-one-trap",
       "channel": "Snack Shift",
@@ -7772,6 +7741,38 @@
       "ready_at": "2026-12-30T02:19:56Z",
       "uploader": "ChatGPT",
       "live_url": "https://youtube.com/shorts/f614zvdwyeY"
+    },
+    {
+      "id": "pip-in-orbit/pip-mixed-red-and-green-light",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Red + Green Light Is NOT Brown 🔴🟢 #Shorts",
+      "description": "Red light plus green light makes... brown? Pip was very sure.\n\nPaint and light mix in opposite ways. Watch what happens when all three lamps hit the same spot, then look at Pip's shadows.\n\nOriginal 3D animation with original music and sound effects.\n\n#pip #robot #light #colors #animation #shorts",
+      "tags": [
+        "color mixing",
+        "light mixing",
+        "red and green",
+        "robot",
+        "science",
+        "3d animation",
+        "pip in orbit"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-mixed-red-and-green-light.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-mixed-red-and-green-light-2b28afb6.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-mixed-red-and-green-light-thumbnail-2371aefb.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6989264,
+      "sha256": "2b28afb62334cd3ad96541e516e445ff73475bb3dc1a4beaf9caab63f1fe107b",
+      "metadata_path": "deliverables/pip-in-orbit/pip-mixed-red-and-green-light/metadata.md",
+      "ready_at": "2026-12-30T02:19:45Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/reArWSZfsTY"
     }
   ],
   "held": []
