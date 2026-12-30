@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T03:36:56Z",
+  "updated_at": "2026-12-30T03:36:57Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -332,37 +332,6 @@
       "sha256": "db97173d849f1654baeb5436483c3597fa1cb3e6adc2ff6f7bcdfed543124a0a",
       "metadata_path": "deliverables/pip-in-orbit/pip-footprints/metadata.md",
       "ready_at": "2026-12-29T08:52:17Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "snack-shift/everyone-makes-a-face-at-lemon",
-      "channel": "Snack Shift",
-      "handle": "@SnackShiftShorts",
-      "format": "Short",
-      "title": "Everyone Makes a Face at Lemon 🍋 #Shorts",
-      "description": "Lemon loves hugs. Nobody can hug Lemon with a straight face.\n\nOriginal animation, characters, music and sound.",
-      "tags": [
-        "lemon",
-        "sour",
-        "lemonade",
-        "cartoon",
-        "funny animation",
-        "snacks",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "everyone-makes-a-face-at-lemon.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/everyone-makes-a-face-at-lemon-96070453.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/everyone-makes-a-face-at-lemon-thumbnail-7fea9c34.jpg",
-      "duration_seconds": 34.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 8872016,
-      "sha256": "960704535937cc1126b5989a3854701f8c4e57421dbbc5e9428c0eee0f212718",
-      "metadata_path": "deliverables/snack-shift/everyone-makes-a-face-at-lemon/metadata.md",
-      "ready_at": "2026-12-29T09:30:01Z",
       "uploader": "Claude"
     },
     {
@@ -7787,6 +7756,38 @@
       "ready_at": "2026-12-29T13:07:32Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/vsBFeSbKa58"
+    },
+    {
+      "id": "snack-shift/everyone-makes-a-face-at-lemon",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Everyone Makes a Face at Lemon 🍋 #Shorts",
+      "description": "Lemon loves hugs. Nobody can hug Lemon with a straight face.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "lemon",
+        "sour",
+        "lemonade",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "everyone-makes-a-face-at-lemon.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/everyone-makes-a-face-at-lemon-96070453.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/everyone-makes-a-face-at-lemon-thumbnail-7fea9c34.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 8872016,
+      "sha256": "960704535937cc1126b5989a3854701f8c4e57421dbbc5e9428c0eee0f212718",
+      "metadata_path": "deliverables/snack-shift/everyone-makes-a-face-at-lemon/metadata.md",
+      "ready_at": "2026-12-29T09:30:01Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/d-R4JYUdDXs"
     }
   ],
   "held": []
