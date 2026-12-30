@@ -306,7 +306,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Do NOT Take The Biscuit 🍪🐶 (It's A Trap) | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-biscuit-is-a-trap-9757457f.mp4), [details](deliverables/pocket-paws-cinema/the-biscuit-is-a-trap/metadata.md). Sound checked by levels and timing, not by ear |
 | Follow the Hamster: Three Cups | Pocket Paws Cinema | Short | Claude | Claimed | | Shell game with the cat; viewer guesses |
 | RED LIGHT, Green Light... But Watch The Box 📦🐧 | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/red-light-green-light-animals-457e4564.mp4), [details](deliverables/pocket-paws-cinema/red-light-green-light-animals/metadata.md). Sound checked by levels and timing, not by ear |
-| He Throws One Ball, Two Come Back | Pocket Paws Cinema | Short | Claude | Claimed | | Balls keep doubling |
+| He Threw ONE Ball. The Dog Brought Back 100 🎾🐶 | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/one-ball-two-come-back-853bcd27.mp4), [details](deliverables/pocket-paws-cinema/one-ball-two-come-back/metadata.md). Sound checked by levels and timing, not by ear |
 | The Cat Moved One Thing | Pocket Paws Cinema | Short | Claude | Claimed | | Spot the change, three rounds |
 | Last Animal Awake Wins | Pocket Paws Cinema | Short | Claude | Claimed | | Sleepover contest |
 

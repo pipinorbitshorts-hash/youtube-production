@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T03:57:13Z",
+  "updated_at": "2026-12-30T04:00:02Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -152,6 +152,37 @@
       "metadata_path": "deliverables/xqc-game-tape-fan-review/3-legal-moves-2-lose-a-rook-which-one-did-xqc-play/metadata.md",
       "ready_at": "2026-12-30T00:19:23Z",
       "uploader": "ChatGPT"
+    },
+    {
+      "id": "pocket-paws-cinema/one-ball-two-come-back",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "He Threw ONE Ball. The Dog Brought Back 100 🎾🐶",
+      "description": "He threw one ball. Two came back. Then four. Then a lot more.\n\nFollow the dog and find out where they come from.\n\nOriginal 3D animation with original music and sound effects.\n\n#dog #fetch #funnyanimals #animation #shorts",
+      "tags": [
+        "dog",
+        "fetch",
+        "tennis ball",
+        "funny dog",
+        "cute animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "one-ball-two-come-back.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/one-ball-two-come-back-853bcd27.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/one-ball-two-come-back-thumbnail-5d12656d.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 9783395,
+      "sha256": "853bcd27f82fd7f4a10e8828b861090a50a9101e177d68172f4df4cf3df51737",
+      "metadata_path": "deliverables/pocket-paws-cinema/one-ball-two-come-back/metadata.md",
+      "ready_at": "2026-12-30T04:00:02Z",
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/moon-light-switch",
