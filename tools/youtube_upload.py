@@ -2,7 +2,8 @@
 """Upload finished videos to YouTube with the official API. Runs in GitHub Actions.
 
 UPLOAD_NOW.json holds {"ids": ["pip-in-orbit/pizza-to-the-moon"]}: the `id`s of
-videos in READY_TO_UPLOAD.json, in order. An empty list only checks the sign-in.
+videos in READY_TO_UPLOAD.json, in order. An empty list
+uploads nothing: it checks the sign-ins and marks videos that are already public as Live.
 Each upload is public and not made for kids. The script refuses anything that is
 paused, belongs to ChatGPT, or is already on the channel, and stops at the first
 problem, including YouTube's daily limit. Credentials come only from repository
@@ -141,6 +142,24 @@ def upload(auth, v):
     return done["id"], done["status"]["privacyStatus"]
 
 
+def reconcile(auth, handle, titles, ready):
+    """Mark videos Live in the queue when they are already public on the channel."""
+    ids, public = list(titles.values()), set()
+    for i in range(0, len(ids), 50):
+        r = call(f"{API}/videos?part=status&maxResults=50&id={','.join(ids[i:i + 50])}", headers=auth)
+        public |= {x["id"] for x in r.get("items", []) if x["status"]["privacyStatus"] == "public"}
+    for title, new in titles.items():
+        if new in public:
+            print(f"public {handle} {new} {title}")
+    for v in ready.values():
+        new = titles.get(norm(v["title"]))
+        if v["handle"].lower() == handle and new in public:
+            link = f"https://www.youtube.com/{'shorts/' if v['format'] == 'Short' else 'watch?v='}{new}"
+            print(f"::notice::Already public, marking Live: {v['id']} {link}")
+            subprocess.run([sys.executable, str(ROOT / "tools/video_queue.py"), "live", v["title"], link,
+                            "--channel", v["channel"]], check=True)
+
+
 def main():
     ids = json.loads((ROOT / "UPLOAD_NOW.json").read_text())["ids"]
     if len(ids) > MAX_PER_RUN or len(set(ids)) != len(ids):
@@ -163,6 +182,8 @@ def main():
             raise Stop(f"The sign-in for {handle} leads to {actual} instead.")
         auths[handle] = auth
         titles = existing(auth, playlist)
+        if not ids:
+            reconcile(auth, handle, titles, ready)
         for vid in ids:
             if ready[vid]["handle"].lower() == handle:
                 check(ready[vid], vid, handle, titles)
