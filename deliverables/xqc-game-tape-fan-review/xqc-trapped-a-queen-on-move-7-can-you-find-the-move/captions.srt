@@ -1,0 +1,67 @@
+1
+00:00:00,120 --> 00:00:03,080
+Black's queen is attacking xQc's rook. But
+
+2
+00:00:03,080 --> 00:00:04,196
+she's the one in trouble.
+
+3
+00:00:04,496 --> 00:00:06,419
+He's White, and it's only move seven.
+
+4
+00:00:06,669 --> 00:00:08,139
+Find the move that traps her.
+
+5
+00:00:11,239 --> 00:00:12,999
+The obvious move is rook to the
+
+6
+00:00:12,999 --> 00:00:14,759
+side. But she grabs a pawn, and
+
+7
+00:00:14,759 --> 00:00:15,244
+she's out.
+
+8
+00:00:15,744 --> 00:00:18,864
+Rewind. xQc went up instead. Rook to
+
+9
+00:00:18,864 --> 00:00:19,433
+h2.
+
+10
+00:00:19,933 --> 00:00:22,253
+Now count her moves. She has eleven.
+
+11
+00:00:22,253 --> 00:00:24,253
+And White can capture her after every
+
+12
+00:00:24,253 --> 00:00:24,962
+single one.
+
+13
+00:00:25,412 --> 00:00:26,772
+So she took the rook, and the
+
+14
+00:00:26,772 --> 00:00:27,614
+knight took her.
+
+15
+00:00:28,164 --> 00:00:30,050
+A queen for a rook, before move
+
+16
+00:00:30,050 --> 00:00:32,129
+nine. And xQc won the game.
+
+17
+00:00:32,529 --> 00:00:33,566
+Did you see the trap?

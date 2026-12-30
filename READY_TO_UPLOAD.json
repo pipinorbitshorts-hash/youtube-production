@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:48:05Z",
+  "updated_at": "2026-12-30T04:48:15Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -953,6 +953,35 @@
       "sha256": "4d88a18043b1d371a5804620f85079a57a8603f864d7a8bb6a62b7066b3410f7",
       "metadata_path": "deliverables/pip-in-orbit/the-moon-is-winning-at-hide-and-seek/metadata.md",
       "ready_at": "2026-12-29T23:04:40Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "xqc-game-tape-fan-review/xqc-trapped-a-queen-on-move-7-can-you-find-the-move",
+      "channel": "xQc Game Tape Fan Review",
+      "handle": "@xQcGameTapeFanReview",
+      "format": "Short",
+      "title": "xQc Trapped a Queen on Move 7. Can You Find the Move?",
+      "description": "Black's queen is attacking xQc's rook, and one move traps her completely. She has eleven squares to go to, and every one of them loses her. Can you find it?\n\nGame: xQcow1, rated 10-minute game on Chess.com, May 26, 2026.\nhttps://www.chess.com/game/live/169267827588\n\nFan commentary. Not affiliated with or endorsed by xQc or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #shorts",
+      "tags": [
+        "xqc",
+        "chess",
+        "chess puzzle",
+        "checkmate",
+        "chess tactics"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cx11_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-trapped-a-queen-on-move-7-can-you-find-the-move-e21546f5.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-trapped-a-queen-on-move-7-can-you-find-the-move-thumbnail-fe2e7e72.jpg",
+      "duration_seconds": 34.8,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 5100713,
+      "sha256": "e21546f51f59ce21b62b651d805f74000417460a3bca0564d224cd261adba0e0",
+      "metadata_path": "deliverables/xqc-game-tape-fan-review/xqc-trapped-a-queen-on-move-7-can-you-find-the-move/metadata.md",
+      "ready_at": "2026-12-30T04:48:15Z",
       "uploader": "Claude"
     },
     {
