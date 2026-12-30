@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T02:53:52Z",
+  "updated_at": "2026-12-30T02:55:24Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -244,7 +244,7 @@
       "sha256": "2f72b09904fe5ada90766d795550ee09df6497a88905eaffbb3e6cc9de4720b2",
       "metadata_path": "deliverables/snack-shift/three-slides-one-trap/metadata.md",
       "ready_at": "2026-12-30T02:32:19Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/penguin-skateboard-stairs",
@@ -306,7 +306,7 @@
       "sha256": "247674f078f51038d1a694167370a41a948301ec4e6baeba5169cc1f73755be5",
       "metadata_path": "deliverables/snack-shift/one-noodle-bridge/metadata.md",
       "ready_at": "2026-12-30T02:36:53Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/puppy-vs-grown-dog",
@@ -462,7 +462,7 @@
       "sha256": "783a9b58294ca16b493c16b375a5dda9eb990f6af195f0f32dc1cad52d545525",
       "metadata_path": "deliverables/snack-shift/the-snacks-make-a-movie/metadata.md",
       "ready_at": "2026-12-29T13:10:47Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-painted-moon",
@@ -521,7 +521,7 @@
       "sha256": "6ed1e60ba609e677b69c6ccaccdf8b051b4398944c595f36a0d71ccf5a7c23e0",
       "metadata_path": "deliverables/snack-shift/gum-blew-a-bubble-too-big/metadata.md",
       "ready_at": "2026-12-29T13:07:32Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "xqc-game-tape-fan-review/every-move-loses-except-one-then-his-opponent-left",
@@ -610,7 +610,7 @@
       "sha256": "960704535937cc1126b5989a3854701f8c4e57421dbbc5e9428c0eee0f212718",
       "metadata_path": "deliverables/snack-shift/everyone-makes-a-face-at-lemon/metadata.md",
       "ready_at": "2026-12-29T09:30:01Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pips-tiny-neighbor-baked-a-pie",
@@ -673,7 +673,7 @@
       "sha256": "6058f01783d67f6fb5e99759db9ab8b70746be360c2bc05c16219650192c8e0f",
       "metadata_path": "deliverables/snack-shift/toast-will-not-pop-up/metadata.md",
       "ready_at": "2026-12-29T18:02:38Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "xqc-game-tape-fan-review/5-pieces-left-only-one-move-saves-xqc",
@@ -765,7 +765,7 @@
       "sha256": "04996b2de7d87b2d3b5d9f39bf1b59de0b1f40caa7e88ae9e6b6486be2a92557",
       "metadata_path": "deliverables/snack-shift/juice-is-terrible-at-hide-and-seek/metadata.md",
       "ready_at": "2026-12-29T09:24:43Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-pressed-a-button-that-does-nothing-shorts",
@@ -859,7 +859,7 @@
       "sha256": "7ba0f55ddd8f7244541ad23b288fc32344b4f658217f58a8311acf1499f8f1e7",
       "metadata_path": "deliverables/snack-shift/who-bit-the-birthday-cake/metadata.md",
       "ready_at": "2026-12-29T13:25:03Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/the-snow-globe-had-a-pip-inside",
@@ -922,7 +922,7 @@
       "sha256": "b9b1cf5ce06d041720cf8b4e84b2302b11d6428154b3e3cf067d21c42734ab94",
       "metadata_path": "deliverables/snack-shift/cookie-is-not-ready-for-the-milk/metadata.md",
       "ready_at": "2026-12-29T09:41:53Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-plugged-every-hole-in-the-ship",
@@ -983,7 +983,7 @@
       "sha256": "4662ae4264ea6b93e3d68c7c752bc4f147c0df4253b8b6232185cbbd87efbf16",
       "metadata_path": "deliverables/snack-shift/donut-not-a-hoop/metadata.md",
       "ready_at": "2026-12-29T13:21:50Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/raccoon-keeps-washing-its-biscuit",
@@ -1075,7 +1075,7 @@
       "sha256": "bed0c3d58e2d735c46ed365a18004027d9613a56a44fd0b070e91a8f867df3a8",
       "metadata_path": "deliverables/snack-shift/cookie-left-behind/metadata.md",
       "ready_at": "2026-12-29T09:06:36Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/penguin-wants-that-exact-pebble",
@@ -1170,7 +1170,7 @@
       "sha256": "baa1b7d5f7c27cc3247c3140d4d05cd6ae297d9aa4c2b800a5a5e317fee6145f",
       "metadata_path": "deliverables/snack-shift/nobody-wake-the-cat/metadata.md",
       "ready_at": "2026-12-29T09:10:16Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/sheep-number-four-refuses",
@@ -1265,7 +1265,7 @@
       "sha256": "4ee829ee11347ef14ecf4444fdbb64338ad5be4e07d41a6c8b89822cf6b4f471",
       "metadata_path": "deliverables/snack-shift/the-door-wont-open-for-candy/metadata.md",
       "ready_at": "2026-12-29T09:16:32Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/cat-keeps-pushing-things-off-table",
@@ -1361,7 +1361,7 @@
       "sha256": "6893ca89fc5fd871f96d5b0def47ec6c352cb57cc339cd81fe0689232ec56e75",
       "metadata_path": "deliverables/snack-shift/something-huge-is-in-the-kitchen/metadata.md",
       "ready_at": "2026-12-29T09:21:07Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/baguette-wont-fit-in-the-photo",
@@ -1393,7 +1393,7 @@
       "sha256": "07d738ebb21969a99d10f3cffcbe3c3f670cf515af0568c521256d102aff6f9f",
       "metadata_path": "deliverables/snack-shift/baguette-wont-fit-in-the-photo/metadata.md",
       "ready_at": "2026-12-29T09:24:28Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-put-up-a-no-landing-sign",
@@ -1485,7 +1485,7 @@
       "sha256": "eb6eb350d5a3ecc0cd168fe66353655cb27525000a7a01f966642010dd0f5264",
       "metadata_path": "deliverables/snack-shift/the-claw-keeps-picking-cookie/metadata.md",
       "ready_at": "2026-12-29T09:29:41Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-will-not-blink-first",
@@ -1546,7 +1546,7 @@
       "sha256": "d06b41c0c30d28f1f4e62ee8f1d7354e01421a2688ca063e2f36fea0fcd35986",
       "metadata_path": "deliverables/snack-shift/fridge-light/metadata.md",
       "ready_at": "2026-12-29T09:32:02Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/hedgehog-just-wants-a-balloon",
@@ -1638,7 +1638,7 @@
       "sha256": "299e37bc4a65ce4cfb0a48a760beee983aef745235d450a71a16bb2a9efbe65d",
       "metadata_path": "deliverables/snack-shift/eat-me-first-note/metadata.md",
       "ready_at": "2026-12-29T09:39:44Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/cookie-five-seconds",
@@ -1668,7 +1668,7 @@
       "sha256": "c276fed4794476ec311ef284ed84868c682f70faf6e11502c19abced0203f8d6",
       "metadata_path": "deliverables/snack-shift/cookie-five-seconds/metadata.md",
       "ready_at": "2026-12-29T09:46:46Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-went-fishing-in-a-black-hole",
@@ -1761,7 +1761,7 @@
       "sha256": "7c96cb8924be6b7d267e5e32b2a0652601139cdbeda4de17789fbdbedc3af9b3",
       "metadata_path": "deliverables/snack-shift/they-used-pretzel-for-tug-of-war/metadata.md",
       "ready_at": "2026-12-29T13:06:58Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/something-keeps-photobombing-pip",
@@ -1823,7 +1823,7 @@
       "sha256": "439e2a9e869ee10485e178c4fb133757da03816e52c44071338bf44cc7b4b011",
       "metadata_path": "deliverables/snack-shift/three-peas-one-very-small-pod/metadata.md",
       "ready_at": "2026-12-29T13:07:15Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/which-puppy-is-real",
@@ -1916,7 +1916,7 @@
       "sha256": "17c8c0dd7647d7595e57a92056f02ac107926bc9127261536273113f4b3590e4",
       "metadata_path": "deliverables/snack-shift/gummy-in-the-spoon/metadata.md",
       "ready_at": "2026-12-29T13:07:48Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/cookie-hired-a-bodyguard",
@@ -1947,7 +1947,7 @@
       "sha256": "b93052812b5f2d1352dbd7aece35673ee7bd547d8ee6a9d23359883d22d1b0c0",
       "metadata_path": "deliverables/snack-shift/cookie-hired-a-bodyguard/metadata.md",
       "ready_at": "2026-12-29T13:09:57Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/the-star-that-wouldnt-stay-hung",
@@ -2041,7 +2041,7 @@
       "sha256": "862fd324b192db45c5c346f610a46832b194146f6b0352d76963505cc04686c9",
       "metadata_path": "deliverables/snack-shift/this-candle-will-not-go-out/metadata.md",
       "ready_at": "2026-12-29T13:12:24Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-built-a-snowman-on-a-hot-planet",
@@ -2103,7 +2103,7 @@
       "sha256": "63ea8637bd847a92e576a6c62ee2aa4901b80597fa356cf78e707d3a572ba7e4",
       "metadata_path": "deliverables/snack-shift/snacks-in-the-box/metadata.md",
       "ready_at": "2026-12-29T13:18:08Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/cow-thinks-she-is-a-cat",
@@ -2195,7 +2195,7 @@
       "sha256": "c835b82880223cfd069ec8ea33e758fd9b413a0abfe63d3ebd81a9d7e033798f",
       "metadata_path": "deliverables/snack-shift/donut-joined-the-wheel-race/metadata.md",
       "ready_at": "2026-12-29T13:21:05Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/sandwich-cannot-agree-on-the-order",
@@ -2226,7 +2226,7 @@
       "sha256": "2f3fbcc6e20eb10a5f85be22cda487ac89ff0b4b44a3073e6557b4042d976e49",
       "metadata_path": "deliverables/snack-shift/sandwich-cannot-agree-on-the-order/metadata.md",
       "ready_at": "2026-12-29T13:22:57Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-got-stuck-behind-a-space-turtle",
@@ -2321,7 +2321,7 @@
       "sha256": "b039f6c09bb880805390244fbaafa2005c3066329a181b11d7946a24317f0df4",
       "metadata_path": "deliverables/snack-shift/chips-went-to-the-library/metadata.md",
       "ready_at": "2026-12-29T13:24:53Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/gravity-kept-changing-its-mind",
@@ -2384,7 +2384,7 @@
       "sha256": "53f7a1cdf1ed7b7748d6a60702c7fe9f69d437441ac8b92a2d1c375d02ee4f93",
       "metadata_path": "deliverables/snack-shift/popsicle-is-waiting-in-line/metadata.md",
       "ready_at": "2026-12-29T13:28:52Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/stick-does-not-fit-through-the-door",
@@ -2478,7 +2478,7 @@
       "sha256": "a392681322815682b69138251da23544adeb2eabd6a6443ff1bdff7f053f756a",
       "metadata_path": "deliverables/snack-shift/cookie-has-a-very-late-reflection/metadata.md",
       "ready_at": "2026-12-29T13:30:15Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/grape-wants-to-ride-the-seesaw",
@@ -2509,7 +2509,7 @@
       "sha256": "276081d94f47975f7a51d760eee95237b1576b45e30278e4870f1abea686b32e",
       "metadata_path": "deliverables/snack-shift/grape-wants-to-ride-the-seesaw/metadata.md",
       "ready_at": "2026-12-29T13:31:38Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/moon-fox-fetch",
@@ -2600,7 +2600,7 @@
       "sha256": "eda0ecba471e2ca339517508b0a92bed64d50ce1c818d28dbad5a477518a20fc",
       "metadata_path": "deliverables/snack-shift/fridge-magnets/metadata.md",
       "ready_at": "2026-12-29T13:32:11Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/the-sun-slept-in",
@@ -2664,7 +2664,7 @@
       "sha256": "b4387b296025220687715124b589ef9bda325a378197bec52fadaa6f70e30281",
       "metadata_path": "deliverables/snack-shift/the-elevator-is-too-heavy/metadata.md",
       "ready_at": "2026-12-29T13:33:03Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/duckling-picked-the-wrong-mom",
@@ -2759,7 +2759,7 @@
       "sha256": "ce73029443e5fdd4c5235412b2dfb1ba8a7c00029b8b1140da12d342b49e8330",
       "metadata_path": "deliverables/snack-shift/nobody-beats-this-can-at-staring/metadata.md",
       "ready_at": "2026-12-29T13:38:21Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/the-vending-machine-dropped-the-wrong-snack",
@@ -2790,7 +2790,7 @@
       "sha256": "c4a4058d59645f26b8e8d0d566bd97fd5d2f257815f5c686cf0d9dc75e1490d4",
       "metadata_path": "deliverables/snack-shift/the-vending-machine-dropped-the-wrong-snack/metadata.md",
       "ready_at": "2026-12-29T18:03:01Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-slipped-and-never-landed",
@@ -2853,7 +2853,7 @@
       "sha256": "8cadf61c27f54666bc37ec81a322e7a331e2135959891332575e899998f1214f",
       "metadata_path": "deliverables/snack-shift/gummy-stuck-honey/metadata.md",
       "ready_at": "2026-12-29T18:03:45Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/musical-chairs-but-the-chair-quits",
@@ -2884,7 +2884,7 @@
       "sha256": "390b996adb5d9dd167db937508b7fce32e5d75e7087b1e0ca0bc8ac902411556",
       "metadata_path": "deliverables/snack-shift/musical-chairs-but-the-chair-quits/metadata.md",
       "ready_at": "2026-12-29T18:04:30Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-babysat-the-wrong-egg",
@@ -2953,7 +2953,7 @@
       "sha256": "3c570d65a241b305c3bdfb7240aac06f10da445fe6ca89b9be34576df43be1f5",
       "metadata_path": "deliverables/snack-shift/grandmas-great-escape/metadata.md",
       "ready_at": "2026-12-29T18:07:49Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/the-midnight-games",
@@ -2988,7 +2988,7 @@
       "sha256": "482a3132ceccf6bb9256bc8bc04fb9c70ac16e1f1e22851e40da3f0ebc83cc89",
       "metadata_path": "deliverables/snack-shift/the-midnight-games/metadata.md",
       "ready_at": "2026-12-29T18:14:37Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-gave-a-planet-a-haircut",
@@ -3051,7 +3051,7 @@
       "sha256": "3f986c29257bca4a93707318af82b06274860935e57d5bd853becfbe3f018283",
       "metadata_path": "deliverables/snack-shift/the-magic-trick-worked-too-well/metadata.md",
       "ready_at": "2026-12-29T18:15:08Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/nobody-touch-the-wet-paint",
@@ -3081,7 +3081,7 @@
       "sha256": "4d654c63a4ce8d6774f5f8833ba710dfb951a879a1c91f34381fe0f81b2940cc",
       "metadata_path": "deliverables/snack-shift/nobody-touch-the-wet-paint/metadata.md",
       "ready_at": "2026-12-29T18:15:25Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/the-quietest-planet-in-space",
@@ -3144,7 +3144,7 @@
       "sha256": "61abc2fd9e9a530bc144a2fa40e5c5d013fc1bb13fcc2f1a3449c3093518cbed",
       "metadata_path": "deliverables/snack-shift/cookie-limbo/metadata.md",
       "ready_at": "2026-12-29T18:16:35Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/the-box-keeps-getting-smaller",
@@ -3174,7 +3174,7 @@
       "sha256": "d8a261246f8c1ae44bfb5feea35272c0c5c293d532ec0c3f7e90184c62d38c25",
       "metadata_path": "deliverables/snack-shift/the-box-keeps-getting-smaller/metadata.md",
       "ready_at": "2026-12-29T18:16:58Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-got-the-wrong-legs",
@@ -3237,7 +3237,7 @@
       "sha256": "809a1ffb6a53c346e606181bc58ec489d1042bc026c0881e7398d5aab4131570",
       "metadata_path": "deliverables/snack-shift/the-balloon-will-not-let-go-of-cookie/metadata.md",
       "ready_at": "2026-12-29T18:20:07Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/everybody-sneezed-except-donut",
@@ -3267,7 +3267,7 @@
       "sha256": "b70e7165c6deac6f24e6ba2b41726539d24555b18134eaa3207a8a1fb452f2ef",
       "metadata_path": "deliverables/snack-shift/everybody-sneezed-except-donut/metadata.md",
       "ready_at": "2026-12-29T18:22:19Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-lost-a-pip-lookalike-contest",
@@ -3330,7 +3330,7 @@
       "sha256": "3bc17ea07e96730196ab2601d4d5e504719a6fcb46bdc3527cba26548d17cc95",
       "metadata_path": "deliverables/snack-shift/the-snack-photo-booth-has-a-fifth-face/metadata.md",
       "ready_at": "2026-12-29T18:23:26Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/the-robot-vacuum-wants-every-crumb",
@@ -3360,7 +3360,7 @@
       "sha256": "be6c7194c1d8bb058c301ca0c91b4ff473ddfd6f2129d4d388e01904e49b276e",
       "metadata_path": "deliverables/snack-shift/the-robot-vacuum-wants-every-crumb/metadata.md",
       "ready_at": "2026-12-29T18:28:48Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-sneezed-and-broke-the-sky",
@@ -3424,7 +3424,7 @@
       "sha256": "b4ce2541485ee0ad55384ee9ef76c7ea1eaee5c4ea9e2bca37c2ffdd830ea31b",
       "metadata_path": "deliverables/snack-shift/cookie-plugged-one-tiny-leak/metadata.md",
       "ready_at": "2026-12-29T18:30:27Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/the-shopping-cart-has-no-brakes",
@@ -3454,7 +3454,7 @@
       "sha256": "5b71e94a8ae0e29e29779cd8823d526546097b7cfd343a40dc25911d78121a14",
       "metadata_path": "deliverables/snack-shift/the-shopping-cart-has-no-brakes/metadata.md",
       "ready_at": "2026-12-29T18:33:07Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/the-rocket-was-afraid-of-heights",
@@ -3517,7 +3517,7 @@
       "sha256": "e98c87801031057a20b4773ca2c7749e37c5112796f1527fc584958ff1db2c1d",
       "metadata_path": "deliverables/snack-shift/candy-magnifying-glass/metadata.md",
       "ready_at": "2026-12-29T18:34:02Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/the-floor-is-lava-and-nobody-told-lemon",
@@ -3547,7 +3547,7 @@
       "sha256": "c630d887abeaa397c1a6518f3f1a1be812d4de6987ea8de4eab41808033a1151",
       "metadata_path": "deliverables/snack-shift/the-floor-is-lava-and-nobody-told-lemon/metadata.md",
       "ready_at": "2026-12-29T18:36:29Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-pulled-the-plug",
@@ -3607,7 +3607,7 @@
       "sha256": "fa3680e4746555198331cdbaef2ae1ab1289345742d0333073faae1837727964",
       "metadata_path": "deliverables/snack-shift/the-alarm-goes-off-if-anyone-moves/metadata.md",
       "ready_at": "2026-12-29T18:37:39Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/this-tent-has-other-plans",
@@ -3638,7 +3638,7 @@
       "sha256": "3a1bbd25e5e0f63809d8d778bbedae01d3b6da190bd2f2cd818dfdb37897464e",
       "metadata_path": "deliverables/snack-shift/this-tent-has-other-plans/metadata.md",
       "ready_at": "2026-12-29T18:39:59Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-shrank-the-spaceship-in-the-wash",
@@ -3699,7 +3699,7 @@
       "sha256": "a0f37d6afef1bfc244e620ed5d442eb661918e6be409fb01509ade88539ed526",
       "metadata_path": "deliverables/snack-shift/somebody-found-the-remote/metadata.md",
       "ready_at": "2026-12-29T23:02:55Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/the-paper-plane-is-fully-booked",
@@ -3729,7 +3729,7 @@
       "sha256": "2fc75e25e11a5a806c66b5b2e90e1449f4ad35f3b23b1fa9059c54f2dbae663e",
       "metadata_path": "deliverables/snack-shift/the-paper-plane-is-fully-booked/metadata.md",
       "ready_at": "2026-12-29T23:03:10Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-baked-a-cake-in-zero-gravity",
@@ -3792,7 +3792,7 @@
       "sha256": "a37b4ffa45a1315dab68c16a392dcda9e241d1a1d7646e26fc3a4fc30f2bd79a",
       "metadata_path": "deliverables/snack-shift/gummy-has-one-job-in-the-band/metadata.md",
       "ready_at": "2026-12-29T23:03:40Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/the-fortune-cookie-is-always-right",
@@ -3822,7 +3822,7 @@
       "sha256": "708dbb25b1d77d261168ce11dacd7a18e4fd1aef4eeb6062a860b15459b508d0",
       "metadata_path": "deliverables/snack-shift/the-fortune-cookie-is-always-right/metadata.md",
       "ready_at": "2026-12-29T23:03:56Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/the-echo-answered-pip-back",
