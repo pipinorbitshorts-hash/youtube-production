@@ -48,10 +48,16 @@ def sign_in():
         if len(missing) < 3:
             raise Stop("Missing secret: " + ", ".join(missing))
         return None
-    # Says only which secret has the wrong shape, never what it holds.
-    for name, value, shape in zip(NAMES, env, (r"[\w-]+\.apps\.googleusercontent\.com", r"GOCSPX-[\w-]{20,40}", r"1//[\w-]+")):
-        if not re.fullmatch(shape, value):
-            raise Stop(f"{name} doesn't look right: it has the wrong value or extra text.")
+    # Says only which secret has the wrong shape and how, never what it holds.
+    wrong = []
+    for name, value, start, rest in zip(NAMES, env, ("", "GOCSPX-", "1//"),
+                                        (r"[\w-]+\.apps\.googleusercontent\.com", r"[\w-]{20,40}", r"[\w-]+")):
+        if not value.startswith(start):
+            wrong.append(f"{name} should start with {start}")
+        elif not re.fullmatch(rest, value[len(start):]):
+            wrong.append(f"{name} has missing or extra text")
+    if wrong:
+        raise Stop("; ".join(wrong))
     form = dict(zip(("client_id", "client_secret", "refresh_token"), env), grant_type="refresh_token")
     token = call("https://oauth2.googleapis.com/token", urllib.parse.urlencode(form).encode())["access_token"]
     return {"Authorization": f"Bearer {token}"}
