@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 API = "https://www.googleapis.com/youtube/v3"
 UPLOAD = "https://www.googleapis.com/upload/youtube/v3"
 MAX_PER_RUN = 5
+NAMES = ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")
 
 
 class Stop(Exception):
@@ -30,7 +31,7 @@ def call(url, data=None, headers=None, method=None, raw=False):
         try:
             body = json.loads(e.read())
             err = body.get("error")
-            text = err if isinstance(err, str) else f"{err['errors'][0].get('reason')}: {err.get('message')}"
+            text = f"{err}: {body.get('error_description')}" if isinstance(err, str) else f"{err['errors'][0].get('reason')}: {err.get('message')}"
         except Exception:
             text = "no details"
         raise Stop(f"Google answered {e.code}: {text}") from None
@@ -41,9 +42,16 @@ def norm(title):
 
 
 def sign_in():
-    env = [os.environ.get(k, "").strip() for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")]
+    env = [os.environ.get(k, "").strip() for k in NAMES]
     if not all(env):
+        missing = [k for k, v in zip(NAMES, env) if not v]
+        if len(missing) < 3:
+            raise Stop("Missing secret: " + ", ".join(missing))
         return None
+    # Says only which secret has the wrong shape, never what it holds.
+    for name, value, shape in zip(NAMES, env, (r"[\w-]+\.apps\.googleusercontent\.com", r"GOCSPX-[\w-]{20,40}", r"1//[\w-]+")):
+        if not re.fullmatch(shape, value):
+            raise Stop(f"{name} doesn't look right: it has the wrong value or extra text.")
     form = dict(zip(("client_id", "client_secret", "refresh_token"), env), grant_type="refresh_token")
     token = call("https://oauth2.googleapis.com/token", urllib.parse.urlencode(form).encode())["access_token"]
     return {"Authorization": f"Bearer {token}"}
