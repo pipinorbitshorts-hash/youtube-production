@@ -1,0 +1,44 @@
+1
+00:00:00,250 --> 00:00:03,043
+1 of 9 coins is fake.
+You get 2 weighings
+
+2
+00:00:03,343 --> 00:00:05,884
+The fake is heavier.
+You can't see it
+
+3
+00:00:06,184 --> 00:00:07,710
+So how many go
+on each side?
+
+4
+00:00:12,210 --> 00:00:14,541
+3 vs 3.
+3 stay on the table
+
+5
+00:00:15,741 --> 00:00:17,946
+It balances. So the fake
+is on the table
+
+6
+00:00:18,346 --> 00:00:20,472
+3 left. 1 weighing.
+1 vs 1
+
+7
+00:00:21,772 --> 00:00:23,361
+This side drops.
+Got you!
+
+8
+00:00:24,061 --> 00:00:27,601
+A scale has 3 answers.
+So split by 3
+
+9
+00:00:28,001 --> 00:00:30,324
+Now try 27 coins.
+How many weighings?

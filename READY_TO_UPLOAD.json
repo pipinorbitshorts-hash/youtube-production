@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:27:30Z",
+  "updated_at": "2026-12-30T05:31:02Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -4059,6 +4059,36 @@
       "sha256": "ec8880d2a451a2275b828fd5760821be144f081cf9fefc1c60af6142f97fefc6",
       "metadata_path": "deliverables/reaction-room-shorts/say-the-color-not-the-word-max-cant/metadata.md",
       "ready_at": "2026-12-30T05:27:28Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "vertical-replay/9-coins-1-fake-you-get-2-weighings",
+      "channel": "Vertical Replay",
+      "handle": "@VerticalReplayPuzzles",
+      "format": "Short",
+      "title": "9 Coins, 1 FAKE. You Get 2 Weighings.",
+      "description": "One coin is slightly heavier. You have a balance scale and only two weighings. How do you start?\n\nOriginal animation of a classic logic puzzle. There is a bigger one for you at the end.\n\n#puzzle #brainteaser #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "coin puzzle",
+        "balance puzzle",
+        "logic puzzle",
+        "brain teaser",
+        "interview question",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "coin9_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/9-coins-1-fake-you-get-2-weighings-cdd4fe12.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/9-coins-1-fake-you-get-2-weighings-thumbnail-ed465646.jpg",
+      "duration_seconds": 31.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 10778044,
+      "sha256": "cdd4fe1244bd9faf6df022c778ad6a9c865b119506dcaa84ec60b65aad829a05",
+      "metadata_path": "deliverables/vertical-replay/9-coins-1-fake-you-get-2-weighings/metadata.md",
+      "ready_at": "2026-12-30T05:31:01Z",
       "uploader": "Claude"
     }
   ],
