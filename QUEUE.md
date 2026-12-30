@@ -18,9 +18,9 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 |---|---|---|---|---|---|---|
 | Land Exactly 7 With Two Throws 🎯 #Shorts | Game Show Blueprint | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/bullseye-8d847b89.mp4), [details](deliverables/game-show-blueprint/bullseye/metadata.md). 3D animation of a ChatGPT draft script. Sound checked by levels and speech recognition, not by ear |
 | Rock Paper Scissors With One Missing Move | Game Show Blueprint | Short | ChatGPT | Claimed | | I used rock already. What can I still beat? [Reference](https://youtube.com/shorts/_D6ivajfg_Q) |
-| Keep Two Balloons Apart | Game Show Blueprint | Short | ChatGPT | Claimed | | They can hit the floor. They can’t touch each other. [Reference](https://youtube.com/shorts/U7YBu1tOtyI) |
+| Keep Two Balloons Apart | Game Show Blueprint | Short | ChatGPT | Claimed | | They can hit the floor. They can’t touch each other. [Reference](https://youtube.com/shorts/U7YBu1tOtyI) Original animation submitted via inbox/balloon-duel. Awaiting live URL. |
 | One Kick Two Bottles | Game Show Blueprint | Short | ChatGPT | Claimed | | Which bottle should you aim away from? [Reference](https://youtube.com/shorts/F0oLjPs-gm8) |
-| The Goal Gets Lower Every Hit | Game Show Blueprint | Short | ChatGPT | Claimed | | Could your best shot ruin your next one? [Reference](https://youtube.com/shorts/gExjKGmFnS8) |
+| The Goal Gets Lower Every Hit | Game Show Blueprint | Short | ChatGPT | Claimed | | Could your best shot ruin your next one? [Reference](https://youtube.com/shorts/gExjKGmFnS8) Original animation submitted via inbox/low-goal. Awaiting live URL. |
 | The Button Nobody Wants to Press Twice | Game Show Blueprint | Short | ChatGPT | Claimed | | Three lights. You can only flip neighbors. [Reference](https://youtube.com/shorts/f3PYfdp0kBc) |
 | Build It From the Wrong Side | Game Show Blueprint | Short | ChatGPT | Claimed | | One player sees the tower. The other gets the blocks. [Reference](https://youtube.com/shorts/IEXf5az8h8Y) |
 | The Trophy Moves Between Teams | Game Show Blueprint | Short | ChatGPT | Claimed | | Does the last catch cancel three perfect passes? [Reference](https://youtube.com/shorts/VSaXawch_EQ) |
@@ -37,17 +37,17 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Every Room Costs One Second | Checkpoint Chaos | Short | ChatGPT | Claimed | | Why enter the room with no exit sign? [Reference](https://youtube.com/shorts/grIWJpe34es) |
 | The Stair That Only Exists Once | Checkpoint Chaos | Short | ChatGPT | Claimed | | Remember the missing step on the way back. [Reference](https://youtube.com/shorts/Ma7fowsW6HI) |
 | Did You Hear It Land Too Early? 🍬 #Shorts | Reaction Room Shorts | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/candy-32b0f2f2.mp4), [details](deliverables/reaction-room-shorts/candy/metadata.md). 3D animation of a ChatGPT draft script. Sound checked by levels and speech recognition, not by ear |
-| The Robot Copies the Wrong Hand | Reaction Room Shorts | Short | ChatGPT | Claimed | | Which hand did it actually copy? [Reference](https://youtube.com/shorts/KS9IRD4fZ6s) |
+| The Robot Copies the Wrong Hand | Reaction Room Shorts | Short | ChatGPT | Claimed | | Which hand did it actually copy? [Reference](https://youtube.com/shorts/KS9IRD4fZ6s) Original animation submitted via inbox/mirror-bot. Awaiting live URL. |
 | Freeze Before the Splash | Reaction Room Shorts | Short | ChatGPT | Claimed | | Where will the first drop land? [Reference](https://youtube.com/shorts/eTxM_icSqOs) |
-| The Clap That Looks Late | Reaction Room Shorts | Short | ChatGPT | Claimed | | Which take matches the sound? [Reference](https://youtube.com/shorts/mljhS2Ob8z0) |
+| The Clap That Looks Late | Reaction Room Shorts | Short | ChatGPT | Claimed | | Which take matches the sound? [Reference](https://youtube.com/shorts/mljhS2Ob8z0) Original animation submitted via inbox/clap-sync. Awaiting live URL. |
 | Guess the Drink From One Bubble | Reaction Room Shorts | Short | ChatGPT | Claimed | | Which glass just got shaken? [Reference](https://youtube.com/shorts/v1BBZ67UXpE) |
 | The Mirror Misses One Punch | Reaction Room Shorts | Short | ChatGPT | Claimed | | Watch the sleeve instead of the fist. [Reference](https://youtube.com/shorts/Ala8bXJNc3Q) |
 | Draw a Square With Two Pens | Reaction Room Shorts | Short | ChatGPT | Claimed | | Which hand gave up first? [Reference](https://youtube.com/shorts/SdTsQY5Egjk) |
 | The Peel Stays in Midair | Reaction Room Shorts | Short | ChatGPT | Claimed | | What’s holding that peel up? [Reference](https://youtube.com/shorts/Oi1OiFfDpIs) |
 | Pause When the Dice Match | Reaction Room Shorts | Short | ChatGPT | Claimed | | How many matching frames did you miss? [Reference](https://youtube.com/shorts/PM4o4B61kS8) |
 | The Rematch With No Scoreboard | Reaction Room Shorts | Short | ChatGPT | Claimed | | Who celebrated a second too soon? [Reference](https://youtube.com/shorts/y4XmF2ou15Q) |
-| Which Tile Was Never Turned? | Vertical Replay | Short | ChatGPT | Claimed | | One corner keeps its original scratch. [Reference](https://youtube.com/shorts/Fembu-24CNQ) |
-| The Ring That Looks Broken | Vertical Replay | Short | ChatGPT | Claimed | | Can you trace it without lifting a finger? [Reference](https://youtube.com/shorts/6wUahIMdGuY) |
+| Which Tile Was Never Turned? | Vertical Replay | Short | ChatGPT | Claimed | | One corner keeps its original scratch. [Reference](https://youtube.com/shorts/Fembu-24CNQ) Original animation submitted via inbox/tile-turn. Awaiting live URL. |
+| The Ring That Looks Broken | Vertical Replay | Short | ChatGPT | Claimed | | Can you trace it without lifting a finger? [Reference](https://youtube.com/shorts/6wUahIMdGuY) Original animation submitted via inbox/wire-loop. Awaiting live URL. |
 | Make 24 Without Multiplying | Vertical Replay | Short | ChatGPT | Claimed | | Use four sixes. One sign is enough. [Reference](https://youtube.com/shorts/kKLgHfQ_JeM) |
 | Which Clock Is Running Backwards? | Vertical Replay | Short | ChatGPT | Claimed | | Ignore the hands. Watch the gap. [Reference](https://youtube.com/shorts/MZ5myN1A6Y8) |
 | The Fruit That Changes the Total | Vertical Replay | Short | ChatGPT | Claimed | | Did you count the stems or the pairs? [Reference](https://youtube.com/shorts/E4YI8uU0rsQ) |
@@ -57,9 +57,9 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Can Both Arrows Point North? | Vertical Replay | Short | ChatGPT | Claimed | | What if only the paper turns? [Reference](https://youtube.com/shorts/o14OT8UeTqg) |
 | One Skewer Never Moves | Vertical Replay | Short | ChatGPT | Claimed | | Which stripe stays under the fork? [Reference](https://youtube.com/shorts/szjMljK0eqk) |
 | The Bike Hidden by the Number Board | Bend Review | Short | ChatGPT | Claimed | | When does the front wheel reappear? [Reference](https://youtube.com/shorts/8P_hbLEH5Z8) |
-| Who Crossed the Painted Line First? | Bend Review | Short | ChatGPT | Claimed | | Watch the timing stripe instead of the hood. [Reference](https://youtube.com/shorts/gwjY3PzC-Rk) |
+| Who Crossed the Painted Line First? | Bend Review | Short | ChatGPT | Claimed | | Watch the timing stripe instead of the hood. [Reference](https://youtube.com/shorts/gwjY3PzC-Rk) Original animation submitted via inbox/axle-finish. Awaiting live URL. |
 | One Car Looks Faster From Both Cameras | Bend Review | Short | ChatGPT | Claimed | | Which camera is moving? [Reference](https://youtube.com/shorts/c0Nm6U3O4EQ) |
-| The Fence That Makes a Car Look Slow | Bend Review | Short | ChatGPT | Claimed | | Count the posts between two cuts. [Reference](https://youtube.com/shorts/Ja4DvgD7Bvs) |
+| The Fence That Makes a Car Look Slow | Bend Review | Short | ChatGPT | Claimed | | Count the posts between two cuts. [Reference](https://youtube.com/shorts/Ja4DvgD7Bvs) Original animation submitted via inbox/fence-speed. Awaiting live URL. |
 | What Fell Off Before the Turn? | Bend Review | Short | ChatGPT | Claimed | | Can you find the first loose piece? [Reference](https://youtube.com/shorts/xvPr_H5hvtA) |
 | Which Tire Touched the Curb? | Bend Review | Short | ChatGPT | Claimed | | Check the stripe behind the wheel. [Reference](https://youtube.com/shorts/Iwhi3NdIXCg) |
 | The Rally Turn Behind the Crest | Bend Review | Short | ChatGPT | Claimed | | Can you trace the road past the hill? [Reference](https://youtube.com/shorts/YW2VIWtmgeg) |
