@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 API = "https://www.googleapis.com/youtube/v3"
 UPLOAD = "https://www.googleapis.com/upload/youtube/v3"
 MAX_PER_RUN = 5
+LONG = 15 * 60   # seconds; YouTube removes longer videos from channels without a verified phone
 # Handle -> names of its secrets: client ID, client secret, refresh token.
 # Pip in Orbit has its own Google app. Every other channel shares one app.
 # Videos that must not go up before a date, because they are close to another one.
@@ -97,12 +98,12 @@ def sign_in(names):
 
 
 def channel(auth):
-    items = call(f"{API}/channels?part=snippet,contentDetails&mine=true", headers=auth).get("items") or []
+    items = call(f"{API}/channels?part=snippet,contentDetails,status&mine=true", headers=auth).get("items") or []
     if len(items) != 1:
         raise Stop("The sign-in doesn't lead to exactly one YouTube channel.")
     c = items[0]
     return (c["snippet"]["title"], c["snippet"].get("customUrl", "").lower(),
-            c["contentDetails"]["relatedPlaylists"]["uploads"])
+            c["contentDetails"]["relatedPlaylists"]["uploads"], c["status"].get("longUploadsStatus") == "allowed")
 
 
 def existing(auth, playlist):
@@ -204,12 +205,13 @@ def auto():
             continue
         try:
             auth = sign_in(names)
-            _, actual, playlist = channel(auth)
+            _, actual, playlist, long_ok = channel(auth)
             if actual != handle:
                 raise Stop(f"the sign-in leads to {actual} instead.")
             titles = existing(auth, playlist)
             reconcile(auth, handle, titles, {v["id"]: v for v in mine})
-            v = pick([v for v in mine if norm(v["title"]) not in titles], titles, today)
+            v = pick([v for v in mine if norm(v["title"]) not in titles
+                      and (long_ok or v["duration_seconds"] < LONG)], titles, today)
             if v:
                 publish(auth, v)
             else:
@@ -243,8 +245,8 @@ def main():
         if handle not in CHANNELS:
             raise Stop(f"No sign-in is set up for {handle}.")
         auth = sign_in(CHANNELS[handle])
-        name, actual, playlist = channel(auth)
-        print(f"::notice::Signed in to {name} ({actual}).")
+        name, actual, playlist, long_ok = channel(auth)
+        print(f"::notice::Signed in to {name} ({actual}){'' if long_ok else ', no videos over 15 minutes'}.")
         if actual != handle:
             raise Stop(f"The sign-in for {handle} leads to {actual} instead.")
         auths[handle] = auth
@@ -258,6 +260,8 @@ def main():
         for vid in ids:
             if ready[vid]["handle"].lower() == handle:
                 check(ready[vid], vid, handle, titles)
+                if not long_ok and ready[vid]["duration_seconds"] >= LONG:
+                    raise Stop(f"{vid} is over 15 minutes, which {handle} can't post.")
     for vid in ids:
         v = ready[vid]
         publish(auths[v["handle"].lower()], v)
