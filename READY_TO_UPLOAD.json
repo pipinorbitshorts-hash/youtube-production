@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T02:19:45Z",
+  "updated_at": "2026-12-30T02:19:57Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -151,6 +151,37 @@
       "metadata_path": "deliverables/pip-in-orbit/pip-mixed-red-and-green-light/metadata.md",
       "ready_at": "2026-12-30T02:19:45Z",
       "uploader": "Claude"
+    },
+    {
+      "id": "pocket-paws-cinema/the-chase-has-a-real-end-twist",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "The Cat Chased Him ALL DAY... Real End Twist 🐱🐹",
+      "description": "The cat has chased this hamster all day. Then they run one lap too many.\n\nWatch who is behind who, and wait for the end.\n\nOriginal 3D animation with original music and sound effects.\n\n#cat #hamster #funnyanimals #animation #shorts",
+      "tags": [
+        "cat and hamster",
+        "chase",
+        "funny cat",
+        "plot twist",
+        "cute animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-chase-has-a-real-end-twist.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-chase-has-a-real-end-twist-ee845f82.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-chase-has-a-real-end-twist-thumbnail-6d9a84ec.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 10573199,
+      "sha256": "ee845f82daf7f5c195ea704fc75255df7ca50a8b8785bfeea6e7a6fc6104dbf6",
+      "metadata_path": "deliverables/pocket-paws-cinema/the-chase-has-a-real-end-twist/metadata.md",
+      "ready_at": "2026-12-30T02:19:56Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "xqc-game-tape-fan-review/3-legal-moves-2-lose-a-rook-which-one-did-xqc-play",

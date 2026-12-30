@@ -296,7 +296,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Checkmate in 3. xQc Took a Pawn Instead. | xQc Game Tape Fan Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/checkmate-in-3-xqc-took-a-pawn-instead-c511db0a.mp4), [details](deliverables/xqc-game-tape-fan-review/checkmate-in-3-xqc-took-a-pawn-instead/metadata.md) |
 | This Trick Shot Took 212 Tries 🎯 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/this-trick-shot-took-212-tries-e2775fba.mp4), [details](deliverables/snack-shift/this-trick-shot-took-212-tries/metadata.md). Sound checked by levels and timing, not by ear |
 | Red + Green Light Is NOT Brown 🔴🟢 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-mixed-red-and-green-light-2b28afb6.mp4), [details](deliverables/pip-in-orbit/pip-mixed-red-and-green-light/metadata.md). Sound checked by levels and timing, not by ear |
-| The Cat and Hamster Chase Has a Real End Twist | Pocket Paws Cinema | Short | Claude | Claimed | | |
+| The Cat Chased Him ALL DAY... Real End Twist 🐱🐹 | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-chase-has-a-real-end-twist-ee845f82.mp4), [details](deliverables/pocket-paws-cinema/the-chase-has-a-real-end-twist/metadata.md). Sound checked by levels and timing, not by ear |
 
 ### Statuses
 
