@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:10:53Z",
+  "updated_at": "2026-12-30T05:11:07Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -3812,7 +3812,7 @@
       "handle": "@StreamAfterHoursRecaps",
       "format": "Long",
       "title": "1 Million Players, 1 Controller: How a Crowd Beat a Game",
-      "description": "A hundred perfect players are steering one character, and they will never win. Why? The answer explains how more than a million people on Twitch finished a game together in 2014, with one controller between them and a picture that was half a minute old.\n\nVee and Gus rebuild the crowd as a small simulation, so you can guess the answers before they do: how many random players make a crowd faster, and which single block on the map stops it from failing.\n\n0:00 The perfect crowd that never wins\n0:25 The real thing\n2:15 Playing half a minute ago\n3:16 The ledge\n4:06 Build your own crowd\n7:10 The trick with the menu\n9:17 Anarchy and democracy\n12:45 Twelve gone, and one shell\n13:40 The end\n\nAnarchy or democracy? Tell us in the comments.\n\nSources\nTwitch blog, March 1, 2014 (participants, commands, time)\nA. Aleta and Y. Moreno, \"The dynamics of collective social behavior in a crowd controlled game\", EPJ Data Science, 2019 (the ledge, delay, noise model, voting, protests)\nKotaku, February 2014 (menu trick, funnel, shared document)\nWikipedia, Bulbapedia and Know Your Meme pages on Twitch Plays Pokémon (dates, rules, the shell)\nK. Wallis, \"Revisiting Francis Galton's Forecasting Competition\" (the 1907 ox)\n\nThe crowd simulation is our own toy model, not the real game or the researchers' model. Chat messages on screen are recreated. No game or stream footage is used. Fan-made, not affiliated with Twitch, Nintendo or The Pokémon Company. Vee and Gus are original characters with synthetic voices. Animation, music and sound effects were made for this video.",
+      "description": "A hundred perfect players are steering one character, and they will never win. Why? The answer explains how more than a million people on Twitch finished a game together in 2014, with one controller between them and a picture that was half a minute old.\n\nVee and Gus rebuild the crowd as a small simulation, so you can guess the answers before they do: how many random players make a crowd faster, and which single block on the map stops it from failing.\n\n0:00 The perfect crowd that never wins\n0:24 The real thing\n2:10 Playing half a minute ago\n3:09 The ledge\n3:57 Build your own crowd\n6:55 The trick with the menu\n8:58 Anarchy and democracy\n12:19 Twelve gone, and one shell\n13:12 The end\n\nAnarchy or democracy? Tell us in the comments.\n\nSources\nTwitch blog, March 1, 2014 (participants, commands, time)\nA. Aleta and Y. Moreno, \"The dynamics of collective social behavior in a crowd controlled game\", EPJ Data Science, 2019 (the ledge, delay, noise model, voting, protests)\nKotaku, February 2014 (menu trick, funnel, shared document)\nWikipedia, Bulbapedia and Know Your Meme pages on Twitch Plays Pokémon (dates, rules, the shell)\nK. Wallis, \"Revisiting Francis Galton's Forecasting Competition\" (the 1907 ox)\n\nThe crowd simulation is our own toy model, not the real game or the researchers' model. Chat messages on screen are recreated. No game or stream footage is used. Fan-made, not affiliated with Twitch, Nintendo or The Pokémon Company. Vee and Gus are original characters with synthetic voices. Animation, music and sound effects were made for this video.",
       "tags": [
         "twitch plays pokemon",
         "twitch history",
@@ -3825,17 +3825,17 @@
       ],
       "audience": "general",
       "upload_allowed": true,
-      "file_name": "one-controller-final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/one-million-players-one-controller-28227fb4.mp4",
+      "file_name": "one-million-players-one-controller.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/one-million-players-one-controller-c3ad721b.mp4",
       "drive_path": null,
       "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/one-million-players-one-controller-thumbnail-8fba256b.jpg",
-      "duration_seconds": 925.0,
+      "duration_seconds": 894.0,
       "width": 1920,
       "height": 1080,
-      "size_bytes": 92670926,
-      "sha256": "28227fb47823d07681bd4c2b53e743e23b24a00afe2e6af46bb77cb3093d8a03",
+      "size_bytes": 92039575,
+      "sha256": "c3ad721b2593d56283867c762f4ad68e9c407db5525310d2d2fa482b5dbd0234",
       "metadata_path": "deliverables/stream-after-hours/one-million-players-one-controller/metadata.md",
-      "ready_at": "2026-12-29T13:32:32Z",
+      "ready_at": "2026-12-30T05:11:06Z",
       "uploader": "Claude"
     },
     {

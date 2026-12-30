@@ -3,9 +3,9 @@
 
 - Channel: Stream After Hours (`@StreamAfterHoursRecaps`)
 - Format: Long, 1920x1080
-- Duration: 925.0 seconds
-- File name: one-controller-final.mp4
-- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/one-million-players-one-controller-28227fb4.mp4
+- Duration: 894.0 seconds
+- File name: one-million-players-one-controller.mp4
+- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/one-million-players-one-controller-c3ad721b.mp4
 - Thumbnail: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/one-million-players-one-controller-thumbnail-8fba256b.jpg
 - Tags: twitch plays pokemon, twitch history, crowd control, anarchy or democracy, streamer commentary, collective behavior, simulation, twitch
 
@@ -16,14 +16,14 @@ A hundred perfect players are steering one character, and they will never win. W
 Vee and Gus rebuild the crowd as a small simulation, so you can guess the answers before they do: how many random players make a crowd faster, and which single block on the map stops it from failing.
 
 0:00 The perfect crowd that never wins
-0:25 The real thing
-2:15 Playing half a minute ago
-3:16 The ledge
-4:06 Build your own crowd
-7:10 The trick with the menu
-9:17 Anarchy and democracy
-12:45 Twelve gone, and one shell
-13:40 The end
+0:24 The real thing
+2:10 Playing half a minute ago
+3:09 The ledge
+3:57 Build your own crowd
+6:55 The trick with the menu
+8:58 Anarchy and democracy
+12:19 Twelve gone, and one shell
+13:12 The end
 
 Anarchy or democracy? Tell us in the comments.
 
