@@ -11,7 +11,7 @@
 
 ## Description
 
-ny planet at the worst possible moment. Every hiccup is bigger than the last, and Pip has three cures to try.
+Pip lands on a tiny planet at the worst possible moment. Every hiccup is bigger than the last, and Pip has three cures to try.
 
 Which cure works for you?
 
