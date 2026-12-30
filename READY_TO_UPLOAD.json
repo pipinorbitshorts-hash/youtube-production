@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:12:50Z",
+  "updated_at": "2026-12-30T05:13:33Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -4423,6 +4423,36 @@
       "sha256": "e095e6baa71c7a7d051d50eb2118d8947a73b5ff75c5d92575df75813edecef5",
       "metadata_path": "deliverables/pip-in-orbit/pip-planet-kit/metadata.md",
       "ready_at": "2026-12-29T13:30:46Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "reaction-room-shorts/does-it-spin-left-or-right",
+      "channel": "Reaction Room Shorts",
+      "handle": "@ReactionRoomShortsTV",
+      "format": "Short",
+      "title": "Does It Spin LEFT or RIGHT?",
+      "description": "Max sees left. Bea sees right. They are watching the same shadow. Which way does it spin for you?\n\nOriginal animation. The idea of an ambiguous spinning silhouette was made famous by Nobuyuki Kayahara's Spinning Dancer (2003). The reactions are played by animated characters.\n\n#opticalillusion #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "optical illusion",
+        "spinning dancer",
+        "silhouette illusion",
+        "reaction",
+        "brain",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "spin_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/does-it-spin-left-or-right-30a10894.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/does-it-spin-left-or-right-thumbnail-dcb1e201.jpg",
+      "duration_seconds": 32.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 15006926,
+      "sha256": "30a1089440a5234ce7df82114fd96b40536c31d0a72a37a7dd4e42b77fd4ea3f",
+      "metadata_path": "deliverables/reaction-room-shorts/does-it-spin-left-or-right/metadata.md",
+      "ready_at": "2026-12-30T05:13:33Z",
       "uploader": "Claude"
     }
   ],

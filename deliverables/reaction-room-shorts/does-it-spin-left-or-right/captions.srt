@@ -1,0 +1,49 @@
+1
+00:00:00,350 --> 00:00:01,450
+MAX: It spins
+to the left!
+
+2
+00:00:01,700 --> 00:00:03,806
+BEA: No. It spins
+to the right.
+
+3
+00:00:04,206 --> 00:00:06,889
+Same screen, same time.
+Is somebody wrong?
+
+4
+00:00:07,239 --> 00:00:08,483
+Which way do
+you see it?
+
+5
+00:00:13,083 --> 00:00:15,019
+Both are right.
+It's only a shadow.
+
+6
+00:00:15,419 --> 00:00:17,121
+No front.
+No back.
+
+7
+00:00:17,521 --> 00:00:19,229
+Paint it like this:
+left
+
+8
+00:00:20,929 --> 00:00:22,780
+Paint it like that:
+right
+
+9
+00:00:24,480 --> 00:00:27,327
+Outline never changed.
+Your brain picked.
+
+10
+00:00:27,927 --> 00:00:29,972
+It just flipped.
+Make it stop!
