@@ -18,8 +18,8 @@ Destiny Debate Fan Review • Hold for clip authorization and actual exchange re
 | 15–20s | Underline Snarker | But the other gets a label. Snarker. |
 | 20–25s | Replay identical clip, neutral headline | Therefore, try this title instead. Two people disagree on a panel. |
 | 25–30s | Keep audio unchanged | Same voices. Same argument. Did your first impression move? |
-| 30–35s | Switch headlines on beat | Mine did. I caught myself listening for sarcasm instead of evidence. |
-| 35–40s | Show original headline again | That’s my reaction. Yours might be different. |
+| 30–35s | Switch headlines on beat | Try listening for sarcasm. Now listen for evidence. Same test? |
+| 35–40s | Show original headline again | A label tells you who to doubt before you hear why. |
 | 40–45s | Mask label as first frame returns | So let’s try it blind again… |
 
 ## Research and footage
