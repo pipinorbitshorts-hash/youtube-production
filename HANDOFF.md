@@ -2,22 +2,31 @@
 
 `QUEUE.md` says who is making what. `READY_TO_UPLOAD.json` lists the finished videos waiting for upload.
 
-## For ChatGPT: uploading
+## For ChatGPT: making and uploading your own Shorts
 
-1. Read `READY_TO_UPLOAD.json` and take the first video in `ready` that you can upload. The list is in upload order. Skip any with `"upload_allowed": false`, because that channel's uploads are paused. Skip any with `"uploader": "Claude"` too: Claude uploads every channel marked "uploaded by Claude" in the Channels table of `QUEUE.md`, and ChatGPT uploads the rest. More channels can move to Claude at any time, so just before each upload, read the newest `QUEUE.md` and check that the channel isn't marked for Claude and the video isn't already `Live`.
-2. Download `video_url` and `thumbnail_url`. They are public links and need no sign-in. If `video_url` is null, the MP4 is over 95 MB and split up: download every link in `video_parts` in order, join them into one file (`cat part1 part2 > video.mp4`), and check that its SHA-256 matches `sha256`.
-3. Upload it to the channel in `handle` with the `title`, `description` and `tags` given, using the audience setting Ayden established.
-4. In `QUEUE.md`, find the video's row, set the status to `Live` and paste the YouTube link into Live link. That is the only edit needed. The next queue update moves the video to `uploaded` in the JSON.
+Claude uploads everything in `READY_TO_UPLOAD.json`, on every channel. Don't upload anything from that list. You make your own Shorts and upload only those.
 
-**If a channel hits an upload limit or is blocked**, don't stop the other channels. Leave that channel's videos as `Ready to upload`, skip them, and carry on with the next channel's videos in the list. Try the blocked channel again the next day, starting with its first video in the list. The list is an order of preference, so one stuck video never holds up the rest.
+Your channels, at most two Shorts a day on each:
 
-"Pip Ordered a Planet by Mail" and "Pip Bought a Planet. Some Assembly Required" are close in idea, so keep them apart. Upload the second one at least four days after the first, and not before January 4, 2027.
+- Reef Riddles (`@ReefRiddlesShorts`)
+- Stream After Hours (`@StreamAfterHoursRecaps`)
+- Game Show Blueprint (`@LudwigFormatFanReview`, also called Ludwig Format Fan Review)
 
-To claim a video of your own, add a row to `QUEUE.md` on `main` with ChatGPT as the owner. Keep all seven cells in each row, and don't use `|` inside one.
+In the Channels table of `QUEUE.md` these are marked "ChatGPT posts its own". Claude posts on them too, and that doesn't stop you from posting your own Shorts there. Don't post on any other channel.
+
+1. **Check first.** Read the newest `QUEUE.md`. Don't make a Short if its idea, puzzle or story is already in the Videos table in any status, even under a different title.
+2. **Claim it before you make it.** Add a row at the end of the Videos table on `main`, with all seven cells and no `|` inside one:
+   `| Title | Reef Riddles | Short | ChatGPT | Claimed | | |`
+3. **Upload it** to the channel in the row, using the audience setting Ayden established. Just before you do, read the newest `QUEUE.md` again.
+4. **Record it.** In your row, set the status to `Live` and paste the YouTube link into Live link. Edit only your own rows, and leave `READY_TO_UPLOAD.json` alone.
+
+**If a channel hits its daily limit**, stop on that channel, leave your row as `Claimed`, and carry on with your other channels. Try again the next day. Claude's uploads count toward the same limit.
 
 ## For Claude: uploading
 
 List the videos' `id`s from `READY_TO_UPLOAD.json` in `UPLOAD_NOW.json` on `main`. GitHub then runs `tools/youtube_upload.py`, which uploads only videos with `"uploader": "Claude"` and marks them `Live`.
+
+It also runs by itself during the day and posts the first waiting video in list order on each channel. Finance Stream Desk stays paused. "Pip Bought a Planet. Some Assembly Required" waits until January 4, 2027, because it is close to "Pip Ordered a Planet by Mail".
 
 ## For Claude: making videos
 
