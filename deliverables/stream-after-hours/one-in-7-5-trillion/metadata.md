@@ -3,9 +3,9 @@
 
 - Channel: Stream After Hours (`@StreamAfterHoursRecaps`)
 - Format: Long, 1920x1080
-- Duration: 901.0 seconds
-- File name: speedrun-luck.mp4
-- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/one-in-7-5-trillion-4ff6a338.mp4
+- Duration: 894.0 seconds
+- File name: one-in-7-5-trillion.mp4
+- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/one-in-7-5-trillion-1309cc7b.mp4
 - Thumbnail: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/one-in-7-5-trillion-thumbnail-40923dfc.jpg
 - Tags: Dream speedrun, Minecraft speedrun, speedrun luck, probability explained, 1 in 7.5 trillion, streamer commentary, statistics, coin flip simulation
 
@@ -16,14 +16,14 @@ In October 2020, Dream's Minecraft speedruns had item luck so strange that the m
 Vee and Gus rebuild the test with coin flips. You can guess along: how many tries does a computer need to get that lucky, what are the four ways a "lucky" number can fool you, and what did Dream say changed the game?
 
 0:00 Gus's lucky coin
-0:29 The run
-2:10 Counting it up
-3:36 How strange is that?
-5:08 Four ways to fool yourself
-8:12 What the number does not say
-9:58 The other side
-12:11 The thirtieth of May
-13:38 Back to the coin
+0:28 The run
+2:08 Counting it up
+3:34 How strange is that?
+5:05 Four ways to fool yourself
+8:08 What the number does not say
+9:53 The other side
+12:05 The thirtieth of May
+13:31 Back to the coin
 
 What's the luckiest thing that ever happened to you in a game? Tell us in the comments.
 
