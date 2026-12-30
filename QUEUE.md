@@ -344,7 +344,7 @@ Every channel stays listed, even with no video in progress.
 | The Context Cut | `@HasanMediaFanReview` | Open | To confirm |
 | xQc Game Tape Fan Review | `@xQcGameTapeFanReview` | Open, uploaded by Claude | To confirm |
 | Stream After Hours | `@StreamAfterHoursRecaps` | Open, uploaded by Claude | To confirm |
-| Argument Clinic | `@ArgumentClinicDebates` | Open | To confirm |
+| Argument Clinic | `@ArgumentClinicDebates` | Open, uploaded by Claude | To confirm |
 | Clip Court | `@ClipCourtBreakdowns` | Open | To confirm |
 | Reaction Room Shorts | `@ReactionRoomShortsTV` | Open | To confirm |
 | Worth a Watch | `@WorthAWatchReviews-p1j` | Open | To confirm |
