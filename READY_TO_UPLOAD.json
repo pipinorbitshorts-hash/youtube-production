@@ -1,7 +1,35 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T20:10:13Z",
+  "updated_at": "2026-12-30T20:10:27Z",
   "ready": [
+    {
+      "id": "checkpoint-chaos/checkpoint",
+      "channel": "Checkpoint Chaos",
+      "handle": "@CheckpointChaosRuns",
+      "format": "Short",
+      "title": "Left Just Turned RIGHT 🚗🔵 #Shorts",
+      "description": "Cross the blue line and your two buttons swap. Which one turns left now?\n\nOriginal simulated driving course, synthetic narrator.\n\n#Shorts #Racing #Challenge",
+      "tags": [
+        "racing",
+        "challenge",
+        "game",
+        "controls"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "checkpoint.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/checkpoint-0020f65e.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/checkpoint-thumbnail-55961693.jpg",
+      "duration_seconds": 33.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 13564930,
+      "sha256": "0020f65e2b6376b5c1fd4a91b3d29620ae2e557c1d0d2eddfe0b194079533054",
+      "metadata_path": "deliverables/checkpoint-chaos/checkpoint/metadata.md",
+      "ready_at": "2026-12-30T20:10:26Z",
+      "uploader": "Claude"
+    },
     {
       "id": "game-show-blueprint/bullseye",
       "channel": "Game Show Blueprint",
