@@ -1,0 +1,139 @@
+#!/usr/bin/env python3
+"""Upload finished videos to YouTube with the official API. Runs in GitHub Actions.
+
+UPLOAD_NOW.json holds {"ids": ["pip-in-orbit/pizza-to-the-moon"]}: the `id`s of
+videos in READY_TO_UPLOAD.json, in order. An empty list only checks the sign-in.
+Each upload is public and not made for kids. The script refuses anything that is
+paused, belongs to ChatGPT, or is already on the channel, and stops at the first
+problem, including YouTube's daily limit. Credentials come only from repository
+secrets; nothing here prints them.
+"""
+import hashlib, json, os, re, subprocess, sys, urllib.error, urllib.parse, urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+API = "https://www.googleapis.com/youtube/v3"
+UPLOAD = "https://www.googleapis.com/upload/youtube/v3"
+MAX_PER_RUN = 5
+
+
+class Stop(Exception):
+    pass
+
+
+def call(url, data=None, headers=None, method=None, raw=False):
+    req = urllib.request.Request(url, data=data, headers=headers or {}, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=900) as r:
+            return r.headers if raw else json.loads(r.read() or b"{}")
+    except urllib.error.HTTPError as e:
+        try:
+            body = json.loads(e.read())
+            err = body.get("error")
+            text = err if isinstance(err, str) else f"{err['errors'][0].get('reason')}: {err.get('message')}"
+        except Exception:
+            text = "no details"
+        raise Stop(f"Google answered {e.code}: {text}") from None
+
+
+def norm(title):
+    return re.sub(r"[^a-z0-9]+", "", re.sub(r"#\w+", "", title.lower().replace("\u2019", "'")))
+
+
+def sign_in():
+    env = [os.environ.get(k, "").strip() for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")]
+    if not all(env):
+        return None
+    form = dict(zip(("client_id", "client_secret", "refresh_token"), env), grant_type="refresh_token")
+    token = call("https://oauth2.googleapis.com/token", urllib.parse.urlencode(form).encode())["access_token"]
+    return {"Authorization": f"Bearer {token}"}
+
+
+def channel(auth):
+    items = call(f"{API}/channels?part=snippet,contentDetails&mine=true", headers=auth).get("items") or []
+    if len(items) != 1:
+        raise Stop("The sign-in doesn't lead to exactly one YouTube channel.")
+    c = items[0]
+    return (c["snippet"]["title"], c["snippet"].get("customUrl", "").lower(),
+            c["contentDetails"]["relatedPlaylists"]["uploads"])
+
+
+def existing(auth, playlist):
+    titles, page = {}, ""
+    while True:
+        r = call(f"{API}/playlistItems?part=snippet&maxResults=50&playlistId={playlist}{page}", headers=auth)
+        for i in r.get("items", []):
+            titles[norm(i["snippet"]["title"])] = i["snippet"]["resourceId"]["videoId"]
+        if not r.get("nextPageToken"):
+            return titles
+        page = "&pageToken=" + r["nextPageToken"]
+
+
+def download(url):
+    with urllib.request.urlopen(url, timeout=300) as r:
+        return r.read()
+
+
+def check(v, vid, handle, titles):
+    if v is None:
+        raise Stop(f"{vid} isn't waiting in READY_TO_UPLOAD.json.")
+    if not v.get("upload_allowed") or v.get("uploader") != "Claude":
+        raise Stop(f"{vid} is paused or belongs to ChatGPT.")
+    if v["handle"].lower() != handle:
+        raise Stop(f"{vid} is for {v['handle']}, but the sign-in is for {handle}.")
+    if norm(v["title"]) in titles:
+        raise Stop(f"{vid} is already on the channel: https://youtu.be/{titles[norm(v['title'])]}")
+    if not v.get("video_url"):
+        raise Stop(f"{vid} is split into parts, which this script doesn't join.")
+
+
+def upload(auth, v):
+    video = download(v["video_url"])
+    if hashlib.sha256(video).hexdigest() != v["sha256"]:
+        raise Stop(f"{v['id']}: the downloaded file doesn't match its checksum.")
+    meta = {"snippet": {"title": v["title"], "description": v["description"], "tags": v["tags"], "categoryId": "1"},
+            "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False}}
+    head = call(f"{UPLOAD}/videos?uploadType=resumable&part=snippet,status", json.dumps(meta).encode(),
+                {**auth, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4",
+                 "X-Upload-Content-Length": str(len(video))}, "POST", raw=True)
+    done = call(head["Location"], video, {**auth, "Content-Type": "video/mp4"}, "PUT")
+    try:
+        call(f"{UPLOAD}/thumbnails/set?videoId={done['id']}", download(v["thumbnail_url"]),
+             {**auth, "Content-Type": "image/jpeg"}, "POST")
+    except (Stop, OSError, KeyError, TypeError, ValueError) as e:
+        print(f"::warning::Thumbnail not set for {v['id']}: {e}")
+    return done["id"], done["status"]["privacyStatus"]
+
+
+def main():
+    ids = json.loads((ROOT / "UPLOAD_NOW.json").read_text())["ids"]
+    if len(ids) > MAX_PER_RUN or len(set(ids)) != len(ids):
+        raise Stop(f"List at most {MAX_PER_RUN} different videos.")
+    auth = sign_in()
+    if auth is None:
+        if ids:
+            raise Stop("The YouTube secrets aren't set yet.")
+        print("::notice::The YouTube secrets aren't set yet. Nothing was uploaded.")
+        return
+    name, handle, playlist = channel(auth)
+    titles = existing(auth, playlist)
+    print(f"::notice::Signed in to {name} ({handle}), {len(titles)} videos on it.")
+    ready = {v["id"]: v for v in json.loads((ROOT / "READY_TO_UPLOAD.json").read_text())["ready"]}
+    for vid in ids:
+        check(ready.get(vid), vid, handle, titles)
+    for vid in ids:
+        v = ready[vid]
+        new, privacy = upload(auth, v)
+        link = f"https://www.youtube.com/{'shorts/' if v['format'] == 'Short' else 'watch?v='}{new}"
+        print(f"::notice::Uploaded {vid}: {link} ({privacy})")
+        if privacy != "public":
+            raise Stop(f"YouTube saved {link} as {privacy}, so the queue was left alone and the run stopped.")
+        subprocess.run([sys.executable, str(ROOT / "tools/video_queue.py"), "live", v["title"], link,
+                        "--channel", v["channel"]], check=True)
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (Stop, OSError, subprocess.CalledProcessError) as e:
+        sys.exit(f"::error::{e}")

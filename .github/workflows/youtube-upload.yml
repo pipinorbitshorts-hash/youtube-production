@@ -1,0 +1,29 @@
+name: Upload to YouTube
+# Publishes this repository's finished videos when UPLOAD_NOW.json changes on main.
+on:
+  push:
+    branches: [main]
+    paths: [UPLOAD_NOW.json]
+permissions:
+  contents: write
+concurrency:
+  group: youtube-upload
+  cancel-in-progress: false
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Get the repository
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git config --global url."https://x-access-token:${TOKEN}@github.com/".insteadOf "https://github.com/"
+          git clone -q --single-branch --branch main "https://github.com/${GITHUB_REPOSITORY}" repo
+          git -C repo checkout -q "$GITHUB_SHA"
+      - name: Upload
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 repo/tools/youtube_upload.py
