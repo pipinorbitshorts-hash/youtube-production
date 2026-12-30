@@ -16,10 +16,30 @@ API = "https://www.googleapis.com/youtube/v3"
 UPLOAD = "https://www.googleapis.com/upload/youtube/v3"
 MAX_PER_RUN = 5
 # Handle -> names of its secrets: client ID, client secret, refresh token.
-# A channel on the second Google account uses YT_CLIENT_ID_2 and YT_CLIENT_SECRET_2.
+# Pip in Orbit has its own Google app. Every other channel shares one app.
+APP = ("YT_APP_ID", "YT_APP_SECRET")
 CHANNELS = {
     "@pipinorbiit": ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"),
-    "@snackshiftshorts": ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN_SNACK_SHIFT"),
+    "@snackshiftshorts": (*APP, "YT_TOKEN_SNACK_SHIFT"),
+    "@kitchenphysicsexperiments": (*APP, "YT_TOKEN_KITCHEN_PHYSICS"),
+    "@ludwigformatfanreview": (*APP, "YT_TOKEN_GAME_SHOW_BLUEPRINT"),
+    "@destinydebatefanreview": (*APP, "YT_TOKEN_DESTINY_DEBATE_FAN_REVIEW"),
+    "@hasanmediafanreview": (*APP, "YT_TOKEN_THE_CONTEXT_CUT"),
+    "@xqcgametapefanreview": (*APP, "YT_TOKEN_XQC_GAME_TAPE_FAN_REVIEW"),
+    "@streamafterhoursrecaps": (*APP, "YT_TOKEN_STREAM_AFTER_HOURS"),
+    "@argumentclinicdebates": (*APP, "YT_TOKEN_ARGUMENT_CLINIC"),
+    "@clipcourtbreakdowns": (*APP, "YT_TOKEN_CLIP_COURT"),
+    "@reactionroomshortstv": (*APP, "YT_TOKEN_REACTION_ROOM_SHORTS"),
+    "@worthawatchreviews-p1j": (*APP, "YT_TOKEN_WORTH_A_WATCH"),
+    "@verticalreplaypuzzles": (*APP, "YT_TOKEN_VERTICAL_REPLAY"),
+    "@checkpointchaosruns": (*APP, "YT_TOKEN_CHECKPOINT_CHAOS"),
+    "@reefriddlesshorts": (*APP, "YT_TOKEN_REEF_RIDDLES"),
+    "@orbitrepairlive": (*APP, "YT_TOKEN_ORBIT_REPAIR_LIVE"),
+    "@oddscenestudioshorts": (*APP, "YT_TOKEN_ODD_SCENE_STUDIO"),
+    "@pocketpawscinema": (*APP, "YT_TOKEN_POCKET_PAWS_CINEMA"),
+    "@bendreviewdashcam": (*APP, "YT_TOKEN_BEND_REVIEW"),
+    "@theminutebriefshorts": (*APP, "YT_TOKEN_THE_MINUTE_BRIEF"),
+    "@financestreamdesk": (*APP, "YT_TOKEN_FINANCE_STREAM_DESK"),
 }
 
 
