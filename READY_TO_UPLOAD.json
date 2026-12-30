@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:44:48Z",
+  "updated_at": "2026-12-30T04:44:53Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -4100,7 +4100,7 @@
       "sha256": "7a9ed1013037e6b6d5b6e1d6cf5529a3a62eb9e9dc62b5c8aa47de15c07d5534",
       "metadata_path": "deliverables/odd-scene-studio/the-elevator-opens-into-yesterday/metadata.md",
       "ready_at": "2026-12-29T13:39:09Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "argument-clinic/no-sardine-cake-so-you-hate-food",
@@ -4594,7 +4594,7 @@
       "sha256": "7e1cb56dd14ef45ef73a045660fc92c9ef89be826236ef8ea8f2c5b4367c8791",
       "metadata_path": "deliverables/odd-scene-studio/the-painting-had-one-empty-chair/metadata.md",
       "ready_at": "2026-12-29T23:03:16Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "checkpoint-chaos/the-flood-is-the-elevator",
