@@ -351,6 +351,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | One Missing Line Made This Horror Movie Free | Worth a Watch | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/one-missing-line-made-this-horror-movie-free-a9385b0f.mp4), [details](deliverables/worth-a-watch/one-missing-line-made-this-horror-movie-free/metadata.md) |
 | Destiny vs Shapiro: Same Scale for Every President? | Destiny Debate Fan Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/destiny-debate-fan-review/destiny-vs-shapiro-same-scale-for-every-president-353088cc.mp4), [details](deliverables/destiny-debate-fan-review/destiny-vs-shapiro-same-scale-for-every-president/metadata.md) |
 | The $2.8M Twitch Number: What It Leaves Out | The Context Cut | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-context-cut/the-2-8m-twitch-number-what-it-leaves-out-307ae63c.mp4), [details](deliverables/the-context-cut/the-2-8m-twitch-number-what-it-leaves-out/metadata.md) |
+| Why You Can't Just Drink Water in Space | Kitchen Physics | Short | Claude | Claimed | | |
 
 ### Statuses
 
