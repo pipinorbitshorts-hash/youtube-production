@@ -395,3 +395,4 @@ If another channel turns up, add a row. In the account column write only `1` or 
 ## This repository is public
 
 Keep passwords, keys, email addresses, private analytics and restricted Drive links out of it. For a file in private storage, name the place, such as "ChatGPT Library", and leave out the link.
+| This Fish Hunts With a Water Gun | Reef Riddles | Short | ChatGPT | Claimed | | Archerfish insect hunting; original realistic reconstruction. Preview before upload. |
