@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T03:38:38Z",
+  "updated_at": "2026-12-30T03:38:46Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -178,41 +178,6 @@
       "metadata_path": "deliverables/xqc-game-tape-fan-review/xqc-found-this-checkmate-in-18-seconds-beat-him/metadata.md",
       "ready_at": "2026-12-30T00:19:33Z",
       "uploader": "ChatGPT"
-    },
-    {
-      "id": "snack-shift/the-snacks-make-a-movie",
-      "channel": "Snack Shift",
-      "handle": "@SnackShiftShorts",
-      "format": "Long",
-      "title": "The Snacks Make a Movie Before Sunrise",
-      "description": "Popcorn has been to two hundred movies and has never seen how one ends. So tonight the snacks make their own: one phone, one lamp, a desert made of sugar, and until six thirty to finish it. Nothing goes to plan. That turns out to be the good part.\n\nStay for the finished film, The Last Juice Box, and the credits.\n\n0:00 The alarm\n0:21 Midnight\n1:57 Auditions\n3:10 Moving the camera\n4:04 How to be a villain\n5:07 The desert\n6:33 The visitor\n7:40 The storm\n8:38 The argument\n9:57 The chase\n11:02 The ending\n12:18 The Last Juice Box, the whole film\n13:40 Credits\n14:10 After the movie\n\nWho would you cast as the villain? Tell us in the comments.\n\nNew night shifts on @SnackShiftShorts.\n\nOriginal animated story. Characters, music and sound effects made for this channel. Voices are computer generated.\n\n#SnackShift #Animation #FunnyFood",
-      "tags": [
-        "snack shift",
-        "animated snacks",
-        "funny animation",
-        "animated short film",
-        "snacks make a movie",
-        "cartoon",
-        "kitchen",
-        "cookie",
-        "donut",
-        "popcorn",
-        "family friendly"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "movie.final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-snacks-make-a-movie-783a9b58.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-snacks-make-a-movie-thumbnail-4ac2d750.jpg",
-      "duration_seconds": 904.2,
-      "width": 1920,
-      "height": 1080,
-      "size_bytes": 90792593,
-      "sha256": "783a9b58294ca16b493c16b375a5dda9eb990f6af195f0f32dc1cad52d545525",
-      "metadata_path": "deliverables/snack-shift/the-snacks-make-a-movie/metadata.md",
-      "ready_at": "2026-12-29T13:10:47Z",
-      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-painted-moon",
@@ -7793,6 +7758,42 @@
       "ready_at": "2026-12-29T13:41:37Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/pRGAUgFemXE"
+    },
+    {
+      "id": "snack-shift/the-snacks-make-a-movie",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Long",
+      "title": "The Snacks Make a Movie Before Sunrise",
+      "description": "Popcorn has been to two hundred movies and has never seen how one ends. So tonight the snacks make their own: one phone, one lamp, a desert made of sugar, and until six thirty to finish it. Nothing goes to plan. That turns out to be the good part.\n\nStay for the finished film, The Last Juice Box, and the credits.\n\n0:00 The alarm\n0:21 Midnight\n1:57 Auditions\n3:10 Moving the camera\n4:04 How to be a villain\n5:07 The desert\n6:33 The visitor\n7:40 The storm\n8:38 The argument\n9:57 The chase\n11:02 The ending\n12:18 The Last Juice Box, the whole film\n13:40 Credits\n14:10 After the movie\n\nWho would you cast as the villain? Tell us in the comments.\n\nNew night shifts on @SnackShiftShorts.\n\nOriginal animated story. Characters, music and sound effects made for this channel. Voices are computer generated.\n\n#SnackShift #Animation #FunnyFood",
+      "tags": [
+        "snack shift",
+        "animated snacks",
+        "funny animation",
+        "animated short film",
+        "snacks make a movie",
+        "cartoon",
+        "kitchen",
+        "cookie",
+        "donut",
+        "popcorn",
+        "family friendly"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "movie.final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-snacks-make-a-movie-783a9b58.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-snacks-make-a-movie-thumbnail-4ac2d750.jpg",
+      "duration_seconds": 904.2,
+      "width": 1920,
+      "height": 1080,
+      "size_bytes": 90792593,
+      "sha256": "783a9b58294ca16b493c16b375a5dda9eb990f6af195f0f32dc1cad52d545525",
+      "metadata_path": "deliverables/snack-shift/the-snacks-make-a-movie/metadata.md",
+      "ready_at": "2026-12-29T13:10:47Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/watch?v=8lPwtKIFED0"
     }
   ],
   "held": []
