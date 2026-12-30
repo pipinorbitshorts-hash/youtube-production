@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T20:51:42Z",
+  "updated_at": "2026-12-30T20:52:05Z",
   "ready": [
     {
       "id": "reaction-room-shorts/candy",
@@ -84,37 +84,6 @@
       "sha256": "8d847b89dc93c8422b89bacaf2a3ee744b7c17b8bd14ebf539fcac5688e8b5fb",
       "metadata_path": "deliverables/game-show-blueprint/bullseye/metadata.md",
       "ready_at": "2026-12-30T20:10:13Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "pocket-paws-cinema/the-cat-took-the-dogs-bed",
-      "channel": "Pocket Paws Cinema",
-      "handle": "@PocketPawsCinema",
-      "format": "Short",
-      "title": "The Cat STOLE The Dog’s Bed 🐱🛏️ (He Has A Plan)",
-      "description": "The dog has a big bed. The cat has a small one. Guess who is in the big one.\n\nEverybody has a trick. Then somebody much bigger wants a nap.\n\nOriginal 3D animation with original music and sound effects.\n\n#cat #dog #funnyanimals #animation #shorts",
-      "tags": [
-        "cat",
-        "dog",
-        "dog bed",
-        "funny cat",
-        "cute animals",
-        "3d animation",
-        "pocket paws"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "the-cat-took-the-dogs-bed.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-cat-took-the-dogs-bed-106f9109.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-cat-took-the-dogs-bed-thumbnail-1dff16a1.jpg",
-      "duration_seconds": 34.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 9031737,
-      "sha256": "106f9109fdb55090cb759c1bac4624569d8f3ce8c40560b3018052d266506f6c",
-      "metadata_path": "deliverables/pocket-paws-cinema/the-cat-took-the-dogs-bed/metadata.md",
-      "ready_at": "2026-12-30T05:02:48Z",
       "uploader": "Claude"
     },
     {
@@ -9174,6 +9143,38 @@
       "ready_at": "2026-12-29T18:14:10Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/2GlRJtbjJZs"
+    },
+    {
+      "id": "pocket-paws-cinema/the-cat-took-the-dogs-bed",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "The Cat STOLE The Dog’s Bed 🐱🛏️ (He Has A Plan)",
+      "description": "The dog has a big bed. The cat has a small one. Guess who is in the big one.\n\nEverybody has a trick. Then somebody much bigger wants a nap.\n\nOriginal 3D animation with original music and sound effects.\n\n#cat #dog #funnyanimals #animation #shorts",
+      "tags": [
+        "cat",
+        "dog",
+        "dog bed",
+        "funny cat",
+        "cute animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-cat-took-the-dogs-bed.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-cat-took-the-dogs-bed-106f9109.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-cat-took-the-dogs-bed-thumbnail-1dff16a1.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 9031737,
+      "sha256": "106f9109fdb55090cb759c1bac4624569d8f3ce8c40560b3018052d266506f6c",
+      "metadata_path": "deliverables/pocket-paws-cinema/the-cat-took-the-dogs-bed/metadata.md",
+      "ready_at": "2026-12-30T05:02:48Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/2AXaH84ejFg"
     }
   ],
   "held": []
