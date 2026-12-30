@@ -1,0 +1,59 @@
+1
+00:00:00,120 --> 00:00:03,320
+xQc found this checkmate in 18 seconds.
+
+2
+00:00:03,320 --> 00:00:04,222
+Can you beat him?
+
+3
+00:00:04,522 --> 00:00:06,602
+He's White. It's only move ten, and
+
+4
+00:00:06,602 --> 00:00:08,279
+Black's king is still in the middle.
+
+5
+00:00:08,529 --> 00:00:09,976
+One move. Go.
+
+6
+00:00:13,076 --> 00:00:14,916
+There's one weak square, right next to
+
+7
+00:00:14,916 --> 00:00:15,431
+the king.
+
+8
+00:00:15,781 --> 00:00:17,742
+Queen takes d7. Check.
+
+9
+00:00:18,242 --> 00:00:19,922
+The king can't take her, because there's
+
+10
+00:00:19,922 --> 00:00:22,082
+a rook behind her, guarding that square.
+
+11
+00:00:22,482 --> 00:00:24,482
+And he can't run. His own bishop
+
+12
+00:00:24,482 --> 00:00:26,002
+and his own pawn are in the
+
+13
+00:00:26,002 --> 00:00:28,337
+way, and the queen covers everything else.
+
+14
+00:00:28,837 --> 00:00:30,194
+Checkmate, on move ten.
+
+15
+00:00:30,694 --> 00:00:32,564
+So, did you beat 18 seconds?

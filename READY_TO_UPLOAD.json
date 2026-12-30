@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T00:19:23Z",
+  "updated_at": "2026-12-30T00:19:34Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -277,6 +277,35 @@
       "uploader": "ChatGPT"
     },
     {
+      "id": "xqc-game-tape-fan-review/xqc-found-this-checkmate-in-18-seconds-beat-him",
+      "channel": "xQc Game Tape Fan Review",
+      "handle": "@xQcGameTapeFanReview",
+      "format": "Short",
+      "title": "xQc Found This Checkmate in 18 Seconds. Beat Him.",
+      "description": "White to move, and it's checkmate in one on move ten. xQc's clock shows he took 18 seconds. Can you beat him?\n\nGame: xQcow1, rated 10-minute game on Chess.com, May 18, 2026.\nhttps://www.chess.com/game/live/168888246668\n\nFan commentary. Not affiliated with or endorsed by xQc or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #shorts",
+      "tags": [
+        "xqc",
+        "chess",
+        "chess puzzle",
+        "checkmate",
+        "chess tactics"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cx3_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-found-this-checkmate-in-18-seconds-beat-him-bc202160.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-found-this-checkmate-in-18-seconds-beat-him-thumbnail-aa2364a6.jpg",
+      "duration_seconds": 33.8,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 4395626,
+      "sha256": "bc202160c6fa31bd784f871bfcb4bc5583e3625529e668a6cc4ee95ecd21f021",
+      "metadata_path": "deliverables/xqc-game-tape-fan-review/xqc-found-this-checkmate-in-18-seconds-beat-him/metadata.md",
+      "ready_at": "2026-12-30T00:19:33Z",
+      "uploader": "ChatGPT"
+    },
+    {
       "id": "snack-shift/the-snacks-make-a-movie",
       "channel": "Snack Shift",
       "handle": "@SnackShiftShorts",
@@ -309,37 +338,6 @@
       "sha256": "783a9b58294ca16b493c16b375a5dda9eb990f6af195f0f32dc1cad52d545525",
       "metadata_path": "deliverables/snack-shift/the-snacks-make-a-movie/metadata.md",
       "ready_at": "2026-12-29T13:10:47Z",
-      "uploader": "ChatGPT"
-    },
-    {
-      "id": "pocket-paws-cinema/two-cats-one-sunbeam",
-      "channel": "Pocket Paws Cinema",
-      "handle": "@PocketPawsCinema",
-      "format": "Short",
-      "title": "Two Cats. ONE Sunbeam. ☀️🐱",
-      "description": "There was only enough sun for one of them.\n\nWatch what the dog does when the sun goes out.\n\nOriginal 3D animation with original music and sound effects.\n\n#cats #funnycats #animation #shorts",
-      "tags": [
-        "cats",
-        "funny cats",
-        "sunbeam",
-        "dog and cat",
-        "cute animals",
-        "3d animation",
-        "pocket paws"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "two-cats-one-sunbeam.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/two-cats-one-sunbeam-66d74d6c.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/two-cats-one-sunbeam-thumbnail-28b7d389.jpg",
-      "duration_seconds": 33.5,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 16929395,
-      "sha256": "66d74d6c55a87f9808735203454e0fd5054e2d5120a9aa17bd89035e62b924a4",
-      "metadata_path": "deliverables/pocket-paws-cinema/two-cats-one-sunbeam/metadata.md",
-      "ready_at": "2026-12-29T09:16:52Z",
       "uploader": "ChatGPT"
     },
     {
@@ -7362,6 +7360,38 @@
       "ready_at": "2026-12-29T09:20:14Z",
       "uploader": "ChatGPT",
       "live_url": "https://youtube.com/shorts/_iCH6Iz8ea4"
+    },
+    {
+      "id": "pocket-paws-cinema/two-cats-one-sunbeam",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "Two Cats. ONE Sunbeam. ☀️🐱",
+      "description": "There was only enough sun for one of them.\n\nWatch what the dog does when the sun goes out.\n\nOriginal 3D animation with original music and sound effects.\n\n#cats #funnycats #animation #shorts",
+      "tags": [
+        "cats",
+        "funny cats",
+        "sunbeam",
+        "dog and cat",
+        "cute animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "two-cats-one-sunbeam.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/two-cats-one-sunbeam-66d74d6c.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/two-cats-one-sunbeam-thumbnail-28b7d389.jpg",
+      "duration_seconds": 33.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 16929395,
+      "sha256": "66d74d6c55a87f9808735203454e0fd5054e2d5120a9aa17bd89035e62b924a4",
+      "metadata_path": "deliverables/pocket-paws-cinema/two-cats-one-sunbeam/metadata.md",
+      "ready_at": "2026-12-29T09:16:52Z",
+      "uploader": "ChatGPT",
+      "live_url": "https://youtube.com/shorts/N7p_RkkdR50"
     }
   ],
   "held": []
