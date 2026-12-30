@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:53:23Z",
+  "updated_at": "2026-12-30T04:53:56Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -3462,35 +3462,6 @@
       "sha256": "47d40ee9f0d29fed27bfb4ed946171e12c7883cfae01fc53c5e551f75165fb8d",
       "metadata_path": "deliverables/reef-riddles/which-crab-is-lying/metadata.md",
       "ready_at": "2026-12-29T09:08:15Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "kitchen-physics/full-glass-melting-ice",
-      "channel": "Kitchen Physics",
-      "handle": "@KitchenPhysicsExperiments",
-      "format": "Short",
-      "title": "The Glass Is Full and the Ice Is Melting 🧊 #Shorts",
-      "description": "The glass is full to the brim, and there's a big piece of ice in it. When the ice melts, does the napkin get wet?\n\nFloating ice pushes aside its own weight in water. When it melts, it turns into that same weight of water, so it fills the space it was already pushing aside. (Temperature can shift the level very slightly.)\n\nAnimated model, not filmed footage. Source: University of Illinois Physics, https://van.physics.illinois.edu/ask/listing/1650\n\nWhat did you guess?\n\n#KitchenPhysics #Science #Physics #Shorts",
-      "tags": [
-        "kitchen physics",
-        "science",
-        "ice",
-        "water",
-        "buoyancy"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "full-glass-melting-ice.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/full-glass-melting-ice-3019c732.mp4",
-      "drive_path": "YouTube Production/Ready to Upload/Kitchen Physics/full-glass-melting-ice.mp4",
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/full-glass-melting-ice-thumbnail-9ca2b8d3.jpg",
-      "duration_seconds": 33.5,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 6614757,
-      "sha256": "3019c7329e61b2c4d36307f4f567ecfafef49e3e7255b3faa95d0a25d46be1d0",
-      "metadata_path": "deliverables/kitchen-physics/full-glass-melting-ice/metadata.md",
-      "ready_at": "2026-12-29T09:11:15Z",
       "uploader": "Claude"
     },
     {
@@ -8254,6 +8225,36 @@
       "ready_at": "2026-12-29T23:03:16Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/JIq6fT3l2Ds"
+    },
+    {
+      "id": "kitchen-physics/full-glass-melting-ice",
+      "channel": "Kitchen Physics",
+      "handle": "@KitchenPhysicsExperiments",
+      "format": "Short",
+      "title": "The Glass Is Full and the Ice Is Melting 🧊 #Shorts",
+      "description": "The glass is full to the brim, and there's a big piece of ice in it. When the ice melts, does the napkin get wet?\n\nFloating ice pushes aside its own weight in water. When it melts, it turns into that same weight of water, so it fills the space it was already pushing aside. (Temperature can shift the level very slightly.)\n\nAnimated model, not filmed footage. Source: University of Illinois Physics, https://van.physics.illinois.edu/ask/listing/1650\n\nWhat did you guess?\n\n#KitchenPhysics #Science #Physics #Shorts",
+      "tags": [
+        "kitchen physics",
+        "science",
+        "ice",
+        "water",
+        "buoyancy"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "full-glass-melting-ice.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/full-glass-melting-ice-3019c732.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Kitchen Physics/full-glass-melting-ice.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/full-glass-melting-ice-thumbnail-9ca2b8d3.jpg",
+      "duration_seconds": 33.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6614757,
+      "sha256": "3019c7329e61b2c4d36307f4f567ecfafef49e3e7255b3faa95d0a25d46be1d0",
+      "metadata_path": "deliverables/kitchen-physics/full-glass-melting-ice/metadata.md",
+      "ready_at": "2026-12-29T09:11:15Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/R6o4oIBnzu0"
     }
   ],
   "held": []
