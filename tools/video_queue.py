@@ -230,7 +230,7 @@ def inspect(path, fmt):
         print(f"Warning: {dur:.0f} s. Ayden asked for at least 30 s where appropriate.", file=sys.stderr)
     if not short and dur > 1800:
         print("Warning: over 30 minutes.", file=sys.stderr)
-    p = run("ffmpeg", "-v", "error", "-xerror", "-i", path, "-f", "null", "-", check=False)
+    p = run("ffmpeg", "-v", "error", "-xerror", "-i", path, "-fps_mode", "passthrough", "-enc_time_base:v", "demux", "-f", "null", "-", check=False)
     if p.returncode or p.stderr.strip():
         raise Stop(f"The MP4 doesn't play cleanly to the end:\n{p.stderr[:800]}")
     p = run("ffmpeg", "-hide_banner", "-i", path, "-vn", "-af", "volumedetect", "-f", "null", "-")
