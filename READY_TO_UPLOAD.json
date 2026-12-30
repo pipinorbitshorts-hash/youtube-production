@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:26:39Z",
+  "updated_at": "2026-12-30T05:26:43Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -3743,36 +3743,6 @@
       "sha256": "c3ad721b2593d56283867c762f4ad68e9c407db5525310d2d2fa482b5dbd0234",
       "metadata_path": "deliverables/stream-after-hours/one-million-players-one-controller/metadata.md",
       "ready_at": "2026-12-30T05:11:06Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "argument-clinic/no-sardine-cake-so-you-hate-food",
-      "channel": "Argument Clinic",
-      "handle": "@ArgumentClinicDebates",
-      "format": "Short",
-      "title": "No Sardine Cake? So You HATE Food!",
-      "description": "Two boxes, and neither one fits. Here is how to spot a false choice before you answer it.\n\nOriginal animated debate with made-up characters.\n\n#logic #debate #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
-      "tags": [
-        "false dilemma",
-        "false choice",
-        "logic",
-        "argument",
-        "critical thinking",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "cake_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/no-sardine-cake-so-you-hate-food-3ed90b29.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/no-sardine-cake-so-you-hate-food-thumbnail-26e60eea.jpg",
-      "duration_seconds": 37.3,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 14850685,
-      "sha256": "3ed90b291dca221dab8cbf66a79a39e362867127a70e33c60dbb503bca7a8ac0",
-      "metadata_path": "deliverables/argument-clinic/no-sardine-cake-so-you-hate-food/metadata.md",
-      "ready_at": "2026-12-29T18:03:55Z",
       "uploader": "Claude"
     },
     {
@@ -8464,6 +8434,37 @@
       "ready_at": "2026-12-29T13:29:20Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/ESirHYztBeQ"
+    },
+    {
+      "id": "argument-clinic/no-sardine-cake-so-you-hate-food",
+      "channel": "Argument Clinic",
+      "handle": "@ArgumentClinicDebates",
+      "format": "Short",
+      "title": "No Sardine Cake? So You HATE Food!",
+      "description": "Two boxes, and neither one fits. Here is how to spot a false choice before you answer it.\n\nOriginal animated debate with made-up characters.\n\n#logic #debate #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "false dilemma",
+        "false choice",
+        "logic",
+        "argument",
+        "critical thinking",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cake_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/no-sardine-cake-so-you-hate-food-3ed90b29.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/no-sardine-cake-so-you-hate-food-thumbnail-26e60eea.jpg",
+      "duration_seconds": 37.3,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14850685,
+      "sha256": "3ed90b291dca221dab8cbf66a79a39e362867127a70e33c60dbb503bca7a8ac0",
+      "metadata_path": "deliverables/argument-clinic/no-sardine-cake-so-you-hate-food/metadata.md",
+      "ready_at": "2026-12-29T18:03:55Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/jFDUvU2icMI"
     }
   ],
   "held": []
