@@ -1,36 +1,7 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T23:58:57Z",
+  "updated_at": "2026-12-30T23:59:06Z",
   "ready": [
-    {
-      "id": "orbit-repair-live/in-this-town-everybody-floats-so-does-the-poop-huss-huss-shorts",
-      "channel": "Orbit Repair Live",
-      "handle": "@OrbitRepairLive",
-      "format": "Short",
-      "title": "In This Town, Everybody Floats. So Does The Poop 💩 huss huss #Shorts",
-      "description": "A space town where everything floats, even that. Then the gravity came back on. An original animated blocky story. Would you dodge or practice standing?\n\n#inthistown #huss #space #story #funny #animation #shorts",
-      "tags": [
-        "inthistown",
-        "huss",
-        "story",
-        "funny",
-        "animation"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "orbit.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/in-this-town-everybody-floats-so-does-the-poop-huss-huss-shorts-bf2be49a.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/in-this-town-everybody-floats-so-does-the-poop-huss-huss-shorts-thumbnail-820712a6.jpg",
-      "duration_seconds": 30.9,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 16642096,
-      "sha256": "bf2be49a96ae79a7350d04fef7903d08f3afc7b54976f470f4f324ab1b7c8392",
-      "metadata_path": "deliverables/orbit-repair-live/in-this-town-everybody-floats-so-does-the-poop-huss-huss-shorts/metadata.md",
-      "ready_at": "2026-12-30T23:58:44Z",
-      "uploader": "Claude"
-    },
     {
       "id": "the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it",
       "channel": "The Context Cut",
@@ -7529,6 +7500,36 @@
       "ready_at": "2026-12-30T23:51:49Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/rr-emdTWJ4M"
+    },
+    {
+      "id": "orbit-repair-live/in-this-town-everybody-floats-so-does-the-poop-huss-huss-shorts",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
+      "format": "Short",
+      "title": "In This Town, Everybody Floats. So Does The Poop 💩 huss huss #Shorts",
+      "description": "A space town where everything floats, even that. Then the gravity came back on. An original animated blocky story. Would you dodge or practice standing?\n\n#inthistown #huss #space #story #funny #animation #shorts",
+      "tags": [
+        "inthistown",
+        "huss",
+        "story",
+        "funny",
+        "animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "orbit.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/in-this-town-everybody-floats-so-does-the-poop-huss-huss-shorts-bf2be49a.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/in-this-town-everybody-floats-so-does-the-poop-huss-huss-shorts-thumbnail-820712a6.jpg",
+      "duration_seconds": 30.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 16642096,
+      "sha256": "bf2be49a96ae79a7350d04fef7903d08f3afc7b54976f470f4f324ab1b7c8392",
+      "metadata_path": "deliverables/orbit-repair-live/in-this-town-everybody-floats-so-does-the-poop-huss-huss-shorts/metadata.md",
+      "ready_at": "2026-12-30T23:58:44Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/BQXEtzAVV4o"
     }
   ],
   "held": [
