@@ -148,7 +148,6 @@ def upload(auth, v):
     return done["id"], done["status"]["privacyStatus"]
 
 
-<<<<<<< Updated upstream
 def reconcile(auth, handle, titles, ready):
     """Mark videos Live in the queue when they are already public on the channel."""
     ids, public = list(titles.values()), set()
@@ -165,7 +164,8 @@ def reconcile(auth, handle, titles, ready):
             print(f"::notice::Already public, marking Live: {v['id']} {link}")
             subprocess.run([sys.executable, str(ROOT / "tools/video_queue.py"), "live", v["title"], link,
                             "--channel", v["channel"]], check=True)
-=======
+
+
 def publish(auth, v):
     new, privacy = upload(auth, v)
     link = f"https://www.youtube.com/{'shorts/' if v['format'] == 'Short' else 'watch?v='}{new}"
@@ -203,7 +203,9 @@ def auto():
             _, actual, playlist = channel(auth)
             if actual != handle:
                 raise Stop(f"the sign-in leads to {actual} instead.")
-            v = pick(mine, existing(auth, playlist), today)
+            titles = existing(auth, playlist)
+            reconcile(auth, handle, titles, {v["id"]: v for v in mine})
+            v = pick([v for v in mine if norm(v["title"]) not in titles], titles, today)
             if v:
                 publish(auth, v)
             else:
@@ -216,7 +218,6 @@ def auto():
                 print(f"::error::{handle}: {e}")
     if failed:
         sys.exit(1)
->>>>>>> Stashed changes
 
 
 def main():
