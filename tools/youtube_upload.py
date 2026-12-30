@@ -280,7 +280,10 @@ def main():
             reconcile(auth, handle, titles, ready)
             for title, new in titles.items():   # "show": part of a title, to read a public video's description
                 if order.get("show") and norm(order["show"]) in title:
-                    x = call(f"{API}/videos?part=snippet&id={new}", headers=auth)["items"][0]["snippet"]
+                    x = call(f"{API}/videos?part=snippet,status,contentDetails&id={new}", headers=auth)["items"][0]
+                    state = {k: x["status"].get(k) for k in ("uploadStatus", "rejectionReason", "privacyStatus")}
+                    note(f"{state} {x['contentDetails'].get('duration')}")
+                    x = x["snippet"]
                     note(f"{x['title']} https://youtu.be/{new}\n{x['description'][:1500]}")
         for vid in ids:
             if ready[vid]["handle"].lower() == handle:
