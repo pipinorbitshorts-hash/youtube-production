@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:03:32Z",
+  "updated_at": "2026-12-30T05:03:40Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -3470,36 +3470,6 @@
       "sha256": "daa40231a887ab7d364b262973cc64d7be8ae44792007dae0fd7637223b1f6c8",
       "metadata_path": "deliverables/reef-riddles/one-fish-is-fake/metadata.md",
       "ready_at": "2026-12-29T09:42:43Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "bend-review/4-parked-cars-which-one-pulls-out",
-      "channel": "Bend Review",
-      "handle": "@BendReviewDashcam",
-      "format": "Short",
-      "title": "4 Parked Cars. Which One Pulls Out?",
-      "description": "Four parked cars. One is already leaving. Which one, and what gave it away?\n\nThis is an original driving simulation, not real dashcam footage.\n\n#driving #roadsafety #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
-      "tags": [
-        "driving",
-        "hazard perception",
-        "parked cars",
-        "road safety",
-        "dashcam simulation",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "parked_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/4-parked-cars-which-one-pulls-out-48d8dad7.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/4-parked-cars-which-one-pulls-out-thumbnail-86a14ba7.jpg",
-      "duration_seconds": 28.6,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 15370457,
-      "sha256": "48d8dad72f63307e950ca56495db6d1c897fe34de97c2f1a83a01895d4c12bc7",
-      "metadata_path": "deliverables/bend-review/4-parked-cars-which-one-pulls-out/metadata.md",
-      "ready_at": "2026-12-29T09:43:52Z",
       "uploader": "Claude"
     },
     {
@@ -8397,6 +8367,37 @@
       "ready_at": "2026-12-30T04:47:23Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/krAckZZb4M0"
+    },
+    {
+      "id": "bend-review/4-parked-cars-which-one-pulls-out",
+      "channel": "Bend Review",
+      "handle": "@BendReviewDashcam",
+      "format": "Short",
+      "title": "4 Parked Cars. Which One Pulls Out?",
+      "description": "Four parked cars. One is already leaving. Which one, and what gave it away?\n\nThis is an original driving simulation, not real dashcam footage.\n\n#driving #roadsafety #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "driving",
+        "hazard perception",
+        "parked cars",
+        "road safety",
+        "dashcam simulation",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "parked_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/4-parked-cars-which-one-pulls-out-48d8dad7.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/4-parked-cars-which-one-pulls-out-thumbnail-86a14ba7.jpg",
+      "duration_seconds": 28.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 15370457,
+      "sha256": "48d8dad72f63307e950ca56495db6d1c897fe34de97c2f1a83a01895d4c12bc7",
+      "metadata_path": "deliverables/bend-review/4-parked-cars-which-one-pulls-out/metadata.md",
+      "ready_at": "2026-12-29T09:43:52Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/QEAqRPnpjmc"
     }
   ],
   "held": []
