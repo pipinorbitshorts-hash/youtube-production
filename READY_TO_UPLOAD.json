@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T14:58:25Z",
+  "updated_at": "2026-12-30T14:58:37Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/the-giant-shadow",
@@ -275,36 +275,6 @@
       "sha256": "c511db0a9354182308925b2135df294e54d5cf44c33b1fa3d8da5942b17399ca",
       "metadata_path": "deliverables/xqc-game-tape-fan-review/checkmate-in-3-xqc-took-a-pawn-instead/metadata.md",
       "ready_at": "2026-12-30T00:20:08Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "snack-shift/this-candle-will-not-go-out",
-      "channel": "Snack Shift",
-      "handle": "@SnackShiftShorts",
-      "format": "Short",
-      "title": "This Candle Will Not Go Out 🕯️🧁 #Shorts",
-      "description": "Make a wish. Then make it again. And again.\n\nOriginal animation, characters, music and sound.",
-      "tags": [
-        "birthday candle",
-        "cupcake",
-        "cartoon",
-        "funny animation",
-        "snacks",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "this-candle-will-not-go-out.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/this-candle-will-not-go-out-862fd324.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/this-candle-will-not-go-out-thumbnail-0781756c.jpg",
-      "duration_seconds": 35.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 13637381,
-      "sha256": "862fd324b192db45c5c346f610a46832b194146f6b0352d76963505cc04686c9",
-      "metadata_path": "deliverables/snack-shift/this-candle-will-not-go-out/metadata.md",
-      "ready_at": "2026-12-29T13:12:24Z",
       "uploader": "Claude"
     },
     {
@@ -8974,6 +8944,37 @@
       "ready_at": "2026-12-29T08:52:17Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/518KXeQ0um0"
+    },
+    {
+      "id": "snack-shift/this-candle-will-not-go-out",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "This Candle Will Not Go Out 🕯️🧁 #Shorts",
+      "description": "Make a wish. Then make it again. And again.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "birthday candle",
+        "cupcake",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "this-candle-will-not-go-out.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/this-candle-will-not-go-out-862fd324.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/this-candle-will-not-go-out-thumbnail-0781756c.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 13637381,
+      "sha256": "862fd324b192db45c5c346f610a46832b194146f6b0352d76963505cc04686c9",
+      "metadata_path": "deliverables/snack-shift/this-candle-will-not-go-out/metadata.md",
+      "ready_at": "2026-12-29T13:12:24Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/-gmVK1-egOM"
     }
   ],
   "held": []
