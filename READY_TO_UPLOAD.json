@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:42:00Z",
+  "updated_at": "2026-12-30T04:42:05Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -3199,35 +3199,6 @@
       "metadata_path": "deliverables/reaction-room-shorts/the-ball-rolls-uphill-magnets-or-camera/metadata.md",
       "ready_at": "2026-12-29T09:03:45Z",
       "uploader": "ChatGPT"
-    },
-    {
-      "id": "the-minute-brief/this-star-is-stealing-a-planets-air",
-      "channel": "The Minute Brief",
-      "handle": "@TheMinuteBriefShorts",
-      "format": "Short",
-      "title": "This Star Is Stealing a Planet's Air",
-      "description": "Hubble saw a planet's atmosphere flowing toward its star instead of being blown away. The best explanation so far is magnetic. Planet: DS Tucanae A b, about 140 light-years away.\n\nSources:\nNASA: https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/\n\nOriginal illustrations, not to scale. Narration is a synthetic voice.\n#hubble #space #astronomy",
-      "tags": [
-        "hubble",
-        "exoplanet",
-        "nasa",
-        "space",
-        "astronomy"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "hubble_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/this-star-is-stealing-a-planets-air-df5cc372.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/this-star-is-stealing-a-planets-air-thumbnail-9f78f8b1.jpg",
-      "duration_seconds": 39.2,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 14091467,
-      "sha256": "df5cc3729eadc59a6bcb5591604fffd781369f8738371dc37c8f9cf606b2bb7e",
-      "metadata_path": "deliverables/the-minute-brief/this-star-is-stealing-a-planets-air/metadata.md",
-      "ready_at": "2026-12-29T09:04:15Z",
-      "uploader": "Claude"
     },
     {
       "id": "finance-stream-desk/gas-fell-8-6-why-is-it-still-up-22",
@@ -8009,6 +7980,36 @@
       "note": "Facts as of Dec 28, 2026. Best uploaded before NASA finishes the tanking test.",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/GipOhxfddNg"
+    },
+    {
+      "id": "the-minute-brief/this-star-is-stealing-a-planets-air",
+      "channel": "The Minute Brief",
+      "handle": "@TheMinuteBriefShorts",
+      "format": "Short",
+      "title": "This Star Is Stealing a Planet's Air",
+      "description": "Hubble saw a planet's atmosphere flowing toward its star instead of being blown away. The best explanation so far is magnetic. Planet: DS Tucanae A b, about 140 light-years away.\n\nSources:\nNASA: https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/\n\nOriginal illustrations, not to scale. Narration is a synthetic voice.\n#hubble #space #astronomy",
+      "tags": [
+        "hubble",
+        "exoplanet",
+        "nasa",
+        "space",
+        "astronomy"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "hubble_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/this-star-is-stealing-a-planets-air-df5cc372.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/this-star-is-stealing-a-planets-air-thumbnail-9f78f8b1.jpg",
+      "duration_seconds": 39.2,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14091467,
+      "sha256": "df5cc3729eadc59a6bcb5591604fffd781369f8738371dc37c8f9cf606b2bb7e",
+      "metadata_path": "deliverables/the-minute-brief/this-star-is-stealing-a-planets-air/metadata.md",
+      "ready_at": "2026-12-29T09:04:15Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/ruox2rk8QVM"
     }
   ],
   "held": []
