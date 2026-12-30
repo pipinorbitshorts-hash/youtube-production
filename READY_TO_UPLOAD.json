@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:27:20Z",
+  "updated_at": "2026-12-30T05:27:24Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -3568,37 +3568,6 @@
       "sha256": "7570184366a76133350e4af987ba3d139f5ee46b52d66fdc4745ccbdd2a63fbd",
       "metadata_path": "deliverables/stream-after-hours/every-time-twitchs-live-viewer-record-broke-245-000-to-7-7-million/metadata.md",
       "ready_at": "2026-12-30T05:11:45Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "bend-review/your-light-is-green-dont-go-yet",
-      "channel": "Bend Review",
-      "handle": "@BendReviewDashcam",
-      "format": "Short",
-      "title": "Your Light Is GREEN. Don't Go Yet.",
-      "description": "Same green light, but the truck beside you is not moving. What does its driver know that you do not?\n\nThis is an original driving simulation, not real dashcam footage. Nobody is hurt.\n\n#driving #roadsafety #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
-      "tags": [
-        "hazard perception",
-        "driving",
-        "crosswalk",
-        "road safety",
-        "defensive driving",
-        "simulation",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "green_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/your-light-is-green-dont-go-yet-65ae5955.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/your-light-is-green-dont-go-yet-thumbnail-1b94bbb5.jpg",
-      "duration_seconds": 29.4,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 14877640,
-      "sha256": "65ae59559a3ac1db863abbef38d5b1932730cbb74b150ad277a5e4ff0c8d25e6",
-      "metadata_path": "deliverables/bend-review/your-light-is-green-dont-go-yet/metadata.md",
-      "ready_at": "2026-12-29T18:10:52Z",
       "uploader": "Claude"
     },
     {
@@ -8475,6 +8444,38 @@
       "ready_at": "2026-12-29T13:17:24Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/KY46g2wX66E"
+    },
+    {
+      "id": "bend-review/your-light-is-green-dont-go-yet",
+      "channel": "Bend Review",
+      "handle": "@BendReviewDashcam",
+      "format": "Short",
+      "title": "Your Light Is GREEN. Don't Go Yet.",
+      "description": "Same green light, but the truck beside you is not moving. What does its driver know that you do not?\n\nThis is an original driving simulation, not real dashcam footage. Nobody is hurt.\n\n#driving #roadsafety #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "hazard perception",
+        "driving",
+        "crosswalk",
+        "road safety",
+        "defensive driving",
+        "simulation",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "green_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/your-light-is-green-dont-go-yet-65ae5955.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/your-light-is-green-dont-go-yet-thumbnail-1b94bbb5.jpg",
+      "duration_seconds": 29.4,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14877640,
+      "sha256": "65ae59559a3ac1db863abbef38d5b1932730cbb74b150ad277a5e4ff0c8d25e6",
+      "metadata_path": "deliverables/bend-review/your-light-is-green-dont-go-yet/metadata.md",
+      "ready_at": "2026-12-29T18:10:52Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/A6uvIhVTfj8"
     }
   ],
   "held": []
