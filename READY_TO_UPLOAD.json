@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:26:54Z",
+  "updated_at": "2026-12-30T05:26:58Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -3501,36 +3501,6 @@
       "sha256": "b0b3efaddc8d3b7829a98308e6affbe651ffc8a9d38e751593111755489c3a1c",
       "metadata_path": "deliverables/reef-riddles/hermit-crab-needs-a-bigger-shell/metadata.md",
       "ready_at": "2026-12-29T09:44:40Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "vertical-replay/which-way-does-the-last-gear-spin",
-      "channel": "Vertical Replay",
-      "handle": "@VerticalReplayPuzzles",
-      "format": "Short",
-      "title": "Which Way Does the LAST Gear Spin?",
-      "description": "The crank turns. Which way does the last gear go? Lock in your answer before the timer ends.\n\nOriginal animated puzzle.\n\n#puzzle #brainteaser #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
-      "tags": [
-        "gear puzzle",
-        "brain teaser",
-        "puzzle",
-        "logic",
-        "mechanical puzzle",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "gears_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/which-way-does-the-last-gear-spin-a8671766.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/which-way-does-the-last-gear-spin-thumbnail-207a26ef.jpg",
-      "duration_seconds": 33.1,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 20955131,
-      "sha256": "a8671766bd37d44a6af0b95966db3b6e59eea1150ed87a2d05183287664cf526",
-      "metadata_path": "deliverables/vertical-replay/which-way-does-the-last-gear-spin/metadata.md",
-      "ready_at": "2026-12-29T13:04:27Z",
       "uploader": "Claude"
     },
     {
@@ -8468,6 +8438,37 @@
       "ready_at": "2026-12-29T08:48:50Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/a8FiPqV6qTo"
+    },
+    {
+      "id": "vertical-replay/which-way-does-the-last-gear-spin",
+      "channel": "Vertical Replay",
+      "handle": "@VerticalReplayPuzzles",
+      "format": "Short",
+      "title": "Which Way Does the LAST Gear Spin?",
+      "description": "The crank turns. Which way does the last gear go? Lock in your answer before the timer ends.\n\nOriginal animated puzzle.\n\n#puzzle #brainteaser #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "gear puzzle",
+        "brain teaser",
+        "puzzle",
+        "logic",
+        "mechanical puzzle",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "gears_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/which-way-does-the-last-gear-spin-a8671766.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/which-way-does-the-last-gear-spin-thumbnail-207a26ef.jpg",
+      "duration_seconds": 33.1,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 20955131,
+      "sha256": "a8671766bd37d44a6af0b95966db3b6e59eea1150ed87a2d05183287664cf526",
+      "metadata_path": "deliverables/vertical-replay/which-way-does-the-last-gear-spin/metadata.md",
+      "ready_at": "2026-12-29T13:04:27Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/sldEjPJ3aUg"
     }
   ],
   "held": []
