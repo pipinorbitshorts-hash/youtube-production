@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:53:11Z",
+  "updated_at": "2026-12-30T04:53:15Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -3316,7 +3316,7 @@
       "sha256": "497fbc4199e054c057f31dd87b357881f710e146a769e01c103fe00b6672c147",
       "metadata_path": "deliverables/the-context-cut/the-chat-message-that-explains-hasans-outburst/metadata.md",
       "ready_at": "2026-12-29T08:48:28Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "finance-stream-desk/gas-fell-8-6-why-is-it-still-up-22",
@@ -3976,7 +3976,7 @@
       "sha256": "37fb1f3c1f7a56babdfa074846aa7b35b25df682036d70281ec33b9056e50cce",
       "metadata_path": "deliverables/the-context-cut/435-000-people-watched-this-stream-the-number-is-missing-something/metadata.md",
       "ready_at": "2026-12-29T13:10:33Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "reef-riddles/count-the-crabs",
