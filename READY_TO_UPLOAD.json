@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T01:55:47Z",
+  "updated_at": "2026-12-30T01:55:56Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -3794,39 +3794,6 @@
       "uploader": "ChatGPT"
     },
     {
-      "id": "pip-in-orbit/pip-and-the-falling-station",
-      "channel": "Pip in Orbit",
-      "handle": "@pipinorbiit",
-      "format": "Long",
-      "title": "Don't Let Go of the Rope! A Space Station Rescue / Pip in Orbit Full Adventure",
-      "description": "A weather station is falling out of the sky with two crew on board. The nearest rescue pilot is Pip, whose only rescue so far was a sock.\n\nFifty-eight minutes, one very long rope, and one rule: never, ever let go of it. A full Pip in Orbit adventure in five stages, from the Rock Garden to the clouds of Big Blue.\n\nListen for the three long notes and one short one. They matter.\n\nChapters\n0:00 The rope\n0:18 Toast, sock, big blue planet\n1:15 Mayday\n2:17 Stage 1: The Rock Garden\n3:59 Stage 2: Catch a Spinning Station\n5:42 Stage 3: Lights Out\n8:12 Stage 4: The Passenger Nobody Counted\n10:35 Stage 5: The Long Way Down\n13:49 The softest orbit\n\nWho should Pip rescue next?\n\nStory, animation and music are original. Character voices are computer generated.\n\n#PipInOrbit #Animation #Space",
-      "tags": [
-        "pip in orbit",
-        "space adventure",
-        "rescue mission",
-        "animation",
-        "animated story",
-        "robot",
-        "space whale",
-        "space station",
-        "full episode"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "pip-and-the-falling-station.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-and-the-falling-station-d3ff00bf.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-and-the-falling-station-thumbnail-6f40b6c5.jpg",
-      "duration_seconds": 922.3,
-      "width": 1920,
-      "height": 1080,
-      "size_bytes": 91454307,
-      "sha256": "d3ff00bf441529e2205305d1cc86ce3207bcba11439b9f8dde0d65de43b4c12c",
-      "metadata_path": "deliverables/pip-in-orbit/pip-and-the-falling-station/metadata.md",
-      "ready_at": "2026-12-29T13:24:15Z",
-      "uploader": "Claude"
-    },
-    {
       "id": "pip-in-orbit/pip-runs-the-lighthouse",
       "channel": "Pip in Orbit",
       "handle": "@pipinorbiit",
@@ -7489,6 +7456,40 @@
       "ready_at": "2026-12-29T08:57:52Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/mot8CLKzJGU"
+    },
+    {
+      "id": "pip-in-orbit/pip-and-the-falling-station",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Long",
+      "title": "Don't Let Go of the Rope! A Space Station Rescue / Pip in Orbit Full Adventure",
+      "description": "A weather station is falling out of the sky with two crew on board. The nearest rescue pilot is Pip, whose only rescue so far was a sock.\n\nFifty-eight minutes, one very long rope, and one rule: never, ever let go of it. A full Pip in Orbit adventure in five stages, from the Rock Garden to the clouds of Big Blue.\n\nListen for the three long notes and one short one. They matter.\n\nChapters\n0:00 The rope\n0:18 Toast, sock, big blue planet\n1:15 Mayday\n2:17 Stage 1: The Rock Garden\n3:59 Stage 2: Catch a Spinning Station\n5:42 Stage 3: Lights Out\n8:12 Stage 4: The Passenger Nobody Counted\n10:35 Stage 5: The Long Way Down\n13:49 The softest orbit\n\nWho should Pip rescue next?\n\nStory, animation and music are original. Character voices are computer generated.\n\n#PipInOrbit #Animation #Space",
+      "tags": [
+        "pip in orbit",
+        "space adventure",
+        "rescue mission",
+        "animation",
+        "animated story",
+        "robot",
+        "space whale",
+        "space station",
+        "full episode"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-and-the-falling-station.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-and-the-falling-station-d3ff00bf.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-and-the-falling-station-thumbnail-6f40b6c5.jpg",
+      "duration_seconds": 922.3,
+      "width": 1920,
+      "height": 1080,
+      "size_bytes": 91454307,
+      "sha256": "d3ff00bf441529e2205305d1cc86ce3207bcba11439b9f8dde0d65de43b4c12c",
+      "metadata_path": "deliverables/pip-in-orbit/pip-and-the-falling-station/metadata.md",
+      "ready_at": "2026-12-29T13:24:15Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/watch?v=mXhJxhigB7k"
     }
   ],
   "held": []
