@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:02:59Z",
+  "updated_at": "2026-12-30T05:03:01Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/something-under-the-rug",
@@ -311,6 +311,37 @@
       "sha256": "69dbda3897e78942b101df0bf13fcbd0c1a6a5ee7df29ceb6f4c9a6ab169350d",
       "metadata_path": "deliverables/pocket-paws-cinema/stick-does-not-fit-through-the-door/metadata.md",
       "ready_at": "2026-12-29T18:35:30Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "pocket-paws-cinema/whose-footprints-are-these",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "WHOSE Muddy Footprints Are These?! 👣🐶",
+      "description": "Muddy footprints across the clean floor. First small. Then bigger. Then up the wall.\n\nDog and cat follow them all the way to the biscuits.\n\nOriginal 3D animation with original music and sound effects.\n\n#mystery #dog #cat #animation #shorts",
+      "tags": [
+        "footprints",
+        "mystery",
+        "dog",
+        "cat",
+        "cute animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "whose-footprints-are-these.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/whose-footprints-are-these-a0d2c642.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/whose-footprints-are-these-thumbnail-4961c3a2.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 9323566,
+      "sha256": "a0d2c642e4d106c8302cc7ad651d8d2a9b9f9f9d38bf55f6ea292399259d4946",
+      "metadata_path": "deliverables/pocket-paws-cinema/whose-footprints-are-these/metadata.md",
+      "ready_at": "2026-12-30T05:03:00Z",
       "uploader": "Claude"
     },
     {
