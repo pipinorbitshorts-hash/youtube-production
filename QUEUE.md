@@ -289,6 +289,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pull the Tablecloth: Slow or Fast? | Kitchen Physics | Short | Claude | In production | | Animated, not rendered. Paused to save credits. |
 | They're Replacing the Microwave! | Snack Shift | Long, 15+ min | Open | Idea | | Paused. Outline: deliverables/snack-shift/long-video-engine/next-story.md |
 | Checkmate in One, and xQc Missed It | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
+| 3 Legal Moves. 2 Lose a Rook. Which One Did xQc Play? | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
 
 ### Statuses
 
