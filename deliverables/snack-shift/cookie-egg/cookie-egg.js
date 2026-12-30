@@ -26,7 +26,7 @@ for(const t of[17.8,18.6])S.sfx(t,'squeak',.7);chick.hop(18.0,18.5,null,{h:.3}).
 // chick notices the cookie crumbs
 chick.hop(20.4,21.0,[.0,0,.4],{h:.35}).hop(21.4,22.0,[.0,0,.1],{h:.35});ck.feel(22.2,'happy');S.sfx(22.6,'drum',.6).sfx(23.2,'drum',.7);
 chick.hop(23.6,24.1,[.0,.6,-.1],{h:.6}).hop(24.2,24.5,[.0,.45,-.1],{h:.1});ck.feel(23.9,'shock').pose(23.9,'panic').emote(24,'!');S.sfx(24.1,'snap',.9).shake(24.1,.08,.3);
-ck.run(24.8,26,[-2.0,0,.6]).run(26.1,27.4,[2.0,0,.4]).run(27.5,28.8,[-.1,.0,.3]);chick.hop(25,25.5,[-.9,0,.9],{h:.6}).hop(25.9,26.4,[-.2,0,1.0],{h:.6}).hop(26.8,27.3,[.9,0,.9],{h:.6}).hop(27.8,28.3,[.5,0,.9],{h:.6});
+ck.run(24.8,26,[-.75,0,1.5]).run(26.1,27.4,[.75,0,1.5]).run(27.5,28.8,[-.1,.0,.5]);chick.hop(25,25.5,[-.1,0,1.7],{h:.6}).hop(25.9,26.4,[-.7,0,1.7],{h:.6}).hop(26.8,27.3,[.0,0,1.7],{h:.6}).hop(27.8,28.3,[.5,0,1.3],{h:.6});
 for(const t of[25,25.9,26.8,27.8])S.sfx(t,'squeak',.5);
 // now the cookie will not get down
 ck.hop(29,29.6,[0,.9,-.5],{h:1.0}).pose(29.6,'hold').feel(29.7,'angry').look(29.7,'cam');chick.hop(29.2,29.8,[0,0,.8],{h:.4}).hop(30,30.5,null,{h:.3});lemon.feel(29,'neutral').look(29,ck).pose(29.8,'reach');donut.feel(29,'neutral').look(29,ck).pose(29.8,'reach');S.sfx(30,'ding',.5);

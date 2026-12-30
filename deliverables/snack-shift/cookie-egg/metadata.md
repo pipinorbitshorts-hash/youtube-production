@@ -5,7 +5,7 @@
 - Format: Short, 1080x1920
 - Duration: 31.0 seconds
 - File name: cookie-egg.mp4
-- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-egg-18d37800.mp4
+- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-egg-842bafc9.mp4
 - Thumbnail: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-egg-thumbnail-f69b31af.jpg
 - Tags: snacks, cookie, animation, funny
 
