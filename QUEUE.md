@@ -347,7 +347,7 @@ Every channel stays listed, even with no video in progress.
 | Reef Riddles | `@ReefRiddlesShorts` | Open | To confirm |
 | Orbit Repair Live | `@OrbitRepairLive` | Open | To confirm |
 | Odd Scene Studio | `@OddSceneStudioShorts` | Open | To confirm |
-| Pocket Paws Cinema | `@PocketPawsCinema` | Open | To confirm |
+| Pocket Paws Cinema | `@PocketPawsCinema` | Open, uploaded by Claude | To confirm |
 | Bend Review | `@BendReviewDashcam` | Open | To confirm |
 | The Minute Brief | `@TheMinuteBriefShorts` | Open | To confirm |
 | Finance Stream Desk | `@FinanceStreamDesk` | **Paused by Ayden** | To confirm |
