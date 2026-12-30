@@ -366,7 +366,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 3. Open the MP4 and check playback, captions, audio sync and the ending. Shorts are vertical and long videos are horizontal, with original or cleared media and audio.
 4. Run the tool's `ready` command, which checks the MP4, stores a copy for the uploader and sets the row to `Ready to upload`.
 
-Claude makes and uploads the videos on every channel. The uploader sets each one to `Live` and adds the link. ChatGPT doesn't make or upload videos.
+Claude makes the videos for Snack Shift, Pip in Orbit and Pocket Paws Cinema, and ChatGPT makes videos for the other channels. The GitHub uploader posts both and sets each one to `Live` with its link. [HANDOFF.md](HANDOFF.md) has the steps.
 
 ## Channels
 
