@@ -224,8 +224,8 @@ def inspect(path, fmt):
     short = fmt.lower().startswith("short")
     if short and not (h > w and dur <= 180):
         raise Stop(f"A Short must be vertical and at most 180 s. This is {w}x{h}, {dur:.0f} s.")
-    if not short and not (w > h and dur >= 900):
-        raise Stop(f"A long video must be horizontal and at least 15 minutes. This is {w}x{h}, {dur / 60:.1f} min.")
+    if not short and not (w > h and dur >= 880):
+        raise Stop(f"A long video must be horizontal and at least 14:40 (15 minutes is the most some channels can post). This is {w}x{h}, {dur / 60:.1f} min.")
     if short and dur < 30:
         print(f"Warning: {dur:.0f} s. Ayden asked for at least 30 s where appropriate.", file=sys.stderr)
     if not short and dur > 1800:
