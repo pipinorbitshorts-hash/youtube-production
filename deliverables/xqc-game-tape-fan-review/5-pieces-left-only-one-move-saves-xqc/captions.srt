@@ -1,0 +1,71 @@
+1
+00:00:00,120 --> 00:00:02,600
+Five pieces left. One move saves this
+
+2
+00:00:02,600 --> 00:00:05,299
+game, and xQc has 30 seconds.
+
+3
+00:00:05,599 --> 00:00:07,839
+He's White. Black has one pawn, and
+
+4
+00:00:07,839 --> 00:00:09,578
+it only needs three more steps.
+
+5
+00:00:09,828 --> 00:00:10,676
+What do you play?
+
+6
+00:00:13,776 --> 00:00:15,936
+xQc lined his rook up with the
+
+7
+00:00:15,936 --> 00:00:17,494
+pawn. It looks clever.
+
+8
+00:00:17,944 --> 00:00:20,024
+But Black checks, the king gets pushed
+
+9
+00:00:20,024 --> 00:00:22,264
+around, and the pawn just keeps walking.
+
+10
+00:00:22,264 --> 00:00:23,945
+New queen. He's lost.
+
+11
+00:00:24,545 --> 00:00:26,945
+Rewind. The move was with the king.
+
+12
+00:00:26,945 --> 00:00:28,296
+One step, to e2.
+
+13
+00:00:28,746 --> 00:00:30,666
+If Black checks now, the king drops
+
+14
+00:00:30,666 --> 00:00:32,746
+to f1. That's the exact square the
+
+15
+00:00:32,746 --> 00:00:33,615
+pawn needs.
+
+16
+00:00:34,115 --> 00:00:36,115
+The computer calls that a draw. Every
+
+17
+00:00:36,115 --> 00:00:37,210
+other move loses.
+
+18
+00:00:37,560 --> 00:00:39,263
+King first. Then the rook.
