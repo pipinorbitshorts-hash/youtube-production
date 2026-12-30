@@ -15,7 +15,12 @@ ROOT = Path(__file__).resolve().parent.parent
 API = "https://www.googleapis.com/youtube/v3"
 UPLOAD = "https://www.googleapis.com/upload/youtube/v3"
 MAX_PER_RUN = 5
-NAMES = ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")
+# Handle -> names of its secrets: client ID, client secret, refresh token.
+# A channel on the second Google account uses YT_CLIENT_ID_2 and YT_CLIENT_SECRET_2.
+CHANNELS = {
+    "@pipinorbiit": ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"),
+    "@snackshiftshorts": ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN_SNACK_SHIFT"),
+}
 
 
 class Stop(Exception):
@@ -41,16 +46,13 @@ def norm(title):
     return re.sub(r"[^a-z0-9]+", "", re.sub(r"#\w+", "", title.lower().replace("\u2019", "'")))
 
 
-def sign_in():
-    env = [os.environ.get(k, "").strip() for k in NAMES]
+def sign_in(names):
+    env = [os.environ.get(k, "").strip() for k in names]
     if not all(env):
-        missing = [k for k, v in zip(NAMES, env) if not v]
-        if len(missing) < 3:
-            raise Stop("Missing secret: " + ", ".join(missing))
-        return None
+        raise Stop("Missing secret: " + ", ".join(k for k, v in zip(names, env) if not v))
     # Says only which secret has the wrong shape and how, never what it holds.
     wrong = []
-    for name, value, start, rest in zip(NAMES, env, ("", "GOCSPX-", "1//"),
+    for name, value, start, rest in zip(names, env, ("", "GOCSPX-", "1//"),
                                         (r"[\w-]+\.apps\.googleusercontent\.com", r"[\w-]{20,40}", r"[\w-]+")):
         if not value.startswith(start):
             wrong.append(f"{name} should start with {start}")
@@ -123,21 +125,30 @@ def main():
     ids = json.loads((ROOT / "UPLOAD_NOW.json").read_text())["ids"]
     if len(ids) > MAX_PER_RUN or len(set(ids)) != len(ids):
         raise Stop(f"List at most {MAX_PER_RUN} different videos.")
-    auth = sign_in()
-    if auth is None:
-        if ids:
-            raise Stop("The YouTube secrets aren't set yet.")
-        print("::notice::The YouTube secrets aren't set yet. Nothing was uploaded.")
-        return
-    name, handle, playlist = channel(auth)
-    titles = existing(auth, playlist)
-    print(f"::notice::Signed in to {name} ({handle}), {len(titles)} videos on it.")
     ready = {v["id"]: v for v in json.loads((ROOT / "READY_TO_UPLOAD.json").read_text())["ready"]}
     for vid in ids:
-        check(ready.get(vid), vid, handle, titles)
+        if vid not in ready:
+            raise Stop(f"{vid} isn't waiting in READY_TO_UPLOAD.json.")
+    wanted = list(dict.fromkeys(ready[vid]["handle"].lower() for vid in ids))
+    if not ids:   # only test the sign-ins that have been set up
+        wanted = [h for h, names in CHANNELS.items() if os.environ.get(names[2], "").strip()]
+    auths = {}
+    for handle in wanted:
+        if handle not in CHANNELS:
+            raise Stop(f"No sign-in is set up for {handle}.")
+        auth = sign_in(CHANNELS[handle])
+        name, actual, playlist = channel(auth)
+        print(f"::notice::Signed in to {name} ({actual}).")
+        if actual != handle:
+            raise Stop(f"The sign-in for {handle} leads to {actual} instead.")
+        auths[handle] = auth
+        titles = existing(auth, playlist)
+        for vid in ids:
+            if ready[vid]["handle"].lower() == handle:
+                check(ready[vid], vid, handle, titles)
     for vid in ids:
         v = ready[vid]
-        new, privacy = upload(auth, v)
+        new, privacy = upload(auths[v["handle"].lower()], v)
         link = f"https://www.youtube.com/{'shorts/' if v['format'] == 'Short' else 'watch?v='}{new}"
         print(f"::notice::Uploaded {vid}: {link} ({privacy})")
         if privacy != "public":
