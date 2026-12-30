@@ -3,9 +3,9 @@
 
 - Channel: Stream After Hours (`@StreamAfterHoursRecaps`)
 - Format: Long, 1920x1080
-- Duration: 901.8 seconds
-- File name: record_final.mp4
-- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/every-time-twitchs-live-viewer-record-broke-245-000-to-7-7-million-38c63a70.mp4
+- Duration: 894.0 seconds
+- File name: every-time-twitchs-live-viewer-record-broke-245-000-to-7-7-million.mp4
+- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/every-time-twitchs-live-viewer-record-broke-245-000-to-7-7-million-75701843.mp4
 - Thumbnail: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/every-time-twitchs-live-viewer-record-broke-245-000-to-7-7-million-thumbnail-40f81dd1.jpg
 - Tags: twitch, viewer record, ibai, la velada, ninja, drake, thegrefg, tyler1, faker, dr disrespect, streaming, documentary
 
@@ -15,17 +15,17 @@ A champion, a banned player, a rapper and a boxing night between friends. This i
 
 Chapters:
 0:00 The number
-0:49 One second
-1:47 The champion (Faker)
-2:54 The banned player (Tyler1)
-4:10 The argument (Dr Disrespect)
-5:44 Two crowds (Ninja and Drake)
-7:01 On purpose (Ninja Vegas)
-8:21 One door (Fortnite)
-9:24 The wait (TheGrefg)
-10:33 The evening (Ibai)
-11:54 The number shrinks
-13:25 What it measures
+0:48 One second
+1:46 The champion (Faker)
+2:52 The banned player (Tyler1)
+4:07 The argument (Dr Disrespect)
+5:41 Two crowds (Ninja and Drake)
+6:57 On purpose (Ninja Vegas)
+8:16 One door (Fortnite)
+9:19 The wait (TheGrefg)
+10:27 The evening (Ibai)
+11:47 The number shrinks
+13:18 What it measures
 
 Sources:
 Tubefilter and PC Gamer, February 2017 (Faker's first stream)
