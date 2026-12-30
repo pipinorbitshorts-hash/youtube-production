@@ -135,6 +135,8 @@ def reconcile(q, data):
         for r in q.rows:
             if f"({v['metadata_path']})" in r["Notes"] or (
                     norm(r["Video"]) == norm(v["title"]) and r["Channel"] == v["channel"]):
+                if "claude uploads this one" in r["Notes"].lower():
+                    v["uploader"] = "Claude"
                 link = re.search(r"https?://[^\s)>|]+", r["Live link"])
                 if r["Status"] == "Live" and link:
                     data["ready"].remove(v)
