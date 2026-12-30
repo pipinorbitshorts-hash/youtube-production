@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T02:32:05Z",
+  "updated_at": "2026-12-30T02:32:20Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -214,6 +214,37 @@
       "metadata_path": "deliverables/pip-in-orbit/pip-ordered-a-planet-by-mail/metadata.md",
       "ready_at": "2026-12-29T13:41:37Z",
       "uploader": "Claude"
+    },
+    {
+      "id": "snack-shift/three-slides-one-trap",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "3 Slides. 1 Is a TRAP. 🛝🍩 #Shorts",
+      "description": "Three slides. One of them is a trap. Cookie and Gummy pick first.\n\nDonut gets what is left, and it is not what anyone expected.\n\nOriginal 3D animation with original music and sound effects.\n\n#snacks #slide #funny #animation #shorts",
+      "tags": [
+        "slide",
+        "choose one",
+        "trap",
+        "snacks",
+        "funny animation",
+        "3d animation",
+        "snack shift"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "three-slides-one-trap.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/three-slides-one-trap-2f72b099.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/three-slides-one-trap-thumbnail-bca3a1d0.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11420290,
+      "sha256": "2f72b09904fe5ada90766d795550ee09df6497a88905eaffbb3e6cc9de4720b2",
+      "metadata_path": "deliverables/snack-shift/three-slides-one-trap/metadata.md",
+      "ready_at": "2026-12-30T02:32:19Z",
+      "uploader": "ChatGPT"
     },
     {
       "id": "pip-in-orbit/moon-light-switch",
