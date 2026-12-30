@@ -321,6 +321,9 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Two Checks. One Wins a Bishop. xQc Played the Other. | xQc Game Tape Fan Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/two-checks-one-wins-a-bishop-xqc-played-the-other-01c46bfb.mp4), [details](deliverables/xqc-game-tape-fan-review/two-checks-one-wins-a-bishop-xqc-played-the-other/metadata.md) |
 | xQc Trapped a Queen on Move 7. Can You Find the Move? | xQc Game Tape Fan Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-trapped-a-queen-on-move-7-can-you-find-the-move-e21546f5.mp4), [details](deliverables/xqc-game-tape-fan-review/xqc-trapped-a-queen-on-move-7-can-you-find-the-move/metadata.md) |
 | Checkmate in 3. This Time xQc Found It. | xQc Game Tape Fan Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/checkmate-in-3-this-time-xqc-found-it-e676fc61.mp4), [details](deliverables/xqc-game-tape-fan-review/checkmate-in-3-this-time-xqc-found-it/metadata.md) |
+| One Straight Cut. What Shape Is Inside? | Vertical Replay | Short | Claude | Claimed | | |
+| Something in This Room Is Changing Right Now | Reaction Room Shorts | Short | Claude | Claimed | | |
+| 3 Dangers on This Street. You Get 5 Seconds. | Bend Review | Short | Claude | Claimed | | |
 
 ### Statuses
 
