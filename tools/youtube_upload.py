@@ -26,7 +26,7 @@ LONG = 15 * 60   # seconds; YouTube removes longer videos from channels without 
 # Videos that must not go up before a date, because they are close to another one.
 NOT_BEFORE = {"pip-in-orbit/pip-planet-kit": "2027-01-04"}
 # Videos to hold back until someone has checked something about them.
-HOLD = {"xqc-game-tape-fan-review/xqc-lost-this-chess-game-in-6-moves-can-you-save-it"}  # same game as an older Short?
+HOLD = set()
 # Videos that are out of date after a day (Denver time).
 NOT_AFTER = {"the-minute-brief/how-a-bill-becomes-law-with-no-signature": "2026-12-31"}
 APP = ("YT_APP_ID", "YT_APP_SECRET")
