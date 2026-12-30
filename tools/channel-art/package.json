@@ -1,0 +1,16 @@
+{
+ "name": "channel-art",
+ "private": true,
+ "dependencies": {
+  "@fontsource/alfa-slab-one": "^6.0.1",
+  "@fontsource/archivo-black": "^6.0.0",
+  "@fontsource/barlow-condensed": "^6.0.1",
+  "@fontsource/bungee": "^6.0.1",
+  "@fontsource/chakra-petch": "^6.0.1",
+  "@fontsource/fredoka": "^6.0.0",
+  "@fontsource/lilita-one": "^6.0.0",
+  "esbuild": "^0.28.2",
+  "playwright-core": "^1.66.1",
+  "three": "^0.188.0"
+ }
+}
