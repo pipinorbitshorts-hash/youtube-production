@@ -8,7 +8,7 @@ Shared by Ayden, ChatGPT and Claude. The version on `main` is the one that count
 2. Add a row with your name as owner and the status `Claimed`, and commit it to `main`.
 3. Start work only after that commit is on `main`. If someone else changed the file first, get the new version and check again.
 
-Claude's threads must make every change with `tools/video_queue.py`, which keeps simultaneous updates from overwriting each other. [HANDOFF.md](HANDOFF.md) explains it, and how ChatGPT makes and uploads its own Shorts. [READY_TO_UPLOAD.json](READY_TO_UPLOAD.json) lists the finished videos that Claude uploads.
+Claude's threads must make every change with `tools/video_queue.py`, which keeps simultaneous updates from overwriting each other. [HANDOFF.md](HANDOFF.md) explains it, and what ChatGPT does. [READY_TO_UPLOAD.json](READY_TO_UPLOAD.json) lists the finished videos that Claude uploads.
 
 Only change rows you own, unless Ayden or the owner hands one to you. To hand a video over, change the owner and say what is left to do in the notes.
 
@@ -358,7 +358,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 3. Open the MP4 and check playback, captions, audio sync and the ending. Shorts are vertical and long videos are horizontal, with original or cleared media and audio.
 4. Run the tool's `ready` command, which checks the MP4, stores a copy for the uploader and sets the row to `Ready to upload`.
 
-Claude uploads every video in `READY_TO_UPLOAD.json`. ChatGPT makes and uploads its own Shorts, only on the channels marked "ChatGPT posts its own" below. Whoever uploads a video sets it to `Live` and adds the link.
+Claude makes and uploads the videos on every channel. The uploader sets each one to `Live` and adds the link. ChatGPT doesn't make or upload videos.
 
 ## Channels
 
@@ -369,18 +369,18 @@ Every channel stays listed, even with no video in progress.
 | Pip in Orbit | `@pipinorbiit` | Open, uploaded by Claude | To confirm |
 | Snack Shift | `@SnackShiftShorts` | Open, uploaded by Claude | To confirm |
 | Kitchen Physics | `@KitchenPhysicsExperiments` | Open, uploaded by Claude | To confirm |
-| Game Show Blueprint | `@LudwigFormatFanReview` | Open, listed videos uploaded by Claude; ChatGPT posts its own | To confirm |
+| Game Show Blueprint | `@LudwigFormatFanReview` | Open, uploaded by Claude | To confirm |
 | Destiny Debate Fan Review | `@DestinyDebateFanReview` | Open, uploaded by Claude | To confirm |
 | The Context Cut | `@HasanMediaFanReview` | Open, uploaded by Claude | To confirm |
 | xQc Game Tape Fan Review | `@xQcGameTapeFanReview` | Open, uploaded by Claude | To confirm |
-| Stream After Hours | `@StreamAfterHoursRecaps` | Open, listed videos uploaded by Claude; ChatGPT posts its own | To confirm |
+| Stream After Hours | `@StreamAfterHoursRecaps` | Open, uploaded by Claude | To confirm |
 | Argument Clinic | `@ArgumentClinicDebates` | Open, uploaded by Claude | To confirm |
 | Clip Court | `@ClipCourtBreakdowns` | Open, uploaded by Claude | To confirm |
 | Reaction Room Shorts | `@ReactionRoomShortsTV` | Open, uploaded by Claude | To confirm |
 | Worth a Watch | `@WorthAWatchReviews-p1j` | Open, uploaded by Claude | To confirm |
 | Vertical Replay | `@VerticalReplayPuzzles` | Open, uploaded by Claude | To confirm |
 | Checkpoint Chaos | `@CheckpointChaosRuns` | Open, uploaded by Claude | To confirm |
-| Reef Riddles | `@ReefRiddlesShorts` | Open, listed videos uploaded by Claude; ChatGPT posts its own | To confirm |
+| Reef Riddles | `@ReefRiddlesShorts` | Open, uploaded by Claude | To confirm |
 | Orbit Repair Live | `@OrbitRepairLive` | Open, uploaded by Claude | To confirm |
 | Odd Scene Studio | `@OddSceneStudioShorts` | Open, uploaded by Claude | To confirm |
 | Pocket Paws Cinema | `@PocketPawsCinema` | Open, uploaded by Claude | To confirm |

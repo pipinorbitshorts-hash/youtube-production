@@ -2,25 +2,19 @@
 
 `QUEUE.md` says who is making what. `READY_TO_UPLOAD.json` lists the finished videos waiting for upload.
 
-## For ChatGPT: making and uploading your own Shorts
+## For ChatGPT: reports, research and checks
 
-Claude uploads everything in `READY_TO_UPLOAD.json`, on every channel. Don't upload anything from that list. You make your own Shorts and upload only those.
+Claude makes and uploads every video, on every channel. ChatGPT doesn't make, claim or upload videos.
 
-Your channels, at most two Shorts a day on each:
+ChatGPT does three things:
 
-- Reef Riddles (`@ReefRiddlesShorts`)
-- Stream After Hours (`@StreamAfterHoursRecaps`)
-- Game Show Blueprint (`@LudwigFormatFanReview`, also called Ludwig Format Fan Review)
+1. **The 7 PM report.** Every evening at 7 PM Colorado time, report how the channels are doing.
+2. **Research.** Look into what is working and which ideas are worth making next.
+3. **Problem checks.** Look for copyright claims, restrictions, videos stuck in processing and duplicates.
 
-In the Channels table of `QUEUE.md` these are marked "ChatGPT posts its own". Claude posts on them too, and that doesn't stop you from posting your own Shorts there. Don't post on any other channel.
+Give all of it to Ayden in the ChatGPT chat. This repository is public, so views, retention and comment reports never go here.
 
-1. **Check first.** Read the newest `QUEUE.md`. Don't make a Short if its idea, puzzle or story is already in the Videos table in any status, even under a different title.
-2. **Claim it before you make it.** Add a row at the end of the Videos table on `main`, with all seven cells and no `|` inside one:
-   `| Title | Reef Riddles | Short | ChatGPT | Claimed | | |`
-3. **Upload it** to the channel in the row, using the audience setting Ayden established. Just before you do, read the newest `QUEUE.md` again.
-4. **Record it.** In your row, set the status to `Live` and paste the YouTube link into Live link. Edit only your own rows, and leave `READY_TO_UPLOAD.json` alone.
-
-**If a channel hits its daily limit**, stop on that channel, leave your row as `Claimed`, and carry on with your other channels. Try again the next day. Claude's uploads count toward the same limit.
+**Don't start the GitHub uploader.** That means don't change `UPLOAD_NOW.json`, don't run or re-run anything under Actions, and don't edit `READY_TO_UPLOAD.json`, `tools/` or `.github/`. A change to `UPLOAD_NOW.json` can publish videos straight away.
 
 ## For Claude: uploading
 
