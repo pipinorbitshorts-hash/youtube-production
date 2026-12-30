@@ -19,7 +19,7 @@ READY = "READY_TO_UPLOAD.json"
 TRIES = 25
 BRANCH = "finished-videos"
 FILE_LIMIT = 95_000_000       # GitHub refuses files over 100 MB, so bigger ones are split
-TOTAL_LIMIT = 5_000_000_000   # keep the repository a size GitHub is happy with
+TOTAL_LIMIT = 8_000_000_000   # GitHub recommends staying under 10 GB; replaced files count there but not here
 
 
 class Stop(Exception):
