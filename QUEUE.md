@@ -357,7 +357,7 @@ Every channel stays listed, even with no video in progress.
 | xQc Game Tape Fan Review | `@xQcGameTapeFanReview` | Open, uploaded by Claude | To confirm |
 | Stream After Hours | `@StreamAfterHoursRecaps` | Open, uploaded by Claude | To confirm |
 | Argument Clinic | `@ArgumentClinicDebates` | Open, uploaded by Claude | To confirm |
-| Clip Court | `@ClipCourtBreakdowns` | Open | To confirm |
+| Clip Court | `@ClipCourtBreakdowns` | Open, uploaded by Claude | To confirm |
 | Reaction Room Shorts | `@ReactionRoomShortsTV` | Open, uploaded by Claude | To confirm |
 | Worth a Watch | `@WorthAWatchReviews-p1j` | Open, uploaded by Claude | To confirm |
 | Vertical Replay | `@VerticalReplayPuzzles` | Open, uploaded by Claude | To confirm |
