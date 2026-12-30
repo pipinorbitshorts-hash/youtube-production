@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T02:55:52Z",
+  "updated_at": "2026-12-30T02:55:59Z",
   "ready": [
     {
       "id": "snack-shift/three-slides-one-trap",
@@ -31,37 +31,6 @@
       "sha256": "2f72b09904fe5ada90766d795550ee09df6497a88905eaffbb3e6cc9de4720b2",
       "metadata_path": "deliverables/snack-shift/three-slides-one-trap/metadata.md",
       "ready_at": "2026-12-30T02:32:19Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "pip-in-orbit/pip-traded-one-rock",
-      "channel": "Pip in Orbit",
-      "handle": "@pipinorbiit",
-      "format": "Short",
-      "title": "Pip Traded ONE Rock All the Way Up to a Rocket 🪨🚀 #Shorts",
-      "description": "Pip starts with one rock and keeps trading up.\n\nYarn. A lamp. A helmet. A star. Then a rocket that will not stay on the ground.\n\nOriginal 3D animation with original music and sound effects.\n\n#pip #robot #space #animation #shorts",
-      "tags": [
-        "trading up",
-        "rocket",
-        "robot",
-        "space",
-        "funny animation",
-        "3d animation",
-        "pip in orbit"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "pip-traded-one-rock.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-traded-one-rock-da298329.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-traded-one-rock-thumbnail-3a4ce4f2.jpg",
-      "duration_seconds": 35.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 7709866,
-      "sha256": "da298329fbda862ec19839c03d7a0c24eec20d7ab63a7fadbb43a325f1267063",
-      "metadata_path": "deliverables/pip-in-orbit/pip-traded-one-rock/metadata.md",
-      "ready_at": "2026-12-30T02:32:04Z",
       "uploader": "Claude"
     },
     {
@@ -7773,6 +7742,38 @@
       "ready_at": "2026-12-30T02:19:45Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/reArWSZfsTY"
+    },
+    {
+      "id": "pip-in-orbit/pip-traded-one-rock",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Traded ONE Rock All the Way Up to a Rocket 🪨🚀 #Shorts",
+      "description": "Pip starts with one rock and keeps trading up.\n\nYarn. A lamp. A helmet. A star. Then a rocket that will not stay on the ground.\n\nOriginal 3D animation with original music and sound effects.\n\n#pip #robot #space #animation #shorts",
+      "tags": [
+        "trading up",
+        "rocket",
+        "robot",
+        "space",
+        "funny animation",
+        "3d animation",
+        "pip in orbit"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-traded-one-rock.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-traded-one-rock-da298329.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-traded-one-rock-thumbnail-3a4ce4f2.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 7709866,
+      "sha256": "da298329fbda862ec19839c03d7a0c24eec20d7ab63a7fadbb43a325f1267063",
+      "metadata_path": "deliverables/pip-in-orbit/pip-traded-one-rock/metadata.md",
+      "ready_at": "2026-12-30T02:32:04Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/E6DYVsy4ZUE"
     }
   ],
   "held": []
