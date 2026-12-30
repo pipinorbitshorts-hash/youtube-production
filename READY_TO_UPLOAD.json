@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:12:03Z",
+  "updated_at": "2026-12-30T05:12:13Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -4401,7 +4401,7 @@
       "handle": "@StreamAfterHoursRecaps",
       "format": "Long",
       "title": "The Pixel War: When Streamers Fought Over One Canvas",
-      "description": "A streamer's crowd can wreck a drawing in twenty seconds. In April 2022 that happened again and again on Place, Reddit's giant shared canvas, where anyone could colour one dot every five minutes and draw over anybody else. So how did small groups keep their pictures alive?\n\nVee and Gus rebuild the fight with a pixel duck and a simulation. Guess along: how much of the duck is left after one minute, how many people it takes to hold him, and what the best groups did at bedtime.\n\n0:00 Gus's duck\n0:33 One person, one pixel\n1:53 Here comes the crowd\n3:31 The long way back\n6:02 How many to win?\n7:37 The trouble with being big\n8:29 The bottom left corner\n10:25 Everybody has to sleep\n11:41 Friends and neighbours\n13:08 The last colour\n14:05 The duck, again\n\nWhat would you have drawn, and who would have guarded it? Tell us in the comments.\n\nSources\n\"No Place for Old Memes\", arXiv 2408.13236 (how few dots survived, canvas sizes)\nWikipedia, r/place (people, dots, xQc's viewers and statement)\nStreams Charts, April 5, 2022 (Kameto's peak, Ibai and the flag)\nXataka and Vida Extra, April 5, 2022 (the French and Spanish streamers, the BTS deal, scripts, the goodbye)\nDexerto (xQc's targets, the retreat, the false tip)\nKnow Your Meme (the blue corner, osu!, the tiny characters, embassies)\nKotaku and Pittwire (alliances between small groups)\n\nThe duck simulations are our own toy model, not Reddit's data. Every picture is redrawn, and the messages shown on screen are examples made up for this video. No stream or canvas footage is used. Fan-made, not affiliated with Reddit, Twitch or anybody named here. Vee and Gus are original characters with synthetic voices. Animation, music and sound effects were made for this video.",
+      "description": "A streamer's crowd can wreck a drawing in twenty seconds. In April 2022 that happened again and again on Place, Reddit's giant shared canvas, where anyone could colour one dot every five minutes and draw over anybody else. So how did small groups keep their pictures alive?\n\nVee and Gus rebuild the fight with a pixel duck and a simulation. Guess along: how much of the duck is left after one minute, how many people it takes to hold him, and what the best groups did at bedtime.\n\n0:00 Gus's duck\n0:32 One person, one pixel\n1:51 Here comes the crowd\n3:28 The long way back\n5:58 How many to win?\n7:32 The trouble with being big\n8:24 The bottom left corner\n10:18 Everybody has to sleep\n11:34 Friends and neighbours\n13:00 The last colour\n13:56 The duck, again\n\nWhat would you have drawn, and who would have guarded it? Tell us in the comments.\n\nSources\n\"No Place for Old Memes\", arXiv 2408.13236 (how few dots survived, canvas sizes)\nWikipedia, r/place (people, dots, xQc's viewers and statement)\nStreams Charts, April 5, 2022 (Kameto's peak, Ibai and the flag)\nXataka and Vida Extra, April 5, 2022 (the French and Spanish streamers, the BTS deal, scripts, the goodbye)\nDexerto (xQc's targets, the retreat, the false tip)\nKnow Your Meme (the blue corner, osu!, the tiny characters, embassies)\nKotaku and Pittwire (alliances between small groups)\n\nThe duck simulations are our own toy model, not Reddit's data. Every picture is redrawn, and the messages shown on screen are examples made up for this video. No stream or canvas footage is used. Fan-made, not affiliated with Reddit, Twitch or anybody named here. Vee and Gus are original characters with synthetic voices. Animation, music and sound effects were made for this video.",
       "tags": [
         "r/place",
         "reddit place 2022",
@@ -4414,17 +4414,17 @@
       ],
       "audience": "general",
       "upload_allowed": true,
-      "file_name": "pixel-war-final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/the-pixel-war-64876d88.mp4",
+      "file_name": "the-pixel-war.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/the-pixel-war-2d641222.mp4",
       "drive_path": null,
       "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/the-pixel-war-thumbnail-882dc0f1.jpg",
-      "duration_seconds": 902.9,
+      "duration_seconds": 894.0,
       "width": 1920,
       "height": 1080,
-      "size_bytes": 91465148,
-      "sha256": "64876d882f7bdb49ba2df3ae4b1ad55d9a669b4a22cf71e9f0c42cf3527fab07",
+      "size_bytes": 92857770,
+      "sha256": "2d6412228d8083dca48f2814aa04fdc068022b23b4a00dc48a7f6d9fa5e4dcfc",
       "metadata_path": "deliverables/stream-after-hours/the-pixel-war/metadata.md",
-      "ready_at": "2026-12-29T23:07:16Z",
+      "ready_at": "2026-12-30T05:12:13Z",
       "uploader": "Claude"
     },
     {
