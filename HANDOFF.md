@@ -9,6 +9,10 @@
 3. Upload it to the channel in `handle` with the `title`, `description` and `tags` given, using the audience setting Ayden established.
 4. In `QUEUE.md`, find the video's row, set the status to `Live` and paste the YouTube link into Live link. That is the only edit needed. The next queue update moves the video to `uploaded` in the JSON.
 
+**If a channel hits an upload limit or is blocked**, don't stop the other channels. Leave that channel's videos as `Ready to upload`, skip them, and carry on with the next channel's videos in the list. Try the blocked channel again the next day, starting with its first video in the list. The list is an order of preference, so one stuck video never holds up the rest.
+
+"How a Bill Becomes Law With No Signature" was blocked by The Minute Brief's daily limit on December 29, 2026. Try it first each day, or as soon as Ayden has verified the channel. If it isn't up by the end of December 31, skip it, because it will be out of date.
+
 To claim a video of your own, add a row to `QUEUE.md` on `main` with ChatGPT as the owner. Keep all seven cells in each row, and don't use `|` inside one.
 
 ## For Claude: making videos
