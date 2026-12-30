@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:24:51Z",
+  "updated_at": "2026-12-30T04:26:06Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/the-cat-changed-one-thing",
@@ -3652,7 +3652,7 @@
       "sha256": "cee8c0aed97cb1cea806ea082eb74519465765225b6289465c4de9bb906e9bdc",
       "metadata_path": "deliverables/reef-riddles/find-the-fish-before-it-moves-there-are-two/metadata.md",
       "ready_at": "2026-12-29T08:51:13Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "argument-clinic/they-both-said-fair-and-meant-different-things",
@@ -3947,7 +3947,7 @@
       "sha256": "4f25a3c09409e0c01bbbef17ea09fc804478d23051c29dea5a0880f133d9f779",
       "metadata_path": "deliverables/reef-riddles/keep-your-eye-on-the-pearl/metadata.md",
       "ready_at": "2026-12-29T09:07:23Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "reef-riddles/which-crab-is-lying",
@@ -3977,7 +3977,7 @@
       "sha256": "47d40ee9f0d29fed27bfb4ed946171e12c7883cfae01fc53c5e551f75165fb8d",
       "metadata_path": "deliverables/reef-riddles/which-crab-is-lying/metadata.md",
       "ready_at": "2026-12-29T09:08:15Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "argument-clinic/he-moved-the-goalposts-4-times-in-one-argument",
@@ -4096,7 +4096,7 @@
       "sha256": "2377d451519aebf7f3462792dff4e766c3554234cd27d92f66e1991a8ecaf042",
       "metadata_path": "deliverables/reef-riddles/which-current-takes-the-baby-turtle-home/metadata.md",
       "ready_at": "2026-12-29T09:13:05Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "checkpoint-chaos/the-slow-route-wins-this-race",
@@ -4218,7 +4218,7 @@
       "sha256": "b69aaa9d1e9583ec9e3feae7f68215ccd505d1f03f7370d11a0709519f758600",
       "metadata_path": "deliverables/reef-riddles/name-the-sea-animal-from-one-clue/metadata.md",
       "ready_at": "2026-12-29T09:35:03Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "argument-clinic/get-one-cat-and-you-get-a-lion-says-dad",
@@ -4426,7 +4426,7 @@
       "sha256": "daa40231a887ab7d364b262973cc64d7be8ae44792007dae0fd7637223b1f6c8",
       "metadata_path": "deliverables/reef-riddles/one-fish-is-fake/metadata.md",
       "ready_at": "2026-12-29T09:42:43Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "bend-review/4-parked-cars-which-one-pulls-out",
@@ -4521,7 +4521,7 @@
       "sha256": "b0b3efaddc8d3b7829a98308e6affbe651ffc8a9d38e751593111755489c3a1c",
       "metadata_path": "deliverables/reef-riddles/hermit-crab-needs-a-bigger-shell/metadata.md",
       "ready_at": "2026-12-29T09:44:40Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "orbit-repair-live/the-antenna-that-only-works-in-shadow",
@@ -4699,7 +4699,7 @@
       "sha256": "399cb4c2997a8e557cd5c4e995eac276a35345e3081c36dfd21eee681f37898f",
       "metadata_path": "deliverables/reef-riddles/count-the-crabs/metadata.md",
       "ready_at": "2026-12-29T13:11:56Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "worth-a-watch/he-broke-his-neck-on-this-stunt-and-finished-the-scene",
@@ -4907,7 +4907,7 @@
       "sha256": "0861044b95a9908f604a3a3ab2083ff59bbc688f2eff31543a32124f7675638c",
       "metadata_path": "deliverables/reef-riddles/who-ate-the-octopus-lunch/metadata.md",
       "ready_at": "2026-12-29T13:29:11Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "argument-clinic/the-average-person-here-is-a-millionaire",
@@ -5308,7 +5308,7 @@
       "sha256": "d173c02ddd70dad3bd0cee2a633a52330de1aa10bf6e4fa3b655aa6c2a6606ce",
       "metadata_path": "deliverables/reef-riddles/which-arm-is-holding-the-treasure/metadata.md",
       "ready_at": "2026-12-29T18:21:50Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "stream-after-hours/one-in-7-5-trillion",
@@ -5372,7 +5372,7 @@
       "sha256": "4ff08609b22e6449b23ed266da04ed2a456823b39b965ca249ddc07ea6b08a7b",
       "metadata_path": "deliverables/reef-riddles/one-thing-changes-every-time/metadata.md",
       "ready_at": "2026-12-29T18:27:11Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "reaction-room-shorts/which-pink-donut-is-bigger",
@@ -5588,7 +5588,7 @@
       "sha256": "4ef2b1796b39fb19358bb0a1bc4a42aa8b70f83021dd69233dfa7eaa719f73b1",
       "metadata_path": "deliverables/reef-riddles/whose-shadow-is-this/metadata.md",
       "ready_at": "2026-12-29T23:04:10Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "the-minute-brief/it-took-3-spacewalks-to-fix-the-space-stations-cooling",
