@@ -28,8 +28,8 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Who Wins the Backwards Relay? | Game Show Blueprint | Short | ChatGPT | Claimed | | The baton has to finish where it started. [Reference](https://youtube.com/shorts/cKMwERVOBW4) |
 | The Checkpoint That Swaps Your Controls | Checkpoint Chaos | Short | Claude | Claimed | | How do you turn left after the blue line? [Reference](https://youtube.com/shorts/YY_djevukKo) [Needs original capture and edit](research/2026-12-30/production-handoff.md) |
 | The Square That Cannot Fit Sideways | Checkpoint Chaos | Short | ChatGPT | Claimed | | Which corner needs to cross first? [Reference](https://youtube.com/shorts/DvfDyvvGf9g) |
-| Build a Bridge With Your Last Step | Checkpoint Chaos | Short | ChatGPT | Claimed | | Can you move the tile you’re standing on? [Reference](https://youtube.com/shorts/xg8B8l8s4Xo) |
-| The Wall Has One Moving Hole | Checkpoint Chaos | Short | ChatGPT | Claimed | | Which stripe lines up on the next beat? [Reference](https://youtube.com/shorts/a5_dkWoSDm8) |
+| Build a Bridge With Your Last Step | Checkpoint Chaos | Short | ChatGPT | Claimed | | Can you move the tile you’re standing on? [Reference](https://youtube.com/shorts/xg8B8l8s4Xo) Submitted via inbox/checkpoint-bridge. Waiting for live URL. |
+| The Wall Has One Moving Hole | Checkpoint Chaos | Short | ChatGPT | Claimed | | Which stripe lines up on the next beat? [Reference](https://youtube.com/shorts/a5_dkWoSDm8) Submitted via inbox/checkpoint-gate. Waiting for live URL. |
 | The Gate Only Opens on Your Echo | Checkpoint Chaos | Short | ChatGPT | Claimed | | Can your last lap unlock this one? [Reference](https://youtube.com/shorts/0AgE1vH-U2c) |
 | Finish With Exactly One Coin | Checkpoint Chaos | Short | ChatGPT | Claimed | | The finish line rejects two coins. [Reference](https://youtube.com/shorts/HADMUKHxqfU) |
 | The Barrier Copies Your Jump | Checkpoint Chaos | Short | ChatGPT | Claimed | | What happens if you crouch instead? [Reference](https://youtube.com/shorts/TgW2qI2WSTA) |
