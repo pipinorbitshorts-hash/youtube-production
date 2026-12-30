@@ -16,6 +16,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
+| What Flew Past the Sun Camera? | Odd Scene Studio | Short | ChatGPT | Claimed | | SOHO debris hypothesis |
 | Watch Frankenstein’s Smoke Run Backward | Worth a Watch | Short | ChatGPT | Claimed | | 1910 Edison creation effect |
 | Red + Green Light Is NOT Brown 🔴🟢 #Shorts | Pip in Orbit | Short | Claude | Live | https://www.youtube.com/shorts/reArWSZfsTY | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-mixed-red-and-green-light-2b28afb6.mp4), [details](deliverables/pip-in-orbit/pip-mixed-red-and-green-light/metadata.md). Sound checked by levels and timing, not by ear |
 | 3 Slides. 1 Is a TRAP. 🛝🍩 #Shorts | Snack Shift | Short | Claude | Live | https://www.youtube.com/shorts/Jun_hFuVcRU | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/three-slides-one-trap-2f72b099.mp4), [details](deliverables/snack-shift/three-slides-one-trap/metadata.md). Sound checked by levels and timing, not by ear |
