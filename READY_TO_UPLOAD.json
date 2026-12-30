@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T11:01:53Z",
+  "updated_at": "2026-12-30T14:58:25Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/the-giant-shadow",
@@ -305,35 +305,6 @@
       "sha256": "862fd324b192db45c5c346f610a46832b194146f6b0352d76963505cc04686c9",
       "metadata_path": "deliverables/snack-shift/this-candle-will-not-go-out/metadata.md",
       "ready_at": "2026-12-29T13:12:24Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "pip-in-orbit/pip-footprints",
-      "channel": "Pip in Orbit",
-      "handle": "@pipinorbiit",
-      "format": "Short",
-      "title": "Pip Stopped. His Footprints Didn't 👣🌙 #Shorts",
-      "description": "Pip stops walking. The footprints don't.\n\nWhat do you think left them? Watch to the end before you guess.\n\n#PipInOrbit #Animation #Space #Shorts",
-      "tags": [
-        "pip in orbit",
-        "space",
-        "animation",
-        "robot",
-        "moon"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "pip-footprints.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-footprints-db97173d.mp4",
-      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-footprints.mp4",
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-footprints-thumbnail-416ca27d.jpg",
-      "duration_seconds": 32.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 6717699,
-      "sha256": "db97173d849f1654baeb5436483c3597fa1cb3e6adc2ff6f7bcdfed543124a0a",
-      "metadata_path": "deliverables/pip-in-orbit/pip-footprints/metadata.md",
-      "ready_at": "2026-12-29T08:52:17Z",
       "uploader": "Claude"
     },
     {
@@ -8973,6 +8944,36 @@
       "ready_at": "2026-12-30T05:43:48Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/T7oSJnFOHU8"
+    },
+    {
+      "id": "pip-in-orbit/pip-footprints",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Stopped. His Footprints Didn't 👣🌙 #Shorts",
+      "description": "Pip stops walking. The footprints don't.\n\nWhat do you think left them? Watch to the end before you guess.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "space",
+        "animation",
+        "robot",
+        "moon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-footprints.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-footprints-db97173d.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-footprints.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-footprints-thumbnail-416ca27d.jpg",
+      "duration_seconds": 32.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6717699,
+      "sha256": "db97173d849f1654baeb5436483c3597fa1cb3e6adc2ff6f7bcdfed543124a0a",
+      "metadata_path": "deliverables/pip-in-orbit/pip-footprints/metadata.md",
+      "ready_at": "2026-12-29T08:52:17Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/518KXeQ0um0"
     }
   ],
   "held": []
