@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T00:02:50Z",
+  "updated_at": "2026-12-30T00:02:52Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -2164,37 +2164,6 @@
       "sha256": "e41c58bc4a6793a3dd7a96d345101e7209af0da825340ef2907f60311b00fe02",
       "metadata_path": "deliverables/pip-in-orbit/pip-moon-zipper/metadata.md",
       "ready_at": "2026-12-29T18:03:31Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "pip-in-orbit/this-tiny-planet-has-the-hiccups-shorts",
-      "channel": "Pip in Orbit",
-      "handle": "@pipinorbiit",
-      "format": "Short",
-      "title": "This Tiny Planet Has the Hiccups 🪐 #Shorts",
-      "description": "ny planet at the worst possible moment. Every hiccup is bigger than the last, and Pip has three cures to try.\n\nWhich cure works for you?\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
-      "tags": [
-        "pip in orbit",
-        "animation",
-        "space",
-        "cartoon",
-        "funny",
-        "hiccups",
-        "planet"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "tiny-planet-hiccups.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/this-tiny-planet-has-the-hiccups-shorts-54e767f4.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/this-tiny-planet-has-the-hiccups-shorts-thumbnail-5b4da993.jpg",
-      "duration_seconds": 33.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 18245745,
-      "sha256": "54e767f4c7031d5d498b417f4c97742355f4598b5665247a75e5a5a89551b3fc",
-      "metadata_path": "deliverables/pip-in-orbit/this-tiny-planet-has-the-hiccups-shorts/metadata.md",
-      "ready_at": "2026-12-29T08:49:45Z",
       "uploader": "Claude"
     },
     {
@@ -7297,6 +7266,38 @@
       "ready_at": "2026-12-29T09:41:36Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/haw6LYpR3qs"
+    },
+    {
+      "id": "pip-in-orbit/this-tiny-planet-has-the-hiccups-shorts",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "This Tiny Planet Has the Hiccups 🪐 #Shorts",
+      "description": "ny planet at the worst possible moment. Every hiccup is bigger than the last, and Pip has three cures to try.\n\nWhich cure works for you?\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "animation",
+        "space",
+        "cartoon",
+        "funny",
+        "hiccups",
+        "planet"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "tiny-planet-hiccups.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/this-tiny-planet-has-the-hiccups-shorts-54e767f4.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/this-tiny-planet-has-the-hiccups-shorts-thumbnail-5b4da993.jpg",
+      "duration_seconds": 33.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 18245745,
+      "sha256": "54e767f4c7031d5d498b417f4c97742355f4598b5665247a75e5a5a89551b3fc",
+      "metadata_path": "deliverables/pip-in-orbit/this-tiny-planet-has-the-hiccups-shorts/metadata.md",
+      "ready_at": "2026-12-29T08:49:45Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/Sn-irJDTvBU"
     }
   ],
   "held": []
