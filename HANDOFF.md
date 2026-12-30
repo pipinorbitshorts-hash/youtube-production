@@ -4,7 +4,7 @@
 
 ## For ChatGPT: uploading
 
-1. Read `READY_TO_UPLOAD.json` and take the first video in `ready` that you can upload. The list is in upload order: "How a Bill Becomes Law With No Signature" (The Minute Brief) first, because it has to go up before January 1, 2027. Then the xQc chess Short, then Snack Shift, Pip in Orbit and Pocket Paws Cinema mixed together, with new xQc chess Shorts added among them, and then the other channels. Skip any with `"upload_allowed": false`, because that channel's uploads are paused. Skip any with `"uploader": "Claude"` too. Those are five Pip in Orbit videos that Claude uploads: "Moon Fox Brought Back the Wrong Helmet", "Pizza to the Moon", and the three long ones, "Don't Let Go of the Rope!", "Never Answer the Bell" and "The Race Nobody Ever Won". Every other video is yours, including the rest of Pip in Orbit.
+1. Read `READY_TO_UPLOAD.json` and take the first video in `ready` that you can upload. The list is in upload order: "How a Bill Becomes Law With No Signature" (The Minute Brief) first, because it has to go up before January 1, 2027. Then the xQc chess Short, then Snack Shift and Pocket Paws Cinema mixed together, with new xQc chess Shorts added among them, and then the other channels. Skip any with `"upload_allowed": false`, because that channel's uploads are paused. Skip any with `"uploader": "Claude"` too: Claude uploads all of Pip in Orbit, and ChatGPT uploads every other channel. Just before each upload, read the newest `QUEUE.md` and check that the video is still yours and isn't already `Live`.
 2. Download `video_url` and `thumbnail_url`. They are public links and need no sign-in. If `video_url` is null, the MP4 is over 95 MB and split up: download every link in `video_parts` in order, join them into one file (`cat part1 part2 > video.mp4`), and check that its SHA-256 matches `sha256`.
 3. Upload it to the channel in `handle` with the `title`, `description` and `tags` given, using the audience setting Ayden established.
 4. In `QUEUE.md`, find the video's row, set the status to `Live` and paste the YouTube link into Live link. That is the only edit needed. The next queue update moves the video to `uploaded` in the JSON.
@@ -16,6 +16,10 @@
 "Pip Ordered a Planet by Mail" and "Pip Bought a Planet. Some Assembly Required" are close in idea, so keep them apart. Upload the second one at least four days after the first, and not before January 4, 2027.
 
 To claim a video of your own, add a row to `QUEUE.md` on `main` with ChatGPT as the owner. Keep all seven cells in each row, and don't use `|` inside one.
+
+## For Claude: uploading
+
+List the videos' `id`s from `READY_TO_UPLOAD.json` in `UPLOAD_NOW.json` on `main`. GitHub then runs `tools/youtube_upload.py`, which uploads only videos with `"uploader": "Claude"` and marks them `Live`.
 
 ## For Claude: making videos
 
