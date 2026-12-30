@@ -1,0 +1,79 @@
+1
+00:00:00,120 --> 00:00:02,840
+xQc has three legal moves. Two of
+
+2
+00:00:02,840 --> 00:00:04,264
+them lose a rook for nothing.
+
+3
+00:00:04,564 --> 00:00:06,484
+He's White, and that knight is attacking
+
+4
+00:00:06,484 --> 00:00:08,004
+his king and his rook at the
+
+5
+00:00:08,004 --> 00:00:08,606
+same time.
+
+6
+00:00:08,856 --> 00:00:09,942
+Where does the king go?
+
+7
+00:00:13,042 --> 00:00:15,122
+Stepping up looks natural. But the knight
+
+8
+00:00:15,122 --> 00:00:16,962
+takes the rook, with another check. It's
+
+9
+00:00:16,962 --> 00:00:17,427
+gone.
+
+10
+00:00:17,927 --> 00:00:20,007
+The corner is no better. Same rook,
+
+11
+00:00:20,007 --> 00:00:20,427
+gone.
+
+12
+00:00:20,927 --> 00:00:24,687
+Rewind. xQc went sideways. King to f1,
+
+13
+00:00:24,687 --> 00:00:25,816
+right beside the rook.
+
+14
+00:00:26,266 --> 00:00:27,946
+Now when the knight takes, the king
+
+15
+00:00:27,946 --> 00:00:28,650
+takes back.
+
+16
+00:00:29,250 --> 00:00:31,570
+The computer calls that almost level. He
+
+17
+00:00:31,570 --> 00:00:33,250
+did lose later, but not because of
+
+18
+00:00:33,250 --> 00:00:33,886
+this move.
+
+19
+00:00:34,236 --> 00:00:35,996
+When you're forked, stand next to the
+
+20
+00:00:35,996 --> 00:00:37,407
+piece you're about to lose.

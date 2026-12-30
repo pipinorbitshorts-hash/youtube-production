@@ -289,7 +289,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pull the Tablecloth: Slow or Fast? | Kitchen Physics | Short | Claude | In production | | Animated, not rendered. Paused to save credits. |
 | They're Replacing the Microwave! | Snack Shift | Long, 15+ min | Open | Idea | | Paused. Outline: deliverables/snack-shift/long-video-engine/next-story.md |
 | Checkmate in One, and xQc Missed It | xQc Game Tape Fan Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/checkmate-in-one-and-xqc-missed-it-bd04a148.mp4), [details](deliverables/xqc-game-tape-fan-review/checkmate-in-one-and-xqc-missed-it/metadata.md) |
-| 3 Legal Moves. 2 Lose a Rook. Which One Did xQc Play? | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
+| 3 Legal Moves. 2 Lose a Rook. Which One Did xQc Play? | xQc Game Tape Fan Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/3-legal-moves-2-lose-a-rook-which-one-did-xqc-play-4b5c4682.mp4), [details](deliverables/xqc-game-tape-fan-review/3-legal-moves-2-lose-a-rook-which-one-did-xqc-play/metadata.md) |
 | xQc Found This Checkmate in 18 Seconds. Beat Him. | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
 | Every Move Loses Except One. Then His Opponent Left. | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
 | 5 Pieces Left. Only One Move Saves xQc. | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
