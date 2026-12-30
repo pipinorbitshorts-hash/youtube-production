@@ -5,8 +5,8 @@
 - Format: Short, 1080x1920
 - Duration: 38.6 seconds
 - File name: cx2_final.mp4
-- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/3-legal-moves-2-lose-a-rook-which-one-did-xqc-play-4b5c4682.mp4
-- Thumbnail: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/3-legal-moves-2-lose-a-rook-which-one-did-xqc-play-thumbnail-88cda52e.jpg
+- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/3-legal-moves-2-lose-a-rook-which-one-did-xqc-play-183a37c1.mp4
+- Thumbnail: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/3-legal-moves-2-lose-a-rook-which-one-did-xqc-play-thumbnail-2a09a891.jpg
 - Tags: xqc, chess, chess puzzle, checkmate, chess tactics
 
 ## Description
