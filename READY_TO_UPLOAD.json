@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:13:33Z",
+  "updated_at": "2026-12-30T05:24:48Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -4453,6 +4453,37 @@
       "sha256": "30a1089440a5234ce7df82114fd96b40536c31d0a72a37a7dd4e42b77fd4ea3f",
       "metadata_path": "deliverables/reaction-room-shorts/does-it-spin-left-or-right/metadata.md",
       "ready_at": "2026-12-30T05:13:33Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "bend-review/30-stops-in-time-how-fast-is-40-still-going",
+      "channel": "Bend Review",
+      "handle": "@BendReviewDashcam",
+      "format": "Short",
+      "title": "30 Stops in Time. How Fast Is 40 Still Going?",
+      "description": "Both drivers brake for the same boxes. The one doing 30 stops in time. How fast is the one doing 40 still going when it hits: 10, 20 or 32?\n\nThis is an original simulation, not real footage. Nobody is hurt. It assumes one second to react and steady hard braking on a dry road (7 meters per second squared); real distances vary with the driver, the car and the road.\n\n#driving #roadsafety #physics #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "stopping distance",
+        "speeding",
+        "road safety",
+        "physics",
+        "driving",
+        "simulation",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "mph_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/30-stops-in-time-how-fast-is-40-still-going-045e2542.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/30-stops-in-time-how-fast-is-40-still-going-thumbnail-f79cfdc7.jpg",
+      "duration_seconds": 27.4,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11902723,
+      "sha256": "045e25424661057eea595e889fff96fccdeed3fe04d5f099ba29adbb52dd2fd5",
+      "metadata_path": "deliverables/bend-review/30-stops-in-time-how-fast-is-40-still-going/metadata.md",
+      "ready_at": "2026-12-30T05:24:48Z",
       "uploader": "Claude"
     }
   ],
