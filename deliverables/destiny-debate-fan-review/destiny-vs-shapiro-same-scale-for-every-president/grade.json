@@ -1,0 +1,11 @@
+{"focus":{"destiny":[0.5,0.18],"shapiro":[0.5,0.3]},"credit":{"destiny":"Photo: Lex Fridman, CC BY-SA 2.0","shapiro":"Photo: Gage Skidmore, CC BY-SA 4.0"},"segs":[
+{"t":"g1","photos":["destiny","shapiro"],"head":"SAME SCALE FOR\nEVERY PRESIDENT?"},
+{"t":"g2","photos":["destiny","shapiro"],"big":"2024","sub":"DESTINY vs BEN SHAPIRO","bs":200,"by":960},
+{"t":"g3","photos":["destiny"],"head":"DESTINY:\nONE RULER","col":"#ffd23f"},
+{"t":"g3:grade","photos":["destiny"],"head":"DESTINY:\nONE RULER","col":"#ffd23f","card":"“grade them\nthe same”","cy":1150,"by_":"Destiny"},
+{"t":"g4","photos":["shapiro"],"head":"SHAPIRO:\nNOT SO FAST"},
+{"t":"g4:background","photos":["shapiro"],"head":"SHAPIRO:\nNOT SO FAST","card":"“background noise,\nlike tinnitus”","cy":1150,"by_":"Ben Shapiro, on Trump"},
+{"t":"g5","photos":["shapiro"],"head":"BIDEN'S WORDS:\n“CALIBRATED”","col":"#ffd23f"},
+{"t":"g6","photos":["destiny"],"head":"DESTINY\nPUSHES BACK","card":"Isn't talking a\nbig part of\nthe job?","cy":1120},
+{"t":"g7","photos":["destiny","shapiro"],"big":"THE RULER","sub":"is the real fight","bs":200,"by":960},
+{"t":"g8","photos":["destiny","shapiro"],"dim":0.45,"head":"WHICH IS IT?","items":[{"t":"g8:One","text":"ONE RULER FOR ALL"},{"t":"g8:different","text":"A RULER FOR EACH"}],"iy":860}]}

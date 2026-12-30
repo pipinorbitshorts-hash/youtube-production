@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T08:37:00Z",
+  "updated_at": "2026-12-30T08:55:37Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -4332,6 +4332,36 @@
       "sha256": "a9385b0f2332000fc93f3ffefdd2a61eb246beaafce2914f4cf122a6e95aea6f",
       "metadata_path": "deliverables/worth-a-watch/one-missing-line-made-this-horror-movie-free/metadata.md",
       "ready_at": "2026-12-30T08:37:00Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "destiny-debate-fan-review/destiny-vs-shapiro-same-scale-for-every-president",
+      "channel": "Destiny Debate Fan Review",
+      "handle": "@DestinyDebateFanReview",
+      "format": "Short",
+      "title": "Destiny vs Shapiro: Same Scale for Every President?",
+      "description": "In January 2024, Destiny and Ben Shapiro debated on the Lex Fridman Podcast. One wants every president's words graded the same way. The other says they should be weighed differently. Which is it?\n\nFan review, not affiliated with anyone shown.\n\nSource, transcript: https://lexfridman.com/ben-shapiro-destiny-debate-transcript\n\nPhotos, cropped and animated: Destiny by Lex Fridman, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/); Ben Shapiro by Gage Skidmore, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Both via Wikimedia Commons. The cropped photos keep those licenses.\n\n#destiny #benshapiro #debate",
+      "tags": [
+        "destiny",
+        "ben shapiro",
+        "debate",
+        "lex fridman",
+        "politics",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "grade_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/destiny-debate-fan-review/destiny-vs-shapiro-same-scale-for-every-president-353088cc.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/destiny-debate-fan-review/destiny-vs-shapiro-same-scale-for-every-president-thumbnail-923741d2.jpg",
+      "duration_seconds": 45.2,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 22988503,
+      "sha256": "353088ccc51d92875e43c4f9d3736de51b7a48016fcc7f7511b9d429c1b6b8b4",
+      "metadata_path": "deliverables/destiny-debate-fan-review/destiny-vs-shapiro-same-scale-for-every-president/metadata.md",
+      "ready_at": "2026-12-30T08:55:37Z",
       "uploader": "Claude"
     }
   ],
