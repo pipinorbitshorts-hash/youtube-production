@@ -15,6 +15,8 @@
 
 "Pip Ordered a Planet by Mail" and "Pip Bought a Planet. Some Assembly Required" are close in idea, so keep them apart. Upload the second one at least four days after the first, and not before January 4, 2027.
 
+Before uploading "xQc Lost This Chess Game in 6 Moves", compare it with "xQc Six Move Checkmate", which is already on the channel. If both show the same game, skip it, and set its row in `QUEUE.md` to `Blocked` with "Same game as xQc Six Move Checkmate" added to the end of its Notes.
+
 To claim a video of your own, add a row to `QUEUE.md` on `main` with ChatGPT as the owner. Keep all seven cells in each row, and don't use `|` inside one.
 
 ## For Claude: uploading
