@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:24:48Z",
+  "updated_at": "2026-12-30T05:26:32Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -3470,40 +3470,6 @@
       "sha256": "daa40231a887ab7d364b262973cc64d7be8ae44792007dae0fd7637223b1f6c8",
       "metadata_path": "deliverables/reef-riddles/one-fish-is-fake/metadata.md",
       "ready_at": "2026-12-29T09:42:43Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "stream-after-hours/the-clock-that-kept-breaking-twitch-every-subathon-record-explained",
-      "channel": "Stream After Hours",
-      "handle": "@StreamAfterHoursRecaps",
-      "format": "Long",
-      "title": "The Clock That Kept Breaking Twitch: Every Subathon Record Explained",
-      "description": "In 2021 a Twitch stream fell to one second on the clock and was saved by strangers. This is the story of the record it broke, everyone who has held it since, what it cost them, and what the number really measures.\n\nChapters:\n0:00 One second\n0:56 How the clock works\n1:54 The number before the clock\n3:10 The accidental month (Ludwig)\n4:51 What it cost\n6:04 The planned month (Kai Cenat)\n7:11 The charity month (Ironmouse)\n8:31 The comeback\n9:32 The clock that never stopped (emilycc)\n10:48 One million\n11:56 The streamer who never sleeps\n13:05 What the record measures\n\nSources:\nTwitch most-subscribed list: https://en.wikipedia.org/wiki/List_of_most-subscribed_Twitch_channels\nLudwig's subathon: https://en.wikipedia.org/wiki/Ludwig%27s_subathon\nStreams Charts on Ludwig: https://streamscharts.com/news/ludwig-subathon-viewership-stats\nThe Loadout: https://www.theloadout.com/streamers/ludwig/twitch-subathon-stats\nNinja's reply (Dexerto): https://www.dexerto.com/entertainment/ninja-responds-to-ludwig-breaking-his-all-time-twitch-sub-record-1553083/\nKotaku, June 2018: https://kotaku.com/ninja-takes-two-day-break-loses-40-000-subscribers-1826813300\nWIN.gg, Feb 2019: https://win.gg/news/ninja-has-lost-90-percent-of-his-twitch-subscribers/\nDot Esports on Kai Cenat's planning: https://dotesports.com/streaming/news/kai-cenat-lifts-lid-on-how-he-built-record-twitch-subathon\nStreams Charts on Ironmouse: https://streamscharts.com/news/ironmouse-smashes-kai-cenats-twitch-subscriber-record-charity-subathon\nGame Rant on Ironmouse: https://gamerant.com/ironmouse-response-kai-cenat-comments-twitch-sub-record/\nDexerto on Mafiathon 2: https://www.dexerto.com/twitch/kai-cenat-breaks-his-old-twitch-sub-record-just-11-days-into-mafiathon-2-2977195/\nTubefilter on emilycc: https://www.tubefilter.com/2024/11/27/kai-cenat-emilycc-twitch-longest-stream-subathon/\nDexerto records list: https://www.dexerto.com/entertainment/biggest-twitch-records-most-subs-longest-subathon-longest-twitch-stream-1710953/\nTubefilter on Mafiathon 3: https://www.tubefilter.com/2025/10/01/twitch-kai-cenat-mafiathon-3-highlights-lebron-james/\nNeuro-sama: https://en.wikipedia.org/wiki/Neuro-sama\nStreams Charts top 10: https://streamscharts.com/news/most-subscribed-twitch-streamers-2025\n\nFan review, not affiliated with or endorsed by any streamer or by Twitch. All visuals are original drawings, with no stream footage. Chat messages on screen are dramatized. Narration is a synthetic voice. The scorecard is opinion.\n#twitch #subathon #ludwig",
-      "tags": [
-        "subathon",
-        "twitch",
-        "ludwig",
-        "kai cenat",
-        "ironmouse",
-        "emilycc",
-        "ninja",
-        "mafiathon",
-        "streaming",
-        "documentary"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "the-clock-that-kept-breaking-twitch-every-subathon-record-explained.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/the-clock-that-kept-breaking-twitch-every-subathon-record-explained-7f6c5254.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/the-clock-that-kept-breaking-twitch-every-subathon-record-explained-thumbnail-fb723c9e.jpg",
-      "duration_seconds": 894.0,
-      "width": 1920,
-      "height": 1080,
-      "size_bytes": 79746508,
-      "sha256": "7f6c5254fd247157df71de5d59d13b42e410a8b847842952dd3e020135576cd5",
-      "metadata_path": "deliverables/stream-after-hours/the-clock-that-kept-breaking-twitch-every-subathon-record-explained/metadata.md",
-      "ready_at": "2026-12-30T05:10:53Z",
       "uploader": "Claude"
     },
     {
@@ -8461,6 +8427,41 @@
       "ready_at": "2026-12-30T05:11:17Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/watch?v=3BqyCIc09jw"
+    },
+    {
+      "id": "stream-after-hours/the-clock-that-kept-breaking-twitch-every-subathon-record-explained",
+      "channel": "Stream After Hours",
+      "handle": "@StreamAfterHoursRecaps",
+      "format": "Long",
+      "title": "The Clock That Kept Breaking Twitch: Every Subathon Record Explained",
+      "description": "In 2021 a Twitch stream fell to one second on the clock and was saved by strangers. This is the story of the record it broke, everyone who has held it since, what it cost them, and what the number really measures.\n\nChapters:\n0:00 One second\n0:56 How the clock works\n1:54 The number before the clock\n3:10 The accidental month (Ludwig)\n4:51 What it cost\n6:04 The planned month (Kai Cenat)\n7:11 The charity month (Ironmouse)\n8:31 The comeback\n9:32 The clock that never stopped (emilycc)\n10:48 One million\n11:56 The streamer who never sleeps\n13:05 What the record measures\n\nSources:\nTwitch most-subscribed list: https://en.wikipedia.org/wiki/List_of_most-subscribed_Twitch_channels\nLudwig's subathon: https://en.wikipedia.org/wiki/Ludwig%27s_subathon\nStreams Charts on Ludwig: https://streamscharts.com/news/ludwig-subathon-viewership-stats\nThe Loadout: https://www.theloadout.com/streamers/ludwig/twitch-subathon-stats\nNinja's reply (Dexerto): https://www.dexerto.com/entertainment/ninja-responds-to-ludwig-breaking-his-all-time-twitch-sub-record-1553083/\nKotaku, June 2018: https://kotaku.com/ninja-takes-two-day-break-loses-40-000-subscribers-1826813300\nWIN.gg, Feb 2019: https://win.gg/news/ninja-has-lost-90-percent-of-his-twitch-subscribers/\nDot Esports on Kai Cenat's planning: https://dotesports.com/streaming/news/kai-cenat-lifts-lid-on-how-he-built-record-twitch-subathon\nStreams Charts on Ironmouse: https://streamscharts.com/news/ironmouse-smashes-kai-cenats-twitch-subscriber-record-charity-subathon\nGame Rant on Ironmouse: https://gamerant.com/ironmouse-response-kai-cenat-comments-twitch-sub-record/\nDexerto on Mafiathon 2: https://www.dexerto.com/twitch/kai-cenat-breaks-his-old-twitch-sub-record-just-11-days-into-mafiathon-2-2977195/\nTubefilter on emilycc: https://www.tubefilter.com/2024/11/27/kai-cenat-emilycc-twitch-longest-stream-subathon/\nDexerto records list: https://www.dexerto.com/entertainment/biggest-twitch-records-most-subs-longest-subathon-longest-twitch-stream-1710953/\nTubefilter on Mafiathon 3: https://www.tubefilter.com/2025/10/01/twitch-kai-cenat-mafiathon-3-highlights-lebron-james/\nNeuro-sama: https://en.wikipedia.org/wiki/Neuro-sama\nStreams Charts top 10: https://streamscharts.com/news/most-subscribed-twitch-streamers-2025\n\nFan review, not affiliated with or endorsed by any streamer or by Twitch. All visuals are original drawings, with no stream footage. Chat messages on screen are dramatized. Narration is a synthetic voice. The scorecard is opinion.\n#twitch #subathon #ludwig",
+      "tags": [
+        "subathon",
+        "twitch",
+        "ludwig",
+        "kai cenat",
+        "ironmouse",
+        "emilycc",
+        "ninja",
+        "mafiathon",
+        "streaming",
+        "documentary"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-clock-that-kept-breaking-twitch-every-subathon-record-explained.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/the-clock-that-kept-breaking-twitch-every-subathon-record-explained-7f6c5254.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/the-clock-that-kept-breaking-twitch-every-subathon-record-explained-thumbnail-fb723c9e.jpg",
+      "duration_seconds": 894.0,
+      "width": 1920,
+      "height": 1080,
+      "size_bytes": 79746508,
+      "sha256": "7f6c5254fd247157df71de5d59d13b42e410a8b847842952dd3e020135576cd5",
+      "metadata_path": "deliverables/stream-after-hours/the-clock-that-kept-breaking-twitch-every-subathon-record-explained/metadata.md",
+      "ready_at": "2026-12-30T05:10:53Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/watch?v=Dm-9xR7XnKA"
     }
   ],
   "held": []
