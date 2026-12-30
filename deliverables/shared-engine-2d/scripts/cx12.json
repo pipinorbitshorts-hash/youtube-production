@@ -1,0 +1,54 @@
+{
+ "voice": 6,
+ "speed": 1.1,
+ "tail": 1.0,
+ "lines": [
+  {
+   "id": "x1",
+   "text": "xQc has checkmate in three moves. And this time, he finds it.",
+   "gap": 0.3,
+   "say": "X Q C has checkmate in three moves. And this time, he finds it."
+  },
+  {
+   "id": "x2",
+   "text": "He's White, and Black's king is way out in the open.",
+   "gap": 0.25
+  },
+  {
+   "id": "x3",
+   "text": "Find the first move. Hint: it is a check.",
+   "gap": 3.1
+  },
+  {
+   "id": "x4",
+   "text": "Careful. Take this pawn, and the king just takes your queen.",
+   "gap": 0.5
+  },
+  {
+   "id": "x5",
+   "text": "Rewind. xQc took the other pawn. The king has one square, and goes there.",
+   "gap": 0.5,
+   "say": "Rewind. X Q C took the other pawn. The king has one square, and goes there."
+  },
+  {
+   "id": "x6",
+   "text": "Knight in, check. The king runs again.",
+   "gap": 0.45
+  },
+  {
+   "id": "x7",
+   "text": "And now the smallest piece on the board. Pawn to a4. Checkmate.",
+   "gap": 0.55
+  },
+  {
+   "id": "x8",
+   "text": "The queen covers one side. The knight covers another. And the rook guards that little pawn.",
+   "gap": 0.4
+  },
+  {
+   "id": "x9",
+   "text": "Did you find all three?",
+   "gap": 0.2
+  }
+ ]
+}

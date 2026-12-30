@@ -21,7 +21,7 @@ for k in sys.argv[1:]:
         for f in('src2d/vkit.js','src2d/subkit.js'):shutil.copy(f,d)
     if k[:2]=='cx':
         for f in('src2d/chesskit.js',f'scripts/{k}.board.json','cxcheck.py'):shutil.copy(f,d)
-        n_pos=['--position',str({'cx2':7,'cx3':10,'cx4':13,'cx5':16,'cx6':19}[k])] if k!='cx1' else []
+        n_pos=['--position',str({'cx2':7,'cx3':10,'cx4':13,'cx5':16,'cx6':19,'cx7':20,'cx8':23,'cx9':26,'cx10':29,'cx11':32,'cx12':35}[k])] if k!='cx1' else []
     else:n_pos=[]
     if k=='record':
         import glob

@@ -53,5 +53,5 @@ class Mix:
         x=np.tanh((m+sx+v+rv*.6)*1.05);x[-int(.12*SR):]*=np.linspace(1,0,int(.12*SR))[:,None]
         sf.write(f'out/{name}.wav',x,SR)
         import subprocess
-        subprocess.run(['ffmpeg','-y','-loglevel','error','-i',video,'-i',f'out/{name}.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-14:TP=-2:LRA=9,aresample=48000,alimiter=limit=0.68:level=false','-ar','48000','-c:a','aac','-b:a','192k','-movflags','+faststart','-shortest',final],check=True)
+        subprocess.run(['ffmpeg','-y','-loglevel','error','-i',video,'-i',f'out/{name}.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-14:TP=-2:LRA=9,aresample=48000,alimiter=limit=0.68:level=false','-ar','48000','-c:a','aac','-aac_coder','fast','-b:a','192k','-movflags','+faststart','-shortest',final],check=True)
 MAJ=[0,4,7];MIN=[0,3,7]

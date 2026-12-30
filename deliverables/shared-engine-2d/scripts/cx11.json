@@ -1,0 +1,55 @@
+{
+ "voice": 6,
+ "speed": 1.1,
+ "tail": 1.0,
+ "lines": [
+  {
+   "id": "x1",
+   "text": "Black's queen is attacking xQc's rook. But she's the one in trouble.",
+   "gap": 0.3,
+   "say": "Black's queen is attacking X Q C's rook. But she's the one in trouble."
+  },
+  {
+   "id": "x2",
+   "text": "He's White, and it's only move seven.",
+   "gap": 0.25
+  },
+  {
+   "id": "x3",
+   "text": "Find the move that traps her.",
+   "gap": 3.1
+  },
+  {
+   "id": "x4",
+   "text": "The obvious move is rook to the side. But she grabs a pawn, and she's out.",
+   "gap": 0.5
+  },
+  {
+   "id": "x5",
+   "text": "Rewind. xQc went up instead. Rook to h2.",
+   "gap": 0.5,
+   "say": "Rewind. X Q C went up instead. Rook to h2."
+  },
+  {
+   "id": "x6",
+   "text": "Now count her moves. She has eleven. And White can capture her after every single one.",
+   "gap": 0.45
+  },
+  {
+   "id": "x7",
+   "text": "So she took the rook, and the knight took her.",
+   "gap": 0.55
+  },
+  {
+   "id": "x8",
+   "text": "A queen for a rook, before move nine. And xQc won the game.",
+   "gap": 0.4,
+   "say": "A queen for a rook, before move nine. And X Q C won the game."
+  },
+  {
+   "id": "x9",
+   "text": "Did you see the trap?",
+   "gap": 0.2
+  }
+ ]
+}

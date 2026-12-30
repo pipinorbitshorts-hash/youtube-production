@@ -1,0 +1,54 @@
+{
+ "voice": 6,
+ "speed": 1.1,
+ "tail": 1.0,
+ "lines": [
+  {
+   "id": "x1",
+   "text": "xQc has two checks here. One wins a bishop. After the other, he loses his queen.",
+   "gap": 0.3,
+   "say": "X Q C has two checks here. One wins a bishop. After the other, he loses his queen."
+  },
+  {
+   "id": "x2",
+   "text": "He's White, and Black's king is stuck in the middle.",
+   "gap": 0.25
+  },
+  {
+   "id": "x3",
+   "text": "Which check do you play?",
+   "gap": 3.1
+  },
+  {
+   "id": "x4",
+   "text": "xQc checked on c6. The king steps aside.",
+   "gap": 0.5,
+   "say": "X Q C checked on c6. The king steps aside."
+  },
+  {
+   "id": "x5",
+   "text": "So he checks again, and takes a pawn. And then, this.",
+   "gap": 0.5
+  },
+  {
+   "id": "x6",
+   "text": "Bishop check. And behind it, Black's queen is staring right at his. She's gone.",
+   "gap": 0.45
+  },
+  {
+   "id": "x7",
+   "text": "Rewind. The right check was b5.",
+   "gap": 0.55
+  },
+  {
+   "id": "x8",
+   "text": "It hits the king and the bishop together. Black has to save the king, so the bishop is free.",
+   "gap": 0.4
+  },
+  {
+   "id": "x9",
+   "text": "Two squares, side by side. Which one did you pick?",
+   "gap": 0.2
+  }
+ ]
+}

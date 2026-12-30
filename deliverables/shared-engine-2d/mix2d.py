@@ -299,7 +299,7 @@ def recch(n):
     global SONG;o=SONG;SONG=o[7:]+o[:7]
     try:subch(n,EVR)
     finally:SONG=o
-for _n in range(1,7):globals()[f'cx{_n}']=lambda _n=_n:chessmix(f'cx{_n}')
+for _n in range(1,13):globals()[f'cx{_n}']=lambda _n=_n:chessmix(f'cx{_n}')
 for _n in range(1,13):globals()[f'sub{_n:02d}']=lambda _n=_n:subch(_n)
 if __name__=='__main__':
     for n in sys.argv[1:]:start(n);globals()[n]();M.out(n,f'out/{n}_video.mp4',f'out/{n}_final.mp4',duck=.5,mg=.5);print(n,'mixed')
