@@ -1,0 +1,71 @@
+1
+00:00:00,120 --> 00:00:02,680
+xQc has checkmate in one move. And
+
+2
+00:00:02,680 --> 00:00:03,419
+he misses it.
+
+3
+00:00:03,719 --> 00:00:05,959
+He's Black, at the bottom. White's king
+
+4
+00:00:05,959 --> 00:00:07,921
+has wandered way too far from home.
+
+5
+00:00:08,171 --> 00:00:09,194
+Find the checkmate.
+
+6
+00:00:12,294 --> 00:00:15,094
+xQc thought for 23 seconds, and gave
+
+7
+00:00:15,094 --> 00:00:16,774
+check with the bishop. The king just
+
+8
+00:00:16,774 --> 00:00:17,590
+steps away.
+
+9
+00:00:18,190 --> 00:00:20,510
+Rewind. The answer is the rook, right
+
+10
+00:00:20,510 --> 00:00:21,454
+up next to the king.
+
+11
+00:00:21,954 --> 00:00:23,634
+The king can't take it. Moving the
+
+12
+00:00:23,634 --> 00:00:25,405
+rook opened a line for the queen.
+
+13
+00:00:25,755 --> 00:00:28,075
+The bishop covers two squares. The rook
+
+14
+00:00:28,075 --> 00:00:29,953
+covers the last one. Checkmate.
+
+15
+00:00:30,553 --> 00:00:32,313
+The funny part? He got away with
+
+16
+00:00:32,313 --> 00:00:34,873
+it. Queen to f7, checkmate, one move
+
+17
+00:00:34,873 --> 00:00:35,277
+later.
+
+18
+00:00:35,677 --> 00:00:37,237
+Did you find it before the timer?
