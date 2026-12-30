@@ -1,0 +1,10 @@
+{"scale":"960:-2","credit":"Real footage: NASA","segs":[
+{"t":0,"src":1,"head":"THIS IS FIRE\nIN SPACE"},
+{"t":"f2","src":4,"head":"ON EARTH, FLAMES\nPOINT UP"},
+{"t":"f3","src":6,"head":"UP HERE,\nNO “UP”","col":"#ffd23f"},
+{"t":"f4","src":9,"head":"A BALL OF\nSOLID FUEL"},
+{"t":"f5","src":15,"head":"RUNNING OUT\nOF OXYGEN"},
+{"t":"f6","src":22,"rate":2.2,"z":1.15,"head":"THEN IT SPINS","col":"#7db4ff"},
+{"t":"f7","film":"v.mp4","src":0,"rate":0.8,"wide":true,"head":"FIRE INSIDE A\nCARGO SHIP","col":"#ff5a5a"},
+{"t":"f8","film":"v.mp4","src":17,"rate":2,"wide":true,"head":"TINY FLAMES\nCRAWLING DOWN"},
+{"t":"f9","film":"v.mp4","src":26,"rate":1.5,"wide":true,"head":"SO WE LEARN\nIT FIRST","col":"#ffd23f"}]}

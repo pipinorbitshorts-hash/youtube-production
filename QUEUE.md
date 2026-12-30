@@ -409,7 +409,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Door Keeps Opening By Itself 😳🚪 #Shorts | Pocket Paws Cinema | Short | Claude | Live | https://www.youtube.com/shorts/zysIRv5xveU | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/door-opens-0273143f.mp4), [details](deliverables/pocket-paws-cinema/door-opens/metadata.md). Sound checked by levels and timing, not by ear |
 | One Cookie Refused to Get Up | Snack Shift | Short | Claude | Claimed | | |
 | Pip Tied Balloons to the Rocket | Pip in Orbit | Short | Claude | Claimed | | |
-| This Is Real Fire in Space | Kitchen Physics | Short | Claude | Claimed | | |
+| This Is What Fire Does in Space 🔥 | Kitchen Physics | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/this-is-what-fire-does-in-space-7ca9fbfe.mp4), [details](deliverables/kitchen-physics/this-is-what-fire-does-in-space/metadata.md) |
 | Does Air Conditioning Make Kids Smarter? | Destiny Debate Fan Review | Short | Claude | Claimed | | |
 | Hasan's $2.7 Million House | The Context Cut | Short | Claude | Claimed | | |
 
