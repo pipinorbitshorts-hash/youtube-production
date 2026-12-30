@@ -325,6 +325,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Something in This Room Is Changing Right Now | Reaction Room Shorts | Short | Claude | Claimed | | |
 | 3 Dangers on This Street. You Get 5 Seconds. | Bend Review | Short | Claude | Claimed | | |
 | Rock Paper Scissors, Loser Gets Dunked in Milk | Snack Shift | Short | Claude | Claimed | | Realistic look test; game over trapdoors |
+| Pip Did the Same Jump on Four Worlds | Pip in Orbit | Short | Claude | Claimed | | Realistic look test; real gravity |
 
 ### Statuses
 
