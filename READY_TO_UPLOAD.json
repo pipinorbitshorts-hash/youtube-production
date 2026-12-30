@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:42:05Z",
+  "updated_at": "2026-12-30T04:42:53Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -3052,7 +3052,7 @@
       "sha256": "0cc34672d0c1895a5919300383855c7922bcc827a2aeb72d3a25a53a3d6fd599",
       "metadata_path": "deliverables/reaction-room-shorts/its-a-ball-no-its-a-box-whos-right/metadata.md",
       "ready_at": "2026-12-29T08:42:57Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "destiny-debate-fan-review/destiny-and-ben-shapiro-got-the-same-question-heres-the-split",
@@ -3198,7 +3198,7 @@
       "sha256": "4371e257392aa2e91505462b5b7c0247171c763344cd3c6a98d6dd6202f727eb",
       "metadata_path": "deliverables/reaction-room-shorts/the-ball-rolls-uphill-magnets-or-camera/metadata.md",
       "ready_at": "2026-12-29T09:03:45Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "finance-stream-desk/gas-fell-8-6-why-is-it-still-up-22",
@@ -3433,7 +3433,7 @@
       "sha256": "c90fc2665df571392899ab14f2d47810b422ec2a591c424b9947a92a459c33fd",
       "metadata_path": "deliverables/reaction-room-shorts/she-knows-this-illusion-thats-why-shes-wrong/metadata.md",
       "ready_at": "2026-12-29T09:27:26Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "reef-riddles/name-the-sea-animal-from-one-clue",
@@ -4094,7 +4094,7 @@
       "sha256": "be574f651927e2bf4019a126156e58d591d59a79f9586f499644555e59c66220",
       "metadata_path": "deliverables/reaction-room-shorts/these-2-squares-are-the-same-color/metadata.md",
       "ready_at": "2026-12-29T13:24:45Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "reef-riddles/who-ate-the-octopus-lunch",
@@ -4620,7 +4620,7 @@
       "sha256": "996e032960eed993e346f8820211a12898fa0f985127b954e331b78fd04c5922",
       "metadata_path": "deliverables/reaction-room-shorts/which-pink-donut-is-bigger/metadata.md",
       "ready_at": "2026-12-29T18:36:36Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "argument-clinic/the-rooster-who-raises-the-sun",
