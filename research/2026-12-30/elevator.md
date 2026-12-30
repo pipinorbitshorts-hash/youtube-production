@@ -18,7 +18,7 @@ Each row lasts six seconds. Cut on the two-second marks. Keep a synchronized wid
 - 18–24s • Watch blue when orange stops. One floor behind. Now they’re level.
 - 24–30s • Therefore, the next instant decides it. Are those doors still open?
 - 30–36s • There goes blue. Orange had two floors to spare, but spent more than that waiting.
-- 36–42s • Rewind to the start. Knowing there’s a stop, tell me…
+- 36–42s • Rewind to the start. Here’s how they lined up.
 
 ## Verification
 Use simultaneous footage with readable indicators. Equal travel rates imply a tie if the stop costs exactly two floor intervals. Blue wins only if it costs more. Check elapsed times against both indicators. The two prior animations are excluded.
