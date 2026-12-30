@@ -1,0 +1,177 @@
+{
+ "date": "April 13, 2026",
+ "cd": "x3$+.05",
+ "segs": [
+  {
+   "t": 0,
+   "fen": "8/p7/Q3p3/N2k4/8/1P1K4/P7/8 w - - 1 45",
+   "moves": [
+    [
+     "x4:grabbed",
+     "a6a7"
+    ]
+   ]
+  },
+  {
+   "t": "x5",
+   "rewind": 1,
+   "fen": "8/p7/Q3p3/N2k4/8/1P1K4/P7/8 w - - 1 45",
+   "moves": [
+    [
+     "x5:knight",
+     "a5c4"
+    ],
+    [
+     "x7:goes",
+     "d5c5"
+    ],
+    [
+     "x7:queen",
+     "a6d6"
+    ],
+    [
+     "x7:runs",
+     "c5b5"
+    ],
+    [
+     "x7:finishes-.2",
+     "a2a4"
+    ]
+   ]
+  }
+ ],
+ "marks": [
+  [
+   "x1:checkmate",
+   "x1:takes",
+   "d5",
+   "r"
+  ],
+  [
+   "x1:pawn-.3",
+   "x2",
+   "a7",
+   "y"
+  ],
+  [
+   "x2:queen",
+   "x3",
+   "a6",
+   "y"
+  ],
+  [
+   "x2:knight",
+   "x3",
+   "a5",
+   "y"
+  ],
+  [
+   "x6:king",
+   "x7",
+   "d5",
+   "y"
+  ],
+  [
+   "x6:one",
+   "x7",
+   "c5",
+   "g"
+  ],
+  [
+   "x7:finishes",
+   "x8",
+   "b5",
+   "r"
+  ]
+ ],
+ "arrows": [
+  [
+   "x1:takes",
+   "x2",
+   "a6",
+   "a7",
+   "y"
+  ],
+  [
+   "x6:one",
+   "x7",
+   "d5",
+   "c5",
+   "g"
+  ],
+  [
+   "x7:finishes+.15",
+   "x8",
+   "a4",
+   "b5",
+   "g"
+  ]
+ ],
+ "heads": [
+  [
+   0,
+   "MATE IN THREE",
+   "w"
+  ],
+  [
+   "x1:takes-.1",
+   "HE TOOK A PAWN",
+   "p"
+  ],
+  [
+   "x2",
+   "WHITE TO MOVE",
+   "w"
+  ],
+  [
+   "x3",
+   "NOT A CHECK",
+   "y"
+  ],
+  [
+   "x4",
+   "WHAT xQc PLAYED",
+   "p"
+  ],
+  [
+   "x5",
+   "THE ANSWER",
+   "g"
+  ],
+  [
+   "x8",
+   "10 MOVES LATER...",
+   "w"
+  ],
+  [
+   "x9",
+   "TAKE THE PAWN?",
+   "y"
+  ]
+ ],
+ "stamps": [
+  [
+   "x4:slow-.1",
+   "x5",
+   "SLOW",
+   900,
+   "r"
+  ],
+  [
+   "x7:finishes+.3",
+   "x8",
+   "CHECKMATE",
+   1060,
+   "g"
+  ]
+ ],
+ "flash": [
+  [
+   "x5:knight+.2",
+   "g"
+  ]
+ ],
+ "win": [
+  "x7:finishes+.3"
+ ]
+}

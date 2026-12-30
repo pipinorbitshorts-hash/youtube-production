@@ -1,0 +1,55 @@
+{
+ "voice": 6,
+ "speed": 1.1,
+ "tail": 1.0,
+ "lines": [
+  {
+   "id": "x1",
+   "text": "xQc can force checkmate in three moves. He takes a pawn instead.",
+   "gap": 0.3,
+   "say": "X Q C can force checkmate in three moves. He takes a pawn instead."
+  },
+  {
+   "id": "x2",
+   "text": "He's White, with a queen and a knight against two pawns.",
+   "gap": 0.25
+  },
+  {
+   "id": "x3",
+   "text": "Find the first move. Hint: it isn't a check.",
+   "gap": 3.1
+  },
+  {
+   "id": "x4",
+   "text": "xQc grabbed the free pawn. Still winning. Just slow.",
+   "gap": 0.5,
+   "say": "X Q C grabbed the free pawn. Still winning. Just slow."
+  },
+  {
+   "id": "x5",
+   "text": "Rewind. The move is knight to c4. No check, no capture.",
+   "gap": 0.45
+  },
+  {
+   "id": "x6",
+   "text": "But look at Black's king. It has one square left.",
+   "gap": 0.45
+  },
+  {
+   "id": "x7",
+   "text": "It goes there. Queen to d6, check. It runs again. And the smallest piece on the board finishes it.",
+   "gap": 0.6
+  },
+  {
+   "id": "x8",
+   "text": "xQc did get his checkmate. It just took him ten moves.",
+   "gap": 0.35,
+   "say": "X Q C did get his checkmate. It just took him ten moves."
+  },
+  {
+   "id": "x9",
+   "text": "Would you have taken the pawn?",
+   "gap": 0.2
+  }
+ ]
+}

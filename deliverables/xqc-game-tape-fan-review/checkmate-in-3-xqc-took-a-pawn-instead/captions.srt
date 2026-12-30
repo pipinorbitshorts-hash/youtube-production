@@ -1,0 +1,71 @@
+1
+00:00:00,120 --> 00:00:03,160
+xQc can force checkmate in three moves.
+
+2
+00:00:03,160 --> 00:00:04,497
+He takes a pawn instead.
+
+3
+00:00:04,797 --> 00:00:06,157
+He's White, with a queen and a
+
+4
+00:00:06,157 --> 00:00:07,629
+knight against two pawns.
+
+5
+00:00:07,879 --> 00:00:09,959
+Find the first move. Hint: it isn't
+
+6
+00:00:09,959 --> 00:00:10,471
+a check.
+
+7
+00:00:13,571 --> 00:00:16,691
+xQc grabbed the free pawn. Still winning.
+
+8
+00:00:16,691 --> 00:00:17,469
+Just slow.
+
+9
+00:00:17,969 --> 00:00:20,609
+Rewind. The move is knight to c4.
+
+10
+00:00:20,609 --> 00:00:21,958
+No check, no capture.
+
+11
+00:00:22,408 --> 00:00:23,928
+But look at Black's king. It has
+
+12
+00:00:23,928 --> 00:00:25,013
+one square left.
+
+13
+00:00:25,463 --> 00:00:27,943
+It goes there. Queen to d6, check.
+
+14
+00:00:27,943 --> 00:00:30,023
+It runs again. And the smallest piece
+
+15
+00:00:30,023 --> 00:00:31,248
+on the board finishes it.
+
+16
+00:00:31,848 --> 00:00:34,088
+xQc did get his checkmate. It just
+
+17
+00:00:34,088 --> 00:00:35,261
+took him ten moves.
+
+18
+00:00:35,611 --> 00:00:36,861
+Would you have taken the pawn?

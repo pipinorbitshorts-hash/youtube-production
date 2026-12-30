@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T00:19:58Z",
+  "updated_at": "2026-12-30T00:20:09Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -552,6 +552,35 @@
       "sha256": "04996b2de7d87b2d3b5d9f39bf1b59de0b1f40caa7e88ae9e6b6486be2a92557",
       "metadata_path": "deliverables/snack-shift/juice-is-terrible-at-hide-and-seek/metadata.md",
       "ready_at": "2026-12-29T09:24:43Z",
+      "uploader": "ChatGPT"
+    },
+    {
+      "id": "xqc-game-tape-fan-review/checkmate-in-3-xqc-took-a-pawn-instead",
+      "channel": "xQc Game Tape Fan Review",
+      "handle": "@xQcGameTapeFanReview",
+      "format": "Short",
+      "title": "Checkmate in 3. xQc Took a Pawn Instead.",
+      "description": "White to move and force checkmate in three. The first move isn't a check and isn't a capture. Can you find it?\n\nGame: xQcow1, rated 10-minute game on Chess.com, April 13, 2026.\nhttps://www.chess.com/game/live/167276792288\n\nFan commentary. Not affiliated with or endorsed by xQc or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #shorts",
+      "tags": [
+        "xqc",
+        "chess",
+        "chess puzzle",
+        "checkmate",
+        "chess tactics"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cx6_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/checkmate-in-3-xqc-took-a-pawn-instead-c511db0a.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/checkmate-in-3-xqc-took-a-pawn-instead-thumbnail-42988cdf.jpg",
+      "duration_seconds": 38.1,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 4690617,
+      "sha256": "c511db0a9354182308925b2135df294e54d5cf44c33b1fa3d8da5942b17399ca",
+      "metadata_path": "deliverables/xqc-game-tape-fan-review/checkmate-in-3-xqc-took-a-pawn-instead/metadata.md",
+      "ready_at": "2026-12-30T00:20:08Z",
       "uploader": "ChatGPT"
     },
     {
