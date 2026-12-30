@@ -1,0 +1,9 @@
+{"focus":{"hasan1":[0.57,0.3],"hasan2":[0.55,0.18]},"credit":{"hasan1":"Photo: Poisonwithahawkseye, CC BY 4.0","hasan2":"Photo: Esfand, CC BY 3.0"},"segs":[
+{"t":"m1","photos":["hasan1"],"big":"$2.7M","sub":"FOR A HOUSE","by":330,"bs":300},
+{"t":"m2","photos":["hasan2"],"head":"AUGUST 2021\nWEST HOLLYWOOD"},
+{"t":"m3","photos":["hasan2"],"head":"WHY SO MAD?","col":"#ff5a5a"},
+{"t":"m4","photos":["hasan2"],"head":"A CRITIC","card":"“flat out unethical\nto be profiting off\nof socialism”","cy":1130,"by_":"Alexis Isabel"},
+{"t":"m5","photos":["hasan1"],"head":"HIS ANSWER","col":"#ffd23f","card":"“Everyone collectively\nneeds to calm down.”","cy":1150,"by_":"HasanAbi"},
+{"t":"m6","photos":["hasan1"],"dim":0.45,"head":"HIS REASONS","iy":650,"items":[{"t":"m6:bubble","text":"L.A. BUBBLE"},{"t":"m6:renting","text":"DONE RENTING"},{"t":"m6:room","text":"FAMILY + STREAM"}]},
+{"t":"m7","photos":["hasan2"],"head":"SHROUD","card":"“the most ridiculous\nthing to be trending”","cy":1130,"by_":"Shroud"},
+{"t":"m8","photos":["hasan1"],"dim":0.45,"head":"YOUR CALL","items":[{"t":"m8:criticize","text":"CAN'T DO BOTH"},{"t":"m8:buy","text":"NO PROBLEM"}],"iy":860}]}
