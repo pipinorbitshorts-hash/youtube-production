@@ -348,6 +348,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | He Beat Tetris by Crashing It | Stream After Hours | Short | ChatGPT | Claimed | | Blue Scuti and level 157. Script draft only. |
 | Closest to the Edge Wins. Who Goes Too Far? | Game Show Blueprint | Short | ChatGPT | Claimed | | Tabletop puck challenge. Script draft only. |
 | He Let a Two-Ton Wall Fall on Him | Worth a Watch | Short | Claude | Claimed | | |
+| One Missing Line Made This Horror Movie Free | Worth a Watch | Short | Claude | Claimed | | |
 
 ### Statuses
 
