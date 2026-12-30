@@ -340,6 +340,9 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Something Taps Back Inside the Snow Globe | Odd Scene Studio | Short | Claude | Claimed | | Paused to save usage. Animated, not fully rendered. Source: deliverables/shared-engine/realistic-bridge |
 | Patch Turned the Bolt. The Bolt Turned Patch. | Orbit Repair Live | Short | Claude | Claimed | | Paused to save usage. Animated, not fully rendered. Source: deliverables/shared-engine/realistic-bridge |
 | One Snack Gets Eaten at Midnight 🍩🕛 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/one-snack-gets-eaten-at-midnight-4fb28d21.mp4), [details](deliverables/snack-shift/one-snack-gets-eaten-at-midnight/metadata.md). Sound checked by levels and timing, not by ear |
+| This Fish Hunts With a Water Gun | Reef Riddles | Short | ChatGPT | Claimed | | Archerfish insect hunting; original realistic reconstruction. Preview before upload. |
+| He Beat Tetris by Crashing It | Stream After Hours | Short | ChatGPT | Claimed | | Blue Scuti and level 157. Script draft only. |
+| Closest to the Edge Wins. Who Goes Too Far? | Game Show Blueprint | Short | ChatGPT | Claimed | | Tabletop puck challenge. Script draft only. |
 
 ### Statuses
 
@@ -396,4 +399,3 @@ If another channel turns up, add a row. In the account column write only `1` or 
 ## This repository is public
 
 Keep passwords, keys, email addresses, private analytics and restricted Drive links out of it. For a file in private storage, name the place, such as "ChatGPT Library", and leave out the link.
-| This Fish Hunts With a Water Gun | Reef Riddles | Short | ChatGPT | Claimed | | Archerfish insect hunting; original realistic reconstruction. Preview before upload. |
