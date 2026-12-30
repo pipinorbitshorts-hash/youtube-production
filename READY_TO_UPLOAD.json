@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T19:57:05Z",
+  "updated_at": "2026-12-30T19:57:35Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/door-opens",
@@ -56,34 +56,6 @@
       "sha256": "1a4dd678fdf402db22b70c55eb5420299bbdd6b00cab0e145faeaef3b1bc82cd",
       "metadata_path": "deliverables/pip-in-orbit/pip-magnet/metadata.md",
       "ready_at": "2026-12-30T19:56:55Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "snack-shift/donut-hat",
-      "channel": "Snack Shift",
-      "handle": "@SnackShiftShorts",
-      "format": "Short",
-      "title": "One Donut Refused to Take Off Its Hat 🍩 #Shorts",
-      "description": "Everyone took their party hats off for the photo. Donut had a very good reason not to.\n\nWhat would YOU hide under your hat?\n\n#SnackShift #Animation #Shorts",
-      "tags": [
-        "snacks",
-        "donut",
-        "animation",
-        "funny"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "donut-hat.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/donut-hat-09b81912.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/donut-hat-thumbnail-e5ca7786.jpg",
-      "duration_seconds": 31.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 8746448,
-      "sha256": "09b8191249ff0aa7f8101a594f34bc167ffb5be5868fbfd889b9162e872f461f",
-      "metadata_path": "deliverables/snack-shift/donut-hat/metadata.md",
-      "ready_at": "2026-12-30T19:56:44Z",
       "uploader": "Claude"
     },
     {
@@ -9083,6 +9055,35 @@
       "ready_at": "2026-12-30T04:55:50Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/S-VDl73WuCA"
+    },
+    {
+      "id": "snack-shift/donut-hat",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "One Donut Refused to Take Off Its Hat 🍩 #Shorts",
+      "description": "Everyone took their party hats off for the photo. Donut had a very good reason not to.\n\nWhat would YOU hide under your hat?\n\n#SnackShift #Animation #Shorts",
+      "tags": [
+        "snacks",
+        "donut",
+        "animation",
+        "funny"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "donut-hat.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/donut-hat-09b81912.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/donut-hat-thumbnail-e5ca7786.jpg",
+      "duration_seconds": 31.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 8746448,
+      "sha256": "09b8191249ff0aa7f8101a594f34bc167ffb5be5868fbfd889b9162e872f461f",
+      "metadata_path": "deliverables/snack-shift/donut-hat/metadata.md",
+      "ready_at": "2026-12-30T19:56:44Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/MTM7sv99Zjc"
     }
   ],
   "held": []
