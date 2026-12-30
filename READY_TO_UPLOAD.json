@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:44:05Z",
+  "updated_at": "2026-12-30T05:44:44Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -4210,6 +4210,37 @@
       "sha256": "679175eb9da8d9a3cb671172a7fd0578d5f737ab7d0d53724a94e2eebe2ceca9",
       "metadata_path": "deliverables/the-minute-brief/this-country-skipped-a-whole-day/metadata.md",
       "ready_at": "2026-12-30T05:44:05Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "bend-review/3-dangers-5-seconds-can-you-spot-them",
+      "channel": "Bend Review",
+      "handle": "@BendReviewDashcam",
+      "format": "Short",
+      "title": "3 Dangers. 5 Seconds. Can You Spot Them?",
+      "description": "Three dangers on one quiet street, and five seconds to find them. There is a fourth one too.\n\nThis is an original driving simulation, not real dashcam footage. Nobody is hurt.\n\n#driving #hazardperception #roadsafety #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "hazard perception",
+        "driving test",
+        "spot the danger",
+        "road safety",
+        "defensive driving",
+        "simulation",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "spot4_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/3-dangers-5-seconds-can-you-spot-them-c72ff126.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/3-dangers-5-seconds-can-you-spot-them-thumbnail-7ebd05ab.jpg",
+      "duration_seconds": 28.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 9287730,
+      "sha256": "c72ff1261967dfd3c238cce48574bf4f367c736dc5be9213691bb51cb82d1957",
+      "metadata_path": "deliverables/bend-review/3-dangers-5-seconds-can-you-spot-them/metadata.md",
+      "ready_at": "2026-12-30T05:44:44Z",
       "uploader": "Claude"
     }
   ],
