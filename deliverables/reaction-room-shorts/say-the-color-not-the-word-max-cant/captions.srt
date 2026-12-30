@@ -1,0 +1,43 @@
+1
+00:00:00,250 --> 00:00:02,111
+BEA: Say the color.
+Not the word. Go!
+
+2
+00:00:02,410 --> 00:00:03,432
+MAX: Blue! No. Red!
+Wait!
+
+3
+00:00:03,732 --> 00:00:05,428
+Your turn.
+Easy round first
+
+4
+00:00:08,728 --> 00:00:10,686
+Now the mean one.
+Out loud. Ready?
+
+5
+00:00:16,886 --> 00:00:17,765
+Slower, right?
+
+6
+00:00:18,065 --> 00:00:21,263
+You read without trying.
+The word arrives first
+
+7
+00:00:21,613 --> 00:00:22,979
+Now try it
+upside down
+
+8
+00:00:26,179 --> 00:00:27,535
+MAX: Easier!
+I can't read it!
+
+9
+00:00:27,835 --> 00:00:29,252
+BEA: Then let's turn it
+back around
