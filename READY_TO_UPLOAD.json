@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:36:12Z",
+  "updated_at": "2026-12-30T04:36:16Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/the-cat-changed-one-thing",
@@ -3477,7 +3477,7 @@
       "sha256": "694d671cb79a6be9383ccb14895ad5d63772e78773ac2ac05692149853d3a4cc",
       "metadata_path": "deliverables/bend-review/this-road-looks-straight-would-you-spot-the-turn/metadata.md",
       "ready_at": "2026-12-29T08:44:29Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "destiny-debate-fan-review/destiny-and-ben-shapiro-got-the-same-question-heres-the-split",
@@ -4156,7 +4156,7 @@
       "sha256": "842604c6bd780b68c58e15e94b21918af5bb863e4f9743594f6f25b45e850f31",
       "metadata_path": "deliverables/bend-review/the-truck-was-hidden-its-shadow-was-not/metadata.md",
       "ready_at": "2026-12-29T09:22:57Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "reaction-room-shorts/she-knows-this-illusion-thats-why-shes-wrong",
@@ -4456,7 +4456,7 @@
       "sha256": "48d8dad72f63307e950ca56495db6d1c897fe34de97c2f1a83a01895d4c12bc7",
       "metadata_path": "deliverables/bend-review/4-parked-cars-which-one-pulls-out/metadata.md",
       "ready_at": "2026-12-29T09:43:52Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "stream-after-hours/the-clock-that-kept-breaking-twitch-every-subathon-record-explained",
@@ -4846,7 +4846,7 @@
       "sha256": "5ef3508bd93b355722e48eee556a3b4e39371153bff2297a23c149386e8c102f",
       "metadata_path": "deliverables/bend-review/a-ball-rolls-out-what-comes-next/metadata.md",
       "ready_at": "2026-12-29T13:17:24Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "reaction-room-shorts/these-2-squares-are-the-same-color",
@@ -5189,7 +5189,7 @@
       "sha256": "65ae59559a3ac1db863abbef38d5b1932730cbb74b150ad277a5e4ff0c8d25e6",
       "metadata_path": "deliverables/bend-review/your-light-is-green-dont-go-yet/metadata.md",
       "ready_at": "2026-12-29T18:10:52Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "stream-after-hours/he-was-banned-from-his-own-tournament",
@@ -5555,7 +5555,7 @@
       "sha256": "7f659f7af9ee596b7775444a9425047f9491b95c5b13b3b85284fd02e92831f5",
       "metadata_path": "deliverables/bend-review/the-mirror-is-empty-dont-move-over-yet/metadata.md",
       "ready_at": "2026-12-29T23:04:05Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "reef-riddles/whose-shadow-is-this",
