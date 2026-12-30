@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:50:28Z",
+  "updated_at": "2026-12-30T04:53:11Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -3287,7 +3287,7 @@
       "sha256": "7216c198db7c3b86e144fa1d3eb3d1c7d50d9468c6fb2855aee801a332a39ea0",
       "metadata_path": "deliverables/destiny-debate-fan-review/destiny-and-ben-shapiro-got-the-same-question-heres-the-split/metadata.md",
       "ready_at": "2026-12-29T08:48:20Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "the-context-cut/the-chat-message-that-explains-hasans-outburst",
@@ -3642,7 +3642,7 @@
       "sha256": "1f37a708b7fc2e6fc6ad463b3cffc624c5156d47dd2dd104d8bb2ed848ee25a2",
       "metadata_path": "deliverables/destiny-debate-fan-review/destiny-and-shapiro-agreed-3-times-did-you-catch-it/metadata.md",
       "ready_at": "2026-12-29T09:35:13Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "vertical-replay/3-mugs-1-is-hot-which-one",
