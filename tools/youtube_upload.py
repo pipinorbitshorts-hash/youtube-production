@@ -24,6 +24,8 @@ MAX_PER_RUN = 5
 # Pip in Orbit has its own Google app. Every other channel shares one app.
 # Videos that must not go up before a date, because they are close to another one.
 NOT_BEFORE = {"pip-in-orbit/pip-planet-kit": "2027-01-04"}
+# Videos to hold back until someone has checked something about them.
+HOLD = {"xqc-game-tape-fan-review/xqc-lost-this-chess-game-in-6-moves-can-you-save-it"}  # same game as an older Short?
 # Videos that are out of date after a day (Denver time).
 NOT_AFTER = {"the-minute-brief/how-a-bill-becomes-law-with-no-signature": "2026-12-31"}
 APP = ("YT_APP_ID", "YT_APP_SECRET")
@@ -181,7 +183,7 @@ def publish(auth, v):
 def pick(videos, titles, today):
     """The first waiting video that isn't on the channel yet, by exact or near-identical title."""
     for v in videos:
-        if not NOT_BEFORE.get(v["id"], "") <= today <= NOT_AFTER.get(v["id"], "9") or not v.get("video_url"):
+        if not NOT_BEFORE.get(v["id"], "") <= today <= NOT_AFTER.get(v["id"], "9") or v["id"] in HOLD or not v.get("video_url"):
             continue
         name = norm(v["title"])
         near = next((t for t in titles if t == name or difflib.SequenceMatcher(None, t, name).ratio() > 0.9), None)
@@ -249,6 +251,10 @@ def main():
         titles = existing(auth, playlist)
         if not ids:
             reconcile(auth, handle, titles, ready)
+            for title, new in titles.items():   # "show": part of a title, to read a public video's description
+                if order.get("show") and norm(order["show"]) in title:
+                    x = call(f"{API}/videos?part=snippet&id={new}", headers=auth)["items"][0]["snippet"]
+                    print(f"::notice::{x['title']} https://youtu.be/{new} %0A{x['description'][:1500]}".replace("\n", "%0A"))
         for vid in ids:
             if ready[vid]["handle"].lower() == handle:
                 check(ready[vid], vid, handle, titles)
