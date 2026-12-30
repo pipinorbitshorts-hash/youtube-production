@@ -290,6 +290,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | They're Replacing the Microwave! | Snack Shift | Long, 15+ min | Open | Idea | | Paused. Outline: deliverables/snack-shift/long-video-engine/next-story.md |
 | Checkmate in One, and xQc Missed It | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
 | 3 Legal Moves. 2 Lose a Rook. Which One Did xQc Play? | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
+| xQc Found This Checkmate in 18 Seconds. Beat Him. | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
 
 ### Statuses
 
