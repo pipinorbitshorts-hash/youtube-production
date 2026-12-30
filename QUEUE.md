@@ -338,7 +338,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | One Egg Is Raw. Which One? | Kitchen Physics | Short | Claude | Claimed | | Paused to save usage. Animated, not fully rendered. Source: deliverables/shared-engine/realistic-bridge |
 | Everything Has the Wrong Inside | Odd Scene Studio | Short | Claude | Claimed | | Paused to save usage. Animated, not fully rendered. Source: deliverables/shared-engine/realistic-bridge |
 | Something Taps Back Inside the Snow Globe | Odd Scene Studio | Short | Claude | Claimed | | Paused to save usage. Animated, not fully rendered. Source: deliverables/shared-engine/realistic-bridge |
-| Patch Turned the Bolt. The Bolt Turned Patch. | Orbit Repair Live | Short | Claude | Claimed | | |
+| Patch Turned the Bolt. The Bolt Turned Patch. | Orbit Repair Live | Short | Claude | Claimed | | Paused to save usage. Animated, not fully rendered. Source: deliverables/shared-engine/realistic-bridge |
 
 ### Statuses
 
