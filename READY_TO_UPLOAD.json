@@ -1,36 +1,7 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T23:48:00Z",
+  "updated_at": "2026-12-30T23:48:43Z",
   "ready": [
-    {
-      "id": "checkpoint-chaos/in-this-town-nobody-jumps-the-poop-river-huss-huss-shorts",
-      "channel": "Checkpoint Chaos",
-      "handle": "@CheckpointChaosRuns",
-      "format": "Short",
-      "title": "In This Town, Nobody Jumps the Poop River 💩 huss huss #Shorts",
-      "description": "In this town everybody buys the skip button. Stella had zero coins. An original animated blocky story. Huss huss huss. Poop river included. Would you skip or learn the jump?\n\n#inthistown #huss #story #obby #gaming #animation #shorts",
-      "tags": [
-        "inthistown",
-        "huss",
-        "obby",
-        "story",
-        "animation"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "skip.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/in-this-town-nobody-jumps-the-poop-river-huss-huss-shorts-75575361.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/in-this-town-nobody-jumps-the-poop-river-huss-huss-shorts-thumbnail-14a7b46b.jpg",
-      "duration_seconds": 41.5,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 20469091,
-      "sha256": "755753616fb4f95f6a4e608595ce1f6e0b5ce929276adfebce41c8e0d3c591d1",
-      "metadata_path": "deliverables/checkpoint-chaos/in-this-town-nobody-jumps-the-poop-river-huss-huss-shorts/metadata.md",
-      "ready_at": "2026-12-30T23:48:00Z",
-      "uploader": "Claude"
-    },
     {
       "id": "the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it",
       "channel": "The Context Cut",
@@ -9355,6 +9326,36 @@
       "ready_at": "2026-12-30T23:19:40Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/qFNszWPeW2c"
+    },
+    {
+      "id": "checkpoint-chaos/in-this-town-nobody-jumps-the-poop-river-huss-huss-shorts",
+      "channel": "Checkpoint Chaos",
+      "handle": "@CheckpointChaosRuns",
+      "format": "Short",
+      "title": "In This Town, Nobody Jumps the Poop River 💩 huss huss #Shorts",
+      "description": "In this town everybody buys the skip button. Stella had zero coins. An original animated blocky story. Huss huss huss. Poop river included. Would you skip or learn the jump?\n\n#inthistown #huss #story #obby #gaming #animation #shorts",
+      "tags": [
+        "inthistown",
+        "huss",
+        "obby",
+        "story",
+        "animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "skip.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/in-this-town-nobody-jumps-the-poop-river-huss-huss-shorts-75575361.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/in-this-town-nobody-jumps-the-poop-river-huss-huss-shorts-thumbnail-14a7b46b.jpg",
+      "duration_seconds": 41.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 20469091,
+      "sha256": "755753616fb4f95f6a4e608595ce1f6e0b5ce929276adfebce41c8e0d3c591d1",
+      "metadata_path": "deliverables/checkpoint-chaos/in-this-town-nobody-jumps-the-poop-river-huss-huss-shorts/metadata.md",
+      "ready_at": "2026-12-30T23:48:00Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/WJlnQKgk1yw"
     }
   ],
   "held": []
