@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:42:53Z",
+  "updated_at": "2026-12-30T04:42:57Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -3139,7 +3139,7 @@
       "sha256": "fc4e9718b1a84e804b1440d948acac85ab3e178b0f1843cb7ecc3305fbe383d3",
       "metadata_path": "deliverables/worth-a-watch/this-horror-movie-shows-you-the-monster-first/metadata.md",
       "ready_at": "2026-12-29T08:48:50Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "clip-court/is-this-robot-guilty-watch-what-happened-first",
@@ -3553,7 +3553,7 @@
       "sha256": "c3246d499545e428600a168280008206a0c39b348fd2d1739ad9cc07dbadbd76",
       "metadata_path": "deliverables/worth-a-watch/this-1926-train-crash-is-completely-real/metadata.md",
       "ready_at": "2026-12-29T09:35:48Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "vertical-replay/3-mugs-1-is-hot-which-one",
@@ -3858,7 +3858,7 @@
       "sha256": "b6560a5e3a706427987010c44b330529211044f46a6f0cb1127d41d9d372903c",
       "metadata_path": "deliverables/worth-a-watch/a-court-ordered-this-movie-destroyed-you-can-still-watch-it/metadata.md",
       "ready_at": "2026-12-29T13:10:19Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "the-context-cut/435-000-people-watched-this-stream-the-number-is-missing-something",
@@ -3946,7 +3946,7 @@
       "sha256": "2f0bb456474c81c41cf5f9d058291af495eb1cc665627a4b8e7af947255c4085",
       "metadata_path": "deliverables/worth-a-watch/he-broke-his-neck-on-this-stunt-and-finished-the-scene/metadata.md",
       "ready_at": "2026-12-29T13:12:04Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "clip-court/goal-or-no-goal-the-camera-is-lying-to-you",
