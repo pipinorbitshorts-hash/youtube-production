@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T02:36:53Z",
+  "updated_at": "2026-12-30T02:53:39Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -306,6 +306,37 @@
       "sha256": "247674f078f51038d1a694167370a41a948301ec4e6baeba5169cc1f73755be5",
       "metadata_path": "deliverables/snack-shift/one-noodle-bridge/metadata.md",
       "ready_at": "2026-12-30T02:36:53Z",
+      "uploader": "ChatGPT"
+    },
+    {
+      "id": "pocket-paws-cinema/puppy-vs-grown-dog",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "Puppy vs. GROWN Dog 🐶 (Wait For The Last One)",
+      "description": "Dinner, a ball, a balloon. The puppy and the grown dog do everything differently.\n\nExcept one thing.\n\nOriginal 3D animation with original music and sound effects.\n\n#dog #puppy #cute #animation #shorts",
+      "tags": [
+        "puppy",
+        "dog",
+        "puppy vs dog",
+        "funny dog",
+        "cute animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "puppy-vs-grown-dog.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/puppy-vs-grown-dog-57fc18f9.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/puppy-vs-grown-dog-thumbnail-90c125ae.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 7576863,
+      "sha256": "57fc18f9a0b1b5051ff511747f36e66ad0e7be3244a7df19bbcdff421cf28aee",
+      "metadata_path": "deliverables/pocket-paws-cinema/puppy-vs-grown-dog/metadata.md",
+      "ready_at": "2026-12-30T02:53:39Z",
       "uploader": "ChatGPT"
     },
     {

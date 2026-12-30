@@ -301,7 +301,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | 3 Slides. 1 Is a TRAP. 🛝🍩 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/three-slides-one-trap-2f72b099.mp4), [details](deliverables/snack-shift/three-slides-one-trap/metadata.md). Sound checked by levels and timing, not by ear |
 | The Penguin Took a SKATEBOARD Down the Stairs 🐧🛹 | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/penguin-skateboard-stairs-3aacdbdb.mp4), [details](deliverables/pocket-paws-cinema/penguin-skateboard-stairs/metadata.md). Sound checked by levels and timing, not by ear |
 | STRONG or WEAK? Noodle Bridge Test 🍝 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/one-noodle-bridge-247674f0.mp4), [details](deliverables/snack-shift/one-noodle-bridge/metadata.md). Sound checked by levels and timing, not by ear |
-| Puppy vs Grown Dog, Same Day | Pocket Paws Cinema | Short | Claude | Claimed | | |
+| Puppy vs. GROWN Dog 🐶 (Wait For The Last One) | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/puppy-vs-grown-dog-57fc18f9.mp4), [details](deliverables/pocket-paws-cinema/puppy-vs-grown-dog/metadata.md). Sound checked by levels and timing, not by ear |
 | A Monster Joined the Moon Car Race | Pip in Orbit | Short | Claude | Claimed | | |
 
 ### Statuses
