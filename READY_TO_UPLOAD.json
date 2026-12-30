@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:43:35Z",
+  "updated_at": "2026-12-30T04:43:40Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -3081,35 +3081,6 @@
       "metadata_path": "deliverables/the-context-cut/the-chat-message-that-explains-hasans-outburst/metadata.md",
       "ready_at": "2026-12-29T08:48:28Z",
       "uploader": "ChatGPT"
-    },
-    {
-      "id": "worth-a-watch/he-broke-his-neck-on-this-stunt-and-finished-the-scene",
-      "channel": "Worth a Watch",
-      "handle": "@WorthAWatchReviews-p1j",
-      "format": "Short",
-      "title": "He Broke His Neck on This Stunt and Finished the Scene",
-      "description": "Buster Keaton fractured his neck filming Sherlock Jr. (1924), got up, and finished the scene. He found out 11 years later. Worth a watch? Yes. Worth a try? No.\n\nSource:\nSan Francisco Silent Film Festival: https://silentfilm.org/sherlock-jr/\n\nAll pictures are original drawings, not film stills. Narration is a synthetic voice.\n#movies #busterkeaton #stunts",
-      "tags": [
-        "buster keaton",
-        "sherlock jr",
-        "silent film",
-        "stunts",
-        "movie history"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "neck_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/he-broke-his-neck-on-this-stunt-and-finished-the-scene-2f0bb456.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/he-broke-his-neck-on-this-stunt-and-finished-the-scene-thumbnail-875cef87.jpg",
-      "duration_seconds": 34.9,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 6807637,
-      "sha256": "2f0bb456474c81c41cf5f9d058291af495eb1cc665627a4b8e7af947255c4085",
-      "metadata_path": "deliverables/worth-a-watch/he-broke-his-neck-on-this-stunt-and-finished-the-scene/metadata.md",
-      "ready_at": "2026-12-29T13:12:04Z",
-      "uploader": "Claude"
     },
     {
       "id": "clip-court/is-this-robot-guilty-watch-what-happened-first",
@@ -8012,6 +7983,36 @@
       "ready_at": "2026-12-29T09:03:45Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/lypiWI0hHPc"
+    },
+    {
+      "id": "worth-a-watch/he-broke-his-neck-on-this-stunt-and-finished-the-scene",
+      "channel": "Worth a Watch",
+      "handle": "@WorthAWatchReviews-p1j",
+      "format": "Short",
+      "title": "He Broke His Neck on This Stunt and Finished the Scene",
+      "description": "Buster Keaton fractured his neck filming Sherlock Jr. (1924), got up, and finished the scene. He found out 11 years later. Worth a watch? Yes. Worth a try? No.\n\nSource:\nSan Francisco Silent Film Festival: https://silentfilm.org/sherlock-jr/\n\nAll pictures are original drawings, not film stills. Narration is a synthetic voice.\n#movies #busterkeaton #stunts",
+      "tags": [
+        "buster keaton",
+        "sherlock jr",
+        "silent film",
+        "stunts",
+        "movie history"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "neck_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/he-broke-his-neck-on-this-stunt-and-finished-the-scene-2f0bb456.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/he-broke-his-neck-on-this-stunt-and-finished-the-scene-thumbnail-875cef87.jpg",
+      "duration_seconds": 34.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6807637,
+      "sha256": "2f0bb456474c81c41cf5f9d058291af495eb1cc665627a4b8e7af947255c4085",
+      "metadata_path": "deliverables/worth-a-watch/he-broke-his-neck-on-this-stunt-and-finished-the-scene/metadata.md",
+      "ready_at": "2026-12-29T13:12:04Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/3Gc8wSX9xmQ"
     }
   ],
   "held": []
