@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T19:57:35Z",
+  "updated_at": "2026-12-30T19:57:42Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/door-opens",
@@ -28,34 +28,6 @@
       "sha256": "0273143f1f2fc13250b938cf1439fc8fe1d545a5ef94268f6ec0fd501f731564",
       "metadata_path": "deliverables/pocket-paws-cinema/door-opens/metadata.md",
       "ready_at": "2026-12-30T19:57:04Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "pip-in-orbit/pip-magnet",
-      "channel": "Pip in Orbit",
-      "handle": "@pipinorbiit",
-      "format": "Short",
-      "title": "Pip Used a BIGGER Magnet 🧲 Bad Idea",
-      "description": "Pip's star floated away, so Pip got a magnet. Then a bigger one.\n\n#PipInOrbit #Robot #Animation #Shorts",
-      "tags": [
-        "pip",
-        "robot",
-        "space",
-        "animation"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "pip-magnet.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-magnet-1a4dd678.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-magnet-thumbnail-8cc5cab4.jpg",
-      "duration_seconds": 31.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 9009942,
-      "sha256": "1a4dd678fdf402db22b70c55eb5420299bbdd6b00cab0e145faeaef3b1bc82cd",
-      "metadata_path": "deliverables/pip-in-orbit/pip-magnet/metadata.md",
-      "ready_at": "2026-12-30T19:56:55Z",
       "uploader": "Claude"
     },
     {
@@ -9084,6 +9056,35 @@
       "ready_at": "2026-12-30T19:56:44Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/MTM7sv99Zjc"
+    },
+    {
+      "id": "pip-in-orbit/pip-magnet",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Used a BIGGER Magnet 🧲 Bad Idea",
+      "description": "Pip's star floated away, so Pip got a magnet. Then a bigger one.\n\n#PipInOrbit #Robot #Animation #Shorts",
+      "tags": [
+        "pip",
+        "robot",
+        "space",
+        "animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-magnet.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-magnet-1a4dd678.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-magnet-thumbnail-8cc5cab4.jpg",
+      "duration_seconds": 31.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 9009942,
+      "sha256": "1a4dd678fdf402db22b70c55eb5420299bbdd6b00cab0e145faeaef3b1bc82cd",
+      "metadata_path": "deliverables/pip-in-orbit/pip-magnet/metadata.md",
+      "ready_at": "2026-12-30T19:56:55Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/GGg7uQ5jdfU"
     }
   ],
   "held": []
