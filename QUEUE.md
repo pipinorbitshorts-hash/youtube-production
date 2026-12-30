@@ -297,6 +297,12 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | This Trick Shot Took 212 Tries 🎯 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/this-trick-shot-took-212-tries-e2775fba.mp4), [details](deliverables/snack-shift/this-trick-shot-took-212-tries/metadata.md). Sound checked by levels and timing, not by ear |
 | Red + Green Light Is NOT Brown 🔴🟢 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-mixed-red-and-green-light-2b28afb6.mp4), [details](deliverables/pip-in-orbit/pip-mixed-red-and-green-light/metadata.md). Sound checked by levels and timing, not by ear |
 | The Cat Chased Him ALL DAY... Real End Twist 🐱🐹 | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-chase-has-a-real-end-twist-ee845f82.mp4), [details](deliverables/pocket-paws-cinema/the-chase-has-a-real-end-twist/metadata.md). Sound checked by levels and timing, not by ear |
+| Pip Traded One Rock All the Way Up to a Rocket | Pip in Orbit | Short | Claude | Claimed | | |
+| Three Slides, One of Them Is a Trap | Snack Shift | Short | Claude | Claimed | | |
+| The Penguin Took a Skateboard Down the Stairs | Pocket Paws Cinema | Short | Claude | Claimed | | |
+| Strong or Weak? One Noodle Bridge | Snack Shift | Short | Claude | Claimed | | |
+| Puppy vs Grown Dog, Same Day | Pocket Paws Cinema | Short | Claude | Claimed | | |
+| A Monster Joined the Moon Car Race | Pip in Orbit | Short | Claude | Claimed | | |
 
 ### Statuses
 
