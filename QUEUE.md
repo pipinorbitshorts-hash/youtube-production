@@ -46,7 +46,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Peel Stays in Midair | Reaction Room Shorts | Short | ChatGPT | Claimed | | What’s holding that peel up? [Reference](https://youtube.com/shorts/Oi1OiFfDpIs) |
 | Pause When the Dice Match | Reaction Room Shorts | Short | ChatGPT | Claimed | | How many matching frames did you miss? [Reference](https://youtube.com/shorts/PM4o4B61kS8) |
 | The Rematch With No Scoreboard | Reaction Room Shorts | Short | ChatGPT | Claimed | | Who celebrated a second too soon? [Reference](https://youtube.com/shorts/y4XmF2ou15Q) |
-| Which Tile Was Never Turned? | Vertical Replay | Short | ChatGPT | Claimed | | One corner keeps its original scratch. [Reference](https://youtube.com/shorts/Fembu-24CNQ) Original animation submitted via inbox/tile-turn. Awaiting live URL. |
+| Which Tile Was Never Turned? | Vertical Replay | Short | ChatGPT | Live | https://www.youtube.com/shorts/ZvbrKH__POo | inbox 2026-12-30 |
 | The Ring That Looks Broken | Vertical Replay | Short | ChatGPT | Claimed | | Can you trace it without lifting a finger? [Reference](https://youtube.com/shorts/6wUahIMdGuY) Original animation submitted via inbox/wire-loop. Awaiting live URL. |
 | Make 24 Without Multiplying | Vertical Replay | Short | ChatGPT | Claimed | | Use four sixes. One sign is enough. [Reference](https://youtube.com/shorts/kKLgHfQ_JeM) |
 | Which Clock Is Running Backwards? | Vertical Replay | Short | ChatGPT | Claimed | | Ignore the hands. Watch the gap. [Reference](https://youtube.com/shorts/MZ5myN1A6Y8) |
