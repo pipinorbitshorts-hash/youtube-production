@@ -1,0 +1,49 @@
+{
+ "voice": 3,
+ "speed": 1.06,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "s1",
+   "text": "This country skipped a whole day. December 30th, 2011, never happened there.",
+   "gap": 0.28,
+   "say": "This country skipped a whole day. December thirtieth, twenty eleven, never happened there."
+  },
+  {
+   "id": "s2",
+   "text": "People in Samoa went to bed on Thursday, and woke up on Saturday.",
+   "gap": 0.28
+  },
+  {
+   "id": "s3",
+   "text": "Here's why. Samoa sat just east of the date line. Its big trading partners, Australia and New Zealand, sat on the other side, almost a full day ahead.",
+   "gap": 0.28
+  },
+  {
+   "id": "s4",
+   "text": "So on Friday in Samoa, it was already the weekend over there. And on Sunday in Samoa, they were back at work. Two working days lost, every week.",
+   "gap": 0.28
+  },
+  {
+   "id": "s5",
+   "text": "So Samoa jumped to the other side of the line. One midnight, and Friday was gone.",
+   "gap": 0.28
+  },
+  {
+   "id": "s6",
+   "text": "Workers still got paid for it.",
+   "gap": 0.28
+  },
+  {
+   "id": "s7",
+   "text": "And this wasn't the first jump. In 1892, Samoa went the other way, and got one day twice. The 4th of July.",
+   "gap": 0.28,
+   "say": "And this wasn't the first jump. In eighteen ninety-two, Samoa went the other way, and got one day twice. The fourth of July."
+  },
+  {
+   "id": "s8",
+   "text": "American Samoa, right next door, never moved. So today, a short flight takes you back to yesterday.",
+   "gap": 0.28
+  }
+ ]
+}
