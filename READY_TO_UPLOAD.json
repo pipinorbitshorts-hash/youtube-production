@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:45:17Z",
+  "updated_at": "2026-12-30T04:45:21Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -3799,35 +3799,6 @@
       "sha256": "fc4e9718b1a84e804b1440d948acac85ab3e178b0f1843cb7ecc3305fbe383d3",
       "metadata_path": "deliverables/worth-a-watch/this-horror-movie-shows-you-the-monster-first/metadata.md",
       "ready_at": "2026-12-29T08:48:50Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "clip-court/goal-or-no-goal-the-camera-is-lying-to-you",
-      "channel": "Clip Court",
-      "handle": "@ClipCourtBreakdowns",
-      "format": "Short",
-      "title": "Goal or No Goal? The Camera Is Lying to You.",
-      "description": "From one camera it's in. From the other it isn't. Lock in your verdict before Exhibit B.\n\nRule: a goal counts only when the whole of the ball passes over the goal line (IFAB Laws of the Game, Law 10).\n\nOriginal animation, made for this video. No match footage. Narration is a synthetic voice.\n#football #soccer #var",
-      "tags": [
-        "goal or no goal",
-        "soccer",
-        "football",
-        "var",
-        "goal line"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "goal_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/clip-court/goal-or-no-goal-the-camera-is-lying-to-you-e84bf81f.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/clip-court/goal-or-no-goal-the-camera-is-lying-to-you-thumbnail-4b51b643.jpg",
-      "duration_seconds": 32.9,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 4590882,
-      "sha256": "e84bf81f95e7263b439a7e19afcfd3b9e6b3b88d52228fa1ef623b910e1ca3e3",
-      "metadata_path": "deliverables/clip-court/goal-or-no-goal-the-camera-is-lying-to-you/metadata.md",
-      "ready_at": "2026-12-29T13:12:19Z",
       "uploader": "Claude"
     },
     {
@@ -8015,6 +7986,36 @@
       "ready_at": "2026-12-29T08:48:58Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/m8RbXmD__Xg"
+    },
+    {
+      "id": "clip-court/goal-or-no-goal-the-camera-is-lying-to-you",
+      "channel": "Clip Court",
+      "handle": "@ClipCourtBreakdowns",
+      "format": "Short",
+      "title": "Goal or No Goal? The Camera Is Lying to You.",
+      "description": "From one camera it's in. From the other it isn't. Lock in your verdict before Exhibit B.\n\nRule: a goal counts only when the whole of the ball passes over the goal line (IFAB Laws of the Game, Law 10).\n\nOriginal animation, made for this video. No match footage. Narration is a synthetic voice.\n#football #soccer #var",
+      "tags": [
+        "goal or no goal",
+        "soccer",
+        "football",
+        "var",
+        "goal line"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "goal_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/clip-court/goal-or-no-goal-the-camera-is-lying-to-you-e84bf81f.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/clip-court/goal-or-no-goal-the-camera-is-lying-to-you-thumbnail-4b51b643.jpg",
+      "duration_seconds": 32.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 4590882,
+      "sha256": "e84bf81f95e7263b439a7e19afcfd3b9e6b3b88d52228fa1ef623b910e1ca3e3",
+      "metadata_path": "deliverables/clip-court/goal-or-no-goal-the-camera-is-lying-to-you/metadata.md",
+      "ready_at": "2026-12-29T13:12:19Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/wcVIIn5dMAI"
     }
   ],
   "held": []
