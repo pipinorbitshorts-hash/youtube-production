@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T22:47:53Z",
+  "updated_at": "2026-12-30T22:48:01Z",
   "ready": [
     {
       "id": "reaction-room-shorts/candy",
@@ -300,36 +300,6 @@
       "sha256": "c1250ef65e88c445fb9e174e9b204eec461a0d2251f01219934f2f2343179685",
       "metadata_path": "deliverables/pocket-paws-cinema/hamster-hid-everything-in-his-cheeks/metadata.md",
       "ready_at": "2026-12-29T18:29:21Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "snack-shift/nobody-touch-the-wet-paint",
-      "channel": "Snack Shift",
-      "handle": "@SnackShiftShorts",
-      "format": "Short",
-      "title": "Nobody Touch the Wet Paint 🎨🍪 #Shorts",
-      "description": "The sign was very clear. Cookie had one question.\n\nOriginal animation, characters, music and sound.",
-      "tags": [
-        "wet paint",
-        "funny animation",
-        "snacks",
-        "cookie",
-        "donut",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "nobody-touch-the-wet-paint.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/nobody-touch-the-wet-paint-4d654c63.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/nobody-touch-the-wet-paint-thumbnail-2ee7de9e.jpg",
-      "duration_seconds": 35.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 7070535,
-      "sha256": "4d654c63a4ce8d6774f5f8833ba710dfb951a879a1c91f34381fe0f81b2940cc",
-      "metadata_path": "deliverables/snack-shift/nobody-touch-the-wet-paint/metadata.md",
-      "ready_at": "2026-12-29T18:15:25Z",
       "uploader": "Claude"
     },
     {
@@ -9176,6 +9146,37 @@
       "ready_at": "2026-12-29T18:20:19Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/ADgMrv3sHaU"
+    },
+    {
+      "id": "snack-shift/nobody-touch-the-wet-paint",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Nobody Touch the Wet Paint 🎨🍪 #Shorts",
+      "description": "The sign was very clear. Cookie had one question.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "wet paint",
+        "funny animation",
+        "snacks",
+        "cookie",
+        "donut",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "nobody-touch-the-wet-paint.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/nobody-touch-the-wet-paint-4d654c63.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/nobody-touch-the-wet-paint-thumbnail-2ee7de9e.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 7070535,
+      "sha256": "4d654c63a4ce8d6774f5f8833ba710dfb951a879a1c91f34381fe0f81b2940cc",
+      "metadata_path": "deliverables/snack-shift/nobody-touch-the-wet-paint/metadata.md",
+      "ready_at": "2026-12-29T18:15:25Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/EzLR3LRgksQ"
     }
   ],
   "held": []
