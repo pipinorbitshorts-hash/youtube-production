@@ -350,7 +350,7 @@ Every channel stays listed, even with no video in progress.
 |---|---|---|---|
 | Pip in Orbit | `@pipinorbiit` | Open, uploaded by Claude | To confirm |
 | Snack Shift | `@SnackShiftShorts` | Open, uploaded by Claude | To confirm |
-| Kitchen Physics | `@KitchenPhysicsExperiments` | Open | To confirm |
+| Kitchen Physics | `@KitchenPhysicsExperiments` | Open, uploaded by Claude | To confirm |
 | Game Show Blueprint | `@LudwigFormatFanReview` | Open | To confirm |
 | Destiny Debate Fan Review | `@DestinyDebateFanReview` | Open, uploaded by Claude | To confirm |
 | The Context Cut | `@HasanMediaFanReview` | Open, uploaded by Claude | To confirm |
