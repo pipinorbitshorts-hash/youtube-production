@@ -1,35 +1,7 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T23:22:48Z",
+  "updated_at": "2026-12-30T23:23:23Z",
   "ready": [
-    {
-      "id": "snack-shift/cookie-egg",
-      "channel": "Snack Shift",
-      "handle": "@SnackShiftShorts",
-      "format": "Short",
-      "title": "One Cookie Refused to Get Up 🍪 #Shorts",
-      "description": "Cookie would not get up, no matter what anyone tried. Turns out there was a very good reason.\n\n#SnackShift #Animation #Shorts",
-      "tags": [
-        "snacks",
-        "cookie",
-        "animation",
-        "funny"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "cookie-egg.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-egg-842bafc9.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-egg-thumbnail-f69b31af.jpg",
-      "duration_seconds": 31.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 9785490,
-      "sha256": "842bafc9df1e822512c5c0f5c0d1a74334313c262f456e0ec7ee2d2a2b4eb17e",
-      "metadata_path": "deliverables/snack-shift/cookie-egg/metadata.md",
-      "ready_at": "2026-12-30T23:22:47Z",
-      "uploader": "Claude"
-    },
     {
       "id": "pip-in-orbit/pip-balloon",
       "channel": "Pip in Orbit",
@@ -9324,6 +9296,35 @@
       "ready_at": "2026-12-29T18:35:30Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/p2dm-X22pGg"
+    },
+    {
+      "id": "snack-shift/cookie-egg",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "One Cookie Refused to Get Up 🍪 #Shorts",
+      "description": "Cookie would not get up, no matter what anyone tried. Turns out there was a very good reason.\n\n#SnackShift #Animation #Shorts",
+      "tags": [
+        "snacks",
+        "cookie",
+        "animation",
+        "funny"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cookie-egg.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-egg-842bafc9.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/cookie-egg-thumbnail-f69b31af.jpg",
+      "duration_seconds": 31.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 9785490,
+      "sha256": "842bafc9df1e822512c5c0f5c0d1a74334313c262f456e0ec7ee2d2a2b4eb17e",
+      "metadata_path": "deliverables/snack-shift/cookie-egg/metadata.md",
+      "ready_at": "2026-12-30T23:22:47Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/Gsb9oq0KQY0"
     }
   ],
   "held": []
