@@ -1,0 +1,71 @@
+1
+00:00:00,120 --> 00:00:02,440
+xQc had two queens in this game,
+
+2
+00:00:02,440 --> 00:00:04,200
+and still lost. This is the move
+
+3
+00:00:04,200 --> 00:00:04,800
+he missed.
+
+4
+00:00:05,100 --> 00:00:06,860
+He's White, in a one-minute game, with
+
+5
+00:00:06,860 --> 00:00:08,271
+19 seconds left.
+
+6
+00:00:08,521 --> 00:00:10,457
+Find the move that forces checkmate.
+
+7
+00:00:13,557 --> 00:00:15,797
+xQc gave check in the corner. The
+
+8
+00:00:15,797 --> 00:00:16,946
+king just steps up.
+
+9
+00:00:17,446 --> 00:00:20,249
+Rewind. The answer? Queen takes the bishop.
+
+10
+00:00:20,749 --> 00:00:22,669
+That pawn looks like it takes back.
+
+11
+00:00:22,669 --> 00:00:24,429
+It can't. The rook pins it to
+
+12
+00:00:24,429 --> 00:00:24,952
+the king.
+
+13
+00:00:25,402 --> 00:00:27,322
+So the rook slides over, the queen
+
+14
+00:00:27,322 --> 00:00:28,841
+breaks in, and that's checkmate.
+
+15
+00:00:29,391 --> 00:00:31,471
+Instead, the game dragged on. He got
+
+16
+00:00:31,471 --> 00:00:33,151
+up to two queens, and his clock
+
+17
+00:00:33,151 --> 00:00:33,907
+hit zero.
+
+18
+00:00:34,307 --> 00:00:35,320
+Did you see the pin?

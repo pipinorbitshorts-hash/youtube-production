@@ -1,0 +1,54 @@
+{
+ "voice": 6,
+ "speed": 1.1,
+ "tail": 1.0,
+ "lines": [
+  {
+   "id": "x1",
+   "text": "xQc had two queens in this game, and still lost. This is the move he missed.",
+   "gap": 0.3,
+   "say": "X Q C had two queens in this game, and still lost. This is the move he missed."
+  },
+  {
+   "id": "x2",
+   "text": "He's White, in a one-minute game, with 19 seconds left.",
+   "gap": 0.25
+  },
+  {
+   "id": "x3",
+   "text": "Find the move that forces checkmate.",
+   "gap": 3.1
+  },
+  {
+   "id": "x4",
+   "text": "xQc gave check in the corner. The king just steps up.",
+   "gap": 0.5,
+   "say": "X Q C gave check in the corner. The king just steps up."
+  },
+  {
+   "id": "x5",
+   "text": "Rewind. The answer? Queen takes the bishop.",
+   "gap": 0.5
+  },
+  {
+   "id": "x6",
+   "text": "That pawn looks like it takes back. It can't. The rook pins it to the king.",
+   "gap": 0.45
+  },
+  {
+   "id": "x7",
+   "text": "So the rook slides over, the queen breaks in, and that's checkmate.",
+   "gap": 0.55
+  },
+  {
+   "id": "x8",
+   "text": "Instead, the game dragged on. He got up to two queens, and his clock hit zero.",
+   "gap": 0.4
+  },
+  {
+   "id": "x9",
+   "text": "Did you see the pin?",
+   "gap": 0.2
+  }
+ ]
+}

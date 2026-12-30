@@ -316,7 +316,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Cat Took the Dog's Bed | Pocket Paws Cinema | Short | Claude | Claimed | | Bed swap mischief |
 | Whose Muddy Footprints Are These? | Pocket Paws Cinema | Short | Claude | Claimed | | The prints keep getting bigger |
 | 4 Legal Moves. One Wins a Queen. xQc Missed It. | xQc Game Tape Fan Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/4-legal-moves-one-wins-a-queen-xqc-missed-it-f0e8165d.mp4), [details](deliverables/xqc-game-tape-fan-review/4-legal-moves-one-wins-a-queen-xqc-missed-it/metadata.md) |
-| xQc Had 2 Queens and Still Lost. Find the Move He Missed. | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
+| xQc Had 2 Queens and Still Lost. Find the Move He Missed. | xQc Game Tape Fan Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-had-2-queens-and-still-lost-find-the-move-he-missed-3d74c8da.mp4), [details](deliverables/xqc-game-tape-fan-review/xqc-had-2-queens-and-still-lost-find-the-move-he-missed/metadata.md) |
 | One Quiet Move Wins a Bishop. xQc Missed It. | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
 | Two Checks. One Wins a Bishop. xQc Played the Other. | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
 | xQc Trapped a Queen on Move 7. Can You Find the Move? | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
