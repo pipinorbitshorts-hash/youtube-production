@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:45:21Z",
+  "updated_at": "2026-12-30T04:45:26Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -4014,37 +4014,6 @@
       "uploader": "Claude"
     },
     {
-      "id": "odd-scene-studio/the-elevator-opens-into-yesterday",
-      "channel": "Odd Scene Studio",
-      "handle": "@OddSceneStudioShorts",
-      "format": "Short",
-      "title": "The Elevator Opens Into Yesterday",
-      "description": "He found a mug on the floor yesterday. Today the elevator showed him who left it. So who left the second one?\n\nOriginal 3D animation, music and sound.\n\n#animation #timeloop #shortfilm #shorts",
-      "tags": [
-        "time loop",
-        "short film",
-        "animation",
-        "elevator",
-        "mystery",
-        "3d animation",
-        "time travel"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "odd-scene-elevator-yesterday.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/the-elevator-opens-into-yesterday-7a9ed101.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/the-elevator-opens-into-yesterday-thumbnail-9b91ab72.jpg",
-      "duration_seconds": 32.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 18866639,
-      "sha256": "7a9ed1013037e6b6d5b6e1d6cf5529a3a62eb9e9dc62b5c8aa47de15c07d5534",
-      "metadata_path": "deliverables/odd-scene-studio/the-elevator-opens-into-yesterday/metadata.md",
-      "ready_at": "2026-12-29T13:39:09Z",
-      "uploader": "Claude"
-    },
-    {
       "id": "argument-clinic/no-sardine-cake-so-you-hate-food",
       "channel": "Argument Clinic",
       "handle": "@ArgumentClinicDebates",
@@ -8016,6 +7985,38 @@
       "ready_at": "2026-12-29T13:12:19Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/wcVIIn5dMAI"
+    },
+    {
+      "id": "odd-scene-studio/the-elevator-opens-into-yesterday",
+      "channel": "Odd Scene Studio",
+      "handle": "@OddSceneStudioShorts",
+      "format": "Short",
+      "title": "The Elevator Opens Into Yesterday",
+      "description": "He found a mug on the floor yesterday. Today the elevator showed him who left it. So who left the second one?\n\nOriginal 3D animation, music and sound.\n\n#animation #timeloop #shortfilm #shorts",
+      "tags": [
+        "time loop",
+        "short film",
+        "animation",
+        "elevator",
+        "mystery",
+        "3d animation",
+        "time travel"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "odd-scene-elevator-yesterday.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/the-elevator-opens-into-yesterday-7a9ed101.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/the-elevator-opens-into-yesterday-thumbnail-9b91ab72.jpg",
+      "duration_seconds": 32.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 18866639,
+      "sha256": "7a9ed1013037e6b6d5b6e1d6cf5529a3a62eb9e9dc62b5c8aa47de15c07d5534",
+      "metadata_path": "deliverables/odd-scene-studio/the-elevator-opens-into-yesterday/metadata.md",
+      "ready_at": "2026-12-29T13:39:09Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/qq8hkfDrIiM"
     }
   ],
   "held": []
