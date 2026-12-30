@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T10:56:57Z",
+  "updated_at": "2026-12-30T10:57:01Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -3627,37 +3627,6 @@
       "sha256": "4ff08609b22e6449b23ed266da04ed2a456823b39b965ca249ddc07ea6b08a7b",
       "metadata_path": "deliverables/reef-riddles/one-thing-changes-every-time/metadata.md",
       "ready_at": "2026-12-29T18:27:11Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "argument-clinic/the-rooster-who-raises-the-sun",
-      "channel": "Argument Clinic",
-      "handle": "@ArgumentClinicDebates",
-      "format": "Short",
-      "title": "The Rooster Who RAISES the Sun",
-      "description": "He crows, the sun comes up, 300 mornings in a row. The hen has one simple test.\n\nThe mistake is called post hoc: thinking that because one thing came first, it caused the other. Original animation with made-up characters.\n\n#logic #debate #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
-      "tags": [
-        "logic",
-        "cause and effect",
-        "post hoc",
-        "logical fallacy",
-        "debate",
-        "funny",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "sunrise_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/the-rooster-who-raises-the-sun-4d745b40.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/the-rooster-who-raises-the-sun-thumbnail-9d60ab6c.jpg",
-      "duration_seconds": 31.9,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 14716925,
-      "sha256": "4d745b40e378ee674ceb0af6dd6cfac8a58831b3a1a11a54be5b3587bca690b7",
-      "metadata_path": "deliverables/argument-clinic/the-rooster-who-raises-the-sun/metadata.md",
-      "ready_at": "2026-12-29T18:39:08Z",
       "uploader": "Claude"
     },
     {
@@ -8905,6 +8874,38 @@
       "ready_at": "2026-12-30T05:11:06Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/watch?v=lXiNPtVeUHM"
+    },
+    {
+      "id": "argument-clinic/the-rooster-who-raises-the-sun",
+      "channel": "Argument Clinic",
+      "handle": "@ArgumentClinicDebates",
+      "format": "Short",
+      "title": "The Rooster Who RAISES the Sun",
+      "description": "He crows, the sun comes up, 300 mornings in a row. The hen has one simple test.\n\nThe mistake is called post hoc: thinking that because one thing came first, it caused the other. Original animation with made-up characters.\n\n#logic #debate #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "logic",
+        "cause and effect",
+        "post hoc",
+        "logical fallacy",
+        "debate",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "sunrise_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/the-rooster-who-raises-the-sun-4d745b40.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/the-rooster-who-raises-the-sun-thumbnail-9d60ab6c.jpg",
+      "duration_seconds": 31.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14716925,
+      "sha256": "4d745b40e378ee674ceb0af6dd6cfac8a58831b3a1a11a54be5b3587bca690b7",
+      "metadata_path": "deliverables/argument-clinic/the-rooster-who-raises-the-sun/metadata.md",
+      "ready_at": "2026-12-29T18:39:08Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/tQGBX5_SuIQ"
     }
   ],
   "held": []
