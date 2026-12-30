@@ -327,6 +327,12 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Rock Paper Scissors, Loser Gets Dunked in Milk | Snack Shift | Short | Claude | Claimed | | Realistic look test; game over trapdoors |
 | Pip Did the Same Jump on Four Worlds | Pip in Orbit | Short | Claude | Claimed | | Realistic look test; real gravity |
 | The Cat Freezes Every Time the Light Comes On | Pocket Paws Cinema | Short | Claude | Claimed | | Realistic look test; furry cat, night kitchen |
+| One of These 4 Clips Is Playing Backwards | Clip Court | Short | Claude | Claimed | | Real physics; the ball that climbs higher each time is the reversed one |
+| 5 Marbles, 1 Photo Finish. Who Won? | Clip Court | Short | Claude | Claimed | | Simulated marble race with a slow-motion ruling |
+| 5 Heads in a Row. Is Tails Due? | Argument Clinic | Short | Claude | Claimed | | Gambler's fallacy |
+| Where Would YOU Put the Armor? | Argument Clinic | Short | Claude | Claimed | | Survivorship bias, returning planes |
+| 100 Marbles, 4 Traps. How Many Survive? | Checkpoint Chaos | Short | Claude | Claimed | | Physics elimination run |
+| 3 Wrecking Balls. When Do You GO? | Checkpoint Chaos | Short | Claude | Claimed | | Timing puzzle |
 
 ### Statuses
 
