@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:37:43Z",
+  "updated_at": "2026-12-30T04:37:52Z",
   "ready": [
     {
       "id": "snack-shift/baguette-wont-fit-in-the-photo",
@@ -122,36 +122,6 @@
       "sha256": "8cadf61c27f54666bc37ec81a322e7a331e2135959891332575e899998f1214f",
       "metadata_path": "deliverables/snack-shift/gummy-stuck-honey/metadata.md",
       "ready_at": "2026-12-29T18:03:45Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "pip-in-orbit/pip-selfie-rock",
-      "channel": "Pip in Orbit",
-      "handle": "@pipinorbiit",
-      "format": "Short",
-      "title": "Something Is in Every One of Pip's Selfies 📸🌙 #Shorts",
-      "description": "Pip took one nice selfie. Then another. Something is in every single one, and it keeps getting closer.\n\nWatch the rocks.\n\nPip in Orbit: small robot, big Moon, very normal problems. Original animation, music and sound effects.\n\n#animation #space #shorts",
-      "tags": [
-        "pip in orbit",
-        "animation",
-        "space",
-        "selfie",
-        "moon",
-        "robot"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "pip-selfie-rock.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-selfie-rock-8ace9196.mp4",
-      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-selfie-rock.mp4",
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-selfie-rock-thumbnail-9113af1d.jpg",
-      "duration_seconds": 34.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 6633156,
-      "sha256": "8ace919638369affda190bc3b41045015ab7cf0af8a65625d946bc4ae691d488",
-      "metadata_path": "deliverables/pip-in-orbit/pip-selfie-rock/metadata.md",
-      "ready_at": "2026-12-29T09:27:48Z",
       "uploader": "Claude"
     },
     {
@@ -7985,6 +7955,37 @@
       "ready_at": "2026-12-29T09:18:39Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/dgg9xgdfewU"
+    },
+    {
+      "id": "pip-in-orbit/pip-selfie-rock",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Something Is in Every One of Pip's Selfies 📸🌙 #Shorts",
+      "description": "Pip took one nice selfie. Then another. Something is in every single one, and it keeps getting closer.\n\nWatch the rocks.\n\nPip in Orbit: small robot, big Moon, very normal problems. Original animation, music and sound effects.\n\n#animation #space #shorts",
+      "tags": [
+        "pip in orbit",
+        "animation",
+        "space",
+        "selfie",
+        "moon",
+        "robot"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-selfie-rock.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-selfie-rock-8ace9196.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-selfie-rock.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-selfie-rock-thumbnail-9113af1d.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6633156,
+      "sha256": "8ace919638369affda190bc3b41045015ab7cf0af8a65625d946bc4ae691d488",
+      "metadata_path": "deliverables/pip-in-orbit/pip-selfie-rock/metadata.md",
+      "ready_at": "2026-12-29T09:27:48Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/tuJAZvEOjMM"
     }
   ],
   "held": []
