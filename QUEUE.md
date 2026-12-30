@@ -274,7 +274,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Alarm Goes Off If Anyone Moves 🚨🧁 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-alarm-goes-off-if-anyone-moves-fa3680e4.mp4), [details](deliverables/snack-shift/the-alarm-goes-off-if-anyone-moves/metadata.md). Sound checked by levels and timing, not by ear |
 | She Told Him She Would Steal | Game Show Blueprint | Short | Claude | Idea | | Not rendered. Script and scene saved in deliverables/puzzle-kit/unfinished; free to pick up |
 | One Hamster, Then a Zoo? | Argument Clinic | Short | Claude | Idea | | Not rendered. Script and scene saved in deliverables/puzzle-kit/unfinished; free to pick up |
-| Say the Color, Not the Word. Max Can't. | Reaction Room Shorts | Short | Claude | Idea | | Not rendered. Script and scene saved in deliverables/puzzle-kit/unfinished; free to pick up |
+| Say the Color, Not the Word. Max Can't. | Reaction Room Shorts | Short | Claude | In production | | |
 | Nine Coins, One Fake, Two Weighings | Vertical Replay | Short | Claude | Idea | | Not rendered. Script and scene saved in deliverables/puzzle-kit/unfinished; free to pick up |
 | Run Toward the Giant Ball | Checkpoint Chaos | Short | Claude | Idea | | Not rendered. Script and scene saved in deliverables/puzzle-kit/unfinished; free to pick up |
 | 30 Stops in Time. 40 Is Still Doing 32. | Bend Review | Short | Claude | In production | | |
