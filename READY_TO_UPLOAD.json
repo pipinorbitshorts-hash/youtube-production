@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T14:59:25Z",
+  "updated_at": "2026-12-30T14:59:32Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/the-cat-wants-out",
@@ -3592,36 +3592,6 @@
       "sha256": "e76e001310ba9f2c4b15dee013b1dd2255964e322525d3bb3100bc46d0bef49d",
       "metadata_path": "deliverables/reaction-room-shorts/something-here-is-changing-right-now/metadata.md",
       "ready_at": "2026-12-30T05:42:23Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "the-minute-brief/this-country-skipped-a-whole-day",
-      "channel": "The Minute Brief",
-      "handle": "@TheMinuteBriefShorts",
-      "format": "Short",
-      "title": "This Country Skipped a Whole Day",
-      "description": "In Samoa, December 30, 2011 never happened. People went to bed on Thursday and woke up on Saturday. Here is why a whole country jumped across the date line, and why it once lived the same day twice.\n\nSources:\nAl Jazeera: https://www.aljazeera.com/news/2011/12/30/pacific-islands-lose-a-day-in-dateline-warp\ntimeanddate: https://www.timeanddate.com/news/time/samoa-dateline.html\nNow I Know: https://nowiknow.com/the-day-that-never-happened/\nWikipedia: https://en.wikipedia.org/wiki/Time_in_Samoa\n\nEarth images: Solar System Scope, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), shown on a 3D globe with map lines added. Coastlines: Natural Earth. The date line is simplified.\n\n#samoa #geography #timezones",
-      "tags": [
-        "samoa",
-        "date line",
-        "geography",
-        "time zones",
-        "geography facts",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "samoa_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/this-country-skipped-a-whole-day-679175eb.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/this-country-skipped-a-whole-day-thumbnail-51564a93.jpg",
-      "duration_seconds": 47.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 27991822,
-      "sha256": "679175eb9da8d9a3cb671172a7fd0578d5f737ab7d0d53724a94e2eebe2ceca9",
-      "metadata_path": "deliverables/the-minute-brief/this-country-skipped-a-whole-day/metadata.md",
-      "ready_at": "2026-12-30T05:44:05Z",
       "uploader": "Claude"
     },
     {
@@ -8983,6 +8953,37 @@
       "ready_at": "2026-12-30T05:24:48Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/ZBRjHNMJN4M"
+    },
+    {
+      "id": "the-minute-brief/this-country-skipped-a-whole-day",
+      "channel": "The Minute Brief",
+      "handle": "@TheMinuteBriefShorts",
+      "format": "Short",
+      "title": "This Country Skipped a Whole Day",
+      "description": "In Samoa, December 30, 2011 never happened. People went to bed on Thursday and woke up on Saturday. Here is why a whole country jumped across the date line, and why it once lived the same day twice.\n\nSources:\nAl Jazeera: https://www.aljazeera.com/news/2011/12/30/pacific-islands-lose-a-day-in-dateline-warp\ntimeanddate: https://www.timeanddate.com/news/time/samoa-dateline.html\nNow I Know: https://nowiknow.com/the-day-that-never-happened/\nWikipedia: https://en.wikipedia.org/wiki/Time_in_Samoa\n\nEarth images: Solar System Scope, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), shown on a 3D globe with map lines added. Coastlines: Natural Earth. The date line is simplified.\n\n#samoa #geography #timezones",
+      "tags": [
+        "samoa",
+        "date line",
+        "geography",
+        "time zones",
+        "geography facts",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "samoa_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/this-country-skipped-a-whole-day-679175eb.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/this-country-skipped-a-whole-day-thumbnail-51564a93.jpg",
+      "duration_seconds": 47.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 27991822,
+      "sha256": "679175eb9da8d9a3cb671172a7fd0578d5f737ab7d0d53724a94e2eebe2ceca9",
+      "metadata_path": "deliverables/the-minute-brief/this-country-skipped-a-whole-day/metadata.md",
+      "ready_at": "2026-12-30T05:44:05Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/PQbCHhAuDMg"
     }
   ],
   "held": []
