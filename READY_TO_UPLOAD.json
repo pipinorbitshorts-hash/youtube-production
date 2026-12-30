@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T02:53:39Z",
+  "updated_at": "2026-12-30T02:53:52Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -338,6 +338,37 @@
       "metadata_path": "deliverables/pocket-paws-cinema/puppy-vs-grown-dog/metadata.md",
       "ready_at": "2026-12-30T02:53:39Z",
       "uploader": "ChatGPT"
+    },
+    {
+      "id": "pip-in-orbit/monster-joined-the-moon-race",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "A MONSTER Joined the Moon Car Race 👾🏁 #Shorts",
+      "description": "Three cars, one Moon, and something huge coming up behind Pip.\n\nWatch what the monster picks up along the way.\n\nOriginal 3D animation with original music and sound effects.\n\n#pip #monster #race #animation #shorts",
+      "tags": [
+        "monster",
+        "car race",
+        "moon",
+        "robot",
+        "funny animation",
+        "3d animation",
+        "pip in orbit"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "monster-joined-the-moon-race.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/monster-joined-the-moon-race-b8f0bbce.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/monster-joined-the-moon-race-thumbnail-3335d833.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 20153432,
+      "sha256": "b8f0bbce177de133aa7385b2819cd5f55b8ba8334a73a7121eb5e5d5b5a90dcc",
+      "metadata_path": "deliverables/pip-in-orbit/monster-joined-the-moon-race/metadata.md",
+      "ready_at": "2026-12-30T02:53:52Z",
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/moon-light-switch",

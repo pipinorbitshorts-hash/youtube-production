@@ -302,7 +302,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Penguin Took a SKATEBOARD Down the Stairs 🐧🛹 | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/penguin-skateboard-stairs-3aacdbdb.mp4), [details](deliverables/pocket-paws-cinema/penguin-skateboard-stairs/metadata.md). Sound checked by levels and timing, not by ear |
 | STRONG or WEAK? Noodle Bridge Test 🍝 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/one-noodle-bridge-247674f0.mp4), [details](deliverables/snack-shift/one-noodle-bridge/metadata.md). Sound checked by levels and timing, not by ear |
 | Puppy vs. GROWN Dog 🐶 (Wait For The Last One) | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/puppy-vs-grown-dog-57fc18f9.mp4), [details](deliverables/pocket-paws-cinema/puppy-vs-grown-dog/metadata.md). Sound checked by levels and timing, not by ear |
-| A Monster Joined the Moon Car Race | Pip in Orbit | Short | Claude | Claimed | | |
+| A MONSTER Joined the Moon Car Race 👾🏁 #Shorts | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/monster-joined-the-moon-race-b8f0bbce.mp4), [details](deliverables/pip-in-orbit/monster-joined-the-moon-race/metadata.md). Sound checked by levels and timing, not by ear |
 
 ### Statuses
 
