@@ -355,7 +355,7 @@ Every channel stays listed, even with no video in progress.
 | Odd Scene Studio | `@OddSceneStudioShorts` | Open | To confirm |
 | Pocket Paws Cinema | `@PocketPawsCinema` | Open, uploaded by Claude | To confirm |
 | Bend Review | `@BendReviewDashcam` | Open | To confirm |
-| The Minute Brief | `@TheMinuteBriefShorts` | Open | To confirm |
+| The Minute Brief | `@TheMinuteBriefShorts` | Open, uploaded by Claude | To confirm |
 | Finance Stream Desk | `@FinanceStreamDesk` | **Paused by Ayden** | To confirm |
 
 Finance Stream Desk's existing drafts stay in the queue while it is paused. Add a row for each under Videos once its title is known.

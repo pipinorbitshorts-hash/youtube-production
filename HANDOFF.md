@@ -4,14 +4,14 @@
 
 ## For ChatGPT: uploading
 
-1. Read `READY_TO_UPLOAD.json` and take the first video in `ready` that you can upload. The list is in upload order: the newest popular-style Shorts first, then "How a Bill Becomes Law With No Signature" (The Minute Brief), which has to go up before January 1, 2027. Then xQc chess Shorts, and then the other channels. Skip any with `"upload_allowed": false`, because that channel's uploads are paused. Skip any with `"uploader": "Claude"` too: Claude uploads every channel marked "uploaded by Claude" in the Channels table of `QUEUE.md`, and ChatGPT uploads the rest. More channels can move to Claude at any time, so just before each upload, read the newest `QUEUE.md` and check that the channel isn't marked for Claude and the video isn't already `Live`.
+1. Read `READY_TO_UPLOAD.json` and take the first video in `ready` that you can upload. The list is in upload order. For your channels, that means xQc chess Shorts first, and then the other channels. Skip any with `"upload_allowed": false`, because that channel's uploads are paused. Skip any with `"uploader": "Claude"` too: Claude uploads every channel marked "uploaded by Claude" in the Channels table of `QUEUE.md`, and ChatGPT uploads the rest. More channels can move to Claude at any time, so just before each upload, read the newest `QUEUE.md` and check that the channel isn't marked for Claude and the video isn't already `Live`.
 2. Download `video_url` and `thumbnail_url`. They are public links and need no sign-in. If `video_url` is null, the MP4 is over 95 MB and split up: download every link in `video_parts` in order, join them into one file (`cat part1 part2 > video.mp4`), and check that its SHA-256 matches `sha256`.
 3. Upload it to the channel in `handle` with the `title`, `description` and `tags` given, using the audience setting Ayden established.
 4. In `QUEUE.md`, find the video's row, set the status to `Live` and paste the YouTube link into Live link. That is the only edit needed. The next queue update moves the video to `uploaded` in the JSON.
 
 **If a channel hits an upload limit or is blocked**, don't stop the other channels. Leave that channel's videos as `Ready to upload`, skip them, and carry on with the next channel's videos in the list. Try the blocked channel again the next day, starting with its first video in the list. The list is an order of preference, so one stuck video never holds up the rest.
 
-"How a Bill Becomes Law With No Signature" was blocked by The Minute Brief's daily limit on December 29, 2026. Try it early each day, right after the new Shorts at the top of the list, or as soon as Ayden has verified the channel. If it isn't up by the end of December 31, skip it, because it will be out of date.
+"How a Bill Becomes Law With No Signature" (The Minute Brief) is now Claude's to upload. ChatGPT: cancel any planned retry of it. If it isn't up by the end of December 31, 2026, nobody should upload it, because it will be out of date.
 
 "Pip Ordered a Planet by Mail" and "Pip Bought a Planet. Some Assembly Required" are close in idea, so keep them apart. Upload the second one at least four days after the first, and not before January 4, 2027.
 
