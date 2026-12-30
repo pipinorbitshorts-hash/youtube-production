@@ -409,6 +409,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Door Keeps Opening By Itself 😳🚪 #Shorts | Pocket Paws Cinema | Short | Claude | Live | https://www.youtube.com/shorts/zysIRv5xveU | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/door-opens-0273143f.mp4), [details](deliverables/pocket-paws-cinema/door-opens/metadata.md). Sound checked by levels and timing, not by ear |
 | One Cookie Refused to Get Up | Snack Shift | Short | Claude | Claimed | | |
 | Pip Tied Balloons to the Rocket | Pip in Orbit | Short | Claude | Claimed | | |
+| This Is Real Fire in Space | Kitchen Physics | Short | Claude | Claimed | | |
 
 ### Statuses
 
