@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:53:19Z",
+  "updated_at": "2026-12-30T04:53:23Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -3491,7 +3491,7 @@
       "sha256": "3019c7329e61b2c4d36307f4f567ecfafef49e3e7255b3faa95d0a25d46be1d0",
       "metadata_path": "deliverables/kitchen-physics/full-glass-melting-ice/metadata.md",
       "ready_at": "2026-12-29T09:11:15Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "reef-riddles/which-current-takes-the-baby-turtle-home",
