@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:54:05Z",
+  "updated_at": "2026-12-30T04:54:10Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -3258,35 +3258,6 @@
       "sha256": "482a3132ceccf6bb9256bc8bc04fb9c70ac16e1f1e22851e40da3f0ebc83cc89",
       "metadata_path": "deliverables/snack-shift/the-midnight-games/metadata.md",
       "ready_at": "2026-12-29T18:14:37Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "the-context-cut/the-chat-message-that-explains-hasans-outburst",
-      "channel": "The Context Cut",
-      "handle": "@HasanMediaFanReview",
-      "format": "Short",
-      "title": "The Chat Message That Explains Hasan's Outburst",
-      "description": "\"Stop asking dumb questions, dude.\" On its own, it looks like a streamer yelling at a fan. Then you see what the viewer kept asking.\n\nJuly 27, 2022. Hasan Piker was watching C-SPAN coverage of gun violence with about 36,000 viewers.\n\nSources:\nDot Esports: https://dotesports.com/streaming/news/hasanabi-shuts-down-viewer-asking-if-he-owns-guns-stop-asking-dumb-questions\nWe Got This Covered: https://wegotthiscovered.com/celebrities/shut-the-fk-up-twitchs-hasanabi-blows-up-at-viewer-for-asking-if-he-owns-guns/\n\nThe chat is recreated from that reporting. The number of repeats and the other messages are illustrative. Fan commentary. Not affiliated with or endorsed by Hasan Piker. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#twitch #hasanabi #context",
-      "tags": [
-        "hasanabi",
-        "hasan piker",
-        "twitch",
-        "context",
-        "streamer"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "context_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-context-cut/the-chat-message-that-explains-hasans-outburst-497fbc41.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-context-cut/the-chat-message-that-explains-hasans-outburst-thumbnail-61dc2c3b.jpg",
-      "duration_seconds": 38.9,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 6450933,
-      "sha256": "497fbc4199e054c057f31dd87b357881f710e146a769e01c103fe00b6672c147",
-      "metadata_path": "deliverables/the-context-cut/the-chat-message-that-explains-hasans-outburst/metadata.md",
-      "ready_at": "2026-12-29T08:48:28Z",
       "uploader": "Claude"
     },
     {
@@ -8257,6 +8228,36 @@
       "ready_at": "2026-12-29T09:35:13Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/DJsbkeRZUMY"
+    },
+    {
+      "id": "the-context-cut/the-chat-message-that-explains-hasans-outburst",
+      "channel": "The Context Cut",
+      "handle": "@HasanMediaFanReview",
+      "format": "Short",
+      "title": "The Chat Message That Explains Hasan's Outburst",
+      "description": "\"Stop asking dumb questions, dude.\" On its own, it looks like a streamer yelling at a fan. Then you see what the viewer kept asking.\n\nJuly 27, 2022. Hasan Piker was watching C-SPAN coverage of gun violence with about 36,000 viewers.\n\nSources:\nDot Esports: https://dotesports.com/streaming/news/hasanabi-shuts-down-viewer-asking-if-he-owns-guns-stop-asking-dumb-questions\nWe Got This Covered: https://wegotthiscovered.com/celebrities/shut-the-fk-up-twitchs-hasanabi-blows-up-at-viewer-for-asking-if-he-owns-guns/\n\nThe chat is recreated from that reporting. The number of repeats and the other messages are illustrative. Fan commentary. Not affiliated with or endorsed by Hasan Piker. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#twitch #hasanabi #context",
+      "tags": [
+        "hasanabi",
+        "hasan piker",
+        "twitch",
+        "context",
+        "streamer"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "context_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-context-cut/the-chat-message-that-explains-hasans-outburst-497fbc41.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-context-cut/the-chat-message-that-explains-hasans-outburst-thumbnail-61dc2c3b.jpg",
+      "duration_seconds": 38.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6450933,
+      "sha256": "497fbc4199e054c057f31dd87b357881f710e146a769e01c103fe00b6672c147",
+      "metadata_path": "deliverables/the-context-cut/the-chat-message-that-explains-hasans-outburst/metadata.md",
+      "ready_at": "2026-12-29T08:48:28Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/EjKExcZG5x8"
     }
   ],
   "held": []
