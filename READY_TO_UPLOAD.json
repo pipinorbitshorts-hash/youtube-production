@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T01:55:06Z",
+  "updated_at": "2026-12-30T01:55:47Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -3794,35 +3794,6 @@
       "uploader": "ChatGPT"
     },
     {
-      "id": "pip-in-orbit/moon-fox-wrong-helmet",
-      "channel": "Pip in Orbit",
-      "handle": "@pipinorbiit",
-      "format": "Short",
-      "title": "Moon Fox Brought Back the Wrong Helmet 🦊🪣 #Shorts",
-      "description": "Pip's helmet bounces over the horizon. Moon Fox goes to fetch it. That is not Pip's helmet.\n\nA bucket. A fish. And then something much, much bigger that belongs to somebody.\n\nWhat should Moon Fox bring back next?\n\n#PipInOrbit #MoonFox #Animation #Space #Shorts",
-      "tags": [
-        "pip in orbit",
-        "moon fox",
-        "space",
-        "animation",
-        "robot"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "moon-fox-wrong-helmet.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/moon-fox-wrong-helmet-6582fa37.mp4",
-      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/moon-fox-wrong-helmet.mp4",
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/moon-fox-wrong-helmet-thumbnail-061a9f15.jpg",
-      "duration_seconds": 33.5,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 6663912,
-      "sha256": "6582fa37f2a8966f25e63d4bd3de7be04e5b82950d8ffcc318bc37e6c4154b2d",
-      "metadata_path": "deliverables/pip-in-orbit/moon-fox-wrong-helmet/metadata.md",
-      "ready_at": "2026-12-29T08:57:52Z",
-      "uploader": "Claude"
-    },
-    {
       "id": "pip-in-orbit/pip-and-the-falling-station",
       "channel": "Pip in Orbit",
       "handle": "@pipinorbiit",
@@ -7488,6 +7459,36 @@
       "ready_at": "2026-12-29T09:23:59Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/Q374sHQEUek"
+    },
+    {
+      "id": "pip-in-orbit/moon-fox-wrong-helmet",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Moon Fox Brought Back the Wrong Helmet 🦊🪣 #Shorts",
+      "description": "Pip's helmet bounces over the horizon. Moon Fox goes to fetch it. That is not Pip's helmet.\n\nA bucket. A fish. And then something much, much bigger that belongs to somebody.\n\nWhat should Moon Fox bring back next?\n\n#PipInOrbit #MoonFox #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "moon fox",
+        "space",
+        "animation",
+        "robot"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "moon-fox-wrong-helmet.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/moon-fox-wrong-helmet-6582fa37.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/moon-fox-wrong-helmet.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/moon-fox-wrong-helmet-thumbnail-061a9f15.jpg",
+      "duration_seconds": 33.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6663912,
+      "sha256": "6582fa37f2a8966f25e63d4bd3de7be04e5b82950d8ffcc318bc37e6c4154b2d",
+      "metadata_path": "deliverables/pip-in-orbit/moon-fox-wrong-helmet/metadata.md",
+      "ready_at": "2026-12-29T08:57:52Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/mot8CLKzJGU"
     }
   ],
   "held": []
