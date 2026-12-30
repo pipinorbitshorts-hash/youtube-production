@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T02:01:06Z",
+  "updated_at": "2026-12-30T02:19:34Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -89,6 +89,36 @@
       "sha256": "bd04a148560204d44b23c06e14bcb63de8cb5951e3a1e1fee2d1d0d4a4281719",
       "metadata_path": "deliverables/xqc-game-tape-fan-review/checkmate-in-one-and-xqc-missed-it/metadata.md",
       "ready_at": "2026-12-30T00:15:05Z",
+      "uploader": "ChatGPT"
+    },
+    {
+      "id": "snack-shift/this-trick-shot-took-212-tries",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "This Trick Shot Took 212 Tries 🎯 #Shorts",
+      "description": "Three easy trick shots. Then the impossible one.\n\nFry and Gummy give it 211 honest tries. Lemon is just walking past.\n\nOriginal 3D animation with original music and sound effects.\n\n#trickshot #snacks #funny #animation #shorts",
+      "tags": [
+        "trick shot",
+        "trick shots",
+        "funny animation",
+        "snacks",
+        "3d animation",
+        "snack shift"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "this-trick-shot-took-212-tries.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/this-trick-shot-took-212-tries-e2775fba.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/this-trick-shot-took-212-tries-thumbnail-e07664e6.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6945154,
+      "sha256": "e2775fbaa8b1108e7a58e72596276f5f790383ca37ac6a1eed22b01fc48fe861",
+      "metadata_path": "deliverables/snack-shift/this-trick-shot-took-212-tries/metadata.md",
+      "ready_at": "2026-12-30T02:19:34Z",
       "uploader": "ChatGPT"
     },
     {
