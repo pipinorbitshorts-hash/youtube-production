@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:17:53Z",
+  "updated_at": "2026-12-30T04:20:45Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -31,7 +31,7 @@
       "ready_at": "2026-12-29T09:04:23Z",
       "upload_before": "2027-01-01",
       "note": "Time sensitive: upload before January 1, 2027. After that the wording is out of date.",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/the-cat-changed-one-thing",
@@ -3832,7 +3832,7 @@
       "metadata_path": "deliverables/the-minute-brief/this-rocket-took-10-hours-to-go-4-miles/metadata.md",
       "ready_at": "2026-12-29T09:04:06Z",
       "note": "Facts as of Dec 28, 2026. Best uploaded before NASA finishes the tanking test.",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "the-minute-brief/this-star-is-stealing-a-planets-air",
@@ -3861,7 +3861,7 @@
       "sha256": "df5cc3729eadc59a6bcb5591604fffd781369f8738371dc37c8f9cf606b2bb7e",
       "metadata_path": "deliverables/the-minute-brief/this-star-is-stealing-a-planets-air/metadata.md",
       "ready_at": "2026-12-29T09:04:15Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "finance-stream-desk/gas-fell-8-6-why-is-it-still-up-22",
@@ -5677,7 +5677,7 @@
       "sha256": "b5ae8f5a13d6b43159908c84ee99b7c709894ded7724861b2eee2e575ab2763a",
       "metadata_path": "deliverables/the-minute-brief/it-took-3-spacewalks-to-fix-the-space-stations-cooling/metadata.md",
       "ready_at": "2026-12-29T23:04:58Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "stream-after-hours/the-pixel-war",
