@@ -1,0 +1,63 @@
+1
+00:00:00,120 --> 00:00:02,440
+xQc wins a whole rook here. And
+
+2
+00:00:02,440 --> 00:00:03,809
+then he gets checkmated.
+
+3
+00:00:04,109 --> 00:00:05,949
+He's White, and his queen is staring
+
+4
+00:00:05,949 --> 00:00:07,164
+right at Black's queen.
+
+5
+00:00:07,414 --> 00:00:09,266
+Find the move that wins the rook.
+
+6
+00:00:12,366 --> 00:00:14,606
+Careful. Grab the rook first, and your
+
+7
+00:00:14,606 --> 00:00:15,935
+own queen is just hanging.
+
+8
+00:00:16,435 --> 00:00:19,932
+Rewind. xQc traded queens first, with check.
+
+9
+00:00:20,432 --> 00:00:21,952
+Then the knight ate the rook in
+
+10
+00:00:21,952 --> 00:00:23,453
+the corner. He's way ahead.
+
+11
+00:00:23,903 --> 00:00:25,903
+But seven moves later, his back row
+
+12
+00:00:25,903 --> 00:00:26,786
+was wide open.
+
+13
+00:00:27,336 --> 00:00:29,576
+He grabbed a bishop. Black's rook dropped
+
+14
+00:00:29,576 --> 00:00:30,922
+to the bottom. Checkmate.
+
+15
+00:00:31,322 --> 00:00:33,482
+Winning stuff isn't winning the game. Watch
+
+16
+00:00:33,482 --> 00:00:34,253
+your back row.
