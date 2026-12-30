@@ -359,7 +359,7 @@ Every channel stays listed, even with no video in progress.
 | Argument Clinic | `@ArgumentClinicDebates` | Open, uploaded by Claude | To confirm |
 | Clip Court | `@ClipCourtBreakdowns` | Open | To confirm |
 | Reaction Room Shorts | `@ReactionRoomShortsTV` | Open, uploaded by Claude | To confirm |
-| Worth a Watch | `@WorthAWatchReviews-p1j` | Open | To confirm |
+| Worth a Watch | `@WorthAWatchReviews-p1j` | Open, uploaded by Claude | To confirm |
 | Vertical Replay | `@VerticalReplayPuzzles` | Open, uploaded by Claude | To confirm |
 | Checkpoint Chaos | `@CheckpointChaosRuns` | Open, uploaded by Claude | To confirm |
 | Reef Riddles | `@ReefRiddlesShorts` | Open, uploaded by Claude | To confirm |
