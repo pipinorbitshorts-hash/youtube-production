@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:47:55Z",
+  "updated_at": "2026-12-30T04:48:05Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -861,6 +861,35 @@
       "sha256": "d575edec1d78cef70596eb3b576fadc6a7a335049d91ec212b8e4403e9543426",
       "metadata_path": "deliverables/pocket-paws-cinema/five-penguins-one-umbrella/metadata.md",
       "ready_at": "2026-12-29T18:13:13Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "xqc-game-tape-fan-review/two-checks-one-wins-a-bishop-xqc-played-the-other",
+      "channel": "xQc Game Tape Fan Review",
+      "handle": "@xQcGameTapeFanReview",
+      "format": "Short",
+      "title": "Two Checks. One Wins a Bishop. xQc Played the Other.",
+      "description": "xQc has exactly two checks here. One wins a bishop. After the other one, he loses his queen three moves later. Which check do you play?\n\nGame: xQcow1, rated 10-minute game on Chess.com, June 1, 2026.\nhttps://www.chess.com/game/live/169546384830\n\nFan commentary. Not affiliated with or endorsed by xQc or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #shorts",
+      "tags": [
+        "xqc",
+        "chess",
+        "chess puzzle",
+        "checkmate",
+        "chess tactics"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cx10_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/two-checks-one-wins-a-bishop-xqc-played-the-other-01c46bfb.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/two-checks-one-wins-a-bishop-xqc-played-the-other-thumbnail-fc19054b.jpg",
+      "duration_seconds": 37.4,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 5432204,
+      "sha256": "01c46bfbf539877b457307ff659e171abb5c0793f2414de33513fc8f664f06ff",
+      "metadata_path": "deliverables/xqc-game-tape-fan-review/two-checks-one-wins-a-bishop-xqc-played-the-other/metadata.md",
+      "ready_at": "2026-12-30T04:48:04Z",
       "uploader": "Claude"
     },
     {

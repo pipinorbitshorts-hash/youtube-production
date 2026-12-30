@@ -1,0 +1,71 @@
+1
+00:00:00,120 --> 00:00:02,680
+xQc has two checks here. One wins
+
+2
+00:00:02,680 --> 00:00:04,680
+a bishop. After the other, he loses
+
+3
+00:00:04,680 --> 00:00:05,368
+his queen.
+
+4
+00:00:05,668 --> 00:00:07,508
+He's White, and Black's king is stuck
+
+5
+00:00:07,508 --> 00:00:08,114
+in the middle.
+
+6
+00:00:08,364 --> 00:00:09,508
+Which check do you play?
+
+7
+00:00:12,608 --> 00:00:15,488
+xQc checked on c6. The king steps
+
+8
+00:00:15,488 --> 00:00:16,042
+aside.
+
+9
+00:00:16,542 --> 00:00:18,062
+So he checks again, and takes a
+
+10
+00:00:18,062 --> 00:00:19,518
+pawn. And then, this.
+
+11
+00:00:20,018 --> 00:00:22,498
+Bishop check. And behind it, Black's queen
+
+12
+00:00:22,498 --> 00:00:24,675
+is staring right at his. She's gone.
+
+13
+00:00:25,125 --> 00:00:27,442
+Rewind. The right check was b5.
+
+14
+00:00:27,992 --> 00:00:29,592
+It hits the king and the bishop
+
+15
+00:00:29,592 --> 00:00:31,672
+together. Black has to save the king,
+
+16
+00:00:31,672 --> 00:00:32,861
+so the bishop is free.
+
+17
+00:00:33,261 --> 00:00:35,502
+Two squares, side by side. Which one
+
+18
+00:00:35,502 --> 00:00:36,178
+did you pick?
