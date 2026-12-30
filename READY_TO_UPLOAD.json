@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:39:02Z",
+  "updated_at": "2026-12-30T04:40:39Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -3171,35 +3171,6 @@
       "metadata_path": "deliverables/the-context-cut/the-chat-message-that-explains-hasans-outburst/metadata.md",
       "ready_at": "2026-12-29T08:48:28Z",
       "uploader": "ChatGPT"
-    },
-    {
-      "id": "stream-after-hours/1-second-left-how-ludwigs-stream-almost-ended",
-      "channel": "Stream After Hours",
-      "handle": "@StreamAfterHoursRecaps",
-      "format": "Short",
-      "title": "1 Second Left: How Ludwig's Stream Almost Ended",
-      "description": "Ludwig's 2021 subathon ran on a countdown clock. On April 10 it fell to one second while he was out of the room. Three days later he broke Twitch's subscriber record.\n\nSources:\nDexerto: https://www.dexerto.com/entertainment/ludwigs-record-breaking-twitch-subathon-hits-1-second-before-being-saved-1550783/\nEssentiallySports: https://www.essentiallysports.com/sheesh-one-second-ludwig-reacts-to-his-twitch-subathon-almost-concluding-after-a-month-long-run-esports-news\nPC Gamer: https://www.pcgamer.com/uk/ludwig-breaks-ninjas-twitch-sub-record-after-streaming-for-31-days-straight/\n\nThe chat is dramatized and the clock is a recreation. Fan commentary. Not affiliated with or endorsed by Ludwig. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#ludwig #twitch #subathon",
-      "tags": [
-        "ludwig",
-        "subathon",
-        "twitch",
-        "streamer",
-        "twitch record"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "ludwig_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/1-second-left-how-ludwigs-stream-almost-ended-31fb8f09.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/1-second-left-how-ludwigs-stream-almost-ended-thumbnail-13fdc864.jpg",
-      "duration_seconds": 44.4,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 10357730,
-      "sha256": "31fb8f09adfc207ca12eac522f24af5944b7e992fb195e34cb5a2bb5493225f8",
-      "metadata_path": "deliverables/stream-after-hours/1-second-left-how-ludwigs-stream-almost-ended/metadata.md",
-      "ready_at": "2026-12-29T08:48:37Z",
-      "uploader": "Claude"
     },
     {
       "id": "worth-a-watch/this-horror-movie-shows-you-the-monster-first",
@@ -7996,6 +7967,36 @@
       "ready_at": "2026-12-30T04:09:25Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/OqTtNmZgt5U"
+    },
+    {
+      "id": "stream-after-hours/1-second-left-how-ludwigs-stream-almost-ended",
+      "channel": "Stream After Hours",
+      "handle": "@StreamAfterHoursRecaps",
+      "format": "Short",
+      "title": "1 Second Left: How Ludwig's Stream Almost Ended",
+      "description": "Ludwig's 2021 subathon ran on a countdown clock. On April 10 it fell to one second while he was out of the room. Three days later he broke Twitch's subscriber record.\n\nSources:\nDexerto: https://www.dexerto.com/entertainment/ludwigs-record-breaking-twitch-subathon-hits-1-second-before-being-saved-1550783/\nEssentiallySports: https://www.essentiallysports.com/sheesh-one-second-ludwig-reacts-to-his-twitch-subathon-almost-concluding-after-a-month-long-run-esports-news\nPC Gamer: https://www.pcgamer.com/uk/ludwig-breaks-ninjas-twitch-sub-record-after-streaming-for-31-days-straight/\n\nThe chat is dramatized and the clock is a recreation. Fan commentary. Not affiliated with or endorsed by Ludwig. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#ludwig #twitch #subathon",
+      "tags": [
+        "ludwig",
+        "subathon",
+        "twitch",
+        "streamer",
+        "twitch record"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "ludwig_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/1-second-left-how-ludwigs-stream-almost-ended-31fb8f09.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/1-second-left-how-ludwigs-stream-almost-ended-thumbnail-13fdc864.jpg",
+      "duration_seconds": 44.4,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 10357730,
+      "sha256": "31fb8f09adfc207ca12eac522f24af5944b7e992fb195e34cb5a2bb5493225f8",
+      "metadata_path": "deliverables/stream-after-hours/1-second-left-how-ludwigs-stream-almost-ended/metadata.md",
+      "ready_at": "2026-12-29T08:48:37Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/Y2Qt_ONQG90"
     }
   ],
   "held": []
