@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:53:15Z",
+  "updated_at": "2026-12-30T04:53:19Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -3859,7 +3859,7 @@
       "sha256": "2c7ce5bb8b22a518a680f1bf605babe50e0c9d2e1396850e477cbc6285870f98",
       "metadata_path": "deliverables/orbit-repair-live/the-antenna-that-only-works-in-shadow/metadata.md",
       "ready_at": "2026-12-29T09:45:41Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "vertical-replay/which-way-does-the-last-gear-spin",
@@ -4309,7 +4309,7 @@
       "sha256": "dfbb7c2de05c7f4f6b13d537f6f2d6a17966ac7f87ff3110cd16c59825d98f38",
       "metadata_path": "deliverables/orbit-repair-live/six-faults-on-station-nine/metadata.md",
       "ready_at": "2026-12-29T18:05:55Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "stream-after-hours/every-time-twitchs-live-viewer-record-broke-245-000-to-7-7-million",
