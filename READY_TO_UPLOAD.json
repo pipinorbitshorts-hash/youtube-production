@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:00:02Z",
+  "updated_at": "2026-12-30T04:03:05Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -62,6 +62,37 @@
       "sha256": "9757457ff11d59952714b57040f2dfe6a27d4be9b010b6b55d5b3ffbd3597226",
       "metadata_path": "deliverables/pocket-paws-cinema/the-biscuit-is-a-trap/metadata.md",
       "ready_at": "2026-12-30T03:52:19Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "pocket-paws-cinema/the-cat-changed-one-thing",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "The Cat Changed ONE Thing 👀🐱 Can You Spot It?",
+      "description": "Remember the room. The cat closes the curtain and changes one thing.\n\nThree rounds, and one more change nobody notices the first time.\n\nOriginal 3D animation with original music and sound effects.\n\n#spotthedifference #cat #challenge #animation #shorts",
+      "tags": [
+        "spot the difference",
+        "cat",
+        "challenge",
+        "what changed",
+        "funny cat",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-cat-changed-one-thing.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-cat-changed-one-thing-e29a01fc.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-cat-changed-one-thing-thumbnail-1b3fb5aa.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6229370,
+      "sha256": "e29a01fc4b5e974179bca355a5267c287aed9ae8bac8ed0393b28e1aac593728",
+      "metadata_path": "deliverables/pocket-paws-cinema/the-cat-changed-one-thing/metadata.md",
+      "ready_at": "2026-12-30T04:03:04Z",
       "uploader": "Claude"
     },
     {
