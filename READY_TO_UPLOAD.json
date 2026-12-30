@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T00:19:34Z",
+  "updated_at": "2026-12-30T00:19:47Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -60,37 +60,6 @@
       "sha256": "7f5d0b2a6a724dbb9dfc8f7847e0ea9fb9a82b0eb683d97a59f609bdafe44f50",
       "metadata_path": "deliverables/xqc-game-tape-fan-review/xqc-lost-this-chess-game-in-6-moves-can-you-save-it/metadata.md",
       "ready_at": "2026-12-29T13:09:40Z",
-      "uploader": "ChatGPT"
-    },
-    {
-      "id": "snack-shift/popcorn-picked-the-wrong-movie",
-      "channel": "Snack Shift",
-      "handle": "@SnackShiftShorts",
-      "format": "Short",
-      "title": "Popcorn Picked the Wrong Movie 🍿🎬 #Shorts",
-      "description": "Popcorn picked a movie. It was about popcorn.\n\nOriginal animation, characters, music and sound.",
-      "tags": [
-        "popcorn",
-        "movie night",
-        "cinema",
-        "cartoon",
-        "funny animation",
-        "snacks",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "popcorn-picked-the-wrong-movie.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/popcorn-picked-the-wrong-movie-1efdf9bf.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/popcorn-picked-the-wrong-movie-thumbnail-72b8ae8d.jpg",
-      "duration_seconds": 36.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 11734498,
-      "sha256": "1efdf9bf65aa169bc84cd9a16d68b16662ffc02df82ab663127d9e4ff5243a77",
-      "metadata_path": "deliverables/snack-shift/popcorn-picked-the-wrong-movie/metadata.md",
-      "ready_at": "2026-12-29T13:06:41Z",
       "uploader": "ChatGPT"
     },
     {
@@ -368,6 +337,35 @@
       "sha256": "6ed1e60ba609e677b69c6ccaccdf8b051b4398944c595f36a0d71ccf5a7c23e0",
       "metadata_path": "deliverables/snack-shift/gum-blew-a-bubble-too-big/metadata.md",
       "ready_at": "2026-12-29T13:07:32Z",
+      "uploader": "ChatGPT"
+    },
+    {
+      "id": "xqc-game-tape-fan-review/every-move-loses-except-one-then-his-opponent-left",
+      "channel": "xQc Game Tape Fan Review",
+      "handle": "@xQcGameTapeFanReview",
+      "format": "Short",
+      "title": "Every Move Loses Except One. Then His Opponent Left.",
+      "description": "xQc is a whole rook down with White's queen next to his king. One move saves him. After he played it, his opponent abandoned the game.\n\nGame: xQcow1, rated 10-minute game on Chess.com, March 19, 2026.\nhttps://www.chess.com/game/live/166169314928\n\nFan commentary. Not affiliated with or endorsed by xQc or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #shorts",
+      "tags": [
+        "xqc",
+        "chess",
+        "chess puzzle",
+        "checkmate",
+        "chess tactics"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cx4_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/every-move-loses-except-one-then-his-opponent-left-da2b3b4c.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/every-move-loses-except-one-then-his-opponent-left-thumbnail-a5c141b8.jpg",
+      "duration_seconds": 39.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 5442424,
+      "sha256": "da2b3b4c6e9f8a7bc420034d206807cee5b11723a1cfbb249b10a5e69d73508a",
+      "metadata_path": "deliverables/xqc-game-tape-fan-review/every-move-loses-except-one-then-his-opponent-left/metadata.md",
+      "ready_at": "2026-12-30T00:19:44Z",
       "uploader": "ChatGPT"
     },
     {
@@ -7392,6 +7390,38 @@
       "ready_at": "2026-12-29T09:16:52Z",
       "uploader": "ChatGPT",
       "live_url": "https://youtube.com/shorts/N7p_RkkdR50"
+    },
+    {
+      "id": "snack-shift/popcorn-picked-the-wrong-movie",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Popcorn Picked the Wrong Movie 🍿🎬 #Shorts",
+      "description": "Popcorn picked a movie. It was about popcorn.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "popcorn",
+        "movie night",
+        "cinema",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "popcorn-picked-the-wrong-movie.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/popcorn-picked-the-wrong-movie-1efdf9bf.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/popcorn-picked-the-wrong-movie-thumbnail-72b8ae8d.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11734498,
+      "sha256": "1efdf9bf65aa169bc84cd9a16d68b16662ffc02df82ab663127d9e4ff5243a77",
+      "metadata_path": "deliverables/snack-shift/popcorn-picked-the-wrong-movie/metadata.md",
+      "ready_at": "2026-12-29T13:06:41Z",
+      "uploader": "ChatGPT",
+      "live_url": "https://youtube.com/shorts/xQ-YZjTcjwo"
     }
   ],
   "held": []

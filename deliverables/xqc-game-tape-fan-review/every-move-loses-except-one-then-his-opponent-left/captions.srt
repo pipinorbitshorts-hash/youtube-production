@@ -1,0 +1,79 @@
+1
+00:00:00,120 --> 00:00:02,760
+Every legal move here loses, except one.
+
+2
+00:00:02,760 --> 00:00:04,047
+xQc finds it.
+
+3
+00:00:04,347 --> 00:00:06,027
+He's Black, and he's a whole rook
+
+4
+00:00:06,027 --> 00:00:07,947
+down. White's queen is right next to
+
+5
+00:00:07,947 --> 00:00:08,547
+his king.
+
+6
+00:00:08,797 --> 00:00:09,474
+Save him.
+
+7
+00:00:12,574 --> 00:00:15,134
+Say he defends. White checks, then drops
+
+8
+00:00:15,134 --> 00:00:16,654
+a rook in front of the pawn.
+
+9
+00:00:16,654 --> 00:00:17,344
+Stopped.
+
+10
+00:00:17,844 --> 00:00:21,124
+Rewind. xQc just pushes the pawn. New
+
+11
+00:00:21,124 --> 00:00:22,060
+queen, with check.
+
+12
+00:00:22,560 --> 00:00:24,400
+If White takes it, his other queen
+
+13
+00:00:24,400 --> 00:00:26,320
+takes back, with check again. And then
+
+14
+00:00:26,320 --> 00:00:27,719
+the second rook falls too.
+
+15
+00:00:28,219 --> 00:00:30,059
+Now White is the one hanging on.
+
+16
+00:00:30,059 --> 00:00:31,508
+The computer calls it a draw.
+
+17
+00:00:31,858 --> 00:00:33,458
+But the game stopped right after the
+
+18
+00:00:33,458 --> 00:00:35,778
+pawn move. His opponent abandoned it, and
+
+19
+00:00:35,778 --> 00:00:37,274
+xQc got the win.
+
+20
+00:00:37,624 --> 00:00:38,656
+Would you have stayed?
