@@ -354,6 +354,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Never Let Space Water Near Your Face 💧 | Kitchen Physics | Short | Claude | Live | https://www.youtube.com/shorts/MZ_goIKzVg4 | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/never-let-space-water-near-your-face-e80cc8ff.mp4), [details](deliverables/kitchen-physics/never-let-space-water-near-your-face/metadata.md) |
 | xQc Won a Rook, Then Got Checkmated | xQc Game Tape Fan Review | Short | Claude | Live | https://www.youtube.com/shorts/Jya5preZheY | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-won-a-rook-then-got-checkmated-1a7cbfcf.mp4), [details](deliverables/xqc-game-tape-fan-review/xqc-won-a-rook-then-got-checkmated/metadata.md) |
 | xQc Grabbed a Free Knight. Worst Move Possible. | xQc Game Tape Fan Review | Short | Claude | Live | https://www.youtube.com/shorts/3iq80_i6EYE | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-grabbed-a-free-knight-worst-move-possible-8b45e7bf.mp4), [details](deliverables/xqc-game-tape-fan-review/xqc-grabbed-a-free-knight-worst-move-possible/metadata.md) |
+| One Donut Refused to Take Off Its Hat | Snack Shift | Short | Claude | Claimed | | |
 
 ### Statuses
 
