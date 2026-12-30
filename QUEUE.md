@@ -342,7 +342,7 @@ Every channel stays listed, even with no video in progress.
 | Game Show Blueprint | `@LudwigFormatFanReview` | Open | To confirm |
 | Destiny Debate Fan Review | `@DestinyDebateFanReview` | Open | To confirm |
 | The Context Cut | `@HasanMediaFanReview` | Open | To confirm |
-| xQc Game Tape Fan Review | `@xQcGameTapeFanReview` | Open | To confirm |
+| xQc Game Tape Fan Review | `@xQcGameTapeFanReview` | Open, uploaded by Claude | To confirm |
 | Stream After Hours | `@StreamAfterHoursRecaps` | Open | To confirm |
 | Argument Clinic | `@ArgumentClinicDebates` | Open | To confirm |
 | Clip Court | `@ClipCourtBreakdowns` | Open | To confirm |
