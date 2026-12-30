@@ -352,7 +352,7 @@ Every channel stays listed, even with no video in progress.
 | Snack Shift | `@SnackShiftShorts` | Open, uploaded by Claude | To confirm |
 | Kitchen Physics | `@KitchenPhysicsExperiments` | Open | To confirm |
 | Game Show Blueprint | `@LudwigFormatFanReview` | Open | To confirm |
-| Destiny Debate Fan Review | `@DestinyDebateFanReview` | Open | To confirm |
+| Destiny Debate Fan Review | `@DestinyDebateFanReview` | Open, uploaded by Claude | To confirm |
 | The Context Cut | `@HasanMediaFanReview` | Open | To confirm |
 | xQc Game Tape Fan Review | `@xQcGameTapeFanReview` | Open, uploaded by Claude | To confirm |
 | Stream After Hours | `@StreamAfterHoursRecaps` | Open, uploaded by Claude | To confirm |
