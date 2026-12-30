@@ -20,7 +20,9 @@ ROOT = Path(__file__).resolve().parent.parent
 API = "https://www.googleapis.com/youtube/v3"
 UPLOAD = "https://www.googleapis.com/upload/youtube/v3"
 MAX_PER_RUN = 5
-FAST = {"@pipinorbiit", "@snackshiftshorts"}   # these also post in the hours between
+# Uploads a day on the schedule, spread over its eight runs. Channels not listed get all eight.
+# To slow one down, add it here, e.g. {"@snackshiftshorts": 3}. 0 stops it.
+PER_DAY = {}
 LONG = 15 * 60   # seconds; YouTube removes longer videos from channels without a verified phone
 # Handle -> names of its secrets: client ID, client secret, refresh token.
 # Pip in Orbit has its own Google app. Every other channel shares one app.
@@ -205,6 +207,12 @@ def pick(videos, titles, today):
     return None
 
 
+def due(handle, utc_hour):
+    """Whether a channel's turn is in this run. The first of the day is at 14:17 UTC, then every two hours."""
+    run, n = (utc_hour - 14) % 24 // 2, PER_DAY.get(handle, 8)
+    return run * n % 8 < n
+
+
 def auto(handles=None, rounds=1):
     """One upload per channel, or up to `rounds` on the `handles` given."""
     ready = json.loads((ROOT / "READY_TO_UPLOAD.json").read_text())["ready"]
@@ -244,7 +252,7 @@ def auto(handles=None, rounds=1):
 def main():
     order = json.loads((ROOT / "UPLOAD_NOW.json").read_text())
     if os.environ.get("GITHUB_EVENT_NAME") == "schedule":
-        return auto(FAST if os.environ.get("SCHEDULE", "").startswith("17 1,") else None)
+        return auto({h for h in CHANNELS if due(h, datetime.datetime.now(datetime.timezone.utc).hour)} or {""})
     if order.get("auto"):
         return auto(order.get("handles"), min(order.get("rounds", 1), MAX_PER_RUN))
     ids = order["ids"]
