@@ -337,7 +337,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | This Country Skipped a Whole Day | The Minute Brief | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/this-country-skipped-a-whole-day-679175eb.mp4), [details](deliverables/the-minute-brief/this-country-skipped-a-whole-day/metadata.md) |
 | One Egg Is Raw. Which One? | Kitchen Physics | Short | Claude | Claimed | | Paused to save usage. Animated, not fully rendered. Source: deliverables/shared-engine/realistic-bridge |
 | Everything Has the Wrong Inside | Odd Scene Studio | Short | Claude | Claimed | | Paused to save usage. Animated, not fully rendered. Source: deliverables/shared-engine/realistic-bridge |
-| Something Taps Back Inside the Snow Globe | Odd Scene Studio | Short | Claude | Claimed | | |
+| Something Taps Back Inside the Snow Globe | Odd Scene Studio | Short | Claude | Claimed | | Paused to save usage. Animated, not fully rendered. Source: deliverables/shared-engine/realistic-bridge |
 | Patch Turned the Bolt. The Bolt Turned Patch. | Orbit Repair Live | Short | Claude | Claimed | | |
 
 ### Statuses
