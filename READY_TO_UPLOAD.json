@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:48:15Z",
+  "updated_at": "2026-12-30T04:48:25Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -1043,6 +1043,35 @@
       "sha256": "7c96cb8924be6b7d267e5e32b2a0652601139cdbeda4de17789fbdbedc3af9b3",
       "metadata_path": "deliverables/snack-shift/they-used-pretzel-for-tug-of-war/metadata.md",
       "ready_at": "2026-12-29T13:06:58Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "xqc-game-tape-fan-review/checkmate-in-3-this-time-xqc-found-it",
+      "channel": "xQc Game Tape Fan Review",
+      "handle": "@xQcGameTapeFanReview",
+      "format": "Short",
+      "title": "Checkmate in 3. This Time xQc Found It.",
+      "description": "White to move and force checkmate in three. xQc found it. Can you, before the timer runs out?\n\nGame: xQcow1, rated 10-minute game on Chess.com, May 3, 2026.\nhttps://www.chess.com/game/live/168192148000\n\nFan commentary. Not affiliated with or endorsed by xQc or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #shorts",
+      "tags": [
+        "xqc",
+        "chess",
+        "chess puzzle",
+        "checkmate",
+        "chess tactics"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cx12_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/checkmate-in-3-this-time-xqc-found-it-e676fc61.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/checkmate-in-3-this-time-xqc-found-it-thumbnail-4a815ffa.jpg",
+      "duration_seconds": 37.2,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 4937153,
+      "sha256": "e676fc6176bf5a468ee42f22efb33567afceded63b470935e0d363022340a516",
+      "metadata_path": "deliverables/xqc-game-tape-fan-review/checkmate-in-3-this-time-xqc-found-it/metadata.md",
+      "ready_at": "2026-12-30T04:48:25Z",
       "uploader": "Claude"
     },
     {

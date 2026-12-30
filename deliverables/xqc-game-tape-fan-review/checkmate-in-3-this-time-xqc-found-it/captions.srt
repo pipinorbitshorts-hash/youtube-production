@@ -1,0 +1,67 @@
+1
+00:00:00,120 --> 00:00:02,920
+xQc has checkmate in three moves. And
+
+2
+00:00:02,920 --> 00:00:04,071
+this time, he finds it.
+
+3
+00:00:04,371 --> 00:00:06,211
+He's White, and Black's king is way
+
+4
+00:00:06,211 --> 00:00:06,989
+out in the open.
+
+5
+00:00:07,239 --> 00:00:09,239
+Find the first move. Hint: it is
+
+6
+00:00:09,239 --> 00:00:09,782
+a check.
+
+7
+00:00:12,882 --> 00:00:15,202
+Careful. Take this pawn, and the king
+
+8
+00:00:15,202 --> 00:00:16,318
+just takes your queen.
+
+9
+00:00:16,818 --> 00:00:19,698
+Rewind. xQc took the other pawn. The
+
+10
+00:00:19,698 --> 00:00:21,588
+king has one square, and goes there.
+
+11
+00:00:22,088 --> 00:00:24,298
+Knight in, check. The king runs again.
+
+12
+00:00:24,748 --> 00:00:26,428
+And now the smallest piece on the
+
+13
+00:00:26,428 --> 00:00:28,865
+board. Pawn to a4. Checkmate.
+
+14
+00:00:29,415 --> 00:00:31,575
+The queen covers one side. The knight
+
+15
+00:00:31,575 --> 00:00:33,575
+covers another. And the rook guards that
+
+16
+00:00:33,575 --> 00:00:34,376
+little pawn.
+
+17
+00:00:34,776 --> 00:00:36,009
+Did you find all three?
