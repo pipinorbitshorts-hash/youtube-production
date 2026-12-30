@@ -1,7 +1,35 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T23:19:30Z",
+  "updated_at": "2026-12-30T23:19:40Z",
   "ready": [
+    {
+      "id": "pip-in-orbit/pip-balloon",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Tied ONE Balloon to a Stuck Rocket 🎈🚀 #Shorts",
+      "description": "The rocket was stuck. Pip tried one balloon, then a lot more.\n\n#PipInOrbit #Robot #Animation #Shorts",
+      "tags": [
+        "pip",
+        "robot",
+        "space",
+        "animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-balloon.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-balloon-67a0c9e4.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-balloon-thumbnail-053db808.jpg",
+      "duration_seconds": 31.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 8689059,
+      "sha256": "67a0c9e4554a13c005caf407250c82f58409a4a7f3bc980573a8582a5a79b474",
+      "metadata_path": "deliverables/pip-in-orbit/pip-balloon/metadata.md",
+      "ready_at": "2026-12-30T23:19:40Z",
+      "uploader": "Claude"
+    },
     {
       "id": "snack-shift/cookie-egg",
       "channel": "Snack Shift",
