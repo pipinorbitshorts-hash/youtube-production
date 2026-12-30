@@ -1,7 +1,35 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T19:56:55Z",
+  "updated_at": "2026-12-30T19:57:05Z",
   "ready": [
+    {
+      "id": "pocket-paws-cinema/door-opens",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "The Door Keeps Opening By Itself 😳🚪 #Shorts",
+      "description": "The door keeps opening and the cat wants to know why.\n\nDid you guess who it was?\n\n#PocketPaws #Cat #Dog #Animation #Shorts",
+      "tags": [
+        "cat",
+        "dog",
+        "animation",
+        "funny"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "door-opens.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/door-opens-0273143f.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/door-opens-thumbnail-9a89478c.jpg",
+      "duration_seconds": 31.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 7305796,
+      "sha256": "0273143f1f2fc13250b938cf1439fc8fe1d545a5ef94268f6ec0fd501f731564",
+      "metadata_path": "deliverables/pocket-paws-cinema/door-opens/metadata.md",
+      "ready_at": "2026-12-30T19:57:04Z",
+      "uploader": "Claude"
+    },
     {
       "id": "pip-in-orbit/pip-magnet",
       "channel": "Pip in Orbit",
