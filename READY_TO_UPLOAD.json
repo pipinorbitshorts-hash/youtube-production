@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:02:39Z",
+  "updated_at": "2026-12-30T05:02:45Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/something-under-the-rug",
@@ -3714,35 +3714,6 @@
       "sha256": "a8671766bd37d44a6af0b95966db3b6e59eea1150ed87a2d05183287664cf526",
       "metadata_path": "deliverables/vertical-replay/which-way-does-the-last-gear-spin/metadata.md",
       "ready_at": "2026-12-29T13:04:27Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "stream-after-hours/a-million-people-shared-one-controller-heres-what-happened",
-      "channel": "Stream After Hours",
-      "handle": "@StreamAfterHoursRecaps",
-      "format": "Short",
-      "title": "A Million People Shared One Controller. Here's What Happened.",
-      "description": "In February 2014 a Twitch channel let its chat press the buttons in Pokemon Red. All of them. At once. Sixteen days later they had beaten the game. Teamwork, or just enough buttons?\n\nSources:\nWikipedia: https://en.wikipedia.org/wiki/Twitch_Plays_Pok%C3%A9mon\nTwitch blog: https://blog.twitch.tv/en/2014/03/01/tpp-victory-the-thundershock-heard-around-the-world-3128a5b1cdf5\n\nFan recap. Not affiliated with or endorsed by Twitch, Nintendo or The Pokemon Company. The map, characters and chat are original drawings, not game footage. Narration is a synthetic voice.\n#twitch #gaming #twitchhistory",
-      "tags": [
-        "twitch plays pokemon",
-        "twitch",
-        "gaming history",
-        "streaming",
-        "chat"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "tpp_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/a-million-people-shared-one-controller-heres-what-happened-35b53667.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/a-million-people-shared-one-controller-heres-what-happened-thumbnail-ac2b5349.jpg",
-      "duration_seconds": 39.9,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 11022220,
-      "sha256": "35b5366790fbd48194b47cf9e814793eb8bfd74997515b9e204e8b05370ea3ee",
-      "metadata_path": "deliverables/stream-after-hours/a-million-people-shared-one-controller-heres-what-happened/metadata.md",
-      "ready_at": "2026-12-29T13:10:05Z",
       "uploader": "Claude"
     },
     {
@@ -8327,6 +8298,36 @@
       "ready_at": "2026-12-30T04:48:58Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/1z-CEoY7bho"
+    },
+    {
+      "id": "stream-after-hours/a-million-people-shared-one-controller-heres-what-happened",
+      "channel": "Stream After Hours",
+      "handle": "@StreamAfterHoursRecaps",
+      "format": "Short",
+      "title": "A Million People Shared One Controller. Here's What Happened.",
+      "description": "In February 2014 a Twitch channel let its chat press the buttons in Pokemon Red. All of them. At once. Sixteen days later they had beaten the game. Teamwork, or just enough buttons?\n\nSources:\nWikipedia: https://en.wikipedia.org/wiki/Twitch_Plays_Pok%C3%A9mon\nTwitch blog: https://blog.twitch.tv/en/2014/03/01/tpp-victory-the-thundershock-heard-around-the-world-3128a5b1cdf5\n\nFan recap. Not affiliated with or endorsed by Twitch, Nintendo or The Pokemon Company. The map, characters and chat are original drawings, not game footage. Narration is a synthetic voice.\n#twitch #gaming #twitchhistory",
+      "tags": [
+        "twitch plays pokemon",
+        "twitch",
+        "gaming history",
+        "streaming",
+        "chat"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "tpp_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/a-million-people-shared-one-controller-heres-what-happened-35b53667.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/a-million-people-shared-one-controller-heres-what-happened-thumbnail-ac2b5349.jpg",
+      "duration_seconds": 39.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11022220,
+      "sha256": "35b5366790fbd48194b47cf9e814793eb8bfd74997515b9e204e8b05370ea3ee",
+      "metadata_path": "deliverables/stream-after-hours/a-million-people-shared-one-controller-heres-what-happened/metadata.md",
+      "ready_at": "2026-12-29T13:10:05Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/1PdwOi4ZF_U"
     }
   ],
   "held": []
