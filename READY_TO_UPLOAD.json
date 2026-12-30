@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T23:52:12Z",
+  "updated_at": "2026-12-30T23:57:25Z",
   "ready": [
     {
       "id": "the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it",
@@ -194,17 +194,17 @@
       ],
       "audience": "general",
       "upload_allowed": true,
-      "file_name": "whose-footprints-are-these.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/whose-footprints-are-these-a0d2c642.mp4",
+      "file_name": "006.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/whose-footprints-are-these-d0e2281c.mp4",
       "drive_path": null,
       "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/whose-footprints-are-these-thumbnail-4961c3a2.jpg",
       "duration_seconds": 35.0,
       "width": 1080,
       "height": 1920,
-      "size_bytes": 9323566,
-      "sha256": "a0d2c642e4d106c8302cc7ad651d8d2a9b9f9f9d38bf55f6ea292399259d4946",
+      "size_bytes": 9180032,
+      "sha256": "d0e2281c1da22c5998ee964857e87979e9fa92675b5f10328b256eef7ca27e6e",
       "metadata_path": "deliverables/pocket-paws-cinema/whose-footprints-are-these/metadata.md",
-      "ready_at": "2026-12-30T05:03:00Z",
+      "ready_at": "2026-12-30T23:57:25Z",
       "uploader": "Claude"
     },
     {
