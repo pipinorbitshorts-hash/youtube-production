@@ -29,5 +29,5 @@ export function play(C){
   },{x:W/2*(1-z),y:770*(1-z),s:z});
   let h=heads[0];for(const q of heads)if(t>=q[0])h=q;txt(h[1],W/2,185,92,{font:'Chakra',color:h[2],stroke:'#06100d',max:1000});
   if(t>=cd&&t<cd+3){const n=3-Math.floor(t-cd),f=(t-cd)%1;G(()=>{circ(0,0,120,'rgba(6,16,13,.88)');c.beginPath();c.arc(0,0,120,-PI/2,-PI/2+2*PI*(1-f));c.strokeStyle='#ffd23f';c.lineWidth=16;c.stroke();txt(''+n,0,8,140,{font:'Chakra'})},{x:W/2,y:1440,s:1+.12*Math.max(0,1-f*6)})}
-  captions(t,{font:'Chakra',size:84,y:1430,hi:'#3ddc84'});tag('Fan review, not affiliated · Chess.com game, '+C.date,{y:1620});
+  if(!(t>=cd&&t<cd+3))captions(t,{font:'Chakra',size:84,y:1430,hi:'#3ddc84'});tag('Fan review, not affiliated · Chess.com game, '+C.date,{y:1620});
   for(const[a,col]of flashes)flash(t,a,.3,col==='r'?'255,59,78':'61,220,132',.5)})}

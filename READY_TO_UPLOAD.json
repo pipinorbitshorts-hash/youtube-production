@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T00:11:28Z",
+  "updated_at": "2026-12-30T00:15:06Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -110,16 +110,16 @@
       "audience": "general",
       "upload_allowed": true,
       "file_name": "cx1_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/checkmate-in-one-and-xqc-missed-it-cb42b70d.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/checkmate-in-one-and-xqc-missed-it-bd04a148.mp4",
       "drive_path": null,
       "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/checkmate-in-one-and-xqc-missed-it-thumbnail-e1598f60.jpg",
       "duration_seconds": 38.4,
       "width": 1080,
       "height": 1920,
-      "size_bytes": 5394154,
-      "sha256": "cb42b70d90b43d14736adcc8ed4ae4fc11c418835e9dd6c11dec168a63cb894c",
+      "size_bytes": 5394630,
+      "sha256": "bd04a148560204d44b23c06e14bcb63de8cb5951e3a1e1fee2d1d0d4a4281719",
       "metadata_path": "deliverables/xqc-game-tape-fan-review/checkmate-in-one-and-xqc-missed-it/metadata.md",
-      "ready_at": "2026-12-30T00:11:27Z",
+      "ready_at": "2026-12-30T00:15:05Z",
       "uploader": "ChatGPT"
     },
     {
@@ -399,37 +399,6 @@
       "sha256": "6ed1e60ba609e677b69c6ccaccdf8b051b4398944c595f36a0d71ccf5a7c23e0",
       "metadata_path": "deliverables/snack-shift/gum-blew-a-bubble-too-big/metadata.md",
       "ready_at": "2026-12-29T13:07:32Z",
-      "uploader": "ChatGPT"
-    },
-    {
-      "id": "snack-shift/fry-asked-for-a-small-trim",
-      "channel": "Snack Shift",
-      "handle": "@SnackShiftShorts",
-      "format": "Short",
-      "title": "Fry Asked for a Small Trim ✂️🍟 #Shorts",
-      "description": "Fry asked for a small trim. Toast had other ideas.\n\nOriginal animation, characters, music and sound.",
-      "tags": [
-        "french fries",
-        "haircut",
-        "barber",
-        "cartoon",
-        "funny animation",
-        "snacks",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "fry-asked-for-a-small-trim.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/fry-asked-for-a-small-trim-e9cf722f.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/fry-asked-for-a-small-trim-thumbnail-177f79f9.jpg",
-      "duration_seconds": 35.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 11663658,
-      "sha256": "e9cf722f09d5fcadf721590e3f57a72aea06538008ed26d472d5c40e82c3e36f",
-      "metadata_path": "deliverables/snack-shift/fry-asked-for-a-small-trim/metadata.md",
-      "ready_at": "2026-12-29T09:33:33Z",
       "uploader": "ChatGPT"
     },
     {
@@ -7327,6 +7296,38 @@
       "ready_at": "2026-12-29T08:49:45Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/Sn-irJDTvBU"
+    },
+    {
+      "id": "snack-shift/fry-asked-for-a-small-trim",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Fry Asked for a Small Trim ✂️🍟 #Shorts",
+      "description": "Fry asked for a small trim. Toast had other ideas.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "french fries",
+        "haircut",
+        "barber",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "fry-asked-for-a-small-trim.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/fry-asked-for-a-small-trim-e9cf722f.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/fry-asked-for-a-small-trim-thumbnail-177f79f9.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11663658,
+      "sha256": "e9cf722f09d5fcadf721590e3f57a72aea06538008ed26d472d5c40e82c3e36f",
+      "metadata_path": "deliverables/snack-shift/fry-asked-for-a-small-trim/metadata.md",
+      "ready_at": "2026-12-29T09:33:33Z",
+      "uploader": "ChatGPT",
+      "live_url": "https://youtube.com/shorts/cMT6IYGEWlk"
     }
   ],
   "held": []

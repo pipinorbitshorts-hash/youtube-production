@@ -5,7 +5,7 @@
 - Format: Short, 1080x1920
 - Duration: 38.4 seconds
 - File name: cx1_final.mp4
-- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/checkmate-in-one-and-xqc-missed-it-cb42b70d.mp4
+- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/checkmate-in-one-and-xqc-missed-it-bd04a148.mp4
 - Thumbnail: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/checkmate-in-one-and-xqc-missed-it-thumbnail-e1598f60.jpg
 - Tags: xqc, chess, chess puzzle, checkmate, chess tactics
 
