@@ -1,0 +1,2 @@
+# comp.sh scene : grade the rendered frames, add captions, make out/<scene>_video.mp4
+ffmpeg -y -v error -framerate 24 -i f/$1/%05d.png -framerate 24 -i x/$1/ov/%05d.png -filter_complex "[0]scale=1080:1920:flags=lanczos,unsharp=5:5:.5,eq=contrast=1.1:saturation=1.18:brightness=${2:-.02},vignette=PI/6,noise=alls=3:allf=t[a];[a][1]overlay=format=auto" -c:v libx264 -crf 14 -preset fast -pix_fmt yuv420p out/$1_video.mp4
