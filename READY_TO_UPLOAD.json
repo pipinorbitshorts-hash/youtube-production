@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:36:16Z",
+  "updated_at": "2026-12-30T04:36:20Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/the-cat-changed-one-thing",
@@ -3682,7 +3682,7 @@
       "sha256": "e6dd8c1ba7110955011dcd5455dc94d064ec177a7b19e9189e153a0773d276bd",
       "metadata_path": "deliverables/argument-clinic/they-both-said-fair-and-meant-different-things/metadata.md",
       "ready_at": "2026-12-29T08:58:47Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "checkpoint-chaos/this-shortcut-ruins-your-run",
@@ -4007,7 +4007,7 @@
       "sha256": "f6dd5eafb7fe22408d1e62fa4acb6bd26cb51db79136f9bda0e7b2803691e5aa",
       "metadata_path": "deliverables/argument-clinic/he-moved-the-goalposts-4-times-in-one-argument/metadata.md",
       "ready_at": "2026-12-29T09:09:19Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "kitchen-physics/full-glass-melting-ice",
@@ -4248,7 +4248,7 @@
       "sha256": "e4890b025b9f34caa0a4adaa040f80e212833f16543e7354b7a3eb69536eba3c",
       "metadata_path": "deliverables/argument-clinic/get-one-cat-and-you-get-a-lion-says-dad/metadata.md",
       "ready_at": "2026-12-29T09:35:10Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "destiny-debate-fan-review/destiny-and-shapiro-agreed-3-times-did-you-catch-it",
@@ -4937,7 +4937,7 @@
       "sha256": "540af1addeaec301ef998af96b9d2326d3623378a864eaed95f5110b26e87406",
       "metadata_path": "deliverables/argument-clinic/the-average-person-here-is-a-millionaire/metadata.md",
       "ready_at": "2026-12-29T13:29:20Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "stream-after-hours/one-million-players-one-controller",
@@ -5030,7 +5030,7 @@
       "sha256": "3ed90b291dca221dab8cbf66a79a39e362867127a70e33c60dbb503bca7a8ac0",
       "metadata_path": "deliverables/argument-clinic/no-sardine-cake-so-you-hate-food/metadata.md",
       "ready_at": "2026-12-29T18:03:55Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "orbit-repair-live/six-faults-on-station-nine",
@@ -5433,7 +5433,7 @@
       "sha256": "4d745b40e378ee674ceb0af6dd6cfac8a58831b3a1a11a54be5b3587bca690b7",
       "metadata_path": "deliverables/argument-clinic/the-rooster-who-raises-the-sun/metadata.md",
       "ready_at": "2026-12-29T18:39:08Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "vertical-replay/fold-this-box-in-your-head",
