@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:38:22Z",
+  "updated_at": "2026-12-30T04:38:28Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/one-ball-two-come-back",
@@ -31,35 +31,6 @@
       "sha256": "853bcd27f82fd7f4a10e8828b861090a50a9101e177d68172f4df4cf3df51737",
       "metadata_path": "deliverables/pocket-paws-cinema/one-ball-two-come-back/metadata.md",
       "ready_at": "2026-12-30T04:00:02Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "xqc-game-tape-fan-review/every-move-loses-except-one-then-his-opponent-left",
-      "channel": "xQc Game Tape Fan Review",
-      "handle": "@xQcGameTapeFanReview",
-      "format": "Short",
-      "title": "Every Move Loses Except One. Then His Opponent Left.",
-      "description": "xQc is a whole rook down with White's queen next to his king. One move saves him. After he played it, his opponent abandoned the game.\n\nGame: xQcow1, rated 10-minute game on Chess.com, March 19, 2026.\nhttps://www.chess.com/game/live/166169314928\n\nFan commentary. Not affiliated with or endorsed by xQc or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #shorts",
-      "tags": [
-        "xqc",
-        "chess",
-        "chess puzzle",
-        "checkmate",
-        "chess tactics"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "cx4_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/every-move-loses-except-one-then-his-opponent-left-da2b3b4c.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/every-move-loses-except-one-then-his-opponent-left-thumbnail-a5c141b8.jpg",
-      "duration_seconds": 39.9,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 5442424,
-      "sha256": "da2b3b4c6e9f8a7bc420034d206807cee5b11723a1cfbb249b10a5e69d73508a",
-      "metadata_path": "deliverables/xqc-game-tape-fan-review/every-move-loses-except-one-then-his-opponent-left/metadata.md",
-      "ready_at": "2026-12-30T00:19:44Z",
       "uploader": "Claude"
     },
     {
@@ -7990,6 +7961,36 @@
       "ready_at": "2026-12-29T09:46:46Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/v4PbW8NJ7c8"
+    },
+    {
+      "id": "xqc-game-tape-fan-review/every-move-loses-except-one-then-his-opponent-left",
+      "channel": "xQc Game Tape Fan Review",
+      "handle": "@xQcGameTapeFanReview",
+      "format": "Short",
+      "title": "Every Move Loses Except One. Then His Opponent Left.",
+      "description": "xQc is a whole rook down with White's queen next to his king. One move saves him. After he played it, his opponent abandoned the game.\n\nGame: xQcow1, rated 10-minute game on Chess.com, March 19, 2026.\nhttps://www.chess.com/game/live/166169314928\n\nFan commentary. Not affiliated with or endorsed by xQc or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #shorts",
+      "tags": [
+        "xqc",
+        "chess",
+        "chess puzzle",
+        "checkmate",
+        "chess tactics"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cx4_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/every-move-loses-except-one-then-his-opponent-left-da2b3b4c.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/every-move-loses-except-one-then-his-opponent-left-thumbnail-a5c141b8.jpg",
+      "duration_seconds": 39.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 5442424,
+      "sha256": "da2b3b4c6e9f8a7bc420034d206807cee5b11723a1cfbb249b10a5e69d73508a",
+      "metadata_path": "deliverables/xqc-game-tape-fan-review/every-move-loses-except-one-then-his-opponent-left/metadata.md",
+      "ready_at": "2026-12-30T00:19:44Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/c9B4tVkAtrs"
     }
   ],
   "held": []
