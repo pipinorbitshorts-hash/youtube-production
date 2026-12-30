@@ -1,7 +1,36 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:59:43Z",
+  "updated_at": "2026-12-30T07:26:37Z",
   "ready": [
+    {
+      "id": "snack-shift/one-snack-gets-eaten-at-midnight",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "One Snack Gets Eaten at Midnight 🍩🕛 #Shorts",
+      "description": "Donut has until midnight to look like the worst snack on the counter.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "snacks",
+        "donut",
+        "midnight",
+        "funny animation",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "one-snack-gets-eaten-at-midnight.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/one-snack-gets-eaten-at-midnight-4fb28d21.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/one-snack-gets-eaten-at-midnight-thumbnail-999d80d6.jpg",
+      "duration_seconds": 43.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 15112357,
+      "sha256": "4fb28d21b70028bc2729dd87ae0a1d23dd146d77fade3752ca0e29e79023c67e",
+      "metadata_path": "deliverables/snack-shift/one-snack-gets-eaten-at-midnight/metadata.md",
+      "ready_at": "2026-12-30T07:26:36Z",
+      "uploader": "Claude"
+    },
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
       "channel": "Pocket Paws Cinema",
