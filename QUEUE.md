@@ -333,6 +333,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Where Would YOU Put the Armor? | Argument Clinic | Short | Claude | Claimed | | Survivorship bias, returning planes |
 | 100 Marbles, 4 Traps. How Many Survive? | Checkpoint Chaos | Short | Claude | Claimed | | Physics elimination run |
 | 3 Wrecking Balls. When Do You GO? | Checkpoint Chaos | Short | Claude | Claimed | | Timing puzzle |
+| Say Hello to This Spacecraft, Wait 2 Days | The Minute Brief | Short | Claude | Claimed | | |
 
 ### Statuses
 
