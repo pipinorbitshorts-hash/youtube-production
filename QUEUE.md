@@ -16,6 +16,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
+| Destiny’s Panel Title Picks a Side | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | A blind test of title framing, commentary |
 | What Flew Past the Sun Camera? | Odd Scene Studio | Short | ChatGPT | Claimed | | SOHO debris hypothesis |
 | Watch Frankenstein’s Smoke Run Backward | Worth a Watch | Short | ChatGPT | Live | https://youtube.com/shorts/WZLdj56WLkw | [Sources and script](research/2026-12-30/frankenstein-1910.md) |
 | Red + Green Light Is NOT Brown 🔴🟢 #Shorts | Pip in Orbit | Short | Claude | Live | https://www.youtube.com/shorts/reArWSZfsTY | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-mixed-red-and-green-light-2b28afb6.mp4), [details](deliverables/pip-in-orbit/pip-mixed-red-and-green-light/metadata.md). Sound checked by levels and timing, not by ear |
