@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:26:50Z",
+  "updated_at": "2026-12-30T05:26:54Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -3561,35 +3561,6 @@
       "sha256": "399cb4c2997a8e557cd5c4e995eac276a35345e3081c36dfd21eee681f37898f",
       "metadata_path": "deliverables/reef-riddles/count-the-crabs/metadata.md",
       "ready_at": "2026-12-29T13:11:56Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "worth-a-watch/this-horror-movie-shows-you-the-monster-first",
-      "channel": "Worth a Watch",
-      "handle": "@WorthAWatchReviews-p1j",
-      "format": "Short",
-      "title": "This Horror Movie Shows You the Monster First",
-      "description": "Night of the Living Dead (1968) puts its first monster in the background and lets a character joke about him. Here's why that works. Spoilers for the opening scene only.\n\nSources:\nDeep Focus Review: https://deepfocusreview.com/definitives/night-of-the-living-dead/\nTranscript: https://www.rev.com/transcripts/night-of-the-living-dead-1968\n\nAll visuals are original illustrations, with no film footage. Narration is a synthetic voice.\n#horror #movies #filmanalysis",
-      "tags": [
-        "night of the living dead",
-        "horror",
-        "film analysis",
-        "opening scene",
-        "movie review"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "opening_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/this-horror-movie-shows-you-the-monster-first-fc4e9718.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/this-horror-movie-shows-you-the-monster-first-thumbnail-f698599f.jpg",
-      "duration_seconds": 38.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 27700397,
-      "sha256": "fc4e9718b1a84e804b1440d948acac85ab3e178b0f1843cb7ecc3305fbe383d3",
-      "metadata_path": "deliverables/worth-a-watch/this-horror-movie-shows-you-the-monster-first/metadata.md",
-      "ready_at": "2026-12-29T08:48:50Z",
       "uploader": "Claude"
     },
     {
@@ -8467,6 +8438,36 @@
       "ready_at": "2026-12-29T09:27:26Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/-c0HuMdsaPY"
+    },
+    {
+      "id": "worth-a-watch/this-horror-movie-shows-you-the-monster-first",
+      "channel": "Worth a Watch",
+      "handle": "@WorthAWatchReviews-p1j",
+      "format": "Short",
+      "title": "This Horror Movie Shows You the Monster First",
+      "description": "Night of the Living Dead (1968) puts its first monster in the background and lets a character joke about him. Here's why that works. Spoilers for the opening scene only.\n\nSources:\nDeep Focus Review: https://deepfocusreview.com/definitives/night-of-the-living-dead/\nTranscript: https://www.rev.com/transcripts/night-of-the-living-dead-1968\n\nAll visuals are original illustrations, with no film footage. Narration is a synthetic voice.\n#horror #movies #filmanalysis",
+      "tags": [
+        "night of the living dead",
+        "horror",
+        "film analysis",
+        "opening scene",
+        "movie review"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "opening_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/this-horror-movie-shows-you-the-monster-first-fc4e9718.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/this-horror-movie-shows-you-the-monster-first-thumbnail-f698599f.jpg",
+      "duration_seconds": 38.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 27700397,
+      "sha256": "fc4e9718b1a84e804b1440d948acac85ab3e178b0f1843cb7ecc3305fbe383d3",
+      "metadata_path": "deliverables/worth-a-watch/this-horror-movie-shows-you-the-monster-first/metadata.md",
+      "ready_at": "2026-12-29T08:48:50Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/a8FiPqV6qTo"
     }
   ],
   "held": []
