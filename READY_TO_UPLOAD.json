@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T16:54:49Z",
+  "updated_at": "2026-12-30T16:54:54Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/the-cat-wants-out",
@@ -156,35 +156,6 @@
       "sha256": "a0d2c642e4d106c8302cc7ad651d8d2a9b9f9f9d38bf55f6ea292399259d4946",
       "metadata_path": "deliverables/pocket-paws-cinema/whose-footprints-are-these/metadata.md",
       "ready_at": "2026-12-30T05:03:00Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "xqc-game-tape-fan-review/xqc-grabbed-a-free-knight-worst-move-possible",
-      "channel": "xQc Game Tape Fan Review",
-      "handle": "@xQcGameTapeFanReview",
-      "format": "Short",
-      "title": "xQc Grabbed a Free Knight. Worst Move Possible.",
-      "description": "There's a free knight on the board, and taking it loses on the spot. Can you find the move that keeps xQc on top?\n\nGame: xQcow1, rated 10-minute game on Chess.com, May 12, 2026.\nhttps://www.chess.com/game/live/168620285264\n\nFan commentary. Not affiliated with or endorsed by xQc or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #shorts",
-      "tags": [
-        "xqc",
-        "chess",
-        "chess puzzle",
-        "checkmate",
-        "chess tactics"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "cx14_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-grabbed-a-free-knight-worst-move-possible-8b45e7bf.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-grabbed-a-free-knight-worst-move-possible-thumbnail-274c7ec4.jpg",
-      "duration_seconds": 33.7,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 4420661,
-      "sha256": "8b45e7bf404f96aaca2b11d549178d061cf328db0b276c8ea40823444d3ec434",
-      "metadata_path": "deliverables/xqc-game-tape-fan-review/xqc-grabbed-a-free-knight-worst-move-possible/metadata.md",
-      "ready_at": "2026-12-30T11:01:53Z",
       "uploader": "Claude"
     },
     {
@@ -8986,6 +8957,36 @@
       "ready_at": "2026-12-29T18:36:29Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/wxwggc_usKg"
+    },
+    {
+      "id": "xqc-game-tape-fan-review/xqc-grabbed-a-free-knight-worst-move-possible",
+      "channel": "xQc Game Tape Fan Review",
+      "handle": "@xQcGameTapeFanReview",
+      "format": "Short",
+      "title": "xQc Grabbed a Free Knight. Worst Move Possible.",
+      "description": "There's a free knight on the board, and taking it loses on the spot. Can you find the move that keeps xQc on top?\n\nGame: xQcow1, rated 10-minute game on Chess.com, May 12, 2026.\nhttps://www.chess.com/game/live/168620285264\n\nFan commentary. Not affiliated with or endorsed by xQc or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #shorts",
+      "tags": [
+        "xqc",
+        "chess",
+        "chess puzzle",
+        "checkmate",
+        "chess tactics"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cx14_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-grabbed-a-free-knight-worst-move-possible-8b45e7bf.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-grabbed-a-free-knight-worst-move-possible-thumbnail-274c7ec4.jpg",
+      "duration_seconds": 33.7,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 4420661,
+      "sha256": "8b45e7bf404f96aaca2b11d549178d061cf328db0b276c8ea40823444d3ec434",
+      "metadata_path": "deliverables/xqc-game-tape-fan-review/xqc-grabbed-a-free-knight-worst-move-possible/metadata.md",
+      "ready_at": "2026-12-30T11:01:53Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/3iq80_i6EYE"
     }
   ],
   "held": []
