@@ -350,7 +350,7 @@ Every channel stays listed, even with no video in progress.
 | Worth a Watch | `@WorthAWatchReviews-p1j` | Open | To confirm |
 | Vertical Replay | `@VerticalReplayPuzzles` | Open | To confirm |
 | Checkpoint Chaos | `@CheckpointChaosRuns` | Open | To confirm |
-| Reef Riddles | `@ReefRiddlesShorts` | Open | To confirm |
+| Reef Riddles | `@ReefRiddlesShorts` | Open, uploaded by Claude | To confirm |
 | Orbit Repair Live | `@OrbitRepairLive` | Open | To confirm |
 | Odd Scene Studio | `@OddSceneStudioShorts` | Open | To confirm |
 | Pocket Paws Cinema | `@PocketPawsCinema` | Open, uploaded by Claude | To confirm |
