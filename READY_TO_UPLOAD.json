@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:33:29Z",
+  "updated_at": "2026-12-30T05:42:23Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -4120,6 +4120,36 @@
       "sha256": "e36992a88727ecca34e61711b460359d1c777c43a33975a1eb06006be50b0ed0",
       "metadata_path": "deliverables/vertical-replay/1-straight-cut-what-shape-is-inside/metadata.md",
       "ready_at": "2026-12-30T05:33:28Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "reaction-room-shorts/something-here-is-changing-right-now",
+      "channel": "Reaction Room Shorts",
+      "handle": "@ReactionRoomShortsTV",
+      "format": "Short",
+      "title": "Something Here Is Changing RIGHT NOW",
+      "description": "Keep looking at the room. Something big is changing, and Max says it is not. Did you catch it? Did you catch the other one?\n\nThis is called change blindness: slow changes are easy to miss. Original animation; the reactions are played by animated characters.\n\n#braintest #spotthedifference #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "change blindness",
+        "spot the difference",
+        "brain test",
+        "reaction",
+        "attention test",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "morph_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/something-here-is-changing-right-now-e76e0013.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/something-here-is-changing-right-now-thumbnail-27f8880a.jpg",
+      "duration_seconds": 29.1,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14834444,
+      "sha256": "e76e001310ba9f2c4b15dee013b1dd2255964e322525d3bb3100bc46d0bef49d",
+      "metadata_path": "deliverables/reaction-room-shorts/something-here-is-changing-right-now/metadata.md",
+      "ready_at": "2026-12-30T05:42:23Z",
       "uploader": "Claude"
     }
   ],
