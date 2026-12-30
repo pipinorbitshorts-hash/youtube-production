@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T10:56:45Z",
+  "updated_at": "2026-12-30T10:56:50Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -126,35 +126,6 @@
       "sha256": "1de1cb8ccaebdbac628ac865fc22439ee4c98e0837e9749c9033a0862e15b4f6",
       "metadata_path": "deliverables/pocket-paws-cinema/who-stole-the-snowmans-nose/metadata.md",
       "ready_at": "2026-12-30T04:55:50Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "xqc-game-tape-fan-review/xqc-found-this-checkmate-in-18-seconds-beat-him",
-      "channel": "xQc Game Tape Fan Review",
-      "handle": "@xQcGameTapeFanReview",
-      "format": "Short",
-      "title": "xQc Found This Checkmate in 18 Seconds. Beat Him.",
-      "description": "White to move, and it's checkmate in one on move ten. xQc's clock shows he took 18 seconds. Can you beat him?\n\nGame: xQcow1, rated 10-minute game on Chess.com, May 18, 2026.\nhttps://www.chess.com/game/live/168888246668\n\nFan commentary. Not affiliated with or endorsed by xQc or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #shorts",
-      "tags": [
-        "xqc",
-        "chess",
-        "chess puzzle",
-        "checkmate",
-        "chess tactics"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "cx3_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-found-this-checkmate-in-18-seconds-beat-him-bc202160.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-found-this-checkmate-in-18-seconds-beat-him-thumbnail-aa2364a6.jpg",
-      "duration_seconds": 33.8,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 4395626,
-      "sha256": "bc202160c6fa31bd784f871bfcb4bc5583e3625529e668a6cc4ee95ecd21f021",
-      "metadata_path": "deliverables/xqc-game-tape-fan-review/xqc-found-this-checkmate-in-18-seconds-beat-him/metadata.md",
-      "ready_at": "2026-12-30T00:19:33Z",
       "uploader": "Claude"
     },
     {
@@ -8903,6 +8874,36 @@
       "ready_at": "2026-12-30T09:04:55Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/5uLN_Yq2Bas"
+    },
+    {
+      "id": "xqc-game-tape-fan-review/xqc-found-this-checkmate-in-18-seconds-beat-him",
+      "channel": "xQc Game Tape Fan Review",
+      "handle": "@xQcGameTapeFanReview",
+      "format": "Short",
+      "title": "xQc Found This Checkmate in 18 Seconds. Beat Him.",
+      "description": "White to move, and it's checkmate in one on move ten. xQc's clock shows he took 18 seconds. Can you beat him?\n\nGame: xQcow1, rated 10-minute game on Chess.com, May 18, 2026.\nhttps://www.chess.com/game/live/168888246668\n\nFan commentary. Not affiliated with or endorsed by xQc or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #shorts",
+      "tags": [
+        "xqc",
+        "chess",
+        "chess puzzle",
+        "checkmate",
+        "chess tactics"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cx3_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-found-this-checkmate-in-18-seconds-beat-him-bc202160.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-found-this-checkmate-in-18-seconds-beat-him-thumbnail-aa2364a6.jpg",
+      "duration_seconds": 33.8,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 4395626,
+      "sha256": "bc202160c6fa31bd784f871bfcb4bc5583e3625529e668a6cc4ee95ecd21f021",
+      "metadata_path": "deliverables/xqc-game-tape-fan-review/xqc-found-this-checkmate-in-18-seconds-beat-him/metadata.md",
+      "ready_at": "2026-12-30T00:19:33Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/ikcxyIA2YIo"
     }
   ],
   "held": []
