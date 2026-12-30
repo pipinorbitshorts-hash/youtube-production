@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:12:13Z",
+  "updated_at": "2026-12-30T05:12:50Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -3866,38 +3866,6 @@
       "sha256": "3ed90b291dca221dab8cbf66a79a39e362867127a70e33c60dbb503bca7a8ac0",
       "metadata_path": "deliverables/argument-clinic/no-sardine-cake-so-you-hate-food/metadata.md",
       "ready_at": "2026-12-29T18:03:55Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "orbit-repair-live/six-faults-on-station-nine",
-      "channel": "Orbit Repair Live",
-      "handle": "@OrbitRepairLive",
-      "format": "Long",
-      "title": "Six Faults on Station Nine",
-      "description": "A sticky hatch. A wet wall. A foggy camera. A tired battery. A very sad basil plant. And a sixth alarm that won't say where it is.\n\nOduya has fixed four thousand things on Station Nine. Finn, the trainee, has fixed one drawer. Tonight only one of them notices what the faults have in common. The map is on screen at 4:54, so you can work it out before they do.\n\n0:00 Six alarms\n0:26 Fault one: the door\n2:06 Fault two: the drip\n3:13 Faults three and four\n5:04 Fault five, and a wrong answer\n6:39 The map\n8:54 What keeps the wall warm\n10:34 Outside\n12:56 One by one\n\nAn original animated story from Orbit Repair Live. Station Nine, its crew and its faults are fictional. The voices are synthetic. Animation, music and sound effects were made for this video.\n\nWhich fault gave it away for you?",
-      "tags": [
-        "space story",
-        "animated story",
-        "space station",
-        "mystery",
-        "detective story",
-        "engineering",
-        "sci fi animation",
-        "orbit repair"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "six-faults-on-station-nine.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/six-faults-on-station-nine-a99a7f12.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/six-faults-on-station-nine-thumbnail-ef32e22f.jpg",
-      "duration_seconds": 894.0,
-      "width": 1920,
-      "height": 1080,
-      "size_bytes": 92999260,
-      "sha256": "a99a7f122f7ae59c943313f3c95a6ddd9dd98c7f6cbcf5dce79236b164803485",
-      "metadata_path": "deliverables/orbit-repair-live/six-faults-on-station-nine/metadata.md",
-      "ready_at": "2026-12-30T05:11:17Z",
       "uploader": "Claude"
     },
     {
@@ -8399,6 +8367,39 @@
       "ready_at": "2026-12-29T23:04:58Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/EGxUmslUbr0"
+    },
+    {
+      "id": "orbit-repair-live/six-faults-on-station-nine",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
+      "format": "Long",
+      "title": "Six Faults on Station Nine",
+      "description": "A sticky hatch. A wet wall. A foggy camera. A tired battery. A very sad basil plant. And a sixth alarm that won't say where it is.\n\nOduya has fixed four thousand things on Station Nine. Finn, the trainee, has fixed one drawer. Tonight only one of them notices what the faults have in common. The map is on screen at 4:54, so you can work it out before they do.\n\n0:00 Six alarms\n0:26 Fault one: the door\n2:06 Fault two: the drip\n3:13 Faults three and four\n5:04 Fault five, and a wrong answer\n6:39 The map\n8:54 What keeps the wall warm\n10:34 Outside\n12:56 One by one\n\nAn original animated story from Orbit Repair Live. Station Nine, its crew and its faults are fictional. The voices are synthetic. Animation, music and sound effects were made for this video.\n\nWhich fault gave it away for you?",
+      "tags": [
+        "space story",
+        "animated story",
+        "space station",
+        "mystery",
+        "detective story",
+        "engineering",
+        "sci fi animation",
+        "orbit repair"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "six-faults-on-station-nine.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/six-faults-on-station-nine-a99a7f12.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/six-faults-on-station-nine-thumbnail-ef32e22f.jpg",
+      "duration_seconds": 894.0,
+      "width": 1920,
+      "height": 1080,
+      "size_bytes": 92999260,
+      "sha256": "a99a7f122f7ae59c943313f3c95a6ddd9dd98c7f6cbcf5dce79236b164803485",
+      "metadata_path": "deliverables/orbit-repair-live/six-faults-on-station-nine/metadata.md",
+      "ready_at": "2026-12-30T05:11:17Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/watch?v=3BqyCIc09jw"
     }
   ],
   "held": []
