@@ -408,6 +408,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Used a BIGGER Magnet 🧲 Bad Idea | Pip in Orbit | Short | Claude | Live | https://www.youtube.com/shorts/GGg7uQ5jdfU | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-magnet-1a4dd678.mp4), [details](deliverables/pip-in-orbit/pip-magnet/metadata.md). Sound checked by levels and timing, not by ear |
 | The Door Keeps Opening By Itself 😳🚪 #Shorts | Pocket Paws Cinema | Short | Claude | Live | https://www.youtube.com/shorts/zysIRv5xveU | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/door-opens-0273143f.mp4), [details](deliverables/pocket-paws-cinema/door-opens/metadata.md). Sound checked by levels and timing, not by ear |
 | One Cookie Refused to Get Up | Snack Shift | Short | Claude | Claimed | | |
+| Pip Tied Balloons to the Rocket | Pip in Orbit | Short | Claude | Claimed | | |
 
 ### Statuses
 
