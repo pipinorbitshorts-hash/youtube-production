@@ -1,0 +1,49 @@
+{
+ "voice": 3,
+ "speed": 1.06,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "v1",
+   "text": "Say hello to this spacecraft, and you'll wait two days for an answer.",
+   "gap": 0.28
+  },
+  {
+   "id": "v2",
+   "text": "It's Voyager 1. It left Earth in 1977. And a radio signal, moving at the speed of light, is the fastest way to reach it.",
+   "gap": 0.28,
+   "say": "It's Voyager One. It left Earth in nineteen seventy-seven. And a radio signal, moving at the speed of light, is the fastest way to reach it."
+  },
+  {
+   "id": "v3",
+   "text": "How far is that? Light gets to the Moon in a bit over a second. The Sun takes eight minutes.",
+   "gap": 0.28
+  },
+  {
+   "id": "v4",
+   "text": "Voyager? A whole day. About 16 billion miles.",
+   "gap": 0.28
+  },
+  {
+   "id": "v5",
+   "text": "On November 18th, 2026, it became the first thing humans ever built to get that far away.",
+   "gap": 0.28,
+   "say": "On November eighteenth, twenty twenty-six, it became the first thing humans ever built to get that far away."
+  },
+  {
+   "id": "v6",
+   "text": "So ask it something on Monday. The question lands on Tuesday. The answer gets home on Wednesday.",
+   "gap": 0.28
+  },
+  {
+   "id": "v7",
+   "text": "Only two of its ten instruments still work, and its power fades a little every year.",
+   "gap": 0.28
+  },
+  {
+   "id": "v8",
+   "text": "But it's still out there. Still calling home. Just one day late.",
+   "gap": 0.28
+  }
+ ]
+}
