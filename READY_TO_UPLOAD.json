@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:26:43Z",
+  "updated_at": "2026-12-30T05:26:47Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -3650,36 +3650,6 @@
       "sha256": "5ef3508bd93b355722e48eee556a3b4e39371153bff2297a23c149386e8c102f",
       "metadata_path": "deliverables/bend-review/a-ball-rolls-out-what-comes-next/metadata.md",
       "ready_at": "2026-12-29T13:17:24Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "reaction-room-shorts/its-a-ball-no-its-a-box-whos-right",
-      "channel": "Reaction Room Shorts",
-      "handle": "@ReactionRoomShortsTV",
-      "format": "Short",
-      "title": "It's a Ball. No, It's a Box. Who's Right?",
-      "description": "Zip sees a ball. Nova sees a box. Nobody swapped the object. Guess what it is before the screen lifts.\n\nZip and Nova are fictional characters. The shape is a real solid: a cylinder cut by two slanted planes.\n\n#illusion #puzzle #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
-      "tags": [
-        "optical illusion",
-        "puzzle",
-        "shape puzzle",
-        "reaction",
-        "brain teaser",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "react_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/its-a-ball-no-its-a-box-whos-right-0cc34672.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/its-a-ball-no-its-a-box-whos-right-thumbnail-f3cceff7.jpg",
-      "duration_seconds": 29.3,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 15488836,
-      "sha256": "0cc34672d0c1895a5919300383855c7922bcc827a2aeb72d3a25a53a3d6fd599",
-      "metadata_path": "deliverables/reaction-room-shorts/its-a-ball-no-its-a-box-whos-right/metadata.md",
-      "ready_at": "2026-12-29T08:42:57Z",
       "uploader": "Claude"
     },
     {
@@ -8465,6 +8435,37 @@
       "ready_at": "2026-12-29T18:03:55Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/jFDUvU2icMI"
+    },
+    {
+      "id": "reaction-room-shorts/its-a-ball-no-its-a-box-whos-right",
+      "channel": "Reaction Room Shorts",
+      "handle": "@ReactionRoomShortsTV",
+      "format": "Short",
+      "title": "It's a Ball. No, It's a Box. Who's Right?",
+      "description": "Zip sees a ball. Nova sees a box. Nobody swapped the object. Guess what it is before the screen lifts.\n\nZip and Nova are fictional characters. The shape is a real solid: a cylinder cut by two slanted planes.\n\n#illusion #puzzle #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "optical illusion",
+        "puzzle",
+        "shape puzzle",
+        "reaction",
+        "brain teaser",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "react_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/its-a-ball-no-its-a-box-whos-right-0cc34672.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/its-a-ball-no-its-a-box-whos-right-thumbnail-f3cceff7.jpg",
+      "duration_seconds": 29.3,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 15488836,
+      "sha256": "0cc34672d0c1895a5919300383855c7922bcc827a2aeb72d3a25a53a3d6fd599",
+      "metadata_path": "deliverables/reaction-room-shorts/its-a-ball-no-its-a-box-whos-right/metadata.md",
+      "ready_at": "2026-12-29T08:42:57Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/aFt9c3fFHI0"
     }
   ],
   "held": []
