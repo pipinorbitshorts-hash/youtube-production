@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-29T23:59:48Z",
+  "updated_at": "2026-12-30T00:02:46Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -2013,36 +2013,6 @@
       "metadata_path": "deliverables/snack-shift/the-fortune-cookie-is-always-right/metadata.md",
       "ready_at": "2026-12-29T23:03:56Z",
       "uploader": "ChatGPT"
-    },
-    {
-      "id": "pip-in-orbit/pip-ate-the-moon",
-      "channel": "Pip in Orbit",
-      "handle": "@pipinorbiit",
-      "format": "Short",
-      "title": "Pip Ate the Moon 🧀🌙 #Shorts",
-      "description": "The Moon is cheese. Pip only wanted one bite. Now somebody has to be the Moon.\n\nPip in Orbit: small astronaut, big ideas. Original animation, music and sound effects.\n\n#animation #space #shorts",
-      "tags": [
-        "pip in orbit",
-        "animation",
-        "funny",
-        "moon",
-        "cheese",
-        "cartoon"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "pip-ate-the-moon.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-ate-the-moon-3a01e54f.mp4",
-      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-ate-the-moon.mp4",
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-ate-the-moon-thumbnail-939ef525.jpg",
-      "duration_seconds": 33.6,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 6819795,
-      "sha256": "3a01e54f66865c74124e25ddf0e3df48d86298e7e64fc6e663e3194ea860fad8",
-      "metadata_path": "deliverables/pip-in-orbit/pip-ate-the-moon/metadata.md",
-      "ready_at": "2026-12-29T18:19:50Z",
-      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/the-alien-copied-everything-except-this",
@@ -7294,6 +7264,37 @@
       "metadata_path": "deliverables/pip-in-orbit/pip-soda-rescue/metadata.md",
       "ready_at": "2026-12-29T08:40:06Z",
       "live_url": "https://www.youtube.com/shorts/RtfkNjn85hQ"
+    },
+    {
+      "id": "pip-in-orbit/pip-ate-the-moon",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Ate the Moon 🧀🌙 #Shorts",
+      "description": "The Moon is cheese. Pip only wanted one bite. Now somebody has to be the Moon.\n\nPip in Orbit: small astronaut, big ideas. Original animation, music and sound effects.\n\n#animation #space #shorts",
+      "tags": [
+        "pip in orbit",
+        "animation",
+        "funny",
+        "moon",
+        "cheese",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-ate-the-moon.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-ate-the-moon-3a01e54f.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-ate-the-moon.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-ate-the-moon-thumbnail-939ef525.jpg",
+      "duration_seconds": 33.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6819795,
+      "sha256": "3a01e54f66865c74124e25ddf0e3df48d86298e7e64fc6e663e3194ea860fad8",
+      "metadata_path": "deliverables/pip-in-orbit/pip-ate-the-moon/metadata.md",
+      "ready_at": "2026-12-29T18:19:50Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/8oe6syiItTQ"
     }
   ],
   "held": []
