@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 API = "https://www.googleapis.com/youtube/v3"
 UPLOAD = "https://www.googleapis.com/upload/youtube/v3"
 MAX_PER_RUN = 5
+FAST = {"@pipinorbiit", "@snackshiftshorts"}   # these also post in the hours between
 LONG = 15 * 60   # seconds; YouTube removes longer videos from channels without a verified phone
 # Handle -> names of its secrets: client ID, client secret, refresh token.
 # Pip in Orbit has its own Google app. Every other channel shares one app.
@@ -53,6 +54,15 @@ CHANNELS = {
     "@theminutebriefshorts": (*APP, "YT_TOKEN_THE_MINUTE_BRIEF"),
     "@financestreamdesk": (*APP, "YT_TOKEN_FINANCE_STREAM_DESK"),
 }
+
+
+NOTES = []
+
+
+def note(text):
+    """GitHub shows at most ten notices per step, so they are sent as one at the end."""
+    print(text, flush=True)
+    NOTES.append(text)
 
 
 class Stop(Exception):
@@ -166,7 +176,7 @@ def reconcile(auth, handle, titles, ready):
         new = titles.get(norm(v["title"]))
         if v["handle"].lower() == handle and new in public:
             link = f"https://www.youtube.com/{'shorts/' if v['format'] == 'Short' else 'watch?v='}{new}"
-            print(f"::notice::Already public, marking Live: {v['id']} {link}")
+            note(f"Already public, marking Live: {v['id']} {link}")
             subprocess.run([sys.executable, str(ROOT / "tools/video_queue.py"), "live", v["title"], link,
                             "--channel", v["channel"]], check=True)
 
@@ -174,11 +184,12 @@ def reconcile(auth, handle, titles, ready):
 def publish(auth, v):
     new, privacy = upload(auth, v)
     link = f"https://www.youtube.com/{'shorts/' if v['format'] == 'Short' else 'watch?v='}{new}"
-    print(f"::notice::Uploaded {v['id']}: {link} ({privacy})")
+    note(f"Uploaded {v['id']}: {link} ({privacy})")
     if privacy != "public":
         raise Stop(f"YouTube saved {link} as {privacy}, so the queue was left alone and the run stopped.")
     subprocess.run([sys.executable, str(ROOT / "tools/video_queue.py"), "live", v["title"], link,
                     "--channel", v["channel"]], check=True)
+    return new
 
 
 def pick(videos, titles, today):
@@ -194,13 +205,16 @@ def pick(videos, titles, today):
     return None
 
 
-def auto():
+def auto(handles=None, rounds=1):
+    """One upload per channel, or up to `rounds` on the `handles` given."""
     ready = json.loads((ROOT / "READY_TO_UPLOAD.json").read_text())["ready"]
     today = datetime.datetime.now(zoneinfo.ZoneInfo("America/Denver")).date().isoformat()
     failed = False
     for handle, names in CHANNELS.items():
         mine = [v for v in ready if v["handle"].lower() == handle
                 and v.get("uploader") == "Claude" and v.get("upload_allowed")]
+        if handles and handle not in handles:
+            continue
         if not mine or not os.environ.get(names[2], "").strip():
             continue
         try:
@@ -210,15 +224,16 @@ def auto():
                 raise Stop(f"the sign-in leads to {actual} instead.")
             titles = existing(auth, playlist)
             reconcile(auth, handle, titles, {v["id"]: v for v in mine})
-            v = pick([v for v in mine if norm(v["title"]) not in titles
-                      and (long_ok or v["duration_seconds"] < LONG)], titles, today)
-            if v:
-                publish(auth, v)
-            else:
-                print(f"::notice::{handle}: nothing to upload.")
+            for _ in range(rounds):
+                v = pick([v for v in mine if norm(v["title"]) not in titles
+                          and (long_ok or v["duration_seconds"] < LONG)], titles, today)
+                if not v:
+                    note(f"{handle}: nothing to upload.")
+                    break
+                titles[norm(v["title"])] = publish(auth, v)
         except (Stop, OSError, subprocess.CalledProcessError) as e:
             if "uploadLimitExceeded" in str(e):
-                print(f"::notice::{handle}: YouTube's daily limit is reached. Trying again on the next run.")
+                note(f"{handle}: YouTube's daily limit is reached. Trying again on the next run.")
             else:
                 failed = True
                 print(f"::error::{handle}: {e}")
@@ -228,8 +243,10 @@ def auto():
 
 def main():
     order = json.loads((ROOT / "UPLOAD_NOW.json").read_text())
-    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" or order.get("auto"):
-        return auto()
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule":
+        return auto(FAST if os.environ.get("SCHEDULE", "").startswith("17 1,") else None)
+    if order.get("auto"):
+        return auto(order.get("handles"), min(order.get("rounds", 1), MAX_PER_RUN))
     ids = order["ids"]
     if len(ids) > MAX_PER_RUN or len(set(ids)) != len(ids):
         raise Stop(f"List at most {MAX_PER_RUN} different videos.")
@@ -246,7 +263,7 @@ def main():
             raise Stop(f"No sign-in is set up for {handle}.")
         auth = sign_in(CHANNELS[handle])
         name, actual, playlist, long_ok = channel(auth)
-        print(f"::notice::Signed in to {name} ({actual}){'' if long_ok else ', no videos over 15 minutes'}.")
+        note(f"Signed in to {name} ({actual}){'' if long_ok else ', no videos over 15 minutes'}.")
         if actual != handle:
             raise Stop(f"The sign-in for {handle} leads to {actual} instead.")
         auths[handle] = auth
@@ -256,7 +273,7 @@ def main():
             for title, new in titles.items():   # "show": part of a title, to read a public video's description
                 if order.get("show") and norm(order["show"]) in title:
                     x = call(f"{API}/videos?part=snippet&id={new}", headers=auth)["items"][0]["snippet"]
-                    print(f"::notice::{x['title']} https://youtu.be/{new} %0A{x['description'][:1500]}".replace("\n", "%0A"))
+                    note(f"{x['title']} https://youtu.be/{new}\n{x['description'][:1500]}")
         for vid in ids:
             if ready[vid]["handle"].lower() == handle:
                 check(ready[vid], vid, handle, titles)
@@ -272,3 +289,6 @@ if __name__ == "__main__":
         main()
     except (Stop, OSError, subprocess.CalledProcessError) as e:
         sys.exit(f"::error::{e}")
+    finally:
+        if NOTES:
+            print("::notice::" + "\n".join(NOTES).replace("%", "%25").replace("\n", "%0A"))
