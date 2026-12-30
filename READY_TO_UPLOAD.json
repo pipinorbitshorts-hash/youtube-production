@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:38:28Z",
+  "updated_at": "2026-12-30T04:38:33Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/one-ball-two-come-back",
@@ -62,35 +62,6 @@
       "sha256": "df81fa34fe6b9fb34ace262309b35b2d63edcddafc09c9904624edab04833faa",
       "metadata_path": "deliverables/pocket-paws-cinema/goldfish-goes-for-a-walk/metadata.md",
       "ready_at": "2026-12-29T18:39:20Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "xqc-game-tape-fan-review/3-legal-moves-2-lose-a-rook-which-one-did-xqc-play",
-      "channel": "xQc Game Tape Fan Review",
-      "handle": "@xQcGameTapeFanReview",
-      "format": "Short",
-      "title": "3 Legal Moves. 2 Lose a Rook. Which One Did xQc Play?",
-      "description": "xQc is in check, and the same knight attacks his rook. He has three legal moves, and two of them lose the rook for nothing. Where does the king go?\n\nGame: xQcow1, rated 10-minute game on Chess.com, May 13, 2026.\nhttps://www.chess.com/game/live/168664973432\n\nFan commentary. Not affiliated with or endorsed by xQc or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #shorts",
-      "tags": [
-        "xqc",
-        "chess",
-        "chess puzzle",
-        "checkmate",
-        "chess tactics"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "cx2_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/3-legal-moves-2-lose-a-rook-which-one-did-xqc-play-183a37c1.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/3-legal-moves-2-lose-a-rook-which-one-did-xqc-play-thumbnail-2a09a891.jpg",
-      "duration_seconds": 38.6,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 5201596,
-      "sha256": "183a37c17ca6a9f31b6c3e5e53fed1f79458d725c6ca9f861f1750edab42f64d",
-      "metadata_path": "deliverables/xqc-game-tape-fan-review/3-legal-moves-2-lose-a-rook-which-one-did-xqc-play/metadata.md",
-      "ready_at": "2026-12-30T00:19:23Z",
       "uploader": "Claude"
     },
     {
@@ -7991,6 +7962,36 @@
       "ready_at": "2026-12-30T00:19:44Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/c9B4tVkAtrs"
+    },
+    {
+      "id": "xqc-game-tape-fan-review/3-legal-moves-2-lose-a-rook-which-one-did-xqc-play",
+      "channel": "xQc Game Tape Fan Review",
+      "handle": "@xQcGameTapeFanReview",
+      "format": "Short",
+      "title": "3 Legal Moves. 2 Lose a Rook. Which One Did xQc Play?",
+      "description": "xQc is in check, and the same knight attacks his rook. He has three legal moves, and two of them lose the rook for nothing. Where does the king go?\n\nGame: xQcow1, rated 10-minute game on Chess.com, May 13, 2026.\nhttps://www.chess.com/game/live/168664973432\n\nFan commentary. Not affiliated with or endorsed by xQc or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #shorts",
+      "tags": [
+        "xqc",
+        "chess",
+        "chess puzzle",
+        "checkmate",
+        "chess tactics"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cx2_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/3-legal-moves-2-lose-a-rook-which-one-did-xqc-play-183a37c1.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/3-legal-moves-2-lose-a-rook-which-one-did-xqc-play-thumbnail-2a09a891.jpg",
+      "duration_seconds": 38.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 5201596,
+      "sha256": "183a37c17ca6a9f31b6c3e5e53fed1f79458d725c6ca9f861f1750edab42f64d",
+      "metadata_path": "deliverables/xqc-game-tape-fan-review/3-legal-moves-2-lose-a-rook-which-one-did-xqc-play/metadata.md",
+      "ready_at": "2026-12-30T00:19:23Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/-CANzXCQCQw"
     }
   ],
   "held": []
