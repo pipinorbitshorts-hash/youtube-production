@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T08:00:44Z",
+  "updated_at": "2026-12-30T08:36:47Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -4272,6 +4272,36 @@
       "sha256": "32a8ff41d37714ad283126e093d34047d87b0bd25fc9ddbbc94e82801fd299e0",
       "metadata_path": "deliverables/clip-court/red-or-purple-this-finish-is-too-close/metadata.md",
       "ready_at": "2026-12-30T05:59:42Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "worth-a-watch/he-let-a-2-ton-wall-fall-on-him-its-real",
+      "channel": "Worth a Watch",
+      "handle": "@WorthAWatchReviews-p1j",
+      "format": "Short",
+      "title": "He Let a 2-Ton Wall Fall on Him (It's Real)",
+      "description": "In Steamboat Bill, Jr. (1928), the front of a house falls on Buster Keaton. The only thing that saves him is one open window. This is the real shot from the film.\n\nSources:\nWikipedia: https://en.wikipedia.org/wiki/Steamboat_Bill,_Jr.\nMental Floss: https://www.mentalfloss.com/entertainment/movies/6-dangerous-stunts-silent-movie-era\nTCM: https://www.tcm.com/articles/89398/behind-the-camera-6-25-steamboat-bill-jr\n\nFootage: Steamboat Bill, Jr. (1928), public domain, via Wikimedia Commons. Music and narration are ours.\n\n#busterkeaton #stunts #movies",
+      "tags": [
+        "buster keaton",
+        "steamboat bill jr",
+        "stunt",
+        "silent film",
+        "movie facts",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "house_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/he-let-a-2-ton-wall-fall-on-him-its-real-3e13c7b5.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/he-let-a-2-ton-wall-fall-on-him-its-real-thumbnail-45f4a3ca.jpg",
+      "duration_seconds": 38.2,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 19871129,
+      "sha256": "3e13c7b5bcadcc961269f7c4edac75cbe9107459b78e2258c61679fa12856a92",
+      "metadata_path": "deliverables/worth-a-watch/he-let-a-2-ton-wall-fall-on-him-its-real/metadata.md",
+      "ready_at": "2026-12-30T08:36:47Z",
       "uploader": "Claude"
     }
   ],

@@ -1,0 +1,12 @@
+{"credit":"Steamboat Bill, Jr. (1928) · public domain","segs":[
+{"t":0,"src":3544.9,"rate":0.55,"stop":3547.15,"z":1.25,"cy":0.55,"head":"THIS WALL WEIGHS\n2 TONS"},
+{"t":"h2","src":3535.2,"head":"1928","col":"#ffd23f"},
+{"t":"h2:Buster","src":3538.0,"rate":0.6,"stop":3540.2,"z":1.5,"cx":0.38,"cy":0.55,"head":"BUSTER KEATON"},
+{"t":"h2:stops","src":3543.5,"rate":0.85,"stop":3546.6,"head":"THEN HE STOPS HERE"},
+{"t":"h3","src":3546.45,"rate":0.55,"stop":3547.05,"z":1.2,"cy":0.55,"head":"HERE IT COMES"},
+{"t":"h3:comes","src":3547.0,"rate":0.8,"head":"THE ONLY SAFE SPOT:\nONE WINDOW"},
+{"t":"h4","src":3544.0,"rate":0.1,"z":1.7,"cx":0.48,"cy":0.72,"head":"MARKED WITH A NAIL","marks":[{"x":0.485,"y":0.855,"r":46,"a":0.2},{"x":0.445,"y":0.74,"to":[0.36,0.74],"text":"ABOUT 2 IN.","a":1.9},{"x":0.525,"y":0.74,"to":[0.61,0.74],"text":"ABOUT 2 IN.","a":2.2}]},
+{"t":"h5","src":3546.9,"rate":0.22,"z":1.35,"cy":0.55,"head":"NO FAKE WALL\nNO STUNT DOUBLE","col":"#ff5a5a"},
+{"t":"h6","src":3539.0,"rate":0.45,"z":1.7,"cx":0.37,"cy":0.45,"card":"“I was mad at the time,\nor I would never have\ndone the thing.”","cardY":0.82,"head":"KEATON, LATER"},
+{"t":"h7","src":3546.2,"rate":1,"head":"THE MOVIE FLOPPED\nTHE STUNT DIDN'T"},
+{"t":"h8","src":3549.2,"rate":0.5,"stop":3551,"head":"WORTH A WATCH?\nYES","col":"#ffd23f"}]}
