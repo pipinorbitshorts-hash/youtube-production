@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:21:29Z",
+  "updated_at": "2026-12-30T04:23:20Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/the-cat-changed-one-thing",
@@ -60,7 +60,7 @@
       "sha256": "bd04a148560204d44b23c06e14bcb63de8cb5951e3a1e1fee2d1d0d4a4281719",
       "metadata_path": "deliverables/xqc-game-tape-fan-review/checkmate-in-one-and-xqc-missed-it/metadata.md",
       "ready_at": "2026-12-30T00:15:05Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/follow-the-hamster",
@@ -182,7 +182,7 @@
       "sha256": "183a37c17ca6a9f31b6c3e5e53fed1f79458d725c6ca9f861f1750edab42f64d",
       "metadata_path": "deliverables/xqc-game-tape-fan-review/3-legal-moves-2-lose-a-rook-which-one-did-xqc-play/metadata.md",
       "ready_at": "2026-12-30T00:19:23Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/one-ball-two-come-back",
@@ -272,7 +272,7 @@
       "sha256": "bc202160c6fa31bd784f871bfcb4bc5583e3625529e668a6cc4ee95ecd21f021",
       "metadata_path": "deliverables/xqc-game-tape-fan-review/xqc-found-this-checkmate-in-18-seconds-beat-him/metadata.md",
       "ready_at": "2026-12-30T00:19:33Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-painted-moon",
@@ -330,7 +330,7 @@
       "sha256": "da2b3b4c6e9f8a7bc420034d206807cee5b11723a1cfbb249b10a5e69d73508a",
       "metadata_path": "deliverables/xqc-game-tape-fan-review/every-move-loses-except-one-then-his-opponent-left/metadata.md",
       "ready_at": "2026-12-30T00:19:44Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-footprints",
@@ -420,7 +420,7 @@
       "sha256": "81f468517fd1a0a4081914291250e1e278df6a5c99e21904d36031b36daca1bd",
       "metadata_path": "deliverables/xqc-game-tape-fan-review/5-pieces-left-only-one-move-saves-xqc/metadata.md",
       "ready_at": "2026-12-30T00:19:57Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/someone-sent-pip-a-one-word-warning-shorts",
@@ -509,7 +509,7 @@
       "sha256": "c511db0a9354182308925b2135df294e54d5cf44c33b1fa3d8da5942b17399ca",
       "metadata_path": "deliverables/xqc-game-tape-fan-review/checkmate-in-3-xqc-took-a-pawn-instead/metadata.md",
       "ready_at": "2026-12-30T00:20:08Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "xqc-game-tape-fan-review/xqc-lost-this-chess-game-in-6-moves-can-you-save-it",
@@ -538,7 +538,7 @@
       "sha256": "7f5d0b2a6a724dbb9dfc8f7847e0ea9fb9a82b0eb683d97a59f609bdafe44f50",
       "metadata_path": "deliverables/xqc-game-tape-fan-review/xqc-lost-this-chess-game-in-6-moves-can-you-save-it/metadata.md",
       "ready_at": "2026-12-29T13:09:40Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "snack-shift/who-bit-the-birthday-cake",
