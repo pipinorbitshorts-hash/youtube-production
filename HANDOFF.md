@@ -13,8 +13,6 @@
 
 "Pip Ordered a Planet by Mail" and "Pip Bought a Planet. Some Assembly Required" are close in idea, so keep them apart. Upload the second one at least four days after the first, and not before January 4, 2027.
 
-"xQc Lost This Chess Game in 6 Moves" is on hold, because it may show the same game as a Short already on the channel. Don't upload it.
-
 To claim a video of your own, add a row to `QUEUE.md` on `main` with ChatGPT as the owner. Keep all seven cells in each row, and don't use `|` inside one.
 
 ## For Claude: uploading
