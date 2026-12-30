@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:40:56Z",
+  "updated_at": "2026-12-30T04:41:02Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -3022,36 +3022,6 @@
       "sha256": "482a3132ceccf6bb9256bc8bc04fb9c70ac16e1f1e22851e40da3f0ebc83cc89",
       "metadata_path": "deliverables/snack-shift/the-midnight-games/metadata.md",
       "ready_at": "2026-12-29T18:14:37Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "vertical-replay/which-door-opens-first-only-one-pipe-works",
-      "channel": "Vertical Replay",
-      "handle": "@VerticalReplayPuzzles",
-      "format": "Short",
-      "title": "Which Door Opens First? 🚪 Only One Pipe Works",
-      "description": "Three doors, three pipes, one tank of water. Every clue is on screen before the water starts. Which door did you pick: red, yellow or green?\n\n#puzzle #brainteaser #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
-      "tags": [
-        "puzzle",
-        "brain teaser",
-        "which opens first",
-        "water pipe puzzle",
-        "riddle",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "doors_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/which-door-opens-first-only-one-pipe-works-aad5025d.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/which-door-opens-first-only-one-pipe-works-thumbnail-c7aa5ec0.jpg",
-      "duration_seconds": 33.1,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 15757991,
-      "sha256": "aad5025de8a4fa9951f3825da8b7983789d180ac3d039eed3509910c0eb762db",
-      "metadata_path": "deliverables/vertical-replay/which-door-opens-first-only-one-pipe-works/metadata.md",
-      "ready_at": "2026-12-29T08:42:32Z",
       "uploader": "Claude"
     },
     {
@@ -8000,6 +7970,37 @@
       "ready_at": "2026-12-29T09:09:19Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/QXYGULnDFLY"
+    },
+    {
+      "id": "vertical-replay/which-door-opens-first-only-one-pipe-works",
+      "channel": "Vertical Replay",
+      "handle": "@VerticalReplayPuzzles",
+      "format": "Short",
+      "title": "Which Door Opens First? 🚪 Only One Pipe Works",
+      "description": "Three doors, three pipes, one tank of water. Every clue is on screen before the water starts. Which door did you pick: red, yellow or green?\n\n#puzzle #brainteaser #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "puzzle",
+        "brain teaser",
+        "which opens first",
+        "water pipe puzzle",
+        "riddle",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "doors_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/which-door-opens-first-only-one-pipe-works-aad5025d.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/which-door-opens-first-only-one-pipe-works-thumbnail-c7aa5ec0.jpg",
+      "duration_seconds": 33.1,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 15757991,
+      "sha256": "aad5025de8a4fa9951f3825da8b7983789d180ac3d039eed3509910c0eb762db",
+      "metadata_path": "deliverables/vertical-replay/which-door-opens-first-only-one-pipe-works/metadata.md",
+      "ready_at": "2026-12-29T08:42:32Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/kYEmkzvFMfo"
     }
   ],
   "held": []
