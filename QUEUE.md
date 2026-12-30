@@ -348,7 +348,7 @@ Every channel stays listed, even with no video in progress.
 | Clip Court | `@ClipCourtBreakdowns` | Open | To confirm |
 | Reaction Room Shorts | `@ReactionRoomShortsTV` | Open | To confirm |
 | Worth a Watch | `@WorthAWatchReviews-p1j` | Open | To confirm |
-| Vertical Replay | `@VerticalReplayPuzzles` | Open | To confirm |
+| Vertical Replay | `@VerticalReplayPuzzles` | Open, uploaded by Claude | To confirm |
 | Checkpoint Chaos | `@CheckpointChaosRuns` | Open | To confirm |
 | Reef Riddles | `@ReefRiddlesShorts` | Open, uploaded by Claude | To confirm |
 | Orbit Repair Live | `@OrbitRepairLive` | Open | To confirm |
