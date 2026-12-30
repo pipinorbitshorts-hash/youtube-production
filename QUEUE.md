@@ -29,7 +29,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Left Just Turned RIGHT 🚗🔵 #Shorts | Checkpoint Chaos | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/checkpoint-0020f65e.mp4), [details](deliverables/checkpoint-chaos/checkpoint/metadata.md). 3D animation of a ChatGPT draft script. Sound checked by levels and speech recognition, not by ear |
 | The Square That Cannot Fit Sideways | Checkpoint Chaos | Short | ChatGPT | Claimed | | Which corner needs to cross first? [Reference](https://youtube.com/shorts/DvfDyvvGf9g) |
 | Build a Bridge With Your Last Step | Checkpoint Chaos | Short | ChatGPT | Live | https://www.youtube.com/shorts/iGn3zUHBmTw | inbox 2026-12-30 |
-| The Wall Has One Moving Hole | Checkpoint Chaos | Short | ChatGPT | Claimed | | Which stripe lines up on the next beat? [Reference](https://youtube.com/shorts/a5_dkWoSDm8) Submitted via inbox/checkpoint-gate. Waiting for live URL. |
+| The Wall Has One Moving Hole | Checkpoint Chaos | Short | ChatGPT | Live | https://www.youtube.com/shorts/ZNG4i_MSJyQ | inbox 2026-12-30 |
 | The Gate Only Opens on Your Echo | Checkpoint Chaos | Short | ChatGPT | Claimed | | Can your last lap unlock this one? [Reference](https://youtube.com/shorts/0AgE1vH-U2c) |
 | Finish With Exactly One Coin | Checkpoint Chaos | Short | ChatGPT | Claimed | | The finish line rejects two coins. [Reference](https://youtube.com/shorts/HADMUKHxqfU) |
 | The Barrier Copies Your Jump | Checkpoint Chaos | Short | ChatGPT | Claimed | | What happens if you crouch instead? [Reference](https://youtube.com/shorts/TgW2qI2WSTA) |
