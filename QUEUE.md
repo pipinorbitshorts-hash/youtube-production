@@ -354,7 +354,7 @@ Every channel stays listed, even with no video in progress.
 | Orbit Repair Live | `@OrbitRepairLive` | Open | To confirm |
 | Odd Scene Studio | `@OddSceneStudioShorts` | Open | To confirm |
 | Pocket Paws Cinema | `@PocketPawsCinema` | Open, uploaded by Claude | To confirm |
-| Bend Review | `@BendReviewDashcam` | Open | To confirm |
+| Bend Review | `@BendReviewDashcam` | Open, uploaded by Claude | To confirm |
 | The Minute Brief | `@TheMinuteBriefShorts` | Open, uploaded by Claude | To confirm |
 | Finance Stream Desk | `@FinanceStreamDesk` | **Paused by Ayden** | To confirm |
 
