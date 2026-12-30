@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:36:20Z",
+  "updated_at": "2026-12-30T04:36:23Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/the-cat-changed-one-thing",
@@ -3712,7 +3712,7 @@
       "sha256": "be1a3acf6d040c1887a8569fce55836e0a65188b46034ab6b5bd5b77dd2f4514",
       "metadata_path": "deliverables/checkpoint-chaos/this-shortcut-ruins-your-run/metadata.md",
       "ready_at": "2026-12-29T08:59:01Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "reaction-room-shorts/the-ball-rolls-uphill-magnets-or-camera",
@@ -4126,7 +4126,7 @@
       "sha256": "f868c083b4562202af549920c0bf94ca137d0c43b48fdea86a264bd9760b7073",
       "metadata_path": "deliverables/checkpoint-chaos/the-slow-route-wins-this-race/metadata.md",
       "ready_at": "2026-12-29T09:19:07Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "bend-review/the-truck-was-hidden-its-shadow-was-not",
@@ -4395,7 +4395,7 @@
       "sha256": "b2674423375f11b8865fb57c4f161b2f6f1b376d6851693df1d77521f241038d",
       "metadata_path": "deliverables/checkpoint-chaos/dont-jump-at-this-gap/metadata.md",
       "ready_at": "2026-12-29T09:42:17Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "reef-riddles/one-fish-is-fake",
@@ -4787,7 +4787,7 @@
       "sha256": "bc5b73b3056b28d803c628cff5462cc2bf4f8b6171e365dc4e5801847f38690d",
       "metadata_path": "deliverables/checkpoint-chaos/this-floor-is-lying-to-you/metadata.md",
       "ready_at": "2026-12-29T13:14:08Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "stream-after-hours/7-7-million-people-watched-one-twitch-stream",
@@ -5158,7 +5158,7 @@
       "sha256": "3190036ad9e6ebebfb3b468b3c92e0ef73212b7c9c36e31b67b1739690f08ea6",
       "metadata_path": "deliverables/checkpoint-chaos/this-door-runs-away-from-you/metadata.md",
       "ready_at": "2026-12-29T18:10:03Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "bend-review/your-light-is-green-dont-go-yet",
@@ -5524,7 +5524,7 @@
       "sha256": "7848923007d6d9bcaa85382ed57e479797b2c9922623a9b57383c8c9b91f753f",
       "metadata_path": "deliverables/checkpoint-chaos/the-flood-is-the-elevator/metadata.md",
       "ready_at": "2026-12-29T23:03:23Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "bend-review/the-mirror-is-empty-dont-move-over-yet",
