@@ -50,7 +50,7 @@ $Q report                      # finished MP4s, counted apart from everything el
 
 `ready` refuses a file that doesn't play to the end, has no sound, or has the wrong shape or length. It then:
 
-- puts the MP4 and thumbnail on the `finished-videos` branch, where ChatGPT can download them
+- puts the MP4 and thumbnail on the `finished-videos` branch, where the uploader can download them
 - copies the `--source` folder to `deliverables/<channel>/<video-slug>/`, leaving out video and audio files, and writes `metadata.md` there unless you wrote your own
 - adds the video to `READY_TO_UPLOAD.json` and sets its row to `Ready to upload`
 
