@@ -348,7 +348,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | He Beat Tetris by Crashing It | Stream After Hours | Short | ChatGPT | Claimed | | Blue Scuti and level 157. Script draft only. |
 | Closest to the Edge Wins. Who Goes Too Far? | Game Show Blueprint | Short | ChatGPT | Claimed | | Tabletop puck challenge. Script draft only. |
 | He Let a 2-Ton Wall Fall on Him (It's Real) | Worth a Watch | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/he-let-a-2-ton-wall-fall-on-him-its-real-3e13c7b5.mp4), [details](deliverables/worth-a-watch/he-let-a-2-ton-wall-fall-on-him-its-real/metadata.md) |
-| One Missing Line Made This Horror Movie Free | Worth a Watch | Short | Claude | Claimed | | |
+| One Missing Line Made This Horror Movie Free | Worth a Watch | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/one-missing-line-made-this-horror-movie-free-a9385b0f.mp4), [details](deliverables/worth-a-watch/one-missing-line-made-this-horror-movie-free/metadata.md) |
 
 ### Statuses
 
