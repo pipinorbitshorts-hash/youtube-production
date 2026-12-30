@@ -16,6 +16,56 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
+| The Bullseye You Must Avoid | Game Show Blueprint | Short | ChatGPT | Claimed | | Can you land exactly seven with two throws? [Reference](https://youtube.com/shorts/GYpKTp7UfVc) |
+| Rock Paper Scissors With One Missing Move | Game Show Blueprint | Short | ChatGPT | Claimed | | I used rock already. What can I still beat? [Reference](https://youtube.com/shorts/_D6ivajfg_Q) |
+| Keep Two Balloons Apart | Game Show Blueprint | Short | ChatGPT | Claimed | | They can hit the floor. They can’t touch each other. [Reference](https://youtube.com/shorts/U7YBu1tOtyI) |
+| One Kick Two Bottles | Game Show Blueprint | Short | ChatGPT | Claimed | | Which bottle should you aim away from? [Reference](https://youtube.com/shorts/F0oLjPs-gm8) |
+| The Goal Gets Lower Every Hit | Game Show Blueprint | Short | ChatGPT | Claimed | | Could your best shot ruin your next one? [Reference](https://youtube.com/shorts/gExjKGmFnS8) |
+| The Button Nobody Wants to Press Twice | Game Show Blueprint | Short | ChatGPT | Claimed | | Three lights. You can only flip neighbors. [Reference](https://youtube.com/shorts/f3PYfdp0kBc) |
+| Build It From the Wrong Side | Game Show Blueprint | Short | ChatGPT | Claimed | | One player sees the tower. The other gets the blocks. [Reference](https://youtube.com/shorts/IEXf5az8h8Y) |
+| The Trophy Moves Between Teams | Game Show Blueprint | Short | ChatGPT | Claimed | | Does the last catch cancel three perfect passes? [Reference](https://youtube.com/shorts/VSaXawch_EQ) |
+| Stop the Clock Without Seeing It | Game Show Blueprint | Short | ChatGPT | Claimed | | Can a teammate clap exactly ten seconds? [Reference](https://youtube.com/shorts/zwEhrnmaXwg) |
+| Who Wins the Backwards Relay? | Game Show Blueprint | Short | ChatGPT | Claimed | | The baton has to finish where it started. [Reference](https://youtube.com/shorts/cKMwERVOBW4) |
+| The Checkpoint That Swaps Your Controls | Checkpoint Chaos | Short | ChatGPT | Claimed | | How do you turn left after the blue line? [Reference](https://youtube.com/shorts/YY_djevukKo) |
+| The Square That Cannot Fit Sideways | Checkpoint Chaos | Short | ChatGPT | Claimed | | Which corner needs to cross first? [Reference](https://youtube.com/shorts/DvfDyvvGf9g) |
+| Build a Bridge With Your Last Step | Checkpoint Chaos | Short | ChatGPT | Claimed | | Can you move the tile you’re standing on? [Reference](https://youtube.com/shorts/xg8B8l8s4Xo) |
+| The Wall Has One Moving Hole | Checkpoint Chaos | Short | ChatGPT | Claimed | | Which stripe lines up on the next beat? [Reference](https://youtube.com/shorts/a5_dkWoSDm8) |
+| The Gate Only Opens on Your Echo | Checkpoint Chaos | Short | ChatGPT | Claimed | | Can your last lap unlock this one? [Reference](https://youtube.com/shorts/0AgE1vH-U2c) |
+| Finish With Exactly One Coin | Checkpoint Chaos | Short | ChatGPT | Claimed | | The finish line rejects two coins. [Reference](https://youtube.com/shorts/HADMUKHxqfU) |
+| The Barrier Copies Your Jump | Checkpoint Chaos | Short | ChatGPT | Claimed | | What happens if you crouch instead? [Reference](https://youtube.com/shorts/TgW2qI2WSTA) |
+| Two Cars Share One Steering Wheel | Checkpoint Chaos | Short | ChatGPT | Claimed | | Can one turn save both cars? [Reference](https://youtube.com/shorts/Vl7eVTZzGjA) |
+| Every Room Costs One Second | Checkpoint Chaos | Short | ChatGPT | Claimed | | Why enter the room with no exit sign? [Reference](https://youtube.com/shorts/grIWJpe34es) |
+| The Stair That Only Exists Once | Checkpoint Chaos | Short | ChatGPT | Claimed | | Remember the missing step on the way back. [Reference](https://youtube.com/shorts/Ma7fowsW6HI) |
+| The Candy That Never Hits the Bowl | Reaction Room Shorts | Short | ChatGPT | Claimed | | Did you hear a landing before anything fell? [Reference](https://youtube.com/shorts/jJu-SnaDHiE) |
+| The Robot Copies the Wrong Hand | Reaction Room Shorts | Short | ChatGPT | Claimed | | Which hand did it actually copy? [Reference](https://youtube.com/shorts/KS9IRD4fZ6s) |
+| Freeze Before the Splash | Reaction Room Shorts | Short | ChatGPT | Claimed | | Where will the first drop land? [Reference](https://youtube.com/shorts/eTxM_icSqOs) |
+| The Clap That Looks Late | Reaction Room Shorts | Short | ChatGPT | Claimed | | Which take matches the sound? [Reference](https://youtube.com/shorts/mljhS2Ob8z0) |
+| Guess the Drink From One Bubble | Reaction Room Shorts | Short | ChatGPT | Claimed | | Which glass just got shaken? [Reference](https://youtube.com/shorts/v1BBZ67UXpE) |
+| The Mirror Misses One Punch | Reaction Room Shorts | Short | ChatGPT | Claimed | | Watch the sleeve instead of the fist. [Reference](https://youtube.com/shorts/Ala8bXJNc3Q) |
+| Draw a Square With Two Pens | Reaction Room Shorts | Short | ChatGPT | Claimed | | Which hand gave up first? [Reference](https://youtube.com/shorts/SdTsQY5Egjk) |
+| The Peel Stays in Midair | Reaction Room Shorts | Short | ChatGPT | Claimed | | What’s holding that peel up? [Reference](https://youtube.com/shorts/Oi1OiFfDpIs) |
+| Pause When the Dice Match | Reaction Room Shorts | Short | ChatGPT | Claimed | | How many matching frames did you miss? [Reference](https://youtube.com/shorts/PM4o4B61kS8) |
+| The Rematch With No Scoreboard | Reaction Room Shorts | Short | ChatGPT | Claimed | | Who celebrated a second too soon? [Reference](https://youtube.com/shorts/y4XmF2ou15Q) |
+| Which Tile Was Never Turned? | Vertical Replay | Short | ChatGPT | Claimed | | One corner keeps its original scratch. [Reference](https://youtube.com/shorts/Fembu-24CNQ) |
+| The Ring That Looks Broken | Vertical Replay | Short | ChatGPT | Claimed | | Can you trace it without lifting a finger? [Reference](https://youtube.com/shorts/6wUahIMdGuY) |
+| Make 24 Without Multiplying | Vertical Replay | Short | ChatGPT | Claimed | | Use four sixes. One sign is enough. [Reference](https://youtube.com/shorts/kKLgHfQ_JeM) |
+| Which Clock Is Running Backwards? | Vertical Replay | Short | ChatGPT | Claimed | | Ignore the hands. Watch the gap. [Reference](https://youtube.com/shorts/MZ5myN1A6Y8) |
+| The Fruit That Changes the Total | Vertical Replay | Short | ChatGPT | Claimed | | Did you count the stems or the pairs? [Reference](https://youtube.com/shorts/E4YI8uU0rsQ) |
+| Three Knots One Loose End | Vertical Replay | Short | ChatGPT | Claimed | | Which pull frees the blue cord? [Reference](https://youtube.com/shorts/LFvgSy_4uW4) |
+| The Maze You Solve From Outside | Vertical Replay | Short | ChatGPT | Claimed | | Where does the border stop being a wall? [Reference](https://youtube.com/shorts/4abqdKEUx94) |
+| Which Crate Lost a Row? | Vertical Replay | Short | ChatGPT | Claimed | | Watch the handles when they rotate. [Reference](https://youtube.com/shorts/2lJ-piZBcQc) |
+| Can Both Arrows Point North? | Vertical Replay | Short | ChatGPT | Claimed | | What if only the paper turns? [Reference](https://youtube.com/shorts/o14OT8UeTqg) |
+| One Skewer Never Moves | Vertical Replay | Short | ChatGPT | Claimed | | Which stripe stays under the fork? [Reference](https://youtube.com/shorts/szjMljK0eqk) |
+| The Bike Hidden by the Number Board | Bend Review | Short | ChatGPT | Claimed | | When does the front wheel reappear? [Reference](https://youtube.com/shorts/8P_hbLEH5Z8) |
+| Who Crossed the Painted Line First? | Bend Review | Short | ChatGPT | Claimed | | Watch the timing stripe instead of the hood. [Reference](https://youtube.com/shorts/gwjY3PzC-Rk) |
+| One Car Looks Faster From Both Cameras | Bend Review | Short | ChatGPT | Claimed | | Which camera is moving? [Reference](https://youtube.com/shorts/c0Nm6U3O4EQ) |
+| The Fence That Makes a Car Look Slow | Bend Review | Short | ChatGPT | Claimed | | Count the posts between two cuts. [Reference](https://youtube.com/shorts/Ja4DvgD7Bvs) |
+| What Fell Off Before the Turn? | Bend Review | Short | ChatGPT | Claimed | | Can you find the first loose piece? [Reference](https://youtube.com/shorts/xvPr_H5hvtA) |
+| Which Tire Touched the Curb? | Bend Review | Short | ChatGPT | Claimed | | Check the stripe behind the wheel. [Reference](https://youtube.com/shorts/Iwhi3NdIXCg) |
+| The Rally Turn Behind the Crest | Bend Review | Short | ChatGPT | Claimed | | Can you trace the road past the hill? [Reference](https://youtube.com/shorts/YW2VIWtmgeg) |
+| Spot the Same Car After the Cut | Bend Review | Short | ChatGPT | Claimed | | Ignore the paint. Look at the wheel. [Reference](https://youtube.com/shorts/oflPw0Y2LN8) |
+| Which Car Is Actually Closer? | Bend Review | Short | ChatGPT | Claimed | | Watch them pass the same cone. [Reference](https://youtube.com/shorts/If9UIjkTGb4) |
+| Did the Flash Come Before the Shift? | Bend Review | Short | ChatGPT | Claimed | | Check the sound against the replay. [Reference](https://youtube.com/shorts/PDDT2QZ_yDE) |
 | Hasan’s Cuba Link Goes Back 267 Days | The Context Cut | Short | ChatGPT | Claimed | | [Script and sources](research/2026-12-30/hasan-cuba-link.md). Clip authorization and review outstanding. No finished MP4. |
 | Destiny’s Panel Title Picks a Side | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | [Script and sources](research/2026-12-30/destiny-panel.md). Clip authorization and review outstanding. No finished MP4. |
 | Why Did This Light Turn in SOHO’s Sun Camera? | Odd Scene Studio | Short | ChatGPT | Claimed | | [Script and sources](research/2026-12-30/soho.md). Educational time-lapse credited to SOHO (ESA & NASA). Submitted via inbox/soho-turn, awaiting YouTube link. |
