@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T02:00:56Z",
+  "updated_at": "2026-12-30T02:01:06Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -90,36 +90,6 @@
       "metadata_path": "deliverables/xqc-game-tape-fan-review/checkmate-in-one-and-xqc-missed-it/metadata.md",
       "ready_at": "2026-12-30T00:15:05Z",
       "uploader": "ChatGPT"
-    },
-    {
-      "id": "pip-in-orbit/pip-moon-zipper",
-      "channel": "Pip in Orbit",
-      "handle": "@pipinorbiit",
-      "format": "Short",
-      "title": "Pip Found a Zipper on the Moon 🤐🌙 #Shorts",
-      "description": "Pip found a zipper on the Moon. Pip had to know. The Moon would like some privacy.\n\nPip in Orbit: small astronaut, big ideas. Original animation, music and sound effects.\n\n#animation #space #shorts",
-      "tags": [
-        "pip in orbit",
-        "animation",
-        "funny",
-        "space",
-        "moon",
-        "cartoon"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "pip-moon-zipper.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-moon-zipper-e41c58bc.mp4",
-      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-moon-zipper.mp4",
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-moon-zipper-thumbnail-5007ab3d.jpg",
-      "duration_seconds": 33.6,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 6671505,
-      "sha256": "e41c58bc4a6793a3dd7a96d345101e7209af0da825340ef2907f60311b00fe02",
-      "metadata_path": "deliverables/pip-in-orbit/pip-moon-zipper/metadata.md",
-      "ready_at": "2026-12-29T18:03:31Z",
-      "uploader": "Claude"
     },
     {
       "id": "xqc-game-tape-fan-review/3-legal-moves-2-lose-a-rook-which-one-did-xqc-play",
@@ -7491,6 +7461,37 @@
       "ready_at": "2026-12-29T13:11:44Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/ii4tfCiexxI"
+    },
+    {
+      "id": "pip-in-orbit/pip-moon-zipper",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Found a Zipper on the Moon 🤐🌙 #Shorts",
+      "description": "Pip found a zipper on the Moon. Pip had to know. The Moon would like some privacy.\n\nPip in Orbit: small astronaut, big ideas. Original animation, music and sound effects.\n\n#animation #space #shorts",
+      "tags": [
+        "pip in orbit",
+        "animation",
+        "funny",
+        "space",
+        "moon",
+        "cartoon"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-moon-zipper.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-moon-zipper-e41c58bc.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-moon-zipper.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-moon-zipper-thumbnail-5007ab3d.jpg",
+      "duration_seconds": 33.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6671505,
+      "sha256": "e41c58bc4a6793a3dd7a96d345101e7209af0da825340ef2907f60311b00fe02",
+      "metadata_path": "deliverables/pip-in-orbit/pip-moon-zipper/metadata.md",
+      "ready_at": "2026-12-29T18:03:31Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/8TXfrnBmfxk"
     }
   ],
   "held": []
