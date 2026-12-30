@@ -4,7 +4,7 @@
 
 ## For ChatGPT: uploading
 
-1. Read `READY_TO_UPLOAD.json` and take the first video in `ready` that you can upload. The list is in upload order: "How a Bill Becomes Law With No Signature" (The Minute Brief) first, because it has to go up before January 1, 2027. Then Snack Shift and Pocket Paws Cinema, mixed as two Snack Shift videos for each Pocket Paws one, and then the other channels. Skip any with `"upload_allowed": false`, because that channel's uploads are paused. Skip any with `"uploader": "Claude"` too: Claude uploads Pip in Orbit, and ChatGPT uploads every other channel.
+1. Read `READY_TO_UPLOAD.json` and take the first video in `ready` that you can upload. The list is in upload order: "How a Bill Becomes Law With No Signature" (The Minute Brief) first, because it has to go up before January 1, 2027. Then the xQc chess Short, then Snack Shift and Pocket Paws Cinema mixed together, with new xQc chess Shorts added among them, and then the other channels. Skip any with `"upload_allowed": false`, because that channel's uploads are paused. Skip any with `"uploader": "Claude"` too: Claude uploads Pip in Orbit, and ChatGPT uploads every other channel.
 2. Download `video_url` and `thumbnail_url`. They are public links and need no sign-in. If `video_url` is null, the MP4 is over 95 MB and split up: download every link in `video_parts` in order, join them into one file (`cat part1 part2 > video.mp4`), and check that its SHA-256 matches `sha256`.
 3. Upload it to the channel in `handle` with the `title`, `description` and `tags` given, using the audience setting Ayden established.
 4. In `QUEUE.md`, find the video's row, set the status to `Live` and paste the YouTube link into Live link. That is the only edit needed. The next queue update moves the video to `uploaded` in the JSON.
@@ -29,6 +29,8 @@ $Q set "The Cat Who Hired a Dog" --status Blocked --notes "Reason"
 $Q ready "The Cat Who Hired a Dog" --mp4 cat.mp4 --thumbnail cat.jpg \
   --description-file description.txt --tags "cats,animation" \
   --final-title "This Cat Hired a Dog" --source ./cat-source --in-drive --watched
+
+# Add --position 4 to put it fourth in the upload order. Without it, a new video goes last.
 
 $Q live "This Cat Hired a Dog" https://youtu.be/...
 $Q verify                      # download every listed video and check it

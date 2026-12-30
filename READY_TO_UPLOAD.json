@@ -34,6 +34,35 @@
       "uploader": "ChatGPT"
     },
     {
+      "id": "xqc-game-tape-fan-review/xqc-lost-this-chess-game-in-6-moves-can-you-save-it",
+      "channel": "xQc Game Tape Fan Review",
+      "handle": "@xQcGameTapeFanReview",
+      "format": "Short",
+      "title": "xQc Lost This Chess Game in 6 Moves. Can You Save It?",
+      "description": "White to move, and it looks calm. It isn't. xQc against MoistCr1TiKaL at PogChamps, June 2020. Can you find the move that keeps the game alive?\n\nMoves: 1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. c3 Qf6 6. Nxc6 Qxf2#. One way out: 6. Be3.\n\nSources:\nChess.com: https://www.chess.com/news/view/chesscom-pogchamps-xqc-moistcr1tikal\nCheck: https://chessnews.substack.com/p/pog\n\nFan commentary. Not affiliated with or endorsed by xQc, MoistCr1TiKaL or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #moistcr1tikal",
+      "tags": [
+        "xqc",
+        "moistcr1tikal",
+        "chess",
+        "pogchamps",
+        "checkmate"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "six_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-lost-this-chess-game-in-6-moves-can-you-save-it-7f5d0b2a.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-lost-this-chess-game-in-6-moves-can-you-save-it-thumbnail-ddd46c95.jpg",
+      "duration_seconds": 45.7,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 4819198,
+      "sha256": "7f5d0b2a6a724dbb9dfc8f7847e0ea9fb9a82b0eb683d97a59f609bdafe44f50",
+      "metadata_path": "deliverables/xqc-game-tape-fan-review/xqc-lost-this-chess-game-in-6-moves-can-you-save-it/metadata.md",
+      "ready_at": "2026-12-29T13:09:40Z",
+      "uploader": "ChatGPT"
+    },
+    {
       "id": "snack-shift/popcorn-picked-the-wrong-movie",
       "channel": "Snack Shift",
       "handle": "@SnackShiftShorts",
@@ -5435,35 +5464,6 @@
       "sha256": "a8671766bd37d44a6af0b95966db3b6e59eea1150ed87a2d05183287664cf526",
       "metadata_path": "deliverables/vertical-replay/which-way-does-the-last-gear-spin/metadata.md",
       "ready_at": "2026-12-29T13:04:27Z",
-      "uploader": "ChatGPT"
-    },
-    {
-      "id": "xqc-game-tape-fan-review/xqc-lost-this-chess-game-in-6-moves-can-you-save-it",
-      "channel": "xQc Game Tape Fan Review",
-      "handle": "@xQcGameTapeFanReview",
-      "format": "Short",
-      "title": "xQc Lost This Chess Game in 6 Moves. Can You Save It?",
-      "description": "White to move, and it looks calm. It isn't. xQc against MoistCr1TiKaL at PogChamps, June 2020. Can you find the move that keeps the game alive?\n\nMoves: 1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. c3 Qf6 6. Nxc6 Qxf2#. One way out: 6. Be3.\n\nSources:\nChess.com: https://www.chess.com/news/view/chesscom-pogchamps-xqc-moistcr1tikal\nCheck: https://chessnews.substack.com/p/pog\n\nFan commentary. Not affiliated with or endorsed by xQc, MoistCr1TiKaL or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #moistcr1tikal",
-      "tags": [
-        "xqc",
-        "moistcr1tikal",
-        "chess",
-        "pogchamps",
-        "checkmate"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "six_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-lost-this-chess-game-in-6-moves-can-you-save-it-7f5d0b2a.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-lost-this-chess-game-in-6-moves-can-you-save-it-thumbnail-ddd46c95.jpg",
-      "duration_seconds": 45.7,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 4819198,
-      "sha256": "7f5d0b2a6a724dbb9dfc8f7847e0ea9fb9a82b0eb683d97a59f609bdafe44f50",
-      "metadata_path": "deliverables/xqc-game-tape-fan-review/xqc-lost-this-chess-game-in-6-moves-can-you-save-it/metadata.md",
-      "ready_at": "2026-12-29T13:09:40Z",
       "uploader": "ChatGPT"
     },
     {

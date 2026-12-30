@@ -425,7 +425,9 @@ def cmd_ready(a):
         old = [v for v in data["ready"] if f"({v['metadata_path']})" in r["Notes"]]
         if any(v["id"] == entry["id"] and v not in old for v in data["ready"] + data["uploaded"]):
             raise Stop(f"{entry['id']} is used by another video. Pass a different --slug.")
-        data["ready"] = [v for v in data["ready"] if v not in old] + [entry]
+        at = a.position - 1 if a.position else data["ready"].index(old[0]) if old else len(data["ready"])
+        data["ready"] = [v for v in data["ready"] if v not in old]
+        data["ready"].insert(max(at, 0), entry)
         r.update({"Video": title, "Status": "Ready to upload",
                   "Notes": (f"[MP4]({url})" if url else f"MP4 in {len(parts)} parts") + f", [details]({folder}/metadata.md)" + (f". {cell(a.notes)}" if a.notes else "")})
         d = CACHE / folder
@@ -564,6 +566,7 @@ def main():
     c.add_argument("--slug")
     c.add_argument("--source", help="folder with the script, captions, source notes and render code")
     c.add_argument("--notes")
+    c.add_argument("--position", type=int, help="place in the upload order, 1 is first; the default is the end")
     c.add_argument("--in-drive", action="store_true",
                    help="the MP4 is also in Drive, under YouTube Production/Ready to Upload/<Channel>/")
     c.add_argument("--watched", action="store_true", help="you opened it and checked captions, sync and ending")
