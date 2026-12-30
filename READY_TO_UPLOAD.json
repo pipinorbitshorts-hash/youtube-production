@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T16:55:27Z",
+  "updated_at": "2026-12-30T18:57:47Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/who-stole-the-snowmans-nose",
@@ -276,39 +276,6 @@
       "sha256": "b4387b296025220687715124b589ef9bda325a378197bec52fadaa6f70e30281",
       "metadata_path": "deliverables/snack-shift/the-elevator-is-too-heavy/metadata.md",
       "ready_at": "2026-12-29T13:33:03Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "pip-in-orbit/pip-slipped-and-never-landed",
-      "channel": "Pip in Orbit",
-      "handle": "@pipinorbiit",
-      "format": "Short",
-      "title": "Pip Slipped and Never Landed",
-      "description": "Pip slips on a banana peel while carrying a cake.\nOn a planet this small, you can fall all the way around it.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
-      "tags": [
-        "pip in orbit",
-        "banana peel",
-        "cake",
-        "gravity",
-        "robot",
-        "space",
-        "animation",
-        "funny",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "pip-slipped-never-landed.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-slipped-and-never-landed-5a68e384.mp4",
-      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-slipped-never-landed.mp4",
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-slipped-and-never-landed-thumbnail-2cd386c6.jpg",
-      "duration_seconds": 34.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 16617825,
-      "sha256": "5a68e384fd4d9e5d4e41dbc99ffc1b682c2cd62c603c931bbe882cd4d2cabdd8",
-      "metadata_path": "deliverables/pip-in-orbit/pip-slipped-and-never-landed/metadata.md",
-      "ready_at": "2026-12-29T13:39:32Z",
       "uploader": "Claude"
     },
     {
@@ -8993,6 +8960,40 @@
       "ready_at": "2026-12-30T05:44:44Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/_v3QS2kkTH0"
+    },
+    {
+      "id": "pip-in-orbit/pip-slipped-and-never-landed",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Slipped and Never Landed",
+      "description": "Pip slips on a banana peel while carrying a cake.\nOn a planet this small, you can fall all the way around it.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "banana peel",
+        "cake",
+        "gravity",
+        "robot",
+        "space",
+        "animation",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-slipped-never-landed.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-slipped-and-never-landed-5a68e384.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/pip-slipped-never-landed.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-slipped-and-never-landed-thumbnail-2cd386c6.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 16617825,
+      "sha256": "5a68e384fd4d9e5d4e41dbc99ffc1b682c2cd62c603c931bbe882cd4d2cabdd8",
+      "metadata_path": "deliverables/pip-in-orbit/pip-slipped-and-never-landed/metadata.md",
+      "ready_at": "2026-12-29T13:39:32Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/gves-vYMFP4"
     }
   ],
   "held": []
