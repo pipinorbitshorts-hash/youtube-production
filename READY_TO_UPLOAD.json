@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T14:58:54Z",
+  "updated_at": "2026-12-30T14:59:01Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/the-giant-shadow",
@@ -3777,36 +3777,6 @@
       "sha256": "c72ff1261967dfd3c238cce48574bf4f367c736dc5be9213691bb51cb82d1957",
       "metadata_path": "deliverables/bend-review/3-dangers-5-seconds-can-you-spot-them/metadata.md",
       "ready_at": "2026-12-30T05:44:44Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "worth-a-watch/one-missing-line-made-this-horror-movie-free",
-      "channel": "Worth a Watch",
-      "handle": "@WorthAWatchReviews-p1j",
-      "format": "Short",
-      "title": "One Missing Line Made This Horror Movie Free",
-      "description": "Night of the Living Dead (1968) lost its US copyright because the new title card had no copyright notice. These are real shots from the film.\n\nSources:\nInternet Archive: https://blog.archive.org/?p=19839\nMental Floss: https://www.mentalfloss.com/entertainment/movies/10-facts-about-night-living-dead\nWikipedia: https://en.wikipedia.org/wiki/Night_of_the_Living_Dead_remakes\n\nFootage: Night of the Living Dead (1968), public domain in the United States, via Wikimedia Commons. Music and narration are ours.\n\n#horror #movies #nightofthelivingdead",
-      "tags": [
-        "night of the living dead",
-        "horror",
-        "zombies",
-        "george romero",
-        "movie facts",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "dead_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/one-missing-line-made-this-horror-movie-free-a9385b0f.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/one-missing-line-made-this-horror-movie-free-thumbnail-ed2bbf41.jpg",
-      "duration_seconds": 40.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 21960841,
-      "sha256": "a9385b0f2332000fc93f3ffefdd2a61eb246beaafce2914f4cf122a6e95aea6f",
-      "metadata_path": "deliverables/worth-a-watch/one-missing-line-made-this-horror-movie-free/metadata.md",
-      "ready_at": "2026-12-30T08:37:00Z",
       "uploader": "Claude"
     }
   ],
@@ -8978,6 +8948,37 @@
       "ready_at": "2026-12-30T05:27:28Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/H7UtaDlbqUI"
+    },
+    {
+      "id": "worth-a-watch/one-missing-line-made-this-horror-movie-free",
+      "channel": "Worth a Watch",
+      "handle": "@WorthAWatchReviews-p1j",
+      "format": "Short",
+      "title": "One Missing Line Made This Horror Movie Free",
+      "description": "Night of the Living Dead (1968) lost its US copyright because the new title card had no copyright notice. These are real shots from the film.\n\nSources:\nInternet Archive: https://blog.archive.org/?p=19839\nMental Floss: https://www.mentalfloss.com/entertainment/movies/10-facts-about-night-living-dead\nWikipedia: https://en.wikipedia.org/wiki/Night_of_the_Living_Dead_remakes\n\nFootage: Night of the Living Dead (1968), public domain in the United States, via Wikimedia Commons. Music and narration are ours.\n\n#horror #movies #nightofthelivingdead",
+      "tags": [
+        "night of the living dead",
+        "horror",
+        "zombies",
+        "george romero",
+        "movie facts",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "dead_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/one-missing-line-made-this-horror-movie-free-a9385b0f.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/one-missing-line-made-this-horror-movie-free-thumbnail-ed2bbf41.jpg",
+      "duration_seconds": 40.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 21960841,
+      "sha256": "a9385b0f2332000fc93f3ffefdd2a61eb246beaafce2914f4cf122a6e95aea6f",
+      "metadata_path": "deliverables/worth-a-watch/one-missing-line-made-this-horror-movie-free/metadata.md",
+      "ready_at": "2026-12-30T08:37:00Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/61erPQtNNe0"
     }
   ],
   "held": []
