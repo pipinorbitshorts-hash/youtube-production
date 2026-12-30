@@ -410,6 +410,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | One Cookie Refused to Get Up | Snack Shift | Short | Claude | Claimed | | |
 | Pip Tied Balloons to the Rocket | Pip in Orbit | Short | Claude | Claimed | | |
 | This Is Real Fire in Space | Kitchen Physics | Short | Claude | Claimed | | |
+| Does Air Conditioning Make Kids Smarter? | Destiny Debate Fan Review | Short | Claude | Claimed | | |
 
 ### Statuses
 
