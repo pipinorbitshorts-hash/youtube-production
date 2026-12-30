@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:27:13Z",
+  "updated_at": "2026-12-30T05:27:17Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -3378,38 +3378,6 @@
       "metadata_path": "deliverables/finance-stream-desk/your-401-k-limit-is-going-up-one-age-group-gets-more/metadata.md",
       "ready_at": "2026-12-29T09:05:18Z",
       "uploader": "ChatGPT"
-    },
-    {
-      "id": "reef-riddles/name-the-sea-animal-from-one-clue",
-      "channel": "Reef Riddles",
-      "handle": "@ReefRiddlesShorts",
-      "format": "Short",
-      "title": "Name The Sea Animal From ONE Clue 🐢🐡 (4 Is Hard)",
-      "description": "Four close-ups. Four sea animals. How many can you name before the timer runs out?\n\nTell us your score out of four.\n\nOriginal 3D animation with original music and sound effects.\n\n#ocean #quiz #seaanimals #shorts",
-      "tags": [
-        "guess the animal",
-        "ocean quiz",
-        "sea animals",
-        "octopus",
-        "pufferfish",
-        "sea turtle",
-        "sea star",
-        "reef riddles"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "name-the-sea-animal-from-one-clue.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/name-the-sea-animal-from-one-clue-b69aaa9d.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/name-the-sea-animal-from-one-clue-thumbnail-4b5399c4.jpg",
-      "duration_seconds": 36.5,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 27876587,
-      "sha256": "b69aaa9d1e9583ec9e3feae7f68215ccd505d1f03f7370d11a0709519f758600",
-      "metadata_path": "deliverables/reef-riddles/name-the-sea-animal-from-one-clue/metadata.md",
-      "ready_at": "2026-12-29T09:35:03Z",
-      "uploader": "Claude"
     },
     {
       "id": "reef-riddles/one-fish-is-fake",
@@ -8473,6 +8441,39 @@
       "ready_at": "2026-12-29T09:13:05Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/Jzc5QosWVAM"
+    },
+    {
+      "id": "reef-riddles/name-the-sea-animal-from-one-clue",
+      "channel": "Reef Riddles",
+      "handle": "@ReefRiddlesShorts",
+      "format": "Short",
+      "title": "Name The Sea Animal From ONE Clue 🐢🐡 (4 Is Hard)",
+      "description": "Four close-ups. Four sea animals. How many can you name before the timer runs out?\n\nTell us your score out of four.\n\nOriginal 3D animation with original music and sound effects.\n\n#ocean #quiz #seaanimals #shorts",
+      "tags": [
+        "guess the animal",
+        "ocean quiz",
+        "sea animals",
+        "octopus",
+        "pufferfish",
+        "sea turtle",
+        "sea star",
+        "reef riddles"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "name-the-sea-animal-from-one-clue.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/name-the-sea-animal-from-one-clue-b69aaa9d.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/name-the-sea-animal-from-one-clue-thumbnail-4b5399c4.jpg",
+      "duration_seconds": 36.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 27876587,
+      "sha256": "b69aaa9d1e9583ec9e3feae7f68215ccd505d1f03f7370d11a0709519f758600",
+      "metadata_path": "deliverables/reef-riddles/name-the-sea-animal-from-one-clue/metadata.md",
+      "ready_at": "2026-12-29T09:35:03Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/GDm_xkF67qs"
     }
   ],
   "held": []
