@@ -1,0 +1,11 @@
+{"focus":{"hasan1":[0.57,0.3],"hasan2":[0.55,0.18]},"credit":{"hasan1":"Photo: Poisonwithahawkseye, CC BY 4.0","hasan2":"Photo: Esfand, CC BY 3.0"},"segs":[
+{"t":"l1","photos":["hasan1"],"big":"$2.8M","sub":"FROM TWITCH?","by":330,"bs":300},
+{"t":"l2","photos":["hasan2"],"head":"OCTOBER 2021:\nTWITCH LEAKED"},
+{"t":"l3","photos":["hasan2"],"dim":0.45,"head":"NOT ONE YEAR","col":"#ff5a5a","big":"26","sub":"MONTHS, FROM AUG 2019","by":800,"bs":360},
+{"t":"l3:roughly","photos":["hasan2"],"dim":0.45,"head":"ABOUT","big":"$108,000","sub":"A MONTH","by":820,"bs":260},
+{"t":"l4","photos":["hasan1"],"dim":0.45,"head":"WHAT'S INSIDE","items":[{"t":"l4:subscriptions","text":"SUBSCRIPTIONS"},{"t":"l4:ads","text":"ADS"},{"t":"l4:Bits","text":"BITS"}]},
+{"t":"l5","photos":["hasan1"],"dim":0.45,"head":"PROBABLY MISSING","iy":540,"items":[{"t":"l5:Sponsors","text":"SPONSORS","no":1},{"t":"l5:merch","text":"MERCH","no":1},{"t":"l5:YouTube","text":"YOUTUBE","no":1},{"t":"l5:taxes","text":"TAXES TAKEN OUT","no":1}]},
+{"t":"l6","photos":["hasan2"],"head":"SO IS IT WRONG?"},
+{"t":"l6:He","photos":["hasan2"],"head":"NO","col":"#ffd23f","card":"“more or less\naccurate”","cy":1140,"by_":"HasanAbi"},
+{"t":"l7","photos":["hasan1"],"big":"REAL","sub":"but not a yearly salary","by":380,"bs":280},
+{"t":"l8","photos":["hasan2"],"dim":0.45,"head":"ASK TWO THINGS","iy":760,"items":[{"t":"l8:long","text":"OVER HOW LONG?"},{"t":"l8:And","text":"BEFORE WHAT?"}]}]}

@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T08:55:37Z",
+  "updated_at": "2026-12-30T09:04:55Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -4362,6 +4362,36 @@
       "sha256": "353088ccc51d92875e43c4f9d3736de51b7a48016fcc7f7511b9d429c1b6b8b4",
       "metadata_path": "deliverables/destiny-debate-fan-review/destiny-vs-shapiro-same-scale-for-every-president/metadata.md",
       "ready_at": "2026-12-30T08:55:37Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "the-context-cut/the-2-8m-twitch-number-what-it-leaves-out",
+      "channel": "The Context Cut",
+      "handle": "@HasanMediaFanReview",
+      "format": "Short",
+      "title": "The $2.8M Twitch Number: What It Leaves Out",
+      "description": "A 2021 Twitch leak showed $2.8 million in payouts to HasanAbi. Here is how long that covers, what is likely inside it and what is likely missing.\n\nFan review, not affiliated with anyone shown.\n\nSources:\nPC Gamer: https://www.pcgamer.com/twitch-streamer-income-leak\nPro Game Guides: https://progameguides.com/twitch/how-much-money-does-hasan-make-as-a-twitch-streamer/\n\nPhotos, cropped and animated, via Wikimedia Commons: Poisonwithahawkseye, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); Esfand, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).\n\n#hasanabi #twitch #streamers",
+      "tags": [
+        "hasanabi",
+        "hasan piker",
+        "twitch leak",
+        "streamer income",
+        "twitch",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "leak_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-context-cut/the-2-8m-twitch-number-what-it-leaves-out-307ae63c.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-context-cut/the-2-8m-twitch-number-what-it-leaves-out-thumbnail-eae980c9.jpg",
+      "duration_seconds": 49.7,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 22133629,
+      "sha256": "307ae63c54b5c94d70dbac156bc026aefe0bf746993ebe4511189cc2cca90af4",
+      "metadata_path": "deliverables/the-context-cut/the-2-8m-twitch-number-what-it-leaves-out/metadata.md",
+      "ready_at": "2026-12-30T09:04:55Z",
       "uploader": "Claude"
     }
   ],
