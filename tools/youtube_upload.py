@@ -23,6 +23,9 @@ MAX_PER_RUN = 5
 # Uploads a day on the schedule, spread over its eight runs. Channels not listed get all eight.
 # To slow one down, add it here, e.g. {"@snackshiftshorts": 3}. 0 stops it.
 PER_DAY = {}
+# Videos ChatGPT drops into inbox/ (see HANDOFF.md) never go to these channels.
+NO_INBOX = {"@pipinorbiit", "@snackshiftshorts", "@pocketpawscinema", "@financestreamdesk"}
+INBOX_PER_DAY = 2
 LONG = 15 * 60   # seconds; YouTube removes longer videos from channels without a verified phone
 # Handle -> names of its secrets: client ID, client secret, refresh token.
 # Pip in Orbit has its own Google app. Every other channel shares one app.
@@ -59,6 +62,7 @@ CHANNELS = {
 
 
 NOTES = []
+POSTED_INBOX = []
 
 
 def note(text):
@@ -157,6 +161,8 @@ def upload(auth, v):
                 {**auth, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4",
                  "X-Upload-Content-Length": str(len(video))}, "POST", raw=True)
     done = call(head["Location"], video, {**auth, "Content-Type": "video/mp4"}, "PUT")
+    if not v.get("thumbnail_url"):
+        return done["id"], done["status"]["privacyStatus"]
     try:
         call(f"{UPLOAD}/thumbnails/set?videoId={done['id']}", download(v["thumbnail_url"]),
              {**auth, "Content-Type": "image/jpeg"}, "POST")
@@ -207,6 +213,78 @@ def pick(videos, titles, today):
     return None
 
 
+def inbox_items(handle):
+    """(slug, details) of each inbox/<slug>.json and .mp4 pair for a channel."""
+    found = []
+    for f in sorted((ROOT / "inbox").glob("*.json")):
+        try:
+            d = json.loads(f.read_text())
+            if d["channel"].lower() == handle and f.with_suffix(".mp4").exists():
+                found.append((f.stem, d))
+        except (ValueError, KeyError, TypeError, AttributeError) as e:
+            note(f"inbox/{f.name} isn't in the right format: {e!r}")
+    return found
+
+
+def post_inbox(auth, handle, titles, today):
+    """Post one inbox video if the channel may have one now. Returns whether it did."""
+    items = inbox_items(handle)
+    if not items or handle in NO_INBOX:
+        return False
+    import video_queue as vq
+    q = vq.Queue((ROOT / "QUEUE.md").read_text())
+    name = next((c for c, x in q.channels.items() if x["handle"].lower() == handle), None)
+    if not name or q.channels[name]["paused"]:
+        return False
+    used = sum(r["Owner"] == "ChatGPT" and r["Channel"] == name and f"inbox {today}" in r["Notes"] for r in q.rows)
+    if used + sum(1 for h in POSTED_INBOX if h == handle) >= INBOX_PER_DAY:
+        return False
+    listed = [norm(v["title"]) for v in json.loads((ROOT / "READY_TO_UPLOAD.json").read_text())["ready"]]
+    for slug, d in items:
+        path = ROOT / "inbox" / f"{slug}.mp4"
+        data = path.read_bytes()
+        title, text = str(d.get("title", "")).strip(), str(d.get("description", "")).strip()
+        tags = d.get("tags") or []
+        key = norm(title)
+        row = next((r for r in q.rows if norm(r["Video"]) == key and r["Channel"] == name), None)
+        if not (key and len(title) <= 100 and 0 < len(text) <= 5000 and not set("<>") & set(title + text)
+                and isinstance(tags, list) and all(isinstance(t, str) for t in tags)):
+            why = "the title, description or tags aren't usable"
+        elif data[4:8] != b"ftyp" or len(data) < 100_000:
+            why = "that isn't a real MP4"
+        elif row and (row["Owner"] != "ChatGPT" or row["Status"] == "Live") or key in listed:
+            why = "a video with that title is already in the queue"
+        elif any(t == key or difflib.SequenceMatcher(None, t, key).ratio() > 0.9 for t in titles):
+            why = "a video with that title is already on the channel"
+        else:
+            why = None
+        if why:
+            note(f"Skipped inbox/{slug}: {why}.")
+            continue
+        short = str(d.get("format", "Short")).lower() != "long"
+        new, privacy = upload(auth, {"id": f"inbox/{slug}", "title": title, "description": text, "tags": tags,
+                                     "video_url": path.as_uri(), "sha256": hashlib.sha256(data).hexdigest()})
+        link = f"https://www.youtube.com/{'shorts/' if short else 'watch?v='}{new}"
+        note(f"Uploaded inbox/{slug}: {link} ({privacy})")
+        if privacy != "public":
+            raise Stop(f"YouTube saved {link} as {privacy}, so the run stopped.")
+        POSTED_INBOX.append(handle)
+        titles[key] = new
+
+        def change(q, _):
+            r = next((r for r in q.rows if norm(r["Video"]) == key and r["Channel"] == name), None)
+            if r is None:
+                r = dict(zip(vq.COLS, [vq.cell(title), name, "Short" if short else "Long", "ChatGPT", "", "", ""]))
+                q.rows.append(r)
+            r.update({"Status": "Live", "Live link": link, "Notes": f"inbox {today}"})
+            for end in ("mp4", "json"):
+                (vq.CACHE / "inbox" / f"{slug}.{end}").unlink(missing_ok=True)
+
+        vq.transact(change, f"Live from inbox: {vq.cell(title)[:60]}")
+        return True
+    return False
+
+
 def due(handle, utc_hour):
     """Whether a channel's turn is in this run. The first of the day is at 14:17 UTC, then every two hours."""
     run, n = (utc_hour - 14) % 24 // 2, PER_DAY.get(handle, 8)
@@ -223,7 +301,8 @@ def auto(handles=None, rounds=1):
                 and v.get("upload_allowed")]
         if handles and handle not in handles:
             continue
-        if not mine or not os.environ.get(names[2], "").strip():
+        waiting = handle not in NO_INBOX and inbox_items(handle)
+        if not (mine or waiting) or not os.environ.get(names[2], "").strip():
             continue
         try:
             auth = sign_in(names)
@@ -233,6 +312,8 @@ def auto(handles=None, rounds=1):
             titles = existing(auth, playlist)
             reconcile(auth, handle, titles, {v["id"]: v for v in mine})
             for _ in range(rounds):
+                if post_inbox(auth, handle, titles, today):
+                    continue
                 v = pick([v for v in mine if norm(v["title"]) not in titles
                           and (long_ok or v["duration_seconds"] < LONG)], titles, today)
                 if not v:

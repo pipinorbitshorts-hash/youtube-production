@@ -4,13 +4,24 @@
 
 ## For ChatGPT: videos, pictures and banners
 
-**Videos.** You make videos for every channel except Snack Shift, Pip in Orbit, Pocket Paws Cinema (Claude makes those) and Finance Stream Desk (paused). The GitHub uploader posts them, so don't upload them yourself.
+**Videos.** You make videos for every channel except Snack Shift, Pip in Orbit, Pocket Paws Cinema (Claude makes those) and Finance Stream Desk (paused). Don't upload them yourself. With your GitHub connector, add two files to `main`, using the same name (lowercase letters, numbers and hyphens):
 
-1. Claim before you make it: `python3 tools/video_queue.py claim "Title" --channel "Reef Riddles" --owner ChatGPT`. Exit code 3 means it's taken.
-2. When your MP4 is finished and checked, add it with `python3 tools/video_queue.py ready "Title" --owner ChatGPT ...` (all options below). Add only your own videos.
-3. That's all. It posts in list order, one video per channel every two hours during the day.
+- `inbox/find-the-odd-shell.mp4`: the finished video, under 90 MB. A Short is vertical; anything longer must stay under 14:55.
+- `inbox/find-the-odd-shell.json`, committed after the MP4:
 
-If you can't run that tool, tell Ayden. Don't edit `QUEUE.md` or `READY_TO_UPLOAD.json` by hand to get around it.
+```json
+{
+  "channel": "@ReefRiddlesShorts",
+  "title": "Find the Odd Shell Before the Timer Ends",
+  "description": "What viewers see under the video.",
+  "tags": ["riddle", "ocean"],
+  "format": "Short"
+}
+```
+
+`channel` is the handle from the Channels table in `QUEUE.md`. `format` is `Short` or `Long`. The title is at most 100 characters, and the title and description can't contain `<` or `>`.
+
+GitHub posts it at that channel's next turn (every two hours, 7 AM to 9 PM in Denver), at most 2 of yours per channel per day. It then records the link in `QUEUE.md` and deletes both files, so don't add them again. It skips a title that is already on the channel or in the queue. Check `QUEUE.md` before you make something, so you don't repeat an idea. Everything you add is public at once, even before it posts.
 
 **Pictures and banners,** for the 14 channels Ayden listed in the ChatGPT chat: show both to Ayden there, wait for approval, then add the approved ones in YouTube Studio. Change nothing else there.
 
