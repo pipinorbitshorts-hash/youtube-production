@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:26:58Z",
+  "updated_at": "2026-12-30T05:27:01Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -3690,36 +3690,6 @@
       "sha256": "7570184366a76133350e4af987ba3d139f5ee46b52d66fdc4745ccbdd2a63fbd",
       "metadata_path": "deliverables/stream-after-hours/every-time-twitchs-live-viewer-record-broke-245-000-to-7-7-million/metadata.md",
       "ready_at": "2026-12-30T05:11:45Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "vertical-replay/1-laser-3-bells-which-one-rings",
-      "channel": "Vertical Replay",
-      "handle": "@VerticalReplayPuzzles",
-      "format": "Short",
-      "title": "1 Laser, 3 Bells. Which One RINGS?",
-      "description": "Trace the beam before the timer ends. Careful: one of the mirrors is not a mirror.\n\nOriginal animated puzzle. There is a second question at the end.\n\n#puzzle #brainteaser #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
-      "tags": [
-        "laser puzzle",
-        "mirror puzzle",
-        "brain teaser",
-        "logic puzzle",
-        "cat",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "laser_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/1-laser-3-bells-which-one-rings-a60763a9.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/1-laser-3-bells-which-one-rings-thumbnail-b716f97b.jpg",
-      "duration_seconds": 33.9,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 15765350,
-      "sha256": "a60763a902cb7a6b16b5ca1fc0da346d1d70c117652aec07cb17518df039d57f",
-      "metadata_path": "deliverables/vertical-replay/1-laser-3-bells-which-one-rings/metadata.md",
-      "ready_at": "2026-12-29T18:09:48Z",
       "uploader": "Claude"
     },
     {
@@ -8469,6 +8439,37 @@
       "ready_at": "2026-12-29T13:04:27Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/sldEjPJ3aUg"
+    },
+    {
+      "id": "vertical-replay/1-laser-3-bells-which-one-rings",
+      "channel": "Vertical Replay",
+      "handle": "@VerticalReplayPuzzles",
+      "format": "Short",
+      "title": "1 Laser, 3 Bells. Which One RINGS?",
+      "description": "Trace the beam before the timer ends. Careful: one of the mirrors is not a mirror.\n\nOriginal animated puzzle. There is a second question at the end.\n\n#puzzle #brainteaser #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "laser puzzle",
+        "mirror puzzle",
+        "brain teaser",
+        "logic puzzle",
+        "cat",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "laser_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/1-laser-3-bells-which-one-rings-a60763a9.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/1-laser-3-bells-which-one-rings-thumbnail-b716f97b.jpg",
+      "duration_seconds": 33.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 15765350,
+      "sha256": "a60763a902cb7a6b16b5ca1fc0da346d1d70c117652aec07cb17518df039d57f",
+      "metadata_path": "deliverables/vertical-replay/1-laser-3-bells-which-one-rings/metadata.md",
+      "ready_at": "2026-12-29T18:09:48Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/Xx0X4pnYb5I"
     }
   ],
   "held": []
