@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T14:58:37Z",
+  "updated_at": "2026-12-30T14:58:42Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/the-giant-shadow",
@@ -188,35 +188,6 @@
       "sha256": "a0d2c642e4d106c8302cc7ad651d8d2a9b9f9f9d38bf55f6ea292399259d4946",
       "metadata_path": "deliverables/pocket-paws-cinema/whose-footprints-are-these/metadata.md",
       "ready_at": "2026-12-30T05:03:00Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "xqc-game-tape-fan-review/xqc-won-a-rook-then-got-checkmated",
-      "channel": "xQc Game Tape Fan Review",
-      "handle": "@xQcGameTapeFanReview",
-      "format": "Short",
-      "title": "xQc Won a Rook, Then Got Checkmated",
-      "description": "xQc finds a move that wins a whole rook. Seven moves later, his back row costs him the game. Can you find the winning move first?\n\nGame: xQcow1, rated 10-minute game on Chess.com, May 31, 2026.\nhttps://www.chess.com/game/live/169502350082\n\nFan commentary. Not affiliated with or endorsed by xQc or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #shorts",
-      "tags": [
-        "xqc",
-        "chess",
-        "chess puzzle",
-        "checkmate",
-        "chess tactics"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "cx13_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-won-a-rook-then-got-checkmated-1a7cbfcf.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-won-a-rook-then-got-checkmated-thumbnail-9c226989.jpg",
-      "duration_seconds": 35.5,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 5061267,
-      "sha256": "1a7cbfcf85974ffd3ef3c90127849fe67b4b6d8234e95ebb72662515bba1a452",
-      "metadata_path": "deliverables/xqc-game-tape-fan-review/xqc-won-a-rook-then-got-checkmated/metadata.md",
-      "ready_at": "2026-12-30T11:01:40Z",
       "uploader": "Claude"
     },
     {
@@ -8975,6 +8946,36 @@
       "ready_at": "2026-12-29T13:12:24Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/-gmVK1-egOM"
+    },
+    {
+      "id": "xqc-game-tape-fan-review/xqc-won-a-rook-then-got-checkmated",
+      "channel": "xQc Game Tape Fan Review",
+      "handle": "@xQcGameTapeFanReview",
+      "format": "Short",
+      "title": "xQc Won a Rook, Then Got Checkmated",
+      "description": "xQc finds a move that wins a whole rook. Seven moves later, his back row costs him the game. Can you find the winning move first?\n\nGame: xQcow1, rated 10-minute game on Chess.com, May 31, 2026.\nhttps://www.chess.com/game/live/169502350082\n\nFan commentary. Not affiliated with or endorsed by xQc or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #shorts",
+      "tags": [
+        "xqc",
+        "chess",
+        "chess puzzle",
+        "checkmate",
+        "chess tactics"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cx13_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-won-a-rook-then-got-checkmated-1a7cbfcf.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-won-a-rook-then-got-checkmated-thumbnail-9c226989.jpg",
+      "duration_seconds": 35.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 5061267,
+      "sha256": "1a7cbfcf85974ffd3ef3c90127849fe67b4b6d8234e95ebb72662515bba1a452",
+      "metadata_path": "deliverables/xqc-game-tape-fan-review/xqc-won-a-rook-then-got-checkmated/metadata.md",
+      "ready_at": "2026-12-30T11:01:40Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/Jya5preZheY"
     }
   ],
   "held": []
