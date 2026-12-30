@@ -317,6 +317,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Whose Muddy Footprints Are These? | Pocket Paws Cinema | Short | Claude | Claimed | | The prints keep getting bigger |
 | 4 Legal Moves. One Wins a Queen. xQc Missed It. | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
 | xQc Had 2 Queens and Still Lost. Find the Move He Missed. | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
+| One Quiet Move Wins a Bishop. xQc Missed It. | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
 
 ### Statuses
 
