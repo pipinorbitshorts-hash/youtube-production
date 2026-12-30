@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:24:03Z",
+  "updated_at": "2026-12-30T04:24:51Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/the-cat-changed-one-thing",
@@ -3564,7 +3564,7 @@
       "sha256": "31fb8f09adfc207ca12eac522f24af5944b7e992fb195e34cb5a2bb5493225f8",
       "metadata_path": "deliverables/stream-after-hours/1-second-left-how-ludwigs-stream-almost-ended/metadata.md",
       "ready_at": "2026-12-29T08:48:37Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "worth-a-watch/this-horror-movie-shows-you-the-monster-first",
@@ -4306,7 +4306,7 @@
       "sha256": "dda556b9fa4bd8de3dd330a7524e3ee9adbf0891a2088538151feb0991f4b154",
       "metadata_path": "deliverables/stream-after-hours/this-streamer-went-live-in-2021-and-never-hung-up/metadata.md",
       "ready_at": "2026-12-29T09:35:35Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "worth-a-watch/this-1926-train-crash-is-completely-real",
@@ -4490,7 +4490,7 @@
       "sha256": "ec3f48b4a79d5240c5cd7e63896679c75bb8203184d9bcd897ce4d8c29190b65",
       "metadata_path": "deliverables/stream-after-hours/the-clock-that-kept-breaking-twitch-every-subathon-record-explained/metadata.md",
       "ready_at": "2026-12-29T09:44:15Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "reef-riddles/hermit-crab-needs-a-bigger-shell",
@@ -4611,7 +4611,7 @@
       "sha256": "35b5366790fbd48194b47cf9e814793eb8bfd74997515b9e204e8b05370ea3ee",
       "metadata_path": "deliverables/stream-after-hours/a-million-people-shared-one-controller-heres-what-happened/metadata.md",
       "ready_at": "2026-12-29T13:10:05Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "worth-a-watch/a-court-ordered-this-movie-destroyed-you-can-still-watch-it",
@@ -4816,7 +4816,7 @@
       "sha256": "91f9d84b817c177c4ec6f64d318f1b1c513a625d299efa59360e884ceba9c25f",
       "metadata_path": "deliverables/stream-after-hours/7-7-million-people-watched-one-twitch-stream/metadata.md",
       "ready_at": "2026-12-29T13:16:04Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "bend-review/a-ball-rolls-out-what-comes-next",
@@ -4969,7 +4969,7 @@
       "sha256": "28227fb47823d07681bd4c2b53e743e23b24a00afe2e6af46bb77cb3093d8a03",
       "metadata_path": "deliverables/stream-after-hours/one-million-players-one-controller/metadata.md",
       "ready_at": "2026-12-29T13:32:32Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "odd-scene-studio/the-elevator-opens-into-yesterday",
@@ -5098,7 +5098,7 @@
       "sha256": "38c63a7087e35d879782a23c44c8f3e6d76cb019854d1d3ecdecde9fd855314d",
       "metadata_path": "deliverables/stream-after-hours/every-time-twitchs-live-viewer-record-broke-245-000-to-7-7-million/metadata.md",
       "ready_at": "2026-12-29T18:06:50Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "vertical-replay/1-laser-3-bells-which-one-rings",
@@ -5218,7 +5218,7 @@
       "sha256": "05583b7b913c743a2b5d205f4e5ed6155b1037a790e7d722fd350812c5c78218",
       "metadata_path": "deliverables/stream-after-hours/he-was-banned-from-his-own-tournament/metadata.md",
       "ready_at": "2026-12-29T18:13:43Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "stream-after-hours/one-phone-notification-did-more-than-a-las-vegas-arena",
@@ -5247,7 +5247,7 @@
       "sha256": "2e5c9d79b9fd852649514eca58dfcd8ca091cf41b2ed795a84d4bfaba53a1753",
       "metadata_path": "deliverables/stream-after-hours/one-phone-notification-did-more-than-a-las-vegas-arena/metadata.md",
       "ready_at": "2026-12-29T18:13:57Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "stream-after-hours/nobody-knows-who-really-won-this-twitch-record",
@@ -5276,7 +5276,7 @@
       "sha256": "1cc6d6deb68c9a0d73ff6c9203799d18d11b1c42ae84090d0c6e4732d6ac34b0",
       "metadata_path": "deliverables/stream-after-hours/nobody-knows-who-really-won-this-twitch-record/metadata.md",
       "ready_at": "2026-12-29T18:14:10Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "reef-riddles/which-arm-is-holding-the-treasure",
@@ -5340,7 +5340,7 @@
       "sha256": "4ff6a338e8a953b450bf92347da0d46d931d3f2c90edf231f147054fc3a1c167",
       "metadata_path": "deliverables/stream-after-hours/one-in-7-5-trillion/metadata.md",
       "ready_at": "2026-12-29T18:25:59Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "reef-riddles/one-thing-changes-every-time",
@@ -5649,7 +5649,7 @@
       "sha256": "64876d882f7bdb49ba2df3ae4b1ad55d9a669b4a22cf71e9f0c42cf3527fab07",
       "metadata_path": "deliverables/stream-after-hours/the-pixel-war/metadata.md",
       "ready_at": "2026-12-29T23:07:16Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "pip-in-orbit/pip-planet-kit",
