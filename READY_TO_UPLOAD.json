@@ -1,39 +1,7 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T14:59:12Z",
+  "updated_at": "2026-12-30T14:59:20Z",
   "ready": [
-    {
-      "id": "pocket-paws-cinema/the-giant-shadow",
-      "channel": "Pocket Paws Cinema",
-      "handle": "@PocketPawsCinema",
-      "format": "Short",
-      "title": "There Is a MONSTER On The Wall 😱 (Count The Shadows)",
-      "description": "There is a monster on the wall. Dog and cat go looking for it.\n\nCount the shadows at the end.\n\nOriginal 3D animation with original music and sound effects.\n\n#shadow #cat #dog #animation #shorts",
-      "tags": [
-        "shadow",
-        "monster",
-        "cat",
-        "dog",
-        "mystery",
-        "funny animals",
-        "3d animation",
-        "pocket paws"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "the-giant-shadow.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-giant-shadow-29af1664.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-giant-shadow-thumbnail-4a3ae1b9.jpg",
-      "duration_seconds": 35.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 11066919,
-      "sha256": "29af1664c642171c74212a5edc902b9028569f152b77231aa763efbca0cc855e",
-      "metadata_path": "deliverables/pocket-paws-cinema/the-giant-shadow/metadata.md",
-      "ready_at": "2026-12-30T05:02:33Z",
-      "uploader": "Claude"
-    },
     {
       "id": "pocket-paws-cinema/the-cat-wants-out",
       "channel": "Pocket Paws Cinema",
@@ -8981,6 +8949,39 @@
       "ready_at": "2026-12-29T09:44:40Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/xCTsHrHg8hM"
+    },
+    {
+      "id": "pocket-paws-cinema/the-giant-shadow",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "There Is a MONSTER On The Wall 😱 (Count The Shadows)",
+      "description": "There is a monster on the wall. Dog and cat go looking for it.\n\nCount the shadows at the end.\n\nOriginal 3D animation with original music and sound effects.\n\n#shadow #cat #dog #animation #shorts",
+      "tags": [
+        "shadow",
+        "monster",
+        "cat",
+        "dog",
+        "mystery",
+        "funny animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-giant-shadow.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-giant-shadow-29af1664.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-giant-shadow-thumbnail-4a3ae1b9.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11066919,
+      "sha256": "29af1664c642171c74212a5edc902b9028569f152b77231aa763efbca0cc855e",
+      "metadata_path": "deliverables/pocket-paws-cinema/the-giant-shadow/metadata.md",
+      "ready_at": "2026-12-30T05:02:33Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/DF31zeAQOio"
     }
   ],
   "held": []
