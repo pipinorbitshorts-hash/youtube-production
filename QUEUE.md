@@ -16,7 +16,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
-| The Bullseye You Must Avoid | Game Show Blueprint | Short | ChatGPT | Claimed | | Can you land exactly seven with two throws? [Reference](https://youtube.com/shorts/GYpKTp7UfVc) |
+| The Bullseye You Must Avoid | Game Show Blueprint | Short | Claude | Claimed | | Can you land exactly seven with two throws? [Reference](https://youtube.com/shorts/GYpKTp7UfVc) [Needs original capture and edit](research/2026-12-30/production-handoff.md) |
 | Rock Paper Scissors With One Missing Move | Game Show Blueprint | Short | ChatGPT | Claimed | | I used rock already. What can I still beat? [Reference](https://youtube.com/shorts/_D6ivajfg_Q) |
 | Keep Two Balloons Apart | Game Show Blueprint | Short | ChatGPT | Claimed | | They can hit the floor. They can’t touch each other. [Reference](https://youtube.com/shorts/U7YBu1tOtyI) |
 | One Kick Two Bottles | Game Show Blueprint | Short | ChatGPT | Claimed | | Which bottle should you aim away from? [Reference](https://youtube.com/shorts/F0oLjPs-gm8) |
@@ -26,7 +26,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Trophy Moves Between Teams | Game Show Blueprint | Short | ChatGPT | Claimed | | Does the last catch cancel three perfect passes? [Reference](https://youtube.com/shorts/VSaXawch_EQ) |
 | Stop the Clock Without Seeing It | Game Show Blueprint | Short | ChatGPT | Claimed | | Can a teammate clap exactly ten seconds? [Reference](https://youtube.com/shorts/zwEhrnmaXwg) |
 | Who Wins the Backwards Relay? | Game Show Blueprint | Short | ChatGPT | Claimed | | The baton has to finish where it started. [Reference](https://youtube.com/shorts/cKMwERVOBW4) |
-| The Checkpoint That Swaps Your Controls | Checkpoint Chaos | Short | ChatGPT | Claimed | | How do you turn left after the blue line? [Reference](https://youtube.com/shorts/YY_djevukKo) |
+| The Checkpoint That Swaps Your Controls | Checkpoint Chaos | Short | Claude | Claimed | | How do you turn left after the blue line? [Reference](https://youtube.com/shorts/YY_djevukKo) [Needs original capture and edit](research/2026-12-30/production-handoff.md) |
 | The Square That Cannot Fit Sideways | Checkpoint Chaos | Short | ChatGPT | Claimed | | Which corner needs to cross first? [Reference](https://youtube.com/shorts/DvfDyvvGf9g) |
 | Build a Bridge With Your Last Step | Checkpoint Chaos | Short | ChatGPT | Claimed | | Can you move the tile you’re standing on? [Reference](https://youtube.com/shorts/xg8B8l8s4Xo) |
 | The Wall Has One Moving Hole | Checkpoint Chaos | Short | ChatGPT | Claimed | | Which stripe lines up on the next beat? [Reference](https://youtube.com/shorts/a5_dkWoSDm8) |
@@ -36,7 +36,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Two Cars Share One Steering Wheel | Checkpoint Chaos | Short | ChatGPT | Claimed | | Can one turn save both cars? [Reference](https://youtube.com/shorts/Vl7eVTZzGjA) |
 | Every Room Costs One Second | Checkpoint Chaos | Short | ChatGPT | Claimed | | Why enter the room with no exit sign? [Reference](https://youtube.com/shorts/grIWJpe34es) |
 | The Stair That Only Exists Once | Checkpoint Chaos | Short | ChatGPT | Claimed | | Remember the missing step on the way back. [Reference](https://youtube.com/shorts/Ma7fowsW6HI) |
-| The Candy That Never Hits the Bowl | Reaction Room Shorts | Short | ChatGPT | Claimed | | Did you hear a landing before anything fell? [Reference](https://youtube.com/shorts/jJu-SnaDHiE) |
+| The Candy That Never Hits the Bowl | Reaction Room Shorts | Short | Claude | Claimed | | Did you hear a landing before anything fell? [Reference](https://youtube.com/shorts/jJu-SnaDHiE) [Needs original capture and edit](research/2026-12-30/production-handoff.md) |
 | The Robot Copies the Wrong Hand | Reaction Room Shorts | Short | ChatGPT | Claimed | | Which hand did it actually copy? [Reference](https://youtube.com/shorts/KS9IRD4fZ6s) |
 | Freeze Before the Splash | Reaction Room Shorts | Short | ChatGPT | Claimed | | Where will the first drop land? [Reference](https://youtube.com/shorts/eTxM_icSqOs) |
 | The Clap That Looks Late | Reaction Room Shorts | Short | ChatGPT | Claimed | | Which take matches the sound? [Reference](https://youtube.com/shorts/mljhS2Ob8z0) |
