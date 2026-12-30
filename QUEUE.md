@@ -363,7 +363,7 @@ Every channel stays listed, even with no video in progress.
 | Vertical Replay | `@VerticalReplayPuzzles` | Open, uploaded by Claude | To confirm |
 | Checkpoint Chaos | `@CheckpointChaosRuns` | Open, uploaded by Claude | To confirm |
 | Reef Riddles | `@ReefRiddlesShorts` | Open, uploaded by Claude | To confirm |
-| Orbit Repair Live | `@OrbitRepairLive` | Open | To confirm |
+| Orbit Repair Live | `@OrbitRepairLive` | Open, uploaded by Claude | To confirm |
 | Odd Scene Studio | `@OddSceneStudioShorts` | Open, uploaded by Claude | To confirm |
 | Pocket Paws Cinema | `@PocketPawsCinema` | Open, uploaded by Claude | To confirm |
 | Bend Review | `@BendReviewDashcam` | Open, uploaded by Claude | To confirm |
