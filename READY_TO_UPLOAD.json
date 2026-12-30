@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T10:56:27Z",
+  "updated_at": "2026-12-30T10:56:35Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -186,37 +186,6 @@
       "sha256": "106f9109fdb55090cb759c1bac4624569d8f3ce8c40560b3018052d266506f6c",
       "metadata_path": "deliverables/pocket-paws-cinema/the-cat-took-the-dogs-bed/metadata.md",
       "ready_at": "2026-12-30T05:02:48Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "snack-shift/donut-joined-the-wheel-race",
-      "channel": "Snack Shift",
-      "handle": "@SnackShiftShorts",
-      "format": "Short",
-      "title": "Donut Joined the Wheel Race 🍩🏁 #Shorts",
-      "description": "First one to STOP wins. That turns out to be the hard part.\n\nOriginal animation, characters, music and sound.",
-      "tags": [
-        "donut",
-        "race",
-        "wheels",
-        "cartoon",
-        "funny animation",
-        "snacks",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "donut-joined-the-wheel-race.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/donut-joined-the-wheel-race-c835b828.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/donut-joined-the-wheel-race-thumbnail-fe76cbad.jpg",
-      "duration_seconds": 35.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 9406357,
-      "sha256": "c835b82880223cfd069ec8ea33e758fd9b413a0abfe63d3ebd81a9d7e033798f",
-      "metadata_path": "deliverables/snack-shift/donut-joined-the-wheel-race/metadata.md",
-      "ready_at": "2026-12-29T13:21:05Z",
       "uploader": "Claude"
     },
     {
@@ -8900,6 +8869,38 @@
       "ready_at": "2026-12-29T13:04:56Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/8mRJ02M47tk"
+    },
+    {
+      "id": "snack-shift/donut-joined-the-wheel-race",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Donut Joined the Wheel Race 🍩🏁 #Shorts",
+      "description": "First one to STOP wins. That turns out to be the hard part.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "donut",
+        "race",
+        "wheels",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "donut-joined-the-wheel-race.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/donut-joined-the-wheel-race-c835b828.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/donut-joined-the-wheel-race-thumbnail-fe76cbad.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 9406357,
+      "sha256": "c835b82880223cfd069ec8ea33e758fd9b413a0abfe63d3ebd81a9d7e033798f",
+      "metadata_path": "deliverables/snack-shift/donut-joined-the-wheel-race/metadata.md",
+      "ready_at": "2026-12-29T13:21:05Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/5_cONEmyrJA"
     }
   ],
   "held": []
