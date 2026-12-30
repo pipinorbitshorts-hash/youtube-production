@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T02:36:41Z",
+  "updated_at": "2026-12-30T02:36:53Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -275,6 +275,37 @@
       "sha256": "3aacdbdbfef3cfa0f50de60a7baa1fb37ae4ced57e219b10bd915db232b995ce",
       "metadata_path": "deliverables/pocket-paws-cinema/penguin-skateboard-stairs/metadata.md",
       "ready_at": "2026-12-30T02:36:41Z",
+      "uploader": "ChatGPT"
+    },
+    {
+      "id": "snack-shift/one-noodle-bridge",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "STRONG or WEAK? Noodle Bridge Test 🍝 #Shorts",
+      "description": "One noodle. Fifteen noodles. One cooked noodle.\n\nStrong or weak? Make your guess before Fry steps on.\n\nOriginal 3D animation with original music and sound effects.\n\n#snacks #strongorweak #funny #animation #shorts",
+      "tags": [
+        "strong or weak",
+        "bridge test",
+        "noodles",
+        "snacks",
+        "funny animation",
+        "3d animation",
+        "snack shift"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "one-noodle-bridge.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/one-noodle-bridge-247674f0.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/one-noodle-bridge-thumbnail-3e8375ea.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 7714475,
+      "sha256": "247674f078f51038d1a694167370a41a948301ec4e6baeba5169cc1f73755be5",
+      "metadata_path": "deliverables/snack-shift/one-noodle-bridge/metadata.md",
+      "ready_at": "2026-12-30T02:36:53Z",
       "uploader": "ChatGPT"
     },
     {
