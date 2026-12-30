@@ -1,38 +1,7 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T10:57:32Z",
+  "updated_at": "2026-12-30T10:57:40Z",
   "ready": [
-    {
-      "id": "pocket-paws-cinema/red-light-green-light-animals",
-      "channel": "Pocket Paws Cinema",
-      "handle": "@PocketPawsCinema",
-      "format": "Short",
-      "title": "RED LIGHT, Green Light... But Watch The Box 📦🐧",
-      "description": "Red light means nobody moves. Dog, cat and bunny are all playing.\n\nKeep one eye on the cardboard box.\n\nOriginal 3D animation with original music and sound effects.\n\n#redlightgreenlight #funnyanimals #penguin #animation #shorts",
-      "tags": [
-        "red light green light",
-        "penguin",
-        "bunny",
-        "funny animals",
-        "cute animals",
-        "3d animation",
-        "pocket paws"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "red-light-green-light-animals.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/red-light-green-light-animals-457e4564.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/red-light-green-light-animals-thumbnail-66a423c0.jpg",
-      "duration_seconds": 35.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 10354081,
-      "sha256": "457e45646d3a067c2264002b85ca4c1ec3dca323c3f7b366e37940aecc2666ba",
-      "metadata_path": "deliverables/pocket-paws-cinema/red-light-green-light-animals/metadata.md",
-      "ready_at": "2026-12-30T03:57:12Z",
-      "uploader": "Claude"
-    },
     {
       "id": "pocket-paws-cinema/the-giant-shadow",
       "channel": "Pocket Paws Cinema",
@@ -8912,6 +8881,38 @@
       "ready_at": "2026-12-29T09:42:43Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/Hz2corDwXow"
+    },
+    {
+      "id": "pocket-paws-cinema/red-light-green-light-animals",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "RED LIGHT, Green Light... But Watch The Box 📦🐧",
+      "description": "Red light means nobody moves. Dog, cat and bunny are all playing.\n\nKeep one eye on the cardboard box.\n\nOriginal 3D animation with original music and sound effects.\n\n#redlightgreenlight #funnyanimals #penguin #animation #shorts",
+      "tags": [
+        "red light green light",
+        "penguin",
+        "bunny",
+        "funny animals",
+        "cute animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "red-light-green-light-animals.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/red-light-green-light-animals-457e4564.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/red-light-green-light-animals-thumbnail-66a423c0.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 10354081,
+      "sha256": "457e45646d3a067c2264002b85ca4c1ec3dca323c3f7b366e37940aecc2666ba",
+      "metadata_path": "deliverables/pocket-paws-cinema/red-light-green-light-animals/metadata.md",
+      "ready_at": "2026-12-30T03:57:12Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/bZqQbIJOrt4"
     }
   ],
   "held": []
