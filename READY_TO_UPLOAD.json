@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:41:54Z",
+  "updated_at": "2026-12-30T04:42:00Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -3199,36 +3199,6 @@
       "metadata_path": "deliverables/reaction-room-shorts/the-ball-rolls-uphill-magnets-or-camera/metadata.md",
       "ready_at": "2026-12-29T09:03:45Z",
       "uploader": "ChatGPT"
-    },
-    {
-      "id": "the-minute-brief/this-rocket-took-10-hours-to-go-4-miles",
-      "channel": "The Minute Brief",
-      "handle": "@TheMinuteBriefShorts",
-      "format": "Short",
-      "title": "This Rocket Took 10 Hours to Go 4 Miles",
-      "description": "The first big pieces of the Artemis III rocket reached the launch pad on December 28, 2026. It isn't a launch. It's a leak test. Facts as of December 28.\n\nSources:\nNASA: https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/\n\nOriginal illustrations, not to scale. Narration is a synthetic voice.\n#nasa #artemis #space",
-      "tags": [
-        "artemis",
-        "nasa",
-        "moon",
-        "rocket",
-        "space news"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "artemis_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/this-rocket-took-10-hours-to-go-4-miles-e6a780fa.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/this-rocket-took-10-hours-to-go-4-miles-thumbnail-7c355402.jpg",
-      "duration_seconds": 37.9,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 4733581,
-      "sha256": "e6a780fa137cdcf33d299cc7c2853ac58ecb1a4fd2396c0d23dda2b04a689f48",
-      "metadata_path": "deliverables/the-minute-brief/this-rocket-took-10-hours-to-go-4-miles/metadata.md",
-      "ready_at": "2026-12-29T09:04:06Z",
-      "note": "Facts as of Dec 28, 2026. Best uploaded before NASA finishes the tanking test.",
-      "uploader": "Claude"
     },
     {
       "id": "the-minute-brief/this-star-is-stealing-a-planets-air",
@@ -8008,6 +7978,37 @@
       "ready_at": "2026-12-29T09:22:57Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/9GyK_ugTrH8"
+    },
+    {
+      "id": "the-minute-brief/this-rocket-took-10-hours-to-go-4-miles",
+      "channel": "The Minute Brief",
+      "handle": "@TheMinuteBriefShorts",
+      "format": "Short",
+      "title": "This Rocket Took 10 Hours to Go 4 Miles",
+      "description": "The first big pieces of the Artemis III rocket reached the launch pad on December 28, 2026. It isn't a launch. It's a leak test. Facts as of December 28.\n\nSources:\nNASA: https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/\n\nOriginal illustrations, not to scale. Narration is a synthetic voice.\n#nasa #artemis #space",
+      "tags": [
+        "artemis",
+        "nasa",
+        "moon",
+        "rocket",
+        "space news"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "artemis_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/this-rocket-took-10-hours-to-go-4-miles-e6a780fa.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/this-rocket-took-10-hours-to-go-4-miles-thumbnail-7c355402.jpg",
+      "duration_seconds": 37.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 4733581,
+      "sha256": "e6a780fa137cdcf33d299cc7c2853ac58ecb1a4fd2396c0d23dda2b04a689f48",
+      "metadata_path": "deliverables/the-minute-brief/this-rocket-took-10-hours-to-go-4-miles/metadata.md",
+      "ready_at": "2026-12-29T09:04:06Z",
+      "note": "Facts as of Dec 28, 2026. Best uploaded before NASA finishes the tanking test.",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/GipOhxfddNg"
     }
   ],
   "held": []
