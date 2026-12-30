@@ -13,7 +13,7 @@ On its schedule (or with "auto": true) it uploads the next waiting video on ever
 channel marked "uploaded by Claude" that has a saved sign-in, one per channel. It
 skips titles already on the channel, and one channel's trouble never stops the rest.
 """
-import datetime, difflib, hashlib, json, os, re, subprocess, sys, urllib.error, urllib.parse, urllib.request
+import datetime, difflib, hashlib, json, os, re, subprocess, sys, urllib.error, urllib.parse, urllib.request, zoneinfo
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -24,6 +24,8 @@ MAX_PER_RUN = 5
 # Pip in Orbit has its own Google app. Every other channel shares one app.
 # Videos that must not go up before a date, because they are close to another one.
 NOT_BEFORE = {"pip-in-orbit/pip-planet-kit": "2027-01-04"}
+# Videos that are out of date after a day (Denver time).
+NOT_AFTER = {"the-minute-brief/how-a-bill-becomes-law-with-no-signature": "2026-12-31"}
 APP = ("YT_APP_ID", "YT_APP_SECRET")
 CHANNELS = {
     "@pipinorbiit": ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"),
@@ -179,7 +181,7 @@ def publish(auth, v):
 def pick(videos, titles, today):
     """The first waiting video that isn't on the channel yet, by exact or near-identical title."""
     for v in videos:
-        if today < NOT_BEFORE.get(v["id"], "") or not v.get("video_url"):
+        if not NOT_BEFORE.get(v["id"], "") <= today <= NOT_AFTER.get(v["id"], "9") or not v.get("video_url"):
             continue
         name = norm(v["title"])
         near = next((t for t in titles if t == name or difflib.SequenceMatcher(None, t, name).ratio() > 0.9), None)
@@ -191,7 +193,7 @@ def pick(videos, titles, today):
 
 def auto():
     ready = json.loads((ROOT / "READY_TO_UPLOAD.json").read_text())["ready"]
-    today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+    today = datetime.datetime.now(zoneinfo.ZoneInfo("America/Denver")).date().isoformat()
     failed = False
     for handle, names in CHANNELS.items():
         mine = [v for v in ready if v["handle"].lower() == handle
