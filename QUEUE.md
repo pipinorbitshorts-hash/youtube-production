@@ -292,7 +292,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Fortune Cookie Is Always Right 🥠🔮 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-fortune-cookie-is-always-right-708dbb25.mp4), [details](deliverables/snack-shift/the-fortune-cookie-is-always-right/metadata.md). Sound checked by levels and timing, not by ear |
 | The Sandcastle Already Had a King | Snack Shift | Short | Claude | Idea | | Released, nothing made yet. |
 | The Snowball Picked Up Everyone | Snack Shift | Short | Claude | Idea | | Released. Animation drafted, not rendered. |
-| Two Forks Balancing on One Toothpick | Kitchen Physics | Short | Claude | In production | | Animated, not rendered. Paused to save credits. |
+| Two Forks Balancing on One Toothpick | Kitchen Physics | Short | Claude | In production | | Paused to save usage. Animated, not fully rendered. Source: deliverables/shared-engine/realistic-bridge |
 | Pull the Tablecloth: Slow or Fast? | Kitchen Physics | Short | Claude | In production | | Animated, not rendered. Paused to save credits. |
 | They're Replacing the Microwave! | Snack Shift | Long, 15+ min | Open | Idea | | Paused. Outline: deliverables/snack-shift/long-video-engine/next-story.md |
 | Checkmate in One, and xQc Missed It | xQc Game Tape Fan Review | Short | Claude | Live | https://www.youtube.com/shorts/ZjUoKptwqw8 | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/checkmate-in-one-and-xqc-missed-it-bd04a148.mp4), [details](deliverables/xqc-game-tape-fan-review/checkmate-in-one-and-xqc-missed-it/metadata.md) |
