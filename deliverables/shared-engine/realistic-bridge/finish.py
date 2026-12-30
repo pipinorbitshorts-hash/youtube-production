@@ -20,9 +20,7 @@ d=A['dur'];M.s(filt(noise(d),80,420)*.5,0,.03)
 for v in A.get('vo',[]):
     a,sr=sf.read(f"vo/{v[1]}.wav");M.put(M.vo,resample_poly(a,2,1)/abs(a).max(),v[0],.62)
 M.out(n,f'out/{n}_video.mp4',f'out/{n}_final.mp4')
-br=int(6.6e6*8/d/1000-165);os.makedirs(f'out/p_{n}',exist_ok=True);b=['ffmpeg','-y','-v','error','-i',f'out/{n}_final.mp4']
-x=['-c:v','libx264','-preset','slow','-tune','animation','-b:v',f'{min(br,5000)}k','-passlogfile',f'out/p_{n}/l']
-sp.run(b+['-an']+x+['-pass','1','-f','null','-'],check=True);os.makedirs('done',exist_ok=True)
-sp.run(b+x+['-maxrate','7000k','-bufsize','9000k','-pass','2','-pix_fmt','yuv420p','-af','alimiter=limit=0.75:level=0:attack=2:release=60','-ar','48000','-c:a','aac','-b:a','160k','-movflags','+faststart',f'done/{slug}.mp4'],check=True)
+os.makedirs('done',exist_ok=True)
+sp.run(['ffmpeg','-y','-v','error','-i',f'out/{n}_final.mp4','-c:v','libx264','-preset','slow','-crf','19','-maxrate','7000k','-bufsize','12000k','-pix_fmt','yuv420p','-af','alimiter=limit=0.62:level=false:attack=2:release=60','-ar','48000','-c:a','aac','-b:a','192k','-movflags','+faststart',f'done/{slug}.mp4'],check=True)
 sp.run(['ffmpeg','-y','-v','error','-ss',av[3] if len(av)>3 else '1','-i',f'out/{n}_final.mp4','-frames:v','1','-q:v','2',f'done/{slug}-thumbnail.jpg'],check=True)
 print(sp.run(f"ffmpeg -v error -i done/{slug}.mp4 -f null - && echo decodes; ffprobe -v error -show_entries stream=codec_name,width,height,duration -of csv=p=0 done/{slug}.mp4; ffmpeg -nostats -hide_banner -i done/{slug}.mp4 -af ebur128=peak=true:framelog=quiet,silencedetect=n=-50dB:d=0.7 -f null - 2>&1 | grep -E ' I:|Peak:|silence_'; ls -l done/{slug}.mp4; cd done; sha256sum {slug}*; cd ..; ffmpeg -y -v error -i done/{slug}.mp4 -vf fps=1.5,scale=180:-1,tile=12x5 -frames:v 1 out/{n}_c.jpg",shell=True,capture_output=True,text=True).stdout)

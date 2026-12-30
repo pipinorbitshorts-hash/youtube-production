@@ -10,3 +10,7 @@ Animate and preview a scene in three.js (seconds per look), then render the same
 
 Setup: `pip install bpy scipy numpy pillow soundfile kokoro-onnx`, and `npm i` with `../package.json`. Never name a script `cycles.py`: it breaks Blender's renderer.
 Works best for objects. Cartoon characters keep their shapes, only the materials and light change.
+
+## Paused work (2026-12-30)
+
+Fully animated with sound cues and descriptions, not fully rendered: `egg`, `forks`, `cut`, `cloth`, `globe`, and `bolt/` (run `python3 bolt.py --out f_bolt --resume`, then `python3 bolt_post.py`). To finish one: narration (`tts_egg.py`, `tts_kp3.py` for forks and cloth, `tts_cut.py`, `tts_globe.py`), `export.mjs`, `bridge.py`, then `bash ship.sh <scene> <slug> <thumbnail second>`. `ship.sh` also runs `split.py` for `cut`.

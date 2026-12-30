@@ -11,4 +11,4 @@ ALPHA=set()
 hand=glove
 def setup(s,light,world):
     studio(s,light,world); sidewall('#6f9c8b')
-def frame(s,cam,t): dof(cam,(0,-.8,2.35),4)
+def frame(s,cam,t): dof(cam,(0,-.85,2.35),.35)

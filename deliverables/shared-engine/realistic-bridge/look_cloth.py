@@ -12,4 +12,4 @@ MATS=dict(tiles=tiles(1,.85),counter=simple('#8a7a66',.7),table=wood(('#5d3a20',
 ALPHA=set()
 hand=glove
 def setup(s,light,world): studio(s,light,world,key=2100)
-def frame(s,cam,t): dof(cam,(0,-.3,.3),5)
+def frame(s,cam,t): dof(cam,(0,-.5,.3),.5)
