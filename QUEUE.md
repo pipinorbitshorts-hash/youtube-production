@@ -347,6 +347,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | This Fish Hunts With a Water Gun | Reef Riddles | Short | ChatGPT | Claimed | | Archerfish insect hunting; original realistic reconstruction. Preview before upload. |
 | He Beat Tetris by Crashing It | Stream After Hours | Short | ChatGPT | Claimed | | Blue Scuti and level 157. Script draft only. |
 | Closest to the Edge Wins. Who Goes Too Far? | Game Show Blueprint | Short | ChatGPT | Claimed | | Tabletop puck challenge. Script draft only. |
+| He Let a Two-Ton Wall Fall on Him | Worth a Watch | Short | Claude | Claimed | | |
 
 ### Statuses
 
