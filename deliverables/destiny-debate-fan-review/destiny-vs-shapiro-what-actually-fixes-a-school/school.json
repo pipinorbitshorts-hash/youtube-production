@@ -1,0 +1,9 @@
+{"focus":{"destiny":[0.5,0.18],"shapiro":[0.5,0.3]},"credit":{"destiny":"Photo: Lex Fridman, CC BY-SA 2.0","shapiro":"Photo: Gage Skidmore, CC BY-SA 4.0"},"segs":[
+{"t":"s1","photos":["destiny","shapiro"],"head":"DOES AC MAKE\nKIDS SMARTER?"},
+{"t":"s2","photos":["destiny","shapiro"],"big":"SCHOOLS","sub":"how do you fix them?","bs":220,"by":960},
+{"t":"s3","photos":["shapiro"],"head":"SHAPIRO:\nIT STARTS AT HOME"},
+{"t":"s4","photos":["destiny"],"head":"DESTINY:\nPARTLY YES"},
+{"t":"s4:quote","photos":["destiny"],"head":"DESTINY:\nPARTLY YES","card":"“I don't think any amount\nof changes in the schools\nwill create two parent\nhouseholds.”","cy":1100},
+{"t":"s5","photos":["destiny"],"dim":0.45,"head":"SO FIX WHAT\nSCHOOLS CAN","col":"#ffd23f","items":[{"t":"s5:air","text":"AIR CONDITIONING"},{"t":"s5:meals","text":"SCHOOL MEALS"}],"iy":760},
+{"t":"s6","photos":["shapiro"],"head":"SHAPIRO:\nSMALL EFFECT"},
+{"t":"s7","photos":["destiny","shapiro"],"dim":0.45,"head":"WHO'S RIGHT?","items":[{"t":"s7:Fix","text":"FIX THE SCHOOL"},{"t":"s7:before","text":"FIX HOME FIRST"}],"iy":860}]}

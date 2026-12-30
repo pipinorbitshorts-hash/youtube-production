@@ -410,7 +410,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | One Cookie Refused to Get Up | Snack Shift | Short | Claude | Claimed | | |
 | Pip Tied Balloons to the Rocket | Pip in Orbit | Short | Claude | Claimed | | |
 | This Is What Fire Does in Space 🔥 | Kitchen Physics | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/this-is-what-fire-does-in-space-7ca9fbfe.mp4), [details](deliverables/kitchen-physics/this-is-what-fire-does-in-space/metadata.md) |
-| Does Air Conditioning Make Kids Smarter? | Destiny Debate Fan Review | Short | Claude | Claimed | | |
+| Destiny vs Shapiro: What Actually Fixes a School? | Destiny Debate Fan Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/destiny-debate-fan-review/destiny-vs-shapiro-what-actually-fixes-a-school-3d6330ca.mp4), [details](deliverables/destiny-debate-fan-review/destiny-vs-shapiro-what-actually-fixes-a-school/metadata.md) |
 | Hasan's $2.7 Million House | The Context Cut | Short | Claude | Claimed | | |
 
 ### Statuses
