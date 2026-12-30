@@ -1,0 +1,54 @@
+{
+ "voice": 6,
+ "speed": 1.1,
+ "tail": 1.0,
+ "lines": [
+  {
+   "id": "x1",
+   "text": "Five pieces left. One move saves this game, and xQc has 30 seconds.",
+   "gap": 0.3,
+   "say": "Five pieces left. One move saves this game, and X Q C has 30 seconds."
+  },
+  {
+   "id": "x2",
+   "text": "He's White. Black has one pawn, and it only needs three more steps.",
+   "gap": 0.25
+  },
+  {
+   "id": "x3",
+   "text": "What do you play?",
+   "gap": 3.1
+  },
+  {
+   "id": "x4",
+   "text": "xQc lined his rook up with the pawn. It looks clever.",
+   "gap": 0.45,
+   "say": "X Q C lined his rook up with the pawn. It looks clever."
+  },
+  {
+   "id": "x5",
+   "text": "But Black checks, the king gets pushed around, and the pawn just keeps walking. New queen. He's lost.",
+   "gap": 0.6
+  },
+  {
+   "id": "x6",
+   "text": "Rewind. The move was with the king. One step, to e2.",
+   "gap": 0.45
+  },
+  {
+   "id": "x7",
+   "text": "If Black checks now, the king drops to f1. That's the exact square the pawn needs.",
+   "gap": 0.5
+  },
+  {
+   "id": "x8",
+   "text": "The computer calls that a draw. Every other move loses.",
+   "gap": 0.35
+  },
+  {
+   "id": "x9",
+   "text": "King first. Then the rook.",
+   "gap": 0.2
+  }
+ ]
+}

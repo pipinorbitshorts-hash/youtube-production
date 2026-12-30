@@ -1,0 +1,214 @@
+{
+ "date": "April 13, 2026",
+ "cd": "x3$+.05",
+ "segs": [
+  {
+   "t": 0,
+   "fen": "8/8/8/R7/5pk1/7r/3K4/8 w - - 4 61",
+   "moves": [
+    [
+     "x4:lined",
+     "a5a4"
+    ],
+    [
+     "x5:Black+0.10",
+     "h3h2"
+    ],
+    [
+     "x5:Black+0.52",
+     "d2e1"
+    ],
+    [
+     "x5:Black+0.94",
+     "g4g3"
+    ],
+    [
+     "x5:Black+1.36",
+     "e1f1"
+    ],
+    [
+     "x5:Black+1.78",
+     "h2h1"
+    ],
+    [
+     "x5:Black+2.20",
+     "f1e2"
+    ],
+    [
+     "x5:Black+2.62",
+     "f4f3"
+    ],
+    [
+     "x5:Black+3.04",
+     "e2e3"
+    ],
+    [
+     "x5:Black+3.46",
+     "f3f2"
+    ],
+    [
+     "x5:Black+3.88",
+     "a4a2"
+    ],
+    [
+     "x5:Black+4.30",
+     "f2f1q"
+    ]
+   ]
+  },
+  {
+   "t": "x6",
+   "rewind": 1,
+   "fen": "8/8/8/R7/5pk1/7r/3K4/8 w - - 4 61",
+   "moves": [
+    [
+     "x6:step",
+     "d2e2"
+    ],
+    [
+     "x7:checks",
+     "h3h2"
+    ],
+    [
+     "x7:drops",
+     "e2f1"
+    ]
+   ]
+  }
+ ],
+ "marks": [
+  [
+   "x1:five",
+   "x1:one",
+   "a5",
+   "y"
+  ],
+  [
+   "x1:five+.12",
+   "x1:one",
+   "d2",
+   "y"
+  ],
+  [
+   "x1:five+.24",
+   "x1:one",
+   "f4",
+   "y"
+  ],
+  [
+   "x1:five+.36",
+   "x1:one",
+   "g4",
+   "y"
+  ],
+  [
+   "x1:five+.48",
+   "x1:one",
+   "h3",
+   "y"
+  ],
+  [
+   "x2:pawn",
+   "x3",
+   "f4",
+   "r"
+  ],
+  [
+   "x7:exact",
+   "x8",
+   "f1",
+   "g"
+  ],
+  [
+   "x5$-.6",
+   "x6",
+   "f1",
+   "r"
+  ]
+ ],
+ "arrows": [
+  [
+   "x2:three-.2",
+   "x3",
+   "f4",
+   "f1",
+   "r"
+  ],
+  [
+   "x4:pawn-.4",
+   "x5",
+   "a4",
+   "f4",
+   "p"
+  ],
+  [
+   "x7:pawn-.4",
+   "x8",
+   "f4",
+   "f1",
+   "r"
+  ]
+ ],
+ "heads": [
+  [
+   0,
+   "5 PIECES LEFT",
+   "w"
+  ],
+  [
+   "x1:one-.1",
+   "1 MOVE SAVES IT",
+   "y"
+  ],
+  [
+   "x2",
+   "WHITE TO MOVE",
+   "w"
+  ],
+  [
+   "x3",
+   "WHAT DO YOU PLAY?",
+   "y"
+  ],
+  [
+   "x4",
+   "WHAT xQc PLAYED",
+   "p"
+  ],
+  [
+   "x6",
+   "THE ANSWER",
+   "g"
+  ],
+  [
+   "x9",
+   "KING FIRST",
+   "y"
+  ]
+ ],
+ "stamps": [
+  [
+   "x5:lost-.2",
+   "x6",
+   "LOST",
+   560,
+   "r"
+  ],
+  [
+   "x8:draw-.1",
+   "x9",
+   "DRAW",
+   560,
+   "g"
+  ]
+ ],
+ "flash": [
+  [
+   "x6:step+.2",
+   "g"
+  ]
+ ],
+ "win": [
+  "x8:draw"
+ ]
+}

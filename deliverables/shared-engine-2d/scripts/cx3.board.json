@@ -1,0 +1,161 @@
+{
+ "date": "May 18, 2026",
+ "cd": "x3$+.05",
+ "segs": [
+  {
+   "t": 0,
+   "fen": "r3kb1r/pbpp1pp1/1pn2q1p/8/4P3/2NQ1N2/PPP2PPP/2KR1B1R w kq - 2 10",
+   "moves": [
+    [
+     "x5:takes-.1",
+     "d3d7"
+    ]
+   ]
+  }
+ ],
+ "marks": [
+  [
+   "x1:checkmate",
+   "x2",
+   "e8",
+   "r"
+  ],
+  [
+   "x2:king",
+   "x3",
+   "e8",
+   "y"
+  ],
+  [
+   "x4:weak",
+   "x5",
+   "d7",
+   "y"
+  ],
+  [
+   "x5:check",
+   "x6",
+   "e8",
+   "r"
+  ],
+  [
+   "x6:king",
+   "x7",
+   "d7",
+   "r"
+  ],
+  [
+   "x7:bishop",
+   "x8",
+   "f8",
+   "y"
+  ],
+  [
+   "x7:pawn",
+   "x8",
+   "f7",
+   "y"
+  ],
+  [
+   "x7:queen",
+   "x8",
+   "d8",
+   "r"
+  ],
+  [
+   "x7:queen",
+   "x8",
+   "e7",
+   "r"
+  ],
+  [
+   "x8",
+   "x9$+2",
+   "e8",
+   "r"
+  ]
+ ],
+ "arrows": [
+  [
+   "x6:rook-.2",
+   "x7",
+   "d1",
+   "d7",
+   "g"
+  ],
+  [
+   "x7:queen",
+   "x8",
+   "d7",
+   "d8",
+   "r"
+  ],
+  [
+   "x7:queen",
+   "x8",
+   "d7",
+   "e7",
+   "r"
+  ]
+ ],
+ "heads": [
+  [
+   0,
+   "xQc: 18 SECONDS",
+   "w"
+  ],
+  [
+   "x1:can",
+   "CAN YOU BEAT HIM?",
+   "y"
+  ],
+  [
+   "x2",
+   "WHITE TO MOVE",
+   "w"
+  ],
+  [
+   "x3",
+   "MATE IN ONE",
+   "y"
+  ],
+  [
+   "x4",
+   "THE WEAK SQUARE",
+   "w"
+  ],
+  [
+   "x5",
+   "QUEEN TAKES D7",
+   "g"
+  ],
+  [
+   "x9",
+   "DID YOU BEAT IT?",
+   "y"
+  ]
+ ],
+ "stamps": [
+  [
+   "x8",
+   "x9",
+   "CHECKMATE",
+   830,
+   "g"
+  ]
+ ],
+ "flash": [
+  [
+   "x5:takes+.1",
+   "g"
+  ]
+ ],
+ "win": [
+  "x8"
+ ],
+ "tempo": [
+  104,
+  128,
+  116
+ ]
+}

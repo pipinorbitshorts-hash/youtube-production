@@ -279,10 +279,27 @@ def vsh(song,evs):
 def banned():vsh((108,P1,pb),[('n1',"wasn't",'stamp'),('n2','banned','stamp'),('n4','92000','count'),('n5','200000','count'),('n6','lifted','creak'),('n6','blocked','buzz'),('n7','382000','win')])
 def arena():vsh((116,P2,pc),[('r1','phone','pop'),('r2','nothing','fall'),('r3','Champagne','stamp'),('r4','poster','stamp'),('r5','628000','win'),('r6','667000','count'),('r7','up','fall'),('r8','surprise','bell')])
 def checks():vsh((100,P3,pc),[('k2','388000','count'),('k3','other','stamp'),('k5','never','buzz'),('k6','exact','pop'),('k8','Ninja','win'),('k8','Doc','bell')])
+def cref(r):
+    import re
+    if not isinstance(r,str):return r
+    i,e,w,o=re.match(r'^(\w+?)(\$)?(?::([^+-]+))?([+-][\d.]+)?$',r).groups()
+    return (at(i,w) if w else t1(i) if e else t0(i))+float(o or 0)
+def chessmix(n):
+    C=json.load(open(f'scripts/{n}.board.json'));cd=cref(C['cd']);r=[g for g in C['segs'] if g.get('rewind')];rt=cref(r[0]['t']) if r else cd+3
+    a,b,q=C.get('tempo',[96,124,110]);M.song(a,P1,0,cd,pc,g=.8,hatg=.06);M.song(b,P1,cd+3,rt,pa,g=.75,hatg=.06);M.song(q,P2,rt+.4,D,pb,g=.8,hatg=.07);S(thud(),0,.5)
+    for i in range(3):S(bell(660,.4),cd+i,.3)
+    S(bell(990,.6),cd+2.98,.25)
+    for g in C['segs']:
+        if g.get('rewind'):rewind(cref(g['t']))
+        for m in g.get('moves',[]):t=cref(m[0]);S(thud(.12,260),t+.2,.7);S(click(),t+.2,.55)
+    for m in C.get('stamps',[]):stampfx(cref(m[0]),.8)
+    for m in C.get('arrows',[]):S(whoosh(.35),cref(m[0])-.05,.3)
+    for m in C.get('win',[]):[S(bell(f,1.1),cref(m)+i*.07,.26) for i,f in enumerate((784,988,1175,1568))]
 def recch(n):
     global SONG;o=SONG;SONG=o[7:]+o[:7]
     try:subch(n,EVR)
     finally:SONG=o
+for _n in range(1,7):globals()[f'cx{_n}']=lambda _n=_n:chessmix(f'cx{_n}')
 for _n in range(1,13):globals()[f'sub{_n:02d}']=lambda _n=_n:subch(_n)
 if __name__=='__main__':
     for n in sys.argv[1:]:start(n);globals()[n]();M.out(n,f'out/{n}_video.mp4',f'out/{n}_final.mp4',duck=.5,mg=.5);print(n,'mixed')

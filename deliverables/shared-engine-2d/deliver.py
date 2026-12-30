@@ -19,9 +19,13 @@ for k in sys.argv[1:]:
         for f in ['subscript.py','longmix.py','longjoin.py','longqc.py','shrink.py']+glob.glob('src2d/sub*.js')+glob.glob('scripts/sub*.json'):shutil.copy(f,d)
     if k in('banned','arena','checks'):
         for f in('src2d/vkit.js','src2d/subkit.js'):shutil.copy(f,d)
+    if k[:2]=='cx':
+        for f in('src2d/chesskit.js',f'scripts/{k}.board.json','cxcheck.py'):shutil.copy(f,d)
+        n_pos=['--position',str({'cx2':7,'cx3':10,'cx4':13,'cx5':16,'cx6':19}[k])] if k!='cx1' else []
+    else:n_pos=[]
     if k=='record':
         import glob
         for f in ['recscript.py','longmix.py','longjoin.py','longqc.py','shrink.py','src2d/subkit.js']+glob.glob('src2d/rec*.js')+glob.glob('scripts/rec*.json'):shutil.copy(f,d)
     open(f'pkg/{k}.txt','w').write(m['desc'])
     n=['--notes',m['qnote']] if m.get('qnote') else ([])
-    r=sp.run(['python3','/home/user/youtube-production/tools/video_queue.py','ready',m['queue'],'--channel',m['channel'],'--mp4',f'out/{k}_final.mp4','--thumbnail',f'out/{k}_thumb.jpg','--description-file',f'pkg/{k}.txt','--tags',m['tags'],'--final-title',m['title'],'--source',d,'--watched',*n],capture_output=True,text=True);print(k,r.returncode,(r.stdout+r.stderr).strip()[-300:])
+    r=sp.run(['python3','/home/user/youtube-production/tools/video_queue.py','ready',m['queue'],'--channel',m['channel'],'--mp4',f'out/{k}_final.mp4','--thumbnail',f'out/{k}_thumb.jpg','--description-file',f'pkg/{k}.txt','--tags',m['tags'],'--final-title',m['title'],'--source',d,'--watched',*n_pos,*n],capture_output=True,text=True);print(k,r.returncode,(r.stdout+r.stderr).strip()[-300:])

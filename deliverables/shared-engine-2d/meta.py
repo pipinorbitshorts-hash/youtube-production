@@ -274,3 +274,18 @@ Source:
 Kotaku: https://kotaku.com/two-of-twitchs-biggest-streamers-are-fighting-over-a-vi-1822851806
 
 """+FAN.format("Tyler1, Dr Disrespect or Twitch")+"\n#tyler1 #drdisrespect #twitch","tyler1,dr disrespect,twitch,twitch record,streamer",["Kotaku, February 2018: over 388,000 per Twitch; tracker figures 365,123 and 379,678; checks every ten minutes; the arm wrestling argument","Engadget, March 15, 2018: Ninja and Drake, 628,000"],"The wave chart is an illustration, not real viewer data.")
+
+_X=[("cx1","Checkmate in One, and xQc Missed It","Black to move, and there's a checkmate in one. xQc thought for 23 seconds and played a different check. Can you find it before the timer runs out?","168189837674","May 3, 2026","r5k1/ppp5/2np3p/3q1r2/5bNK/8/PP6/4RR2 b - - 3 30","Answer: 30... Rh5#. Played: 30... Bg5+ 31. Kh5 Qf7#. Clock 5:07.9 to 4:44.7."),
+("cx2","3 Legal Moves. 2 Lose a Rook. Which One Did xQc Play?","xQc is in check, and the same knight attacks his rook. He has three legal moves, and two of them lose the rook for nothing. Where does the king go?","168664973432","May 13, 2026","8/3r1ppk/R6p/1p6/p5P1/2P2n1P/P4P2/4R1K1 w - - 1 29","Played: 29. Kf1 Nxe1 30. Kxe1. Engine, depth 20: Kf1 -0.3, Kh1 -4.2, Kg2 -6.6. xQc lost the game later."),
+("cx3","xQc Found This Checkmate in 18 Seconds. Beat Him.","White to move, and it's checkmate in one on move ten. xQc's clock shows he took 18 seconds. Can you beat him?","168888246668","May 18, 2026","r3kb1r/pbpp1pp1/1pn2q1p/8/4P3/2NQ1N2/PPP2PPP/2KR1B1R w kq - 2 10","Played: 10. Qxd7#. Clock 9:07.4 to 8:49.2."),
+("cx4","Every Move Loses Except One. Then His Opponent Left.","xQc is a whole rook down with White's queen next to his king. One move saves him. After he played it, his opponent abandoned the game.","166169314928","March 19, 2026","3q1rk1/8/5p1Q/6p1/1P6/1p5P/1P1pRPP1/R5K1 b - - 0 30","Played: 30... d1=Q+, and the game record ends there (won, game abandoned). Line shown: 31. Rxd1 Qxd1+ 32. Kh2 Qxe2, drawn by perpetual check (0.00, depth 24). Next best move: -4.7."),
+("cx5","5 Pieces Left. Only One Move Saves xQc.","Five pieces on the board, 30 seconds on xQc's clock, and only one move that holds the game. What do you play?","167263185342","April 13, 2026","8/8/8/R7/5pk1/7r/3K4/8 w - - 4 61","Answer: 61. Ke2 (-0.3, depth 24); every other move is about -4.8. Played: 61. Ra4 Rh2+ 62. Ke1 Kg3 63. Kf1 Rh1+ 64. Ke2 f3+ 65. Ke3 f2 66. Ra2 f1=Q. xQc lost on time soon after."),
+("cx6","Checkmate in 3. xQc Took a Pawn Instead.","White to move and force checkmate in three. The first move isn't a check and isn't a capture. Can you find it?","167276792288","April 13, 2026","8/p7/Q3p3/N2k4/8/1P1K4/P7/8 w - - 1 45","Answer: 45. Nc4 Kc5 46. Qd6+ Kb5 47. a4#. Played: 45. Qxa7, with checkmate on move 54.")]
+for _k,_t,_d,_g,_dt,_f,_n in _X:
+    v(_k,_t,"xQc Game Tape Fan Review","@xQcGameTapeFanReview",_t,"""
+"""+_d+"""
+
+Game: xQcow1, rated 10-minute game on Chess.com, """+_dt+""".
+https://www.chess.com/game/live/"""+_g+"""
+
+"""+FAN.format("xQc or Chess.com")+"\n#chess #xqc #shorts","xqc,chess,chess puzzle,checkmate,chess tactics",["Game record: https://www.chess.com/game/live/"+_g+", read from the public dataset github.com/Jamie1377/chess-positional-complexity","xQcow1 is the account Chess.com's xQc page links to: https://www.chess.com/players/xqc","Position (FEN): "+_f,"Checked with Stockfish 19 lite. "+_n],"The opponent is a private player, so the video doesn't name them.")

@@ -20,3 +20,6 @@ Each scene's own files are in its `deliverables/<channel>/<video>/` folder. Voic
 ## Second long video (rec01 to rec12)
 
 `PRE=rec` switches rl.sh, longmix.py, shrink.py and longjoin.py from the subathon chapters to the viewer-record chapters. `recscript.py` writes the scripts, `src2d/recmap.js` holds one drawing per spoken line, and `chkr.py` lists any cue word that isn't in the narration.
+
+## Chess Shorts
+`src2d/chesskit.js` draws a chess puzzle Short from `scripts/cxN.board.json` (positions, moves, marks, headings, timed to spoken words); `src2d/cxN.js` is one line. `chess_mine.py` finds candidate positions in the public game dataset and `chess_verify.py` checks them with Stockfish. After `vo.py`, run `cxcheck.py cxN`: it fails on an illegal move. Don't mark the answer square before the countdown ends.
