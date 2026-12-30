@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:09:26Z",
+  "updated_at": "2026-12-30T04:17:53Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -32,37 +32,6 @@
       "upload_before": "2027-01-01",
       "note": "Time sensitive: upload before January 1, 2027. After that the wording is out of date.",
       "uploader": "ChatGPT"
-    },
-    {
-      "id": "pocket-paws-cinema/the-biscuit-is-a-trap",
-      "channel": "Pocket Paws Cinema",
-      "handle": "@PocketPawsCinema",
-      "format": "Short",
-      "title": "Do NOT Take The Biscuit 🍪🐶 (It's A Trap)",
-      "description": "One biscuit. One box on a stick. Everyone knows it is a trap.\n\nSo where do they all go? Wait for the bear.\n\nOriginal 3D animation with original music and sound effects.\n\n#dog #cat #funnyanimals #animation #shorts",
-      "tags": [
-        "dog",
-        "cat",
-        "trap",
-        "funny animals",
-        "cute animals",
-        "3d animation",
-        "pocket paws"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "the-biscuit-is-a-trap.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-biscuit-is-a-trap-9757457f.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-biscuit-is-a-trap-thumbnail-c390330e.jpg",
-      "duration_seconds": 34.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 8787786,
-      "sha256": "9757457ff11d59952714b57040f2dfe6a27d4be9b010b6b55d5b3ffbd3597226",
-      "metadata_path": "deliverables/pocket-paws-cinema/the-biscuit-is-a-trap/metadata.md",
-      "ready_at": "2026-12-30T03:52:19Z",
-      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/the-cat-changed-one-thing",
@@ -7981,6 +7950,38 @@
       "ready_at": "2026-12-29T18:07:21Z",
       "uploader": "Claude",
       "live_url": "https://youtube.com/shorts/MXIIBI6gGFc"
+    },
+    {
+      "id": "pocket-paws-cinema/the-biscuit-is-a-trap",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "Do NOT Take The Biscuit 🍪🐶 (It's A Trap)",
+      "description": "One biscuit. One box on a stick. Everyone knows it is a trap.\n\nSo where do they all go? Wait for the bear.\n\nOriginal 3D animation with original music and sound effects.\n\n#dog #cat #funnyanimals #animation #shorts",
+      "tags": [
+        "dog",
+        "cat",
+        "trap",
+        "funny animals",
+        "cute animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-biscuit-is-a-trap.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-biscuit-is-a-trap-9757457f.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-biscuit-is-a-trap-thumbnail-c390330e.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 8787786,
+      "sha256": "9757457ff11d59952714b57040f2dfe6a27d4be9b010b6b55d5b3ffbd3597226",
+      "metadata_path": "deliverables/pocket-paws-cinema/the-biscuit-is-a-trap/metadata.md",
+      "ready_at": "2026-12-30T03:52:19Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/WCmI3n9gmwM"
     }
   ],
   "held": []
