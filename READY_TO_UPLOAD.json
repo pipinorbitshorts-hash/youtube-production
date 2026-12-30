@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:02:36Z",
+  "updated_at": "2026-12-30T05:02:39Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/something-under-the-rug",
@@ -125,35 +125,6 @@
       "sha256": "41235bfb25f255cbcbb16ca386f1ea88bec74d9589a5f86e3647dcbd2963d67d",
       "metadata_path": "deliverables/pocket-paws-cinema/the-cat-wants-out/metadata.md",
       "ready_at": "2026-12-30T04:50:28Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "xqc-game-tape-fan-review/xqc-had-2-queens-and-still-lost-find-the-move-he-missed",
-      "channel": "xQc Game Tape Fan Review",
-      "handle": "@xQcGameTapeFanReview",
-      "format": "Short",
-      "title": "xQc Had 2 Queens and Still Lost. Find the Move He Missed.",
-      "description": "One-minute chess, 19 seconds left, and one move forces checkmate. xQc gave check instead, got up to two queens, and still lost on time. Can you find the move?\n\nGame: xQcow1, rated 1-minute game on Chess.com, April 9, 2026.\nhttps://www.chess.com/game/live/167051468748\n\nFan commentary. Not affiliated with or endorsed by xQc or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #shorts",
-      "tags": [
-        "xqc",
-        "chess",
-        "chess puzzle",
-        "checkmate",
-        "chess tactics"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "cx8_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-had-2-queens-and-still-lost-find-the-move-he-missed-3d74c8da.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-had-2-queens-and-still-lost-find-the-move-he-missed-thumbnail-088add0c.jpg",
-      "duration_seconds": 36.5,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 4666912,
-      "sha256": "3d74c8daddfc50d097b0125dd102399b994d2635c07218a13e42e0f0c1979e96",
-      "metadata_path": "deliverables/xqc-game-tape-fan-review/xqc-had-2-queens-and-still-lost-find-the-move-he-missed/metadata.md",
-      "ready_at": "2026-12-30T04:48:58Z",
       "uploader": "Claude"
     },
     {
@@ -8326,6 +8297,36 @@
       "ready_at": "2026-12-29T09:16:32Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/_S0qKTBdx6E"
+    },
+    {
+      "id": "xqc-game-tape-fan-review/xqc-had-2-queens-and-still-lost-find-the-move-he-missed",
+      "channel": "xQc Game Tape Fan Review",
+      "handle": "@xQcGameTapeFanReview",
+      "format": "Short",
+      "title": "xQc Had 2 Queens and Still Lost. Find the Move He Missed.",
+      "description": "One-minute chess, 19 seconds left, and one move forces checkmate. xQc gave check instead, got up to two queens, and still lost on time. Can you find the move?\n\nGame: xQcow1, rated 1-minute game on Chess.com, April 9, 2026.\nhttps://www.chess.com/game/live/167051468748\n\nFan commentary. Not affiliated with or endorsed by xQc or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #shorts",
+      "tags": [
+        "xqc",
+        "chess",
+        "chess puzzle",
+        "checkmate",
+        "chess tactics"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cx8_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-had-2-queens-and-still-lost-find-the-move-he-missed-3d74c8da.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-had-2-queens-and-still-lost-find-the-move-he-missed-thumbnail-088add0c.jpg",
+      "duration_seconds": 36.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 4666912,
+      "sha256": "3d74c8daddfc50d097b0125dd102399b994d2635c07218a13e42e0f0c1979e96",
+      "metadata_path": "deliverables/xqc-game-tape-fan-review/xqc-had-2-queens-and-still-lost-find-the-move-he-missed/metadata.md",
+      "ready_at": "2026-12-30T04:48:58Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/1z-CEoY7bho"
     }
   ],
   "held": []
