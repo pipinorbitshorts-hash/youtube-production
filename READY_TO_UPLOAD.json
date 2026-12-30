@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:02:32Z",
+  "updated_at": "2026-12-30T05:02:36Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/something-under-the-rug",
@@ -62,6 +62,38 @@
       "sha256": "457e45646d3a067c2264002b85ca4c1ec3dca323c3f7b366e37940aecc2666ba",
       "metadata_path": "deliverables/pocket-paws-cinema/red-light-green-light-animals/metadata.md",
       "ready_at": "2026-12-30T03:57:12Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "pocket-paws-cinema/the-giant-shadow",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "There Is a MONSTER On The Wall 😱 (Count The Shadows)",
+      "description": "There is a monster on the wall. Dog and cat go looking for it.\n\nCount the shadows at the end.\n\nOriginal 3D animation with original music and sound effects.\n\n#shadow #cat #dog #animation #shorts",
+      "tags": [
+        "shadow",
+        "monster",
+        "cat",
+        "dog",
+        "mystery",
+        "funny animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "the-giant-shadow.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-giant-shadow-29af1664.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-giant-shadow-thumbnail-4a3ae1b9.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11066919,
+      "sha256": "29af1664c642171c74212a5edc902b9028569f152b77231aa763efbca0cc855e",
+      "metadata_path": "deliverables/pocket-paws-cinema/the-giant-shadow/metadata.md",
+      "ready_at": "2026-12-30T05:02:33Z",
       "uploader": "Claude"
     },
     {
