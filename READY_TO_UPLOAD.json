@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:41:49Z",
+  "updated_at": "2026-12-30T04:41:54Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -3462,36 +3462,6 @@
       "sha256": "2377d451519aebf7f3462792dff4e766c3554234cd27d92f66e1991a8ecaf042",
       "metadata_path": "deliverables/reef-riddles/which-current-takes-the-baby-turtle-home/metadata.md",
       "ready_at": "2026-12-29T09:13:05Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "bend-review/the-truck-was-hidden-its-shadow-was-not",
-      "channel": "Bend Review",
-      "handle": "@BendReviewDashcam",
-      "format": "Short",
-      "title": "The Truck Was Hidden. Its Shadow Was Not.",
-      "description": "A wall hides the junction. What gives the truck away before it pulls out?\n\nThis is an original driving simulation, not real dashcam footage.\n\n#driving #roadsafety #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
-      "tags": [
-        "driving",
-        "hazard perception",
-        "blind junction",
-        "road safety",
-        "dashcam simulation",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "shadow_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/the-truck-was-hidden-its-shadow-was-not-842604c6.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/the-truck-was-hidden-its-shadow-was-not-thumbnail-f959e247.jpg",
-      "duration_seconds": 29.2,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 9097578,
-      "sha256": "842604c6bd780b68c58e15e94b21918af5bb863e4f9743594f6f25b45e850f31",
-      "metadata_path": "deliverables/bend-review/the-truck-was-hidden-its-shadow-was-not/metadata.md",
-      "ready_at": "2026-12-29T09:22:57Z",
       "uploader": "Claude"
     },
     {
@@ -8007,6 +7977,37 @@
       "ready_at": "2026-12-29T08:44:29Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/NLzob0I1G4k"
+    },
+    {
+      "id": "bend-review/the-truck-was-hidden-its-shadow-was-not",
+      "channel": "Bend Review",
+      "handle": "@BendReviewDashcam",
+      "format": "Short",
+      "title": "The Truck Was Hidden. Its Shadow Was Not.",
+      "description": "A wall hides the junction. What gives the truck away before it pulls out?\n\nThis is an original driving simulation, not real dashcam footage.\n\n#driving #roadsafety #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "driving",
+        "hazard perception",
+        "blind junction",
+        "road safety",
+        "dashcam simulation",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "shadow_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/the-truck-was-hidden-its-shadow-was-not-842604c6.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/the-truck-was-hidden-its-shadow-was-not-thumbnail-f959e247.jpg",
+      "duration_seconds": 29.2,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 9097578,
+      "sha256": "842604c6bd780b68c58e15e94b21918af5bb863e4f9743594f6f25b45e850f31",
+      "metadata_path": "deliverables/bend-review/the-truck-was-hidden-its-shadow-was-not/metadata.md",
+      "ready_at": "2026-12-29T09:22:57Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/9GyK_ugTrH8"
     }
   ],
   "held": []
