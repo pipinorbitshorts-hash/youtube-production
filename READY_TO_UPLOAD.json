@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:26:06Z",
+  "updated_at": "2026-12-30T04:36:12Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/the-cat-changed-one-thing",
@@ -3417,7 +3417,7 @@
       "sha256": "aad5025de8a4fa9951f3825da8b7983789d180ac3d039eed3509910c0eb762db",
       "metadata_path": "deliverables/vertical-replay/which-door-opens-first-only-one-pipe-works/metadata.md",
       "ready_at": "2026-12-29T08:42:32Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "reaction-room-shorts/its-a-ball-no-its-a-box-whos-right",
@@ -4066,7 +4066,7 @@
       "sha256": "35e3271c0eda501d23c0f4109889ecd5bb4adb9b97fea212ebad7899457ad69a",
       "metadata_path": "deliverables/vertical-replay/4-trains-only-one-can-leave-which/metadata.md",
       "ready_at": "2026-12-29T09:11:56Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "reef-riddles/which-current-takes-the-baby-turtle-home",
@@ -4365,7 +4365,7 @@
       "sha256": "786ceb29b8d4d03c7e4aa0d07c8b9d73ab517fa1c5f4381b8ca5488cd068bd15",
       "metadata_path": "deliverables/vertical-replay/3-mugs-1-is-hot-which-one/metadata.md",
       "ready_at": "2026-12-29T09:38:28Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "checkpoint-chaos/dont-jump-at-this-gap",
@@ -4582,7 +4582,7 @@
       "sha256": "a8671766bd37d44a6af0b95966db3b6e59eea1150ed87a2d05183287664cf526",
       "metadata_path": "deliverables/vertical-replay/which-way-does-the-last-gear-spin/metadata.md",
       "ready_at": "2026-12-29T13:04:27Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "stream-after-hours/a-million-people-shared-one-controller-heres-what-happened",
@@ -5128,7 +5128,7 @@
       "sha256": "a60763a902cb7a6b16b5ca1fc0da346d1d70c117652aec07cb17518df039d57f",
       "metadata_path": "deliverables/vertical-replay/1-laser-3-bells-which-one-rings/metadata.md",
       "ready_at": "2026-12-29T18:09:48Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "checkpoint-chaos/this-door-runs-away-from-you",
@@ -5463,7 +5463,7 @@
       "sha256": "8e0d82bd170b14a622235ef11fe6fa86d4c7fca5059f06cb327630f8c3252b4c",
       "metadata_path": "deliverables/vertical-replay/fold-this-box-in-your-head/metadata.md",
       "ready_at": "2026-12-29T23:02:48Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "odd-scene-studio/the-painting-had-one-empty-chair",
