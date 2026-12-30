@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:03:10Z",
+  "updated_at": "2026-12-30T05:03:16Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/something-under-the-rug",
@@ -3500,36 +3500,6 @@
       "sha256": "b69aaa9d1e9583ec9e3feae7f68215ccd505d1f03f7370d11a0709519f758600",
       "metadata_path": "deliverables/reef-riddles/name-the-sea-animal-from-one-clue/metadata.md",
       "ready_at": "2026-12-29T09:35:03Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "checkpoint-chaos/dont-jump-at-this-gap",
-      "channel": "Checkpoint Chaos",
-      "handle": "@CheckpointChaosRuns",
-      "format": "Short",
-      "title": "DON'T Jump at This Gap",
-      "description": "The gap is not a jump, and the course tells you so twice. Did you see both clues?\n\nThis is an original animated obstacle course. It is not footage of an existing game.\n\n#obby #gaming #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
-      "tags": [
-        "obby",
-        "obstacle course",
-        "hidden path",
-        "gaming",
-        "puzzle",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "gap_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/dont-jump-at-this-gap-b2674423.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/dont-jump-at-this-gap-thumbnail-9fd8f7e2.jpg",
-      "duration_seconds": 31.9,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 14188397,
-      "sha256": "b2674423375f11b8865fb57c4f161b2f6f1b376d6851693df1d77521f241038d",
-      "metadata_path": "deliverables/checkpoint-chaos/dont-jump-at-this-gap/metadata.md",
-      "ready_at": "2026-12-29T09:42:17Z",
       "uploader": "Claude"
     },
     {
@@ -8394,6 +8364,37 @@
       "ready_at": "2026-12-29T09:38:28Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/TdcUYwEeyGA"
+    },
+    {
+      "id": "checkpoint-chaos/dont-jump-at-this-gap",
+      "channel": "Checkpoint Chaos",
+      "handle": "@CheckpointChaosRuns",
+      "format": "Short",
+      "title": "DON'T Jump at This Gap",
+      "description": "The gap is not a jump, and the course tells you so twice. Did you see both clues?\n\nThis is an original animated obstacle course. It is not footage of an existing game.\n\n#obby #gaming #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "obby",
+        "obstacle course",
+        "hidden path",
+        "gaming",
+        "puzzle",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "gap_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/dont-jump-at-this-gap-b2674423.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/dont-jump-at-this-gap-thumbnail-9fd8f7e2.jpg",
+      "duration_seconds": 31.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14188397,
+      "sha256": "b2674423375f11b8865fb57c4f161b2f6f1b376d6851693df1d77521f241038d",
+      "metadata_path": "deliverables/checkpoint-chaos/dont-jump-at-this-gap/metadata.md",
+      "ready_at": "2026-12-29T09:42:17Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/IsXL7jafkwQ"
     }
   ],
   "held": []
