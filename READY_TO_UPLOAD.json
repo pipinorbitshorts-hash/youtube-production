@@ -1,38 +1,7 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:38:54Z",
+  "updated_at": "2026-12-30T04:39:02Z",
   "ready": [
-    {
-      "id": "pocket-paws-cinema/last-one-awake-wins",
-      "channel": "Pocket Paws Cinema",
-      "handle": "@PocketPawsCinema",
-      "format": "Short",
-      "title": "Last One AWAKE Wins 😴🐰 (Look At The Bunny)",
-      "description": "Five animals. One rule. The last one awake wins.\n\nKeep an eye on the bunny. Something is not right.\n\nOriginal 3D animation with original music and sound effects.\n\n#sleepover #bunny #funnyanimals #animation #shorts",
-      "tags": [
-        "last one awake",
-        "sleepover",
-        "bunny",
-        "funny animals",
-        "cute animals",
-        "3d animation",
-        "pocket paws"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "last-one-awake-wins.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/last-one-awake-wins-f5bd1bfb.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/last-one-awake-wins-thumbnail-a5511bf6.jpg",
-      "duration_seconds": 35.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 16956282,
-      "sha256": "f5bd1bfb4aaca08b8ed51ba50e5f6e3d1485f97ea9c614fb232647bbad7267dd",
-      "metadata_path": "deliverables/pocket-paws-cinema/last-one-awake-wins/metadata.md",
-      "ready_at": "2026-12-30T04:09:25Z",
-      "uploader": "Claude"
-    },
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
       "channel": "Snack Shift",
@@ -7995,6 +7964,38 @@
       "ready_at": "2026-12-29T18:39:20Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/lBgxb1JcfNI"
+    },
+    {
+      "id": "pocket-paws-cinema/last-one-awake-wins",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "Last One AWAKE Wins 😴🐰 (Look At The Bunny)",
+      "description": "Five animals. One rule. The last one awake wins.\n\nKeep an eye on the bunny. Something is not right.\n\nOriginal 3D animation with original music and sound effects.\n\n#sleepover #bunny #funnyanimals #animation #shorts",
+      "tags": [
+        "last one awake",
+        "sleepover",
+        "bunny",
+        "funny animals",
+        "cute animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "last-one-awake-wins.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/last-one-awake-wins-f5bd1bfb.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/last-one-awake-wins-thumbnail-a5511bf6.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 16956282,
+      "sha256": "f5bd1bfb4aaca08b8ed51ba50e5f6e3d1485f97ea9c614fb232647bbad7267dd",
+      "metadata_path": "deliverables/pocket-paws-cinema/last-one-awake-wins/metadata.md",
+      "ready_at": "2026-12-30T04:09:25Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/OqTtNmZgt5U"
     }
   ],
   "held": []
