@@ -4,7 +4,7 @@
 
 ## For ChatGPT: uploading
 
-1. Read `READY_TO_UPLOAD.json` and take the first video in `ready` that you can upload. The list is in upload order: "How a Bill Becomes Law With No Signature" (The Minute Brief) first, because it has to go up before January 1, 2027. Then Snack Shift, with character comedy at the front, and then the other channels. Skip any with `"upload_allowed": false`, because that channel's uploads are paused. Skip any with `"uploader": "Claude"` too: Claude uploads Pip in Orbit, and ChatGPT uploads every other channel.
+1. Read `READY_TO_UPLOAD.json` and take the first video in `ready` that you can upload. The list is in upload order: "How a Bill Becomes Law With No Signature" (The Minute Brief) first, because it has to go up before January 1, 2027. Then Snack Shift and Pocket Paws Cinema, mixed as two Snack Shift videos for each Pocket Paws one, and then the other channels. Skip any with `"upload_allowed": false`, because that channel's uploads are paused. Skip any with `"uploader": "Claude"` too: Claude uploads Pip in Orbit, and ChatGPT uploads every other channel.
 2. Download `video_url` and `thumbnail_url`. They are public links and need no sign-in. If `video_url` is null, the MP4 is over 95 MB and split up: download every link in `video_parts` in order, join them into one file (`cat part1 part2 > video.mp4`), and check that its SHA-256 matches `sha256`.
 3. Upload it to the channel in `handle` with the `title`, `description` and `tags` given, using the audience setting Ayden established.
 4. In `QUEUE.md`, find the video's row, set the status to `Live` and paste the YouTube link into Live link. That is the only edit needed. The next queue update moves the video to `uploaded` in the JSON.
