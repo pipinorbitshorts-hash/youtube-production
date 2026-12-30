@@ -5,12 +5,12 @@ UPLOAD_NOW.json holds {"ids": ["pip-in-orbit/pizza-to-the-moon"]}: the `id`s of
 videos in READY_TO_UPLOAD.json, in order. An empty list
 uploads nothing: it checks the sign-ins and marks videos that are already public as Live.
 Each upload is public and not made for kids. The script refuses anything that is
-paused, belongs to ChatGPT, or is already on the channel, and stops at the first
+paused or is already on the channel, and stops at the first
 problem, including YouTube's daily limit. Credentials come only from repository
 secrets; nothing here prints them.
 
 On its schedule (or with "auto": true) it uploads the next waiting video on every
-channel marked "uploaded by Claude" that has a saved sign-in, one per channel. It
+channel that has a saved sign-in, one per channel. It
 skips titles already on the channel, and one channel's trouble never stops the rest.
 """
 import datetime, difflib, hashlib, json, os, re, subprocess, sys, urllib.error, urllib.parse, urllib.request, zoneinfo
@@ -137,8 +137,8 @@ def download(url):
 def check(v, vid, handle, titles):
     if v is None:
         raise Stop(f"{vid} isn't waiting in READY_TO_UPLOAD.json.")
-    if not v.get("upload_allowed") or v.get("uploader") != "Claude":
-        raise Stop(f"{vid} is paused or belongs to ChatGPT.")
+    if not v.get("upload_allowed"):
+        raise Stop(f"{vid} is paused.")
     if v["handle"].lower() != handle:
         raise Stop(f"{vid} is for {v['handle']}, but the sign-in is for {handle}.")
     if norm(v["title"]) in titles:
@@ -220,7 +220,7 @@ def auto(handles=None, rounds=1):
     failed = False
     for handle, names in CHANNELS.items():
         mine = [v for v in ready if v["handle"].lower() == handle
-                and v.get("uploader") == "Claude" and v.get("upload_allowed")]
+                and v.get("upload_allowed")]
         if handles and handle not in handles:
             continue
         if not mine or not os.environ.get(names[2], "").strip():

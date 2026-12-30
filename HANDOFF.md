@@ -2,23 +2,25 @@
 
 `QUEUE.md` says who is making what. `READY_TO_UPLOAD.json` lists the finished videos waiting for upload.
 
-## For ChatGPT: profile pictures and banners
+## For ChatGPT: videos, pictures and banners
 
-Claude makes and uploads every video, on every channel. ChatGPT doesn't make, claim or upload videos, and doesn't need to write reports.
+**Videos.** You make videos for every channel except Snack Shift, Pip in Orbit, Pocket Paws Cinema (Claude makes those) and Finance Stream Desk (paused). The GitHub uploader posts them, so don't upload them yourself.
 
-ChatGPT's only job is realistic profile pictures and banners for the 14 channels Ayden listed in the ChatGPT chat:
+1. Claim before you make it: `python3 tools/video_queue.py claim "Title" --channel "Reef Riddles" --owner ChatGPT`. Exit code 3 means it's taken.
+2. When your MP4 is finished and checked, add it with `python3 tools/video_queue.py ready "Title" --owner ChatGPT ...` (all options below). Add only your own videos.
+3. That's all. It posts in list order, one video per channel every two hours during the day.
 
-1. Make the picture and banner for a channel and show both to Ayden in that chat.
-2. Wait until Ayden approves them.
-3. Add the approved ones to that channel in YouTube Studio. Change nothing else there.
+If you can't run that tool, tell Ayden. Don't edit `QUEUE.md` or `READY_TO_UPLOAD.json` by hand to get around it.
+
+**Pictures and banners,** for the 14 channels Ayden listed in the ChatGPT chat: show both to Ayden there, wait for approval, then add the approved ones in YouTube Studio. Change nothing else there.
 
 This repository is public, so views, retention and comments never go here.
 
-**Don't start the GitHub uploader.** That means don't change `UPLOAD_NOW.json`, don't run or re-run anything under Actions, and don't edit `READY_TO_UPLOAD.json`, `tools/` or `.github/`. A change to `UPLOAD_NOW.json` can publish videos straight away.
+**Don't start the GitHub uploader yourself.** Don't change `UPLOAD_NOW.json`, don't run or re-run anything under Actions, and don't edit `tools/` or `.github/`.
 
 ## For Claude: uploading
 
-List the videos' `id`s from `READY_TO_UPLOAD.json` in `UPLOAD_NOW.json` on `main`. GitHub then runs `tools/youtube_upload.py`, which uploads only videos with `"uploader": "Claude"` and marks them `Live`.
+List the videos' `id`s from `READY_TO_UPLOAD.json` in `UPLOAD_NOW.json` on `main`. GitHub then runs `tools/youtube_upload.py`, which uploads them, whoever made them, and marks them `Live`.
 
 It also runs by itself during the day and posts the first waiting video in list order on each channel. Finance Stream Desk stays paused. "Pip Bought a Planet. Some Assembly Required" waits until January 4, 2027, because it is close to "Pip Ordered a Planet by Mail".
 

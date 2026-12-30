@@ -1,6 +1,6 @@
 name: Upload to YouTube
 # Publishes this repository's finished videos: the ones in UPLOAD_NOW.json when it changes on
-# main, and one per channel marked "uploaded by Claude" every two hours, 7 AM to 9 PM in Denver (fewer for the
+# main, and one per channel every two hours, 7 AM to 9 PM in Denver (fewer for the
 # channels in PER_DAY in tools/youtube_upload.py).
 on:
   schedule:
