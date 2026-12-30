@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:47:24Z",
+  "updated_at": "2026-12-30T04:47:35Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -584,6 +584,35 @@
       "sha256": "4ff17458f03b90a0f8b618f498d37a359379c4df190d8406d5a05dcd86f752c7",
       "metadata_path": "deliverables/pocket-paws-cinema/cow-thinks-she-is-a-cat/metadata.md",
       "ready_at": "2026-12-29T18:16:49Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "xqc-game-tape-fan-review/4-legal-moves-one-wins-a-queen-xqc-missed-it",
+      "channel": "xQc Game Tape Fan Review",
+      "handle": "@xQcGameTapeFanReview",
+      "format": "Short",
+      "title": "4 Legal Moves. One Wins a Queen. xQc Missed It.",
+      "description": "xQc is in check with only four legal moves, and one of them wins White's queen. Can you find it before the timer runs out?\n\nGame: xQcow1, rated 10-minute game on Chess.com, April 13, 2026.\nhttps://www.chess.com/game/live/167276643966\n\nFan commentary. Not affiliated with or endorsed by xQc or Chess.com. All visuals are original drawings, with no stream footage. Narration is a synthetic voice.\n#chess #xqc #shorts",
+      "tags": [
+        "xqc",
+        "chess",
+        "chess puzzle",
+        "checkmate",
+        "chess tactics"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cx7_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/4-legal-moves-one-wins-a-queen-xqc-missed-it-f0e8165d.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/4-legal-moves-one-wins-a-queen-xqc-missed-it-thumbnail-fbeecd15.jpg",
+      "duration_seconds": 34.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 5037190,
+      "sha256": "f0e8165dc457d7a0bfdc91bef48c63d385e5b1c872fa4f4fef2d36a8e16f775c",
+      "metadata_path": "deliverables/xqc-game-tape-fan-review/4-legal-moves-one-wins-a-queen-xqc-missed-it/metadata.md",
+      "ready_at": "2026-12-30T04:47:35Z",
       "uploader": "Claude"
     },
     {

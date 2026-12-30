@@ -1,0 +1,63 @@
+1
+00:00:00,120 --> 00:00:02,200
+xQc can win a queen in one
+
+2
+00:00:02,200 --> 00:00:03,546
+move. And he misses it.
+
+3
+00:00:03,846 --> 00:00:05,446
+He's Black, at the bottom, and he's
+
+4
+00:00:05,446 --> 00:00:07,553
+in check. He has four legal moves.
+
+5
+00:00:07,803 --> 00:00:09,173
+Find the one that wins.
+
+6
+00:00:12,273 --> 00:00:14,833
+xQc blocked with the knight. So White's
+
+7
+00:00:14,833 --> 00:00:16,433
+queen took a pawn, then the knight,
+
+8
+00:00:16,433 --> 00:00:17,114
+then a rook.
+
+9
+00:00:17,614 --> 00:00:19,594
+Rewind. Look at that same knight.
+
+10
+00:00:20,094 --> 00:00:21,694
+It doesn't have to block. It can
+
+11
+00:00:21,694 --> 00:00:22,729
+just take the queen.
+
+12
+00:00:23,179 --> 00:00:25,259
+White's bishop takes back. But a queen
+
+13
+00:00:25,259 --> 00:00:26,783
+for a knight? Every time.
+
+14
+00:00:27,333 --> 00:00:29,893
+Instead, that queen lived. And seven moves
+
+15
+00:00:29,893 --> 00:00:31,159
+later, she gave checkmate.
+
+16
+00:00:31,559 --> 00:00:33,667
+In check? Look for a capture first.
