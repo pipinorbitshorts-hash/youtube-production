@@ -293,6 +293,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | xQc Found This Checkmate in 18 Seconds. Beat Him. | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
 | Every Move Loses Except One. Then His Opponent Left. | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
 | 5 Pieces Left. Only One Move Saves xQc. | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
+| Checkmate in 3. xQc Took a Pawn Instead. | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
 
 ### Statuses
 
