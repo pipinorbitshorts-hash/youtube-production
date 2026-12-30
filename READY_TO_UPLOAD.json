@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T10:48:09Z",
+  "updated_at": "2026-12-30T10:56:27Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -217,38 +217,6 @@
       "sha256": "c835b82880223cfd069ec8ea33e758fd9b413a0abfe63d3ebd81a9d7e033798f",
       "metadata_path": "deliverables/snack-shift/donut-joined-the-wheel-race/metadata.md",
       "ready_at": "2026-12-29T13:21:05Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "pip-in-orbit/something-keeps-photobombing-pip",
-      "channel": "Pip in Orbit",
-      "handle": "@pipinorbiit",
-      "format": "Short",
-      "title": "Something Keeps Photobombing Pip",
-      "description": "Pip just wanted one nice photo.\nSomething purple wanted to be in it.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
-      "tags": [
-        "pip in orbit",
-        "photobomb",
-        "selfie",
-        "monster",
-        "robot",
-        "space",
-        "animation",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "photobombing-pip.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/something-keeps-photobombing-pip-ce7169ba.mp4",
-      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/photobombing-pip.mp4",
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/something-keeps-photobombing-pip-thumbnail-58f509f7.jpg",
-      "duration_seconds": 34.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 12106951,
-      "sha256": "ce7169ba2d785f5852020b24dd2ed89a47a47d3af24809d0ca52dbc9f19df5ac",
-      "metadata_path": "deliverables/pip-in-orbit/something-keeps-photobombing-pip/metadata.md",
-      "ready_at": "2026-12-29T13:04:56Z",
       "uploader": "Claude"
     },
     {
@@ -8899,6 +8867,39 @@
       "ready_at": "2026-12-30T10:47:37Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/MZ_goIKzVg4"
+    },
+    {
+      "id": "pip-in-orbit/something-keeps-photobombing-pip",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Something Keeps Photobombing Pip",
+      "description": "Pip just wanted one nice photo.\nSomething purple wanted to be in it.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "photobomb",
+        "selfie",
+        "monster",
+        "robot",
+        "space",
+        "animation",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "photobombing-pip.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/something-keeps-photobombing-pip-ce7169ba.mp4",
+      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/photobombing-pip.mp4",
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/something-keeps-photobombing-pip-thumbnail-58f509f7.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 12106951,
+      "sha256": "ce7169ba2d785f5852020b24dd2ed89a47a47d3af24809d0ca52dbc9f19df5ac",
+      "metadata_path": "deliverables/pip-in-orbit/something-keeps-photobombing-pip/metadata.md",
+      "ready_at": "2026-12-29T13:04:56Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/8mRJ02M47tk"
     }
   ],
   "held": []
