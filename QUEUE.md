@@ -356,6 +356,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | xQc Grabbed a Free Knight. Worst Move Possible. | xQc Game Tape Fan Review | Short | Claude | Live | https://www.youtube.com/shorts/3iq80_i6EYE | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-grabbed-a-free-knight-worst-move-possible-8b45e7bf.mp4), [details](deliverables/xqc-game-tape-fan-review/xqc-grabbed-a-free-knight-worst-move-possible/metadata.md) |
 | One Donut Refused to Take Off Its Hat | Snack Shift | Short | Claude | Claimed | | |
 | Pip Used a Bigger Magnet | Pip in Orbit | Short | Claude | Claimed | | |
+| The Door Keeps Opening By Itself | Pocket Paws Cinema | Short | Claude | Claimed | | |
 
 ### Statuses
 
