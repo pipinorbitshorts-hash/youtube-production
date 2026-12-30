@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T10:57:17Z",
+  "updated_at": "2026-12-30T10:57:22Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -3627,36 +3627,6 @@
       "sha256": "4ff08609b22e6449b23ed266da04ed2a456823b39b965ca249ddc07ea6b08a7b",
       "metadata_path": "deliverables/reef-riddles/one-thing-changes-every-time/metadata.md",
       "ready_at": "2026-12-29T18:27:11Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "vertical-replay/fold-this-box-in-your-head",
-      "channel": "Vertical Replay",
-      "handle": "@VerticalReplayPuzzles",
-      "format": "Short",
-      "title": "Fold This Box IN YOUR HEAD",
-      "description": "The star stays on the table. What ends up on top? There is a trick that solves every one of these, and a second question at the end.\n\nOriginal animated puzzle.\n\n#puzzle #brainteaser #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
-      "tags": [
-        "cube net",
-        "spatial reasoning",
-        "brain teaser",
-        "iq puzzle",
-        "visual puzzle",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "cube_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/fold-this-box-in-your-head-8e0d82bd.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/fold-this-box-in-your-head-thumbnail-424d8188.jpg",
-      "duration_seconds": 35.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 11693974,
-      "sha256": "8e0d82bd170b14a622235ef11fe6fa86d4c7fca5059f06cb327630f8c3252b4c",
-      "metadata_path": "deliverables/vertical-replay/fold-this-box-in-your-head/metadata.md",
-      "ready_at": "2026-12-29T23:02:48Z",
       "uploader": "Claude"
     },
     {
@@ -8909,6 +8879,37 @@
       "ready_at": "2026-12-30T08:36:47Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/KcpFeGDAnqg"
+    },
+    {
+      "id": "vertical-replay/fold-this-box-in-your-head",
+      "channel": "Vertical Replay",
+      "handle": "@VerticalReplayPuzzles",
+      "format": "Short",
+      "title": "Fold This Box IN YOUR HEAD",
+      "description": "The star stays on the table. What ends up on top? There is a trick that solves every one of these, and a second question at the end.\n\nOriginal animated puzzle.\n\n#puzzle #brainteaser #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "cube net",
+        "spatial reasoning",
+        "brain teaser",
+        "iq puzzle",
+        "visual puzzle",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cube_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/fold-this-box-in-your-head-8e0d82bd.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/fold-this-box-in-your-head-thumbnail-424d8188.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11693974,
+      "sha256": "8e0d82bd170b14a622235ef11fe6fa86d4c7fca5059f06cb327630f8c3252b4c",
+      "metadata_path": "deliverables/vertical-replay/fold-this-box-in-your-head/metadata.md",
+      "ready_at": "2026-12-29T23:02:48Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/bZcbjpQvfp4"
     }
   ],
   "held": []
