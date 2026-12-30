@@ -123,7 +123,7 @@ def load_ready():
     p = CACHE / READY
     if p.exists():
         return json.loads(p.read_text())
-    return {"about": "Finished, checked MP4s for ChatGPT to upload. See HANDOFF.md.",
+    return {"about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
             "updated_at": None, "ready": [], "uploaded": []}
 
 
