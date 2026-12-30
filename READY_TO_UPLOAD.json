@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:43:44Z",
+  "updated_at": "2026-12-30T04:44:48Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -3109,7 +3109,7 @@
       "sha256": "c29367037ae238b6e852106c0336e4f89ba77969394e01a723378a60f00d31ce",
       "metadata_path": "deliverables/clip-court/is-this-robot-guilty-watch-what-happened-first/metadata.md",
       "ready_at": "2026-12-29T08:48:58Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "finance-stream-desk/gas-fell-8-6-why-is-it-still-up-22",
@@ -3857,7 +3857,7 @@
       "sha256": "e84bf81f95e7263b439a7e19afcfd3b9e6b3b88d52228fa1ef623b910e1ca3e3",
       "metadata_path": "deliverables/clip-court/goal-or-no-goal-the-camera-is-lying-to-you/metadata.md",
       "ready_at": "2026-12-29T13:12:19Z",
-      "uploader": "ChatGPT"
+      "uploader": "Claude"
     },
     {
       "id": "checkpoint-chaos/this-floor-is-lying-to-you",
