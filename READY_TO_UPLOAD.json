@@ -1,7 +1,35 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T20:10:27Z",
+  "updated_at": "2026-12-30T20:10:38Z",
   "ready": [
+    {
+      "id": "reaction-room-shorts/candy",
+      "channel": "Reaction Room Shorts",
+      "handle": "@ReactionRoomShortsTV",
+      "format": "Short",
+      "title": "Did You Hear It Land Too Early? 🍬 #Shorts",
+      "description": "You heard it land. So why is the candy still in the hand?\n\n3D animation with a synthetic narrator.\n\n#Shorts #Illusion #CanYouHearIt",
+      "tags": [
+        "illusion",
+        "sound",
+        "challenge",
+        "reaction"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "candy.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/candy-32b0f2f2.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/candy-thumbnail-eab86d05.jpg",
+      "duration_seconds": 33.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 7098090,
+      "sha256": "32b0f2f2dbf24c111e136940f4b58ad68243cb5afed50e0848e68bcdef6743cf",
+      "metadata_path": "deliverables/reaction-room-shorts/candy/metadata.md",
+      "ready_at": "2026-12-30T20:10:37Z",
+      "uploader": "Claude"
+    },
     {
       "id": "checkpoint-chaos/checkpoint",
       "channel": "Checkpoint Chaos",
