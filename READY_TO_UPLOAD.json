@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:26:36Z",
+  "updated_at": "2026-12-30T05:26:39Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -3711,36 +3711,6 @@
       "sha256": "0861044b95a9908f604a3a3ab2083ff59bbc688f2eff31543a32124f7675638c",
       "metadata_path": "deliverables/reef-riddles/who-ate-the-octopus-lunch/metadata.md",
       "ready_at": "2026-12-29T13:29:11Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "argument-clinic/the-average-person-here-is-a-millionaire",
-      "channel": "Argument Clinic",
-      "handle": "@ArgumentClinicDebates",
-      "format": "Short",
-      "title": "The Average Person Here Is a MILLIONAIRE?",
-      "description": "Nine people have $50,000. One has $10 million. The average is true, and it describes nobody.\n\nMean: $1,045,000. Median: $50,000. Original animated debate with made-up characters.\n\n#statistics #debate #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
-      "tags": [
-        "mean vs median",
-        "statistics",
-        "average",
-        "argument",
-        "critical thinking",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "avg_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/the-average-person-here-is-a-millionaire-540af1ad.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/the-average-person-here-is-a-millionaire-thumbnail-c99c31eb.jpg",
-      "duration_seconds": 31.8,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 14159033,
-      "sha256": "540af1addeaec301ef998af96b9d2326d3623378a864eaed95f5110b26e87406",
-      "metadata_path": "deliverables/argument-clinic/the-average-person-here-is-a-millionaire/metadata.md",
-      "ready_at": "2026-12-29T13:29:20Z",
       "uploader": "Claude"
     },
     {
@@ -8463,6 +8433,37 @@
       "ready_at": "2026-12-29T13:16:04Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/k0xmhCtcUJk"
+    },
+    {
+      "id": "argument-clinic/the-average-person-here-is-a-millionaire",
+      "channel": "Argument Clinic",
+      "handle": "@ArgumentClinicDebates",
+      "format": "Short",
+      "title": "The Average Person Here Is a MILLIONAIRE?",
+      "description": "Nine people have $50,000. One has $10 million. The average is true, and it describes nobody.\n\nMean: $1,045,000. Median: $50,000. Original animated debate with made-up characters.\n\n#statistics #debate #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "mean vs median",
+        "statistics",
+        "average",
+        "argument",
+        "critical thinking",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "avg_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/the-average-person-here-is-a-millionaire-540af1ad.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/the-average-person-here-is-a-millionaire-thumbnail-c99c31eb.jpg",
+      "duration_seconds": 31.8,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14159033,
+      "sha256": "540af1addeaec301ef998af96b9d2326d3623378a864eaed95f5110b26e87406",
+      "metadata_path": "deliverables/argument-clinic/the-average-person-here-is-a-millionaire/metadata.md",
+      "ready_at": "2026-12-29T13:29:20Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/ESirHYztBeQ"
     }
   ],
   "held": []
