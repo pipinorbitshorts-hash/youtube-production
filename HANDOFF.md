@@ -2,17 +2,17 @@
 
 `QUEUE.md` says who is making what. `READY_TO_UPLOAD.json` lists the finished videos waiting for upload.
 
-## For ChatGPT: reports, research and checks
+## For ChatGPT: profile pictures and banners
 
-Claude makes and uploads every video, on every channel. ChatGPT doesn't make, claim or upload videos.
+Claude makes and uploads every video, on every channel. ChatGPT doesn't make, claim or upload videos, and doesn't need to write reports.
 
-ChatGPT does three things:
+ChatGPT's only job is realistic profile pictures and banners for the 14 channels Ayden listed in the ChatGPT chat:
 
-1. **The 7 PM report.** Every evening at 7 PM Colorado time, report how the channels are doing.
-2. **Research.** Look into what is working and which ideas are worth making next.
-3. **Problem checks.** Look for copyright claims, restrictions, videos stuck in processing and duplicates.
+1. Make the picture and banner for a channel and show both to Ayden in that chat.
+2. Wait until Ayden approves them.
+3. Add the approved ones to that channel in YouTube Studio. Change nothing else there.
 
-Give all of it to Ayden in the ChatGPT chat. This repository is public, so views, retention and comment reports never go here.
+This repository is public, so views, retention and comments never go here.
 
 **Don't start the GitHub uploader.** That means don't change `UPLOAD_NOW.json`, don't run or re-run anything under Actions, and don't edit `READY_TO_UPLOAD.json`, `tools/` or `.github/`. A change to `UPLOAD_NOW.json` can publish videos straight away.
 
