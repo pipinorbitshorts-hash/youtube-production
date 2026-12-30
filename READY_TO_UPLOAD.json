@@ -1,39 +1,7 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:37:59Z",
+  "updated_at": "2026-12-30T04:38:09Z",
   "ready": [
-    {
-      "id": "snack-shift/baguette-wont-fit-in-the-photo",
-      "channel": "Snack Shift",
-      "handle": "@SnackShiftShorts",
-      "format": "Short",
-      "title": "Baguette Won't Fit in the Photo 🥖📸 #Shorts",
-      "description": "Four friends. One photo. One of them is a baguette.\n\nOriginal animation, characters, music and sound.",
-      "tags": [
-        "baguette",
-        "group photo",
-        "funny animation",
-        "snacks",
-        "3d animation",
-        "cartoon",
-        "snack shift",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "baguette-wont-fit-in-the-photo.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/baguette-wont-fit-in-the-photo-07d738eb.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/baguette-wont-fit-in-the-photo-thumbnail-c6a056ac.jpg",
-      "duration_seconds": 34.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 8566560,
-      "sha256": "07d738ebb21969a99d10f3cffcbe3c3f670cf515af0568c521256d102aff6f9f",
-      "metadata_path": "deliverables/snack-shift/baguette-wont-fit-in-the-photo/metadata.md",
-      "ready_at": "2026-12-29T09:24:28Z",
-      "uploader": "Claude"
-    },
     {
       "id": "pocket-paws-cinema/one-ball-two-come-back",
       "channel": "Pocket Paws Cinema",
@@ -7987,6 +7955,39 @@
       "ready_at": "2026-12-29T18:35:58Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/LsqdLR8x8E8"
+    },
+    {
+      "id": "snack-shift/baguette-wont-fit-in-the-photo",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Baguette Won't Fit in the Photo 🥖📸 #Shorts",
+      "description": "Four friends. One photo. One of them is a baguette.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "baguette",
+        "group photo",
+        "funny animation",
+        "snacks",
+        "3d animation",
+        "cartoon",
+        "snack shift",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "baguette-wont-fit-in-the-photo.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/baguette-wont-fit-in-the-photo-07d738eb.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/baguette-wont-fit-in-the-photo-thumbnail-c6a056ac.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 8566560,
+      "sha256": "07d738ebb21969a99d10f3cffcbe3c3f670cf515af0568c521256d102aff6f9f",
+      "metadata_path": "deliverables/snack-shift/baguette-wont-fit-in-the-photo/metadata.md",
+      "ready_at": "2026-12-29T09:24:28Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/14frqGVX_Gs"
     }
   ],
   "held": []
