@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:27:17Z",
+  "updated_at": "2026-12-30T05:27:20Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/red-light-green-light-animals",
@@ -3469,36 +3469,6 @@
       "sha256": "399cb4c2997a8e557cd5c4e995eac276a35345e3081c36dfd21eee681f37898f",
       "metadata_path": "deliverables/reef-riddles/count-the-crabs/metadata.md",
       "ready_at": "2026-12-29T13:11:56Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "bend-review/a-ball-rolls-out-what-comes-next",
-      "channel": "Bend Review",
-      "handle": "@BendReviewDashcam",
-      "format": "Short",
-      "title": "A Ball Rolls Out. What Comes NEXT?",
-      "description": "A ball rolls into a quiet street. What do you expect next? The driver who stops for the ball never has to stop for the kid.\n\nThis is an original driving simulation, not real dashcam footage. Nobody is hurt.\n\n#driving #roadsafety #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
-      "tags": [
-        "hazard perception",
-        "driving",
-        "road safety",
-        "defensive driving",
-        "simulation",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "ball_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/a-ball-rolls-out-what-comes-next-5ef3508b.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/a-ball-rolls-out-what-comes-next-thumbnail-8f8ea5d6.jpg",
-      "duration_seconds": 29.3,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 17385303,
-      "sha256": "5ef3508bd93b355722e48eee556a3b4e39371153bff2297a23c149386e8c102f",
-      "metadata_path": "deliverables/bend-review/a-ball-rolls-out-what-comes-next/metadata.md",
-      "ready_at": "2026-12-29T13:17:24Z",
       "uploader": "Claude"
     },
     {
@@ -8474,6 +8444,37 @@
       "ready_at": "2026-12-29T09:35:03Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/GDm_xkF67qs"
+    },
+    {
+      "id": "bend-review/a-ball-rolls-out-what-comes-next",
+      "channel": "Bend Review",
+      "handle": "@BendReviewDashcam",
+      "format": "Short",
+      "title": "A Ball Rolls Out. What Comes NEXT?",
+      "description": "A ball rolls into a quiet street. What do you expect next? The driver who stops for the ball never has to stop for the kid.\n\nThis is an original driving simulation, not real dashcam footage. Nobody is hurt.\n\n#driving #roadsafety #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "hazard perception",
+        "driving",
+        "road safety",
+        "defensive driving",
+        "simulation",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "ball_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/a-ball-rolls-out-what-comes-next-5ef3508b.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/a-ball-rolls-out-what-comes-next-thumbnail-8f8ea5d6.jpg",
+      "duration_seconds": 29.3,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 17385303,
+      "sha256": "5ef3508bd93b355722e48eee556a3b4e39371153bff2297a23c149386e8c102f",
+      "metadata_path": "deliverables/bend-review/a-ball-rolls-out-what-comes-next/metadata.md",
+      "ready_at": "2026-12-29T13:17:24Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/KY46g2wX66E"
     }
   ],
   "held": []
