@@ -1,0 +1,63 @@
+1
+00:00:00,120 --> 00:00:02,440
+xQc grabbed a free knight here. It
+
+2
+00:00:02,440 --> 00:00:04,054
+was the worst move he could pick.
+
+3
+00:00:04,354 --> 00:00:06,514
+He's Black, at the bottom. White's pawn
+
+4
+00:00:06,514 --> 00:00:07,809
+is creeping up on his king.
+
+5
+00:00:08,059 --> 00:00:09,659
+Find the move that keeps him on
+
+6
+00:00:09,659 --> 00:00:10,099
+top.
+
+7
+00:00:13,199 --> 00:00:15,759
+xQc took the knight. White's pawn took
+
+8
+00:00:15,759 --> 00:00:17,332
+on g7. Checkmate.
+
+9
+00:00:17,832 --> 00:00:19,992
+Rewind. The answer was right next to
+
+10
+00:00:19,992 --> 00:00:20,579
+his king.
+
+11
+00:00:21,079 --> 00:00:23,335
+Pawn takes pawn. g takes f6.
+
+12
+00:00:23,785 --> 00:00:25,705
+The scary pawn is gone, and Black
+
+13
+00:00:25,705 --> 00:00:26,824
+is the one who's better.
+
+14
+00:00:27,374 --> 00:00:29,534
+One greedy capture turned a good game
+
+15
+00:00:29,534 --> 00:00:30,461
+into a loss.
+
+16
+00:00:30,861 --> 00:00:32,510
+Check your king before you grab.
