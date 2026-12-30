@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T04:41:08Z",
+  "updated_at": "2026-12-30T04:41:13Z",
   "ready": [
     {
       "id": "snack-shift/the-door-wont-open-for-candy",
@@ -3228,36 +3228,6 @@
       "sha256": "cee8c0aed97cb1cea806ea082eb74519465765225b6289465c4de9bb906e9bdc",
       "metadata_path": "deliverables/reef-riddles/find-the-fish-before-it-moves-there-are-two/metadata.md",
       "ready_at": "2026-12-29T08:51:13Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "checkpoint-chaos/this-shortcut-ruins-your-run",
-      "channel": "Checkpoint Chaos",
-      "handle": "@CheckpointChaosRuns",
-      "format": "Short",
-      "title": "This Shortcut Ruins Your Run",
-      "description": "Two routes, one spinner. See what happens when you skip the checkpoint, and the one-sidestep fix.\n\nThis is an original animated obstacle course. It is not footage of an existing game.\n\n#obby #gaming #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
-      "tags": [
-        "obby",
-        "obstacle course",
-        "checkpoint",
-        "speedrun",
-        "gaming",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "check_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/this-shortcut-ruins-your-run-be1a3acf.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/this-shortcut-ruins-your-run-thumbnail-3284fb59.jpg",
-      "duration_seconds": 33.2,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 18959216,
-      "sha256": "be1a3acf6d040c1887a8569fce55836e0a65188b46034ab6b5bd5b77dd2f4514",
-      "metadata_path": "deliverables/checkpoint-chaos/this-shortcut-ruins-your-run/metadata.md",
-      "ready_at": "2026-12-29T08:59:01Z",
       "uploader": "Claude"
     },
     {
@@ -8002,6 +7972,37 @@
       "ready_at": "2026-12-29T09:11:56Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/6ynTzkZ7v4Y"
+    },
+    {
+      "id": "checkpoint-chaos/this-shortcut-ruins-your-run",
+      "channel": "Checkpoint Chaos",
+      "handle": "@CheckpointChaosRuns",
+      "format": "Short",
+      "title": "This Shortcut Ruins Your Run",
+      "description": "Two routes, one spinner. See what happens when you skip the checkpoint, and the one-sidestep fix.\n\nThis is an original animated obstacle course. It is not footage of an existing game.\n\n#obby #gaming #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "obby",
+        "obstacle course",
+        "checkpoint",
+        "speedrun",
+        "gaming",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "check_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/this-shortcut-ruins-your-run-be1a3acf.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/this-shortcut-ruins-your-run-thumbnail-3284fb59.jpg",
+      "duration_seconds": 33.2,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 18959216,
+      "sha256": "be1a3acf6d040c1887a8569fce55836e0a65188b46034ab6b5bd5b77dd2f4514",
+      "metadata_path": "deliverables/checkpoint-chaos/this-shortcut-ruins-your-run/metadata.md",
+      "ready_at": "2026-12-29T08:59:01Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/o96JU8jORI8"
     }
   ],
   "held": []
