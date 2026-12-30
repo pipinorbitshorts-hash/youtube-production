@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T03:36:00Z",
+  "updated_at": "2026-12-30T03:36:56Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -274,36 +274,6 @@
       "sha256": "54ed491f6f7fc310ee6f5bfb4fdcc8f9a639b64bd6e69e21b8d6d9cff54695c2",
       "metadata_path": "deliverables/pip-in-orbit/pip-painted-moon/metadata.md",
       "ready_at": "2026-12-29T09:02:04Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "snack-shift/gum-blew-a-bubble-too-big",
-      "channel": "Snack Shift",
-      "handle": "@SnackShiftShorts",
-      "format": "Short",
-      "title": "Gum Blew a Bubble Too Big 🎈 #Shorts",
-      "description": "Gum wanted a bigger bubble. Gum got one.\n\nOriginal animation, characters, music and sound.",
-      "tags": [
-        "bubble gum",
-        "bubble",
-        "cartoon",
-        "funny animation",
-        "snacks",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "gum-blew-a-bubble-too-big.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/gum-blew-a-bubble-too-big-6ed1e60b.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/gum-blew-a-bubble-too-big-thumbnail-ca58daf0.jpg",
-      "duration_seconds": 36.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 13980690,
-      "sha256": "6ed1e60ba609e677b69c6ccaccdf8b051b4398944c595f36a0d71ccf5a7c23e0",
-      "metadata_path": "deliverables/snack-shift/gum-blew-a-bubble-too-big/metadata.md",
-      "ready_at": "2026-12-29T13:07:32Z",
       "uploader": "Claude"
     },
     {
@@ -7786,6 +7756,37 @@
       "ready_at": "2026-12-29T18:06:58Z",
       "uploader": "ChatGPT",
       "live_url": "https://youtube.com/shorts/x7Lo9gV1xzM"
+    },
+    {
+      "id": "snack-shift/gum-blew-a-bubble-too-big",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Gum Blew a Bubble Too Big 🎈 #Shorts",
+      "description": "Gum wanted a bigger bubble. Gum got one.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "bubble gum",
+        "bubble",
+        "cartoon",
+        "funny animation",
+        "snacks",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "gum-blew-a-bubble-too-big.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/gum-blew-a-bubble-too-big-6ed1e60b.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/gum-blew-a-bubble-too-big-thumbnail-ca58daf0.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 13980690,
+      "sha256": "6ed1e60ba609e677b69c6ccaccdf8b051b4398944c595f36a0d71ccf5a7c23e0",
+      "metadata_path": "deliverables/snack-shift/gum-blew-a-bubble-too-big/metadata.md",
+      "ready_at": "2026-12-29T13:07:32Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/vsBFeSbKa58"
     }
   ],
   "held": []
