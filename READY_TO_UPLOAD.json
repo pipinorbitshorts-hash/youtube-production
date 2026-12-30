@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T05:02:52Z",
+  "updated_at": "2026-12-30T05:02:59Z",
   "ready": [
     {
       "id": "pocket-paws-cinema/something-under-the-rug",
@@ -3437,36 +3437,6 @@
       "sha256": "2377d451519aebf7f3462792dff4e766c3554234cd27d92f66e1991a8ecaf042",
       "metadata_path": "deliverables/reef-riddles/which-current-takes-the-baby-turtle-home/metadata.md",
       "ready_at": "2026-12-29T09:13:05Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "reaction-room-shorts/these-2-squares-are-the-same-color",
-      "channel": "Reaction Room Shorts",
-      "handle": "@ReactionRoomShortsTV",
-      "format": "Short",
-      "title": "These 2 Squares Are the SAME Color",
-      "description": "Square A and square B are the exact same gray. Watch the bridge appear and prove it.\n\nOriginal animation of the checker shadow illusion, first published by Edward H. Adelson in 1995. The reactions are played by animated characters.\n\n#opticalillusion #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
-      "tags": [
-        "optical illusion",
-        "checker shadow",
-        "color illusion",
-        "reaction",
-        "brain",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "shade_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/these-2-squares-are-the-same-color-be574f65.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/these-2-squares-are-the-same-color-thumbnail-b631425b.jpg",
-      "duration_seconds": 30.9,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 15570737,
-      "sha256": "be574f651927e2bf4019a126156e58d591d59a79f9586f499644555e59c66220",
-      "metadata_path": "deliverables/reaction-room-shorts/these-2-squares-are-the-same-color/metadata.md",
-      "ready_at": "2026-12-29T13:24:45Z",
       "uploader": "Claude"
     },
     {
@@ -8360,6 +8330,37 @@
       "ready_at": "2026-12-29T09:35:10Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/AbPPD8SE_aw"
+    },
+    {
+      "id": "reaction-room-shorts/these-2-squares-are-the-same-color",
+      "channel": "Reaction Room Shorts",
+      "handle": "@ReactionRoomShortsTV",
+      "format": "Short",
+      "title": "These 2 Squares Are the SAME Color",
+      "description": "Square A and square B are the exact same gray. Watch the bridge appear and prove it.\n\nOriginal animation of the checker shadow illusion, first published by Edward H. Adelson in 1995. The reactions are played by animated characters.\n\n#opticalillusion #shorts\n\nOriginal animation, made with free 3D tools. Narration uses a synthetic voice. Music and sound effects are original.",
+      "tags": [
+        "optical illusion",
+        "checker shadow",
+        "color illusion",
+        "reaction",
+        "brain",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "shade_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/these-2-squares-are-the-same-color-be574f65.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/these-2-squares-are-the-same-color-thumbnail-b631425b.jpg",
+      "duration_seconds": 30.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 15570737,
+      "sha256": "be574f651927e2bf4019a126156e58d591d59a79f9586f499644555e59c66220",
+      "metadata_path": "deliverables/reaction-room-shorts/these-2-squares-are-the-same-color/metadata.md",
+      "ready_at": "2026-12-29T13:24:45Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/dYxVfOApwR8"
     }
   ],
   "held": []
