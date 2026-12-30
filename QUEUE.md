@@ -339,6 +339,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Everything Has the Wrong Inside | Odd Scene Studio | Short | Claude | Claimed | | Paused to save usage. Animated, not fully rendered. Source: deliverables/shared-engine/realistic-bridge |
 | Something Taps Back Inside the Snow Globe | Odd Scene Studio | Short | Claude | Claimed | | Paused to save usage. Animated, not fully rendered. Source: deliverables/shared-engine/realistic-bridge |
 | Patch Turned the Bolt. The Bolt Turned Patch. | Orbit Repair Live | Short | Claude | Claimed | | Paused to save usage. Animated, not fully rendered. Source: deliverables/shared-engine/realistic-bridge |
+| One Snack Gets Eaten at Midnight 🍩🕛 #Shorts | Snack Shift | Short | Claude | Claimed | | |
 
 ### Statuses
 
