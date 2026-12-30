@@ -16,7 +16,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
-| The Bullseye You Must Avoid | Game Show Blueprint | Short | Claude | Claimed | | Can you land exactly seven with two throws? [Reference](https://youtube.com/shorts/GYpKTp7UfVc) [Needs original capture and edit](research/2026-12-30/production-handoff.md) |
+| Land Exactly 7 With Two Throws 🎯 #Shorts | Game Show Blueprint | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/bullseye-8d847b89.mp4), [details](deliverables/game-show-blueprint/bullseye/metadata.md). 3D animation of a ChatGPT draft script. Sound checked by levels and speech recognition, not by ear |
 | Rock Paper Scissors With One Missing Move | Game Show Blueprint | Short | ChatGPT | Claimed | | I used rock already. What can I still beat? [Reference](https://youtube.com/shorts/_D6ivajfg_Q) |
 | Keep Two Balloons Apart | Game Show Blueprint | Short | ChatGPT | Claimed | | They can hit the floor. They can’t touch each other. [Reference](https://youtube.com/shorts/U7YBu1tOtyI) |
 | One Kick Two Bottles | Game Show Blueprint | Short | ChatGPT | Claimed | | Which bottle should you aim away from? [Reference](https://youtube.com/shorts/F0oLjPs-gm8) |

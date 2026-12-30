@@ -1,7 +1,35 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T19:57:48Z",
+  "updated_at": "2026-12-30T20:10:13Z",
   "ready": [
+    {
+      "id": "game-show-blueprint/bullseye",
+      "channel": "Game Show Blueprint",
+      "handle": "@LudwigFormatFanReview",
+      "format": "Short",
+      "title": "Land Exactly 7 With Two Throws 🎯 #Shorts",
+      "description": "Two throws, exactly seven points. Where would you aim?\n\n3D animation with a synthetic narrator.\n\n#Shorts #Puzzle #GameShow",
+      "tags": [
+        "puzzle",
+        "gameshow",
+        "math",
+        "challenge"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "bullseye.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/bullseye-8d847b89.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/bullseye-thumbnail-d36cc062.jpg",
+      "duration_seconds": 33.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 4922510,
+      "sha256": "8d847b89dc93c8422b89bacaf2a3ee744b7c17b8bd14ebf539fcac5688e8b5fb",
+      "metadata_path": "deliverables/game-show-blueprint/bullseye/metadata.md",
+      "ready_at": "2026-12-30T20:10:13Z",
+      "uploader": "Claude"
+    },
     {
       "id": "pocket-paws-cinema/the-cat-took-the-dogs-bed",
       "channel": "Pocket Paws Cinema",
