@@ -3,9 +3,9 @@
 
 - Channel: Stream After Hours (`@StreamAfterHoursRecaps`)
 - Format: Long, 1920x1080
-- Duration: 915.2 seconds
-- File name: subathon_final.mp4
-- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/the-clock-that-kept-breaking-twitch-every-subathon-record-explained-ec3f48b4.mp4
+- Duration: 894.0 seconds
+- File name: the-clock-that-kept-breaking-twitch-every-subathon-record-explained.mp4
+- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/the-clock-that-kept-breaking-twitch-every-subathon-record-explained-7f6c5254.mp4
 - Thumbnail: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/stream-after-hours/the-clock-that-kept-breaking-twitch-every-subathon-record-explained-thumbnail-fb723c9e.jpg
 - Tags: subathon, twitch, ludwig, kai cenat, ironmouse, emilycc, ninja, mafiathon, streaming, documentary
 
@@ -15,17 +15,17 @@ In 2021 a Twitch stream fell to one second on the clock and was saved by strange
 
 Chapters:
 0:00 One second
-0:58 How the clock works
-1:57 The number before the clock
-3:15 The accidental month (Ludwig)
-4:58 What it cost
-6:13 The planned month (Kai Cenat)
-7:22 The charity month (Ironmouse)
-8:44 The comeback
-9:46 The clock that never stopped (emilycc)
-11:04 One million
-12:13 The streamer who never sleeps
-13:24 What the record measures
+0:56 How the clock works
+1:54 The number before the clock
+3:10 The accidental month (Ludwig)
+4:51 What it cost
+6:04 The planned month (Kai Cenat)
+7:11 The charity month (Ironmouse)
+8:31 The comeback
+9:32 The clock that never stopped (emilycc)
+10:48 One million
+11:56 The streamer who never sleeps
+13:05 What the record measures
 
 Sources:
 Twitch most-subscribed list: https://en.wikipedia.org/wiki/List_of_most-subscribed_Twitch_channels
