@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T02:32:20Z",
+  "updated_at": "2026-12-30T02:36:41Z",
   "ready": [
     {
       "id": "the-minute-brief/how-a-bill-becomes-law-with-no-signature",
@@ -244,6 +244,37 @@
       "sha256": "2f72b09904fe5ada90766d795550ee09df6497a88905eaffbb3e6cc9de4720b2",
       "metadata_path": "deliverables/snack-shift/three-slides-one-trap/metadata.md",
       "ready_at": "2026-12-30T02:32:19Z",
+      "uploader": "ChatGPT"
+    },
+    {
+      "id": "pocket-paws-cinema/penguin-skateboard-stairs",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "The Penguin Took a SKATEBOARD Down the Stairs 🐧🛹",
+      "description": "The dog took a pillow. The cat took a box. The penguin brought a skateboard.\n\nThe skateboard had its own plans. Wait for the final score.\n\nOriginal 3D animation with original music and sound effects.\n\n#penguin #skateboard #funnyanimals #animation #shorts",
+      "tags": [
+        "penguin",
+        "skateboard",
+        "stairs",
+        "funny animals",
+        "cute animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "penguin-skateboard-stairs.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/penguin-skateboard-stairs-3aacdbdb.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/penguin-skateboard-stairs-thumbnail-5dd3a614.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11041729,
+      "sha256": "3aacdbdbfef3cfa0f50de60a7baa1fb37ae4ced57e219b10bd915db232b995ce",
+      "metadata_path": "deliverables/pocket-paws-cinema/penguin-skateboard-stairs/metadata.md",
+      "ready_at": "2026-12-30T02:36:41Z",
       "uploader": "ChatGPT"
     },
     {
