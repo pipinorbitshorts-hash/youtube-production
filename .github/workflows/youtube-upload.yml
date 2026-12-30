@@ -1,6 +1,9 @@
 name: Upload to YouTube
-# Publishes this repository's finished videos when UPLOAD_NOW.json changes on main.
+# Publishes this repository's finished videos: the ones in UPLOAD_NOW.json when it changes on
+# main, and one per channel marked "uploaded by Claude" every two hours, 7 AM to 9 PM in Denver.
 on:
+  schedule:
+    - cron: "17 0,2,4,14,16,18,20,22 * * *"
   push:
     branches: [main]
     paths: [UPLOAD_NOW.json]

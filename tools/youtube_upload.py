@@ -8,8 +8,12 @@ Each upload is public and not made for kids. The script refuses anything that is
 paused, belongs to ChatGPT, or is already on the channel, and stops at the first
 problem, including YouTube's daily limit. Credentials come only from repository
 secrets; nothing here prints them.
+
+On its schedule (or with "auto": true) it uploads the next waiting video on every
+channel marked "uploaded by Claude" that has a saved sign-in, one per channel. It
+skips titles already on the channel, and one channel's trouble never stops the rest.
 """
-import hashlib, json, os, re, subprocess, sys, urllib.error, urllib.parse, urllib.request
+import datetime, difflib, hashlib, json, os, re, subprocess, sys, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -18,6 +22,8 @@ UPLOAD = "https://www.googleapis.com/upload/youtube/v3"
 MAX_PER_RUN = 5
 # Handle -> names of its secrets: client ID, client secret, refresh token.
 # Pip in Orbit has its own Google app. Every other channel shares one app.
+# Videos that must not go up before a date, because they are close to another one.
+NOT_BEFORE = {"pip-in-orbit/pip-planet-kit": "2027-01-04"}
 APP = ("YT_APP_ID", "YT_APP_SECRET")
 CHANNELS = {
     "@pipinorbiit": ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"),
@@ -142,6 +148,7 @@ def upload(auth, v):
     return done["id"], done["status"]["privacyStatus"]
 
 
+<<<<<<< Updated upstream
 def reconcile(auth, handle, titles, ready):
     """Mark videos Live in the queue when they are already public on the channel."""
     ids, public = list(titles.values()), set()
@@ -158,10 +165,65 @@ def reconcile(auth, handle, titles, ready):
             print(f"::notice::Already public, marking Live: {v['id']} {link}")
             subprocess.run([sys.executable, str(ROOT / "tools/video_queue.py"), "live", v["title"], link,
                             "--channel", v["channel"]], check=True)
+=======
+def publish(auth, v):
+    new, privacy = upload(auth, v)
+    link = f"https://www.youtube.com/{'shorts/' if v['format'] == 'Short' else 'watch?v='}{new}"
+    print(f"::notice::Uploaded {v['id']}: {link} ({privacy})")
+    if privacy != "public":
+        raise Stop(f"YouTube saved {link} as {privacy}, so the queue was left alone and the run stopped.")
+    subprocess.run([sys.executable, str(ROOT / "tools/video_queue.py"), "live", v["title"], link,
+                    "--channel", v["channel"]], check=True)
+
+
+def pick(videos, titles, today):
+    """The first waiting video that isn't on the channel yet, by exact or near-identical title."""
+    for v in videos:
+        if today < NOT_BEFORE.get(v["id"], "") or not v.get("video_url"):
+            continue
+        name = norm(v["title"])
+        near = next((t for t in titles if t == name or difflib.SequenceMatcher(None, t, name).ratio() > 0.9), None)
+        if near is None:
+            return v
+        print(f"::warning::Skipped {v['id']}: it looks like https://youtu.be/{titles[near]}. Mark it Live in QUEUE.md.")
+    return None
+
+
+def auto():
+    ready = json.loads((ROOT / "READY_TO_UPLOAD.json").read_text())["ready"]
+    today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+    failed = False
+    for handle, names in CHANNELS.items():
+        mine = [v for v in ready if v["handle"].lower() == handle
+                and v.get("uploader") == "Claude" and v.get("upload_allowed")]
+        if not mine or not os.environ.get(names[2], "").strip():
+            continue
+        try:
+            auth = sign_in(names)
+            _, actual, playlist = channel(auth)
+            if actual != handle:
+                raise Stop(f"the sign-in leads to {actual} instead.")
+            v = pick(mine, existing(auth, playlist), today)
+            if v:
+                publish(auth, v)
+            else:
+                print(f"::notice::{handle}: nothing to upload.")
+        except (Stop, OSError, subprocess.CalledProcessError) as e:
+            if "uploadLimitExceeded" in str(e):
+                print(f"::notice::{handle}: YouTube's daily limit is reached. Trying again on the next run.")
+            else:
+                failed = True
+                print(f"::error::{handle}: {e}")
+    if failed:
+        sys.exit(1)
+>>>>>>> Stashed changes
 
 
 def main():
-    ids = json.loads((ROOT / "UPLOAD_NOW.json").read_text())["ids"]
+    order = json.loads((ROOT / "UPLOAD_NOW.json").read_text())
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" or order.get("auto"):
+        return auto()
+    ids = order["ids"]
     if len(ids) > MAX_PER_RUN or len(set(ids)) != len(ids):
         raise Stop(f"List at most {MAX_PER_RUN} different videos.")
     ready = {v["id"]: v for v in json.loads((ROOT / "READY_TO_UPLOAD.json").read_text())["ready"]}
@@ -189,13 +251,7 @@ def main():
                 check(ready[vid], vid, handle, titles)
     for vid in ids:
         v = ready[vid]
-        new, privacy = upload(auths[v["handle"].lower()], v)
-        link = f"https://www.youtube.com/{'shorts/' if v['format'] == 'Short' else 'watch?v='}{new}"
-        print(f"::notice::Uploaded {vid}: {link} ({privacy})")
-        if privacy != "public":
-            raise Stop(f"YouTube saved {link} as {privacy}, so the queue was left alone and the run stopped.")
-        subprocess.run([sys.executable, str(ROOT / "tools/video_queue.py"), "live", v["title"], link,
-                        "--channel", v["channel"]], check=True)
+        publish(auths[v["handle"].lower()], v)
 
 
 if __name__ == "__main__":
