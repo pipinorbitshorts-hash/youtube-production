@@ -320,6 +320,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | One Quiet Move Wins a Bishop. xQc Missed It. | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
 | Two Checks. One Wins a Bishop. xQc Played the Other. | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
 | xQc Trapped a Queen on Move 7. Can You Find the Move? | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
+| Checkmate in 3. This Time xQc Found It. | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
 
 ### Statuses
 
