@@ -57,7 +57,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Can Both Arrows Point North? | Vertical Replay | Short | ChatGPT | Claimed | | What if only the paper turns? [Reference](https://youtube.com/shorts/o14OT8UeTqg) |
 | One Skewer Never Moves | Vertical Replay | Short | ChatGPT | Claimed | | Which stripe stays under the fork? [Reference](https://youtube.com/shorts/szjMljK0eqk) |
 | The Bike Hidden by the Number Board | Bend Review | Short | ChatGPT | Claimed | | When does the front wheel reappear? [Reference](https://youtube.com/shorts/8P_hbLEH5Z8) |
-| Who Crossed the Painted Line First? | Bend Review | Short | ChatGPT | Claimed | | Watch the timing stripe instead of the hood. [Reference](https://youtube.com/shorts/gwjY3PzC-Rk) Original animation submitted via inbox/axle-finish. Awaiting live URL. |
+| Who Crossed the Painted Line First? | Bend Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/CnOPqrkQgmE | inbox 2026-12-30 |
 | One Car Looks Faster From Both Cameras | Bend Review | Short | ChatGPT | Claimed | | Which camera is moving? [Reference](https://youtube.com/shorts/c0Nm6U3O4EQ) |
 | The Fence That Makes a Car Look Slow | Bend Review | Short | ChatGPT | Claimed | | Count the posts between two cuts. [Reference](https://youtube.com/shorts/Ja4DvgD7Bvs) Original animation submitted via inbox/fence-speed. Awaiting live URL. |
 | What Fell Off Before the Turn? | Bend Review | Short | ChatGPT | Claimed | | Can you find the first loose piece? [Reference](https://youtube.com/shorts/xvPr_H5hvtA) |
