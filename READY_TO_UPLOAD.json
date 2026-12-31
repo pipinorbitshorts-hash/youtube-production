@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T16:56:55Z",
+  "updated_at": "2026-12-31T16:57:00Z",
   "ready": [
     {
       "id": "worth-a-watch/in-1903-this-cowboy-shot-at-the-audience",
@@ -646,38 +646,6 @@
       "sha256": "1309cc7b486c3489c93141d4fa7a75c02a8fd735534fa3a1c792a65895282f7a",
       "metadata_path": "deliverables/stream-after-hours/one-in-7-5-trillion/metadata.md",
       "ready_at": "2026-12-30T05:12:03Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "reef-riddles/one-thing-changes-every-time",
-      "channel": "Reef Riddles",
-      "handle": "@ReefRiddlesShorts",
-      "format": "Short",
-      "title": "One Thing Changes When The Bubbles Pass 🫧 Did You See It?",
-      "description": "Three rounds. One change each time. And somebody has been sneaking in since round one.\n\nHow many did you spot?\n\nOriginal 3D animation with original music. Narrated by a computer voice.\n\n#spotthedifference #brainteaser #octopus #puzzle #shorts",
-      "tags": [
-        "spot the difference",
-        "what changed",
-        "brain teaser",
-        "octopus",
-        "turtle",
-        "ocean",
-        "3d animation",
-        "reef riddles"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "one-thing-changes-every-time.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/one-thing-changes-every-time-4ff08609.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/one-thing-changes-every-time-thumbnail-70fe8f8f.jpg",
-      "duration_seconds": 36.5,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 31622797,
-      "sha256": "4ff08609b22e6449b23ed266da04ed2a456823b39b965ca249ddc07ea6b08a7b",
-      "metadata_path": "deliverables/reef-riddles/one-thing-changes-every-time/metadata.md",
-      "ready_at": "2026-12-29T18:27:11Z",
       "uploader": "Claude"
     },
     {
@@ -8283,6 +8251,39 @@
       "ready_at": "2026-12-30T20:10:26Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/dPfd84DEeWY"
+    },
+    {
+      "id": "reef-riddles/one-thing-changes-every-time",
+      "channel": "Reef Riddles",
+      "handle": "@ReefRiddlesShorts",
+      "format": "Short",
+      "title": "One Thing Changes When The Bubbles Pass 🫧 Did You See It?",
+      "description": "Three rounds. One change each time. And somebody has been sneaking in since round one.\n\nHow many did you spot?\n\nOriginal 3D animation with original music. Narrated by a computer voice.\n\n#spotthedifference #brainteaser #octopus #puzzle #shorts",
+      "tags": [
+        "spot the difference",
+        "what changed",
+        "brain teaser",
+        "octopus",
+        "turtle",
+        "ocean",
+        "3d animation",
+        "reef riddles"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "one-thing-changes-every-time.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/one-thing-changes-every-time-4ff08609.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/one-thing-changes-every-time-thumbnail-70fe8f8f.jpg",
+      "duration_seconds": 36.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 31622797,
+      "sha256": "4ff08609b22e6449b23ed266da04ed2a456823b39b965ca249ddc07ea6b08a7b",
+      "metadata_path": "deliverables/reef-riddles/one-thing-changes-every-time/metadata.md",
+      "ready_at": "2026-12-29T18:27:11Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/RPGiNPq0jCI"
     }
   ],
   "held": [
