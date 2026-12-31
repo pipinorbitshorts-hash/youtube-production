@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T00:04:21Z",
+  "updated_at": "2026-12-31T00:04:37Z",
   "ready": [
     {
       "id": "the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it",
@@ -714,17 +714,17 @@
       ],
       "audience": "general",
       "upload_allowed": true,
-      "file_name": "gave-a-planet-a-haircut.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-gave-a-planet-a-haircut-eda62e55.mp4",
-      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/gave-a-planet-a-haircut.mp4",
+      "file_name": "043.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-gave-a-planet-a-haircut-5ad21846.mp4",
+      "drive_path": null,
       "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-gave-a-planet-a-haircut-thumbnail-edce9d2a.jpg",
       "duration_seconds": 34.0,
       "width": 1080,
       "height": 1920,
-      "size_bytes": 53932171,
-      "sha256": "eda62e55bd5853323c90df2d63a2be498c130e565b8881f4e138abf8330cd1ea",
+      "size_bytes": 53797726,
+      "sha256": "5ad2184671941193113eb4c5fa56c929238a2e0955f662ac4877fdb62a256f07",
       "metadata_path": "deliverables/pip-in-orbit/pip-gave-a-planet-a-haircut/metadata.md",
-      "ready_at": "2026-12-29T18:07:08Z",
+      "ready_at": "2026-12-31T00:04:37Z",
       "uploader": "Claude"
     },
     {
