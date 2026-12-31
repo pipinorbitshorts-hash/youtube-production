@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T05:02:39Z",
+  "updated_at": "2026-12-31T05:02:58Z",
   "ready": [
     {
       "id": "worth-a-watch/the-man-on-this-clock-is-missing-two-fingers",
@@ -147,35 +147,6 @@
       "sha256": "5ba4f05ed05b798c68f87ff379c6d66e99fce41efdb2395901a60afe597e2221",
       "metadata_path": "deliverables/vertical-replay/in-this-town-everybody-copies-each-other-huss-huss-shorts/metadata.md",
       "ready_at": "2026-12-31T00:24:58Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "checkpoint-chaos/pick-a-door-before-they-do",
-      "channel": "Checkpoint Chaos",
-      "handle": "@CheckpointChaosRuns",
-      "format": "Short",
-      "title": "Pick a Door Before They Do",
-      "description": "Five doors, five runners, and one very simple way past all of them. Which door did you pick?\n\nOriginal animation. Narration is a synthetic voice.\n\n#animation #funny #shorts",
-      "tags": [
-        "five doors",
-        "pick a door",
-        "funny animation",
-        "choose",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "doors_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/pick-a-door-before-they-do-f266116c.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/pick-a-door-before-they-do-thumbnail-b1555a3b.jpg",
-      "duration_seconds": 29.5,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 2214098,
-      "sha256": "f266116c395fef1b5dda79e10844ca4603079bc2a54dc95324e180757e933a0b",
-      "metadata_path": "deliverables/checkpoint-chaos/pick-a-door-before-they-do/metadata.md",
-      "ready_at": "2026-12-31T04:44:24Z",
       "uploader": "Claude"
     },
     {
@@ -8156,6 +8127,36 @@
       "ready_at": "2026-12-30T23:10:53Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/rWd4_eaAtmo"
+    },
+    {
+      "id": "checkpoint-chaos/pick-a-door-before-they-do",
+      "channel": "Checkpoint Chaos",
+      "handle": "@CheckpointChaosRuns",
+      "format": "Short",
+      "title": "Pick a Door Before They Do",
+      "description": "Five doors, five runners, and one very simple way past all of them. Which door did you pick?\n\nOriginal animation. Narration is a synthetic voice.\n\n#animation #funny #shorts",
+      "tags": [
+        "five doors",
+        "pick a door",
+        "funny animation",
+        "choose",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "doors_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/pick-a-door-before-they-do-f266116c.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/pick-a-door-before-they-do-thumbnail-b1555a3b.jpg",
+      "duration_seconds": 29.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 2214098,
+      "sha256": "f266116c395fef1b5dda79e10844ca4603079bc2a54dc95324e180757e933a0b",
+      "metadata_path": "deliverables/checkpoint-chaos/pick-a-door-before-they-do/metadata.md",
+      "ready_at": "2026-12-31T04:44:24Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/PgWkMp0Mv3I"
     }
   ],
   "held": [
