@@ -21,7 +21,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Earth Gets Closest to the Sun in January | The Minute Brief | Short | ChatGPT | Claimed | | Submitted via inbox/winter-sun. Awaiting live link. |
 | The Meteor Shower With a Tiny Peak Window | The Minute Brief | Short | ChatGPT | Claimed | | Submitted via inbox/meteor-window. Awaiting live link. |
 | Which Jar Pushes Harder at the Bottom? | Kitchen Physics | Short | ChatGPT | Live | https://www.youtube.com/shorts/9L8Ie8Ui_aw | inbox 2026-12-30 |
-| How 40 Votes Beat 60 in a Three-Way Race | Argument Clinic | Short | ChatGPT | Claimed | | Submitted via inbox/votes-split. Awaiting live link. |
+| How 40 Votes Beat 60 in a Three-Way Race | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/9iCdGuWJODc | inbox 2026-12-30 |
 | In This Town, a Poop Won the Crown | Odd Scene Studio | Short | ChatGPT | Blocked | | Original Stella and Grace cartoon. Crown lands on the royal seat. Silent preview only. Narration and music needed. |
 | In This Town, Poop Delivers the Mail | Odd Scene Studio | Short | ChatGPT | Claimed | | Original Stella and Grace cartoon. A letter chases its sender home. Submitted through inbox/town-post. Awaiting live URL. |
 | In This Town, the Space Printer Made Poop | Orbit Repair Live | Short | ChatGPT | Claimed | | Original Stella and Grace cartoon. A mistaken print job produces a tiny repair crew. Submitted through inbox/town-print. Awaiting live URL. |
