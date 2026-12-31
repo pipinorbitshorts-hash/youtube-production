@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T22:45:47Z",
+  "updated_at": "2026-12-31T22:45:57Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -202,41 +202,6 @@
       "sha256": "e676fc6176bf5a468ee42f22efb33567afceded63b470935e0d363022340a516",
       "metadata_path": "deliverables/xqc-game-tape-fan-review/checkmate-in-3-this-time-xqc-found-it/metadata.md",
       "ready_at": "2026-12-30T04:48:25Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "snack-shift/the-midnight-games",
-      "channel": "Snack Shift",
-      "handle": "@SnackShiftShorts",
-      "format": "Long",
-      "title": "Pantry vs. Fridge: The Midnight Games",
-      "description": "It's the pantry against the fridge. Four events, one golden cup, and a juice box that doesn't belong to either team. Toast and the microwave are on commentary. The popcorn is judging, when it isn't blinking. And a small egg keeps trying to tell everybody something very important about that cup.\n\n0:00 A nice night of sport\n0:14 The opening ceremony\n1:13 Event one: The Counter Dash\n2:19 Event two: The Heavy Lift\n3:24 Team shouts\n3:59 Event three: The Sink Dive\n5:24 The interviews\n6:02 Event four: Don't Move\n7:04 The tie break\n8:02 It isn't a trophy\n8:54 For both teams\n9:31 Practice\n10:15 The final: Spoon vs Fork\n11:06 The wobble\n11:34 Everybody, at the same time\n12:04 The winner\n12:57 The prizes\n13:54 All over again, badly\n14:25 The next morning\n\nAre you Team Pantry or Team Fridge? Tell us in the comments.\n\nNew night shifts on @SnackShiftShorts.\n\nOriginal animated story. Characters, music and sound effects made for this channel. Voices are computer generated.\n\n#SnackShift #Animation #Sports",
-      "tags": [
-        "snack shift",
-        "animated snacks",
-        "funny animation",
-        "snack olympics",
-        "sports cartoon",
-        "pantry vs fridge",
-        "cartoon",
-        "kitchen",
-        "cookie",
-        "pickle",
-        "family friendly"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "games.final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-midnight-games-482a3132.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-midnight-games-thumbnail-d9ffec4d.jpg",
-      "duration_seconds": 908.7,
-      "width": 1920,
-      "height": 1080,
-      "size_bytes": 91151523,
-      "sha256": "482a3132ceccf6bb9256bc8bc04fb9c70ac16e1f1e22851e40da3f0ebc83cc89",
-      "metadata_path": "deliverables/snack-shift/the-midnight-games/metadata.md",
-      "ready_at": "2026-12-29T18:14:37Z",
       "uploader": "Claude"
     },
     {
@@ -8297,6 +8262,42 @@
       "ready_at": "2026-12-31T04:49:53Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/vwE0Af-qEEY"
+    },
+    {
+      "id": "snack-shift/the-midnight-games",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Long",
+      "title": "Pantry vs. Fridge: The Midnight Games",
+      "description": "It's the pantry against the fridge. Four events, one golden cup, and a juice box that doesn't belong to either team. Toast and the microwave are on commentary. The popcorn is judging, when it isn't blinking. And a small egg keeps trying to tell everybody something very important about that cup.\n\n0:00 A nice night of sport\n0:14 The opening ceremony\n1:13 Event one: The Counter Dash\n2:19 Event two: The Heavy Lift\n3:24 Team shouts\n3:59 Event three: The Sink Dive\n5:24 The interviews\n6:02 Event four: Don't Move\n7:04 The tie break\n8:02 It isn't a trophy\n8:54 For both teams\n9:31 Practice\n10:15 The final: Spoon vs Fork\n11:06 The wobble\n11:34 Everybody, at the same time\n12:04 The winner\n12:57 The prizes\n13:54 All over again, badly\n14:25 The next morning\n\nAre you Team Pantry or Team Fridge? Tell us in the comments.\n\nNew night shifts on @SnackShiftShorts.\n\nOriginal animated story. Characters, music and sound effects made for this channel. Voices are computer generated.\n\n#SnackShift #Animation #Sports",
+      "tags": [
+        "snack shift",
+        "animated snacks",
+        "funny animation",
+        "snack olympics",
+        "sports cartoon",
+        "pantry vs fridge",
+        "cartoon",
+        "kitchen",
+        "cookie",
+        "pickle",
+        "family friendly"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "games.final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-midnight-games-482a3132.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-midnight-games-thumbnail-d9ffec4d.jpg",
+      "duration_seconds": 908.7,
+      "width": 1920,
+      "height": 1080,
+      "size_bytes": 91151523,
+      "sha256": "482a3132ceccf6bb9256bc8bc04fb9c70ac16e1f1e22851e40da3f0ebc83cc89",
+      "metadata_path": "deliverables/snack-shift/the-midnight-games/metadata.md",
+      "ready_at": "2026-12-29T18:14:37Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/watch?v=59AE1DKDs8o"
     }
   ],
   "held": [
