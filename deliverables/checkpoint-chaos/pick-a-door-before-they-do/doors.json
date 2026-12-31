@@ -1,0 +1,52 @@
+{
+ "voice": 3,
+ "speed": 1.08,
+ "tail": 1.0,
+ "lines": [
+  {
+   "id": "d1",
+   "text": "Five doors. One of them is secretly the floor.",
+   "gap": 0.3
+  },
+  {
+   "id": "d2",
+   "text": "Pick yours before they do.",
+   "gap": 2.82
+  },
+  {
+   "id": "d3",
+   "text": "Door one. Straight into a wall.",
+   "gap": 1.22
+  },
+  {
+   "id": "d4",
+   "text": "Door two. The floor opens.",
+   "gap": 1.32
+  },
+  {
+   "id": "d5",
+   "text": "Door three is a giant spring.",
+   "gap": 1.42
+  },
+  {
+   "id": "d6",
+   "text": "Door four falls flat. It was the floor all along.",
+   "gap": 1.42
+  },
+  {
+   "id": "d7",
+   "text": "Door five is locked.",
+   "gap": 1.22
+  },
+  {
+   "id": "d8",
+   "text": "So the last runner just walks around.",
+   "gap": 2.02
+  },
+  {
+   "id": "d9",
+   "text": "Which door did you pick?",
+   "gap": 0.3
+  }
+ ]
+}
