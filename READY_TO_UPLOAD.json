@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T05:02:34Z",
+  "updated_at": "2026-12-31T05:02:39Z",
   "ready": [
     {
       "id": "worth-a-watch/the-man-on-this-clock-is-missing-two-fingers",
@@ -234,36 +234,6 @@
       "sha256": "844c87f8ed3bcf23649cd36056b5020c6db95d9f3e75b3deb91620aab98c06b8",
       "metadata_path": "deliverables/checkpoint-chaos/in-this-town-everybody-takes-the-shortcut-huss-huss-shorts/metadata.md",
       "ready_at": "2026-12-31T00:11:50Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it",
-      "channel": "The Context Cut",
-      "handle": "@HasanMediaFanReview",
-      "format": "Short",
-      "title": "He Bought a $2.7M House and the Internet Lost It",
-      "description": "In August 2021 HasanAbi's new house became a huge argument online. What critics said, what he said back, and what Shroud thought about it.\n\nFan review, not affiliated with anyone shown.\n\nSources:\nKotaku: https://kotaku.com/people-are-losing-their-shit-because-a-socialist-stream-1847527197\nDexerto: https://www.dexerto.com/entertainment/shroud-slams-ridiculous-twitch-outrage-over-hasan-new-house-1635862/\n\nPhotos, cropped and animated, via Wikimedia Commons: Poisonwithahawkseye, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); Esfand, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).\n\n#hasanabi #twitch #streamers",
-      "tags": [
-        "hasanabi",
-        "hasan piker",
-        "shroud",
-        "twitch",
-        "streamer drama",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "mansion_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it-ae2cbbbe.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it-thumbnail-88d4ed88.jpg",
-      "duration_seconds": 35.8,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 17495212,
-      "sha256": "ae2cbbbe80ba22e5e2cc1f27217a5e2d0023c635cbfc8564d49ac0a4703109c2",
-      "metadata_path": "deliverables/the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it/metadata.md",
-      "ready_at": "2026-12-30T23:10:53Z",
       "uploader": "Claude"
     },
     {
@@ -8155,6 +8125,37 @@
       "ready_at": "2026-12-30T23:10:38Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/OgbIs4xehUE"
+    },
+    {
+      "id": "the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it",
+      "channel": "The Context Cut",
+      "handle": "@HasanMediaFanReview",
+      "format": "Short",
+      "title": "He Bought a $2.7M House and the Internet Lost It",
+      "description": "In August 2021 HasanAbi's new house became a huge argument online. What critics said, what he said back, and what Shroud thought about it.\n\nFan review, not affiliated with anyone shown.\n\nSources:\nKotaku: https://kotaku.com/people-are-losing-their-shit-because-a-socialist-stream-1847527197\nDexerto: https://www.dexerto.com/entertainment/shroud-slams-ridiculous-twitch-outrage-over-hasan-new-house-1635862/\n\nPhotos, cropped and animated, via Wikimedia Commons: Poisonwithahawkseye, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); Esfand, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).\n\n#hasanabi #twitch #streamers",
+      "tags": [
+        "hasanabi",
+        "hasan piker",
+        "shroud",
+        "twitch",
+        "streamer drama",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "mansion_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it-ae2cbbbe.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it-thumbnail-88d4ed88.jpg",
+      "duration_seconds": 35.8,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 17495212,
+      "sha256": "ae2cbbbe80ba22e5e2cc1f27217a5e2d0023c635cbfc8564d49ac0a4703109c2",
+      "metadata_path": "deliverables/the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it/metadata.md",
+      "ready_at": "2026-12-30T23:10:53Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/rWd4_eaAtmo"
     }
   ],
   "held": [
