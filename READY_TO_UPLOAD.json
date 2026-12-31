@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T18:54:18Z",
+  "updated_at": "2026-12-31T18:54:28Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -487,39 +487,6 @@
       "metadata_path": "deliverables/finance-stream-desk/your-401-k-limit-is-going-up-one-age-group-gets-more/metadata.md",
       "ready_at": "2026-12-29T09:05:18Z",
       "uploader": "ChatGPT"
-    },
-    {
-      "id": "reef-riddles/whose-shadow-is-this",
-      "channel": "Reef Riddles",
-      "handle": "@ReefRiddlesShorts",
-      "format": "Short",
-      "title": "Can You Guess Whose Shadow This Is? 🦈 The Last One Is A Trick",
-      "description": "Four shadows. Three seconds each. The last one is not what it looks like.\n\nHow many did you get?\n\nOriginal 3D animation with original music. Narrated by a computer voice.\n\n#guesstheanimal #shadow #riddle #ocean #shorts",
-      "tags": [
-        "guess the animal",
-        "shadow quiz",
-        "whose shadow",
-        "pufferfish",
-        "octopus",
-        "shark",
-        "brain teaser",
-        "3d animation",
-        "reef riddles"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "whose-shadow-is-this.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/whose-shadow-is-this-4ef2b179.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/whose-shadow-is-this-thumbnail-54487243.jpg",
-      "duration_seconds": 36.5,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 24992280,
-      "sha256": "4ef2b1796b39fb19358bb0a1bc4a42aa8b70f83021dd69233dfa7eaa719f73b1",
-      "metadata_path": "deliverables/reef-riddles/whose-shadow-is-this/metadata.md",
-      "ready_at": "2026-12-29T23:04:10Z",
-      "uploader": "Claude"
     },
     {
       "id": "stream-after-hours/the-pixel-war",
@@ -8289,6 +8256,40 @@
       "ready_at": "2026-12-31T02:45:10Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/O4E8HA44V_k"
+    },
+    {
+      "id": "reef-riddles/whose-shadow-is-this",
+      "channel": "Reef Riddles",
+      "handle": "@ReefRiddlesShorts",
+      "format": "Short",
+      "title": "Can You Guess Whose Shadow This Is? 🦈 The Last One Is A Trick",
+      "description": "Four shadows. Three seconds each. The last one is not what it looks like.\n\nHow many did you get?\n\nOriginal 3D animation with original music. Narrated by a computer voice.\n\n#guesstheanimal #shadow #riddle #ocean #shorts",
+      "tags": [
+        "guess the animal",
+        "shadow quiz",
+        "whose shadow",
+        "pufferfish",
+        "octopus",
+        "shark",
+        "brain teaser",
+        "3d animation",
+        "reef riddles"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "whose-shadow-is-this.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/whose-shadow-is-this-4ef2b179.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/whose-shadow-is-this-thumbnail-54487243.jpg",
+      "duration_seconds": 36.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 24992280,
+      "sha256": "4ef2b1796b39fb19358bb0a1bc4a42aa8b70f83021dd69233dfa7eaa719f73b1",
+      "metadata_path": "deliverables/reef-riddles/whose-shadow-is-this/metadata.md",
+      "ready_at": "2026-12-29T23:04:10Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/fb6YRGP7Zlw"
     }
   ],
   "held": [
