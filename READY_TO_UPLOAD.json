@@ -1,36 +1,7 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T01:47:51Z",
+  "updated_at": "2026-12-31T01:48:20Z",
   "ready": [
-    {
-      "id": "pip-in-orbit/in-this-town-we-are-all-fruits-shorts",
-      "channel": "Pip in Orbit",
-      "handle": "@pipinorbiit",
-      "format": "Short",
-      "title": "In This Town, We Are All Fruits 🧅 #Shorts",
-      "description": "A town full of fruit, and one little onion who makes everyone cry. An original animated story with a happy ending. Huss, huss, huss!\n\n#inthistown #huss #story #fruit #onion #animation #shorts",
-      "tags": [
-        "inthistown",
-        "huss",
-        "story",
-        "funny",
-        "animation"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "onion.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/in-this-town-we-are-all-fruits-shorts-5ecc7720.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/in-this-town-we-are-all-fruits-shorts-thumbnail-55d751e3.jpg",
-      "duration_seconds": 30.5,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 14622381,
-      "sha256": "5ecc7720a79fdfaa359b0aec5ac3c2b13b1274a4d2c0c363d32021bb3a878de6",
-      "metadata_path": "deliverables/pip-in-orbit/in-this-town-we-are-all-fruits-shorts/metadata.md",
-      "ready_at": "2026-12-31T01:47:51Z",
-      "uploader": "Claude"
-    },
     {
       "id": "bend-review/in-this-town-we-have-no-faces-shorts",
       "channel": "Bend Review",
@@ -7827,6 +7798,36 @@
       "ready_at": "2026-12-31T01:15:29Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/GVD1kIUD5GM"
+    },
+    {
+      "id": "pip-in-orbit/in-this-town-we-are-all-fruits-shorts",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "In This Town, We Are All Fruits 🧅 #Shorts",
+      "description": "A town full of fruit, and one little onion who makes everyone cry. An original animated story with a happy ending. Huss, huss, huss!\n\n#inthistown #huss #story #fruit #onion #animation #shorts",
+      "tags": [
+        "inthistown",
+        "huss",
+        "story",
+        "funny",
+        "animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "onion.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/in-this-town-we-are-all-fruits-shorts-5ecc7720.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/in-this-town-we-are-all-fruits-shorts-thumbnail-55d751e3.jpg",
+      "duration_seconds": 30.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14622381,
+      "sha256": "5ecc7720a79fdfaa359b0aec5ac3c2b13b1274a4d2c0c363d32021bb3a878de6",
+      "metadata_path": "deliverables/pip-in-orbit/in-this-town-we-are-all-fruits-shorts/metadata.md",
+      "ready_at": "2026-12-31T01:47:51Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/Vp0HGPZVNBo"
     }
   ],
   "held": [
