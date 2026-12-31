@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T00:05:03Z",
+  "updated_at": "2026-12-31T00:05:14Z",
   "ready": [
     {
       "id": "the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it",
@@ -225,17 +225,17 @@
       ],
       "audience": "general",
       "upload_allowed": true,
-      "file_name": "the-cat-changed-one-thing.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-cat-changed-one-thing-e29a01fc.mp4",
+      "file_name": "007.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-cat-changed-one-thing-c1a666cc.mp4",
       "drive_path": null,
       "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-cat-changed-one-thing-thumbnail-1b3fb5aa.jpg",
       "duration_seconds": 35.0,
       "width": 1080,
       "height": 1920,
-      "size_bytes": 6229370,
-      "sha256": "e29a01fc4b5e974179bca355a5267c287aed9ae8bac8ed0393b28e1aac593728",
+      "size_bytes": 6083995,
+      "sha256": "c1a666cc40175013c0a46bcc6e13a29531f48271b196dbc95bec5d27dfce08c0",
       "metadata_path": "deliverables/pocket-paws-cinema/the-cat-changed-one-thing/metadata.md",
-      "ready_at": "2026-12-30T04:03:04Z",
+      "ready_at": "2026-12-31T00:05:14Z",
       "uploader": "Claude"
     },
     {
