@@ -16,6 +16,15 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
+| Can Salt Lift an Egg Without Touching It? | Kitchen Physics | Short | ChatGPT | Claimed | | Compare water densities. |
+| Why This Fish Sleeps in a Bag of Slime | Reef Riddles | Short | ChatGPT | Claimed | | Nighttime parasite defense. |
+| The Pet Fish That Added 500 Yen on Stream | Stream After Hours | Short | ChatGPT | Claimed | | Trace the input grid after the crash. |
+| Did the Bell Ring Before the Light? | Clip Court | Short | ChatGPT | Claimed | | Compare two signals frame by frame. |
+| Both Pizzas Are Half Gone. Who Ate More? | Argument Clinic | Short | ChatGPT | Claimed | | Compare areas of two different halves. |
+| This Movie’s Last Shot Could Go First | Worth a Watch | Short | ChatGPT | Claimed | | Move the close-up from the end to the beginning. |
+| Why Hasan Took Politics to a Gaming Platform | The Context Cut | Short | ChatGPT | Claimed | | Explain the platform choice through a chat diagram. |
+| The Extra Chair in Destiny’s Marriage Argument | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Review the change in scope at 2h11m56s. |
+| In This Town, the Moon Eats Missing Socks | Orbit Repair Live | Short | ChatGPT | Claimed | | Stella repairs a lunar laundry chute. |
 | Destiny’s Leaky Gym Question Changes the Debate | Destiny Debate Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/xXIdaAXUm-8 | inbox 2026-12-30 |
 | How Much of Hasan’s Day Fits in One Short? | The Context Cut | Short | ChatGPT | Live | https://www.youtube.com/shorts/5Tofb_Ltar4 | inbox 2026-12-30 |
 | Earth Gets Closest to the Sun in January | The Minute Brief | Short | ChatGPT | Claimed | | Submitted via inbox/winter-sun. Awaiting live link. |
