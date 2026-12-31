@@ -1,7 +1,36 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T00:24:58Z",
+  "updated_at": "2026-12-31T00:42:40Z",
   "ready": [
+    {
+      "id": "odd-scene-studio/in-this-town-we-are-all-wrapping-paper-shorts",
+      "channel": "Odd Scene Studio",
+      "handle": "@OddSceneStudioShorts",
+      "format": "Short",
+      "title": "In This Town, We Are All Wrapping Paper 🎁 #Shorts",
+      "description": "A town of wrapping paper, one big catch, and a friend who comes back different. An original animated blocky story. What should the leftover pieces wrap?\n\n#inthistown #story #wrappingpaper #friendship #animation #shorts",
+      "tags": [
+        "inthistown",
+        "huss",
+        "story",
+        "funny",
+        "animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "wrap.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/in-this-town-we-are-all-wrapping-paper-shorts-52a5f469.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/in-this-town-we-are-all-wrapping-paper-shorts-thumbnail-ae02ff74.jpg",
+      "duration_seconds": 30.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 15059269,
+      "sha256": "52a5f46950f72038220b0a1affa70feccb01969e05eea37bfb1f75a6c89a2cf6",
+      "metadata_path": "deliverables/odd-scene-studio/in-this-town-we-are-all-wrapping-paper-shorts/metadata.md",
+      "ready_at": "2026-12-31T00:42:40Z",
+      "uploader": "Claude"
+    },
     {
       "id": "vertical-replay/in-this-town-everybody-copies-each-other-huss-huss-shorts",
       "channel": "Vertical Replay",
