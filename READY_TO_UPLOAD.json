@@ -1,7 +1,36 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T00:18:25Z",
+  "updated_at": "2026-12-31T00:24:58Z",
   "ready": [
+    {
+      "id": "vertical-replay/in-this-town-everybody-copies-each-other-huss-huss-shorts",
+      "channel": "Vertical Replay",
+      "handle": "@VerticalReplayPuzzles",
+      "format": "Short",
+      "title": "In This Town, Everybody Copies Each Other 💩 huss huss #Shorts",
+      "description": "One kid steps in poop and so does the whole town. Except Zoe. An original animated blocky story. Watch it again and spot who copies late.\n\n#inthistown #huss #story #funny #replay #shorts",
+      "tags": [
+        "inthistown",
+        "huss",
+        "story",
+        "funny",
+        "animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "copy.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/in-this-town-everybody-copies-each-other-huss-huss-shorts-5ba4f05e.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/in-this-town-everybody-copies-each-other-huss-huss-shorts-thumbnail-a5800cd1.jpg",
+      "duration_seconds": 31.7,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11316251,
+      "sha256": "5ba4f05ed05b798c68f87ff379c6d66e99fce41efdb2395901a60afe597e2221",
+      "metadata_path": "deliverables/vertical-replay/in-this-town-everybody-copies-each-other-huss-huss-shorts/metadata.md",
+      "ready_at": "2026-12-31T00:24:58Z",
+      "uploader": "Claude"
+    },
     {
       "id": "reaction-room-shorts/in-this-town-nobody-is-allowed-to-laugh-huss-huss-shorts",
       "channel": "Reaction Room Shorts",
