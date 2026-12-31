@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T14:58:08Z",
+  "updated_at": "2026-12-31T14:58:15Z",
   "ready": [
     {
       "id": "worth-a-watch/the-man-on-this-clock-is-missing-two-fingers",
@@ -559,36 +559,6 @@
       "sha256": "e676fc6176bf5a468ee42f22efb33567afceded63b470935e0d363022340a516",
       "metadata_path": "deliverables/xqc-game-tape-fan-review/checkmate-in-3-this-time-xqc-found-it/metadata.md",
       "ready_at": "2026-12-30T04:48:25Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "snack-shift/the-alarm-goes-off-if-anyone-moves",
-      "channel": "Snack Shift",
-      "handle": "@SnackShiftShorts",
-      "format": "Short",
-      "title": "The Alarm Goes Off If Anyone Moves 🚨🧁 #Shorts",
-      "description": "A golden cupcake, a watching eye, and Soda has the hiccups.\n\nOriginal animation, characters, music and sound.",
-      "tags": [
-        "heist",
-        "dont move",
-        "funny animation",
-        "snacks",
-        "cookie",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "034.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-alarm-goes-off-if-anyone-moves-51e2b98c.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-alarm-goes-off-if-anyone-moves-thumbnail-ddd4ab93.jpg",
-      "duration_seconds": 36.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 13809852,
-      "sha256": "51e2b98ca4afdbb592c3ed2f049d1ae389df38f25c92b7f6289814b5099cd7f7",
-      "metadata_path": "deliverables/snack-shift/the-alarm-goes-off-if-anyone-moves/metadata.md",
-      "ready_at": "2026-12-31T00:02:09Z",
       "uploader": "Claude"
     },
     {
@@ -8159,6 +8129,37 @@
       "ready_at": "2026-12-31T00:05:03Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/w6gkE-OvJFo"
+    },
+    {
+      "id": "snack-shift/the-alarm-goes-off-if-anyone-moves",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "The Alarm Goes Off If Anyone Moves 🚨🧁 #Shorts",
+      "description": "A golden cupcake, a watching eye, and Soda has the hiccups.\n\nOriginal animation, characters, music and sound.",
+      "tags": [
+        "heist",
+        "dont move",
+        "funny animation",
+        "snacks",
+        "cookie",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "034.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-alarm-goes-off-if-anyone-moves-51e2b98c.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-alarm-goes-off-if-anyone-moves-thumbnail-ddd4ab93.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 13809852,
+      "sha256": "51e2b98ca4afdbb592c3ed2f049d1ae389df38f25c92b7f6289814b5099cd7f7",
+      "metadata_path": "deliverables/snack-shift/the-alarm-goes-off-if-anyone-moves/metadata.md",
+      "ready_at": "2026-12-31T00:02:09Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/Csmn5u9U6KM"
     }
   ],
   "held": [
