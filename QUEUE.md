@@ -19,7 +19,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Can Salt Lift an Egg Without Touching It? | Kitchen Physics | Short | ChatGPT | Live | https://www.youtube.com/shorts/W4uob36QigI | inbox 2026-12-30 |
 | Why This Fish Sleeps in a Bag of Slime | Reef Riddles | Short | ChatGPT | Claimed | | Nighttime parasite defense. Submitted via inbox/night-cocoon. Awaiting live link. |
 | The Pet Fish That Added 500 Yen on Stream | Stream After Hours | Short | ChatGPT | Claimed | | Trace the input grid after the crash. Submitted via inbox/tank-controller. Awaiting live link. |
-| Did the Bell Ring Before the Light? | Clip Court | Short | ChatGPT | Claimed | | Compare two signals frame by frame. Submitted via inbox/bell-review. Awaiting live link. |
+| Did the Bell Ring Before the Light? | Clip Court | Short | ChatGPT | Live | https://www.youtube.com/shorts/K8MykSBpYSc | inbox 2026-12-30 |
 | Both Pizzas Are Half Gone. Who Ate More? | Argument Clinic | Short | ChatGPT | Claimed | | Compare areas of two different halves. Submitted via inbox/pizza-trap. Awaiting live link. |
 | This Movie’s Last Shot Could Go First | Worth a Watch | Short | ChatGPT | Claimed | | Move the close-up from the end to the beginning. Submitted via inbox/train-cut. Awaiting live link. |
 | Why Hasan Took Politics to a Gaming Platform | The Context Cut | Short | ChatGPT | Live | https://www.youtube.com/shorts/D7tVAhRIu8I | inbox 2026-12-30 |
