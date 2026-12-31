@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T00:04:37Z",
+  "updated_at": "2026-12-31T00:04:50Z",
   "ready": [
     {
       "id": "the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it",
@@ -317,17 +317,17 @@
       ],
       "audience": "general",
       "upload_allowed": true,
-      "file_name": "hamster-hid-everything-in-his-cheeks.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/hamster-hid-everything-in-his-cheeks-c1250ef6.mp4",
+      "file_name": "011.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/hamster-hid-everything-in-his-cheeks-a42cd0f0.mp4",
       "drive_path": null,
       "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/hamster-hid-everything-in-his-cheeks-thumbnail-6991f9ac.jpg",
       "duration_seconds": 36.0,
       "width": 1080,
       "height": 1920,
-      "size_bytes": 17263223,
-      "sha256": "c1250ef65e88c445fb9e174e9b204eec461a0d2251f01219934f2f2343179685",
+      "size_bytes": 17095717,
+      "sha256": "a42cd0f032b0b423a5af7da1cf933d40ae6e4779d7771f5530186b3c19ba63df",
       "metadata_path": "deliverables/pocket-paws-cinema/hamster-hid-everything-in-his-cheeks/metadata.md",
-      "ready_at": "2026-12-29T18:29:21Z",
+      "ready_at": "2026-12-31T00:04:49Z",
       "uploader": "Claude"
     },
     {
