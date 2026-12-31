@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T04:50:05Z",
+  "updated_at": "2026-12-31T05:02:16Z",
   "ready": [
     {
       "id": "worth-a-watch/the-man-on-this-clock-is-missing-two-fingers",
@@ -738,38 +738,6 @@
       "sha256": "dabacbe335ca91f8192df9118cc0b0fe7c9cb24770a12870fc2f3b32185c9634",
       "metadata_path": "deliverables/snack-shift/the-vending-machine-dropped-the-wrong-snack/metadata.md",
       "ready_at": "2026-12-31T00:01:55Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "pip-in-orbit/pip-went-fishing-in-a-black-hole",
-      "channel": "Pip in Orbit",
-      "handle": "@pipinorbiit",
-      "format": "Short",
-      "title": "Pip Went Fishing in a Black Hole",
-      "description": "Pip caught a sock, a lamp and a whole sofa.\nThen the black hole wrote back.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
-      "tags": [
-        "pip in orbit",
-        "black hole",
-        "fishing",
-        "robot",
-        "space",
-        "animation",
-        "funny",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "033.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-went-fishing-in-a-black-hole-df6471f3.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-went-fishing-in-a-black-hole-thumbnail-6947eb0b.jpg",
-      "duration_seconds": 35.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 28739869,
-      "sha256": "df6471f3fa99f8f0c7eea1a873e54b40c440ebcb75f178eec865f3cb9d8d6120",
-      "metadata_path": "deliverables/pip-in-orbit/pip-went-fishing-in-a-black-hole/metadata.md",
-      "ready_at": "2026-12-31T00:04:10Z",
       "uploader": "Claude"
     },
     {
@@ -8151,6 +8119,39 @@
       "ready_at": "2026-12-31T00:02:52Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/NlHhZiYb9bk"
+    },
+    {
+      "id": "pip-in-orbit/pip-went-fishing-in-a-black-hole",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Went Fishing in a Black Hole",
+      "description": "Pip caught a sock, a lamp and a whole sofa.\nThen the black hole wrote back.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "black hole",
+        "fishing",
+        "robot",
+        "space",
+        "animation",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "033.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-went-fishing-in-a-black-hole-df6471f3.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-went-fishing-in-a-black-hole-thumbnail-6947eb0b.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 28739869,
+      "sha256": "df6471f3fa99f8f0c7eea1a873e54b40c440ebcb75f178eec865f3cb9d8d6120",
+      "metadata_path": "deliverables/pip-in-orbit/pip-went-fishing-in-a-black-hole/metadata.md",
+      "ready_at": "2026-12-31T00:04:10Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/HFtQMjoTEtc"
     }
   ],
   "held": [
