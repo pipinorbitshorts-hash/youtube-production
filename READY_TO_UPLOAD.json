@@ -1,7 +1,36 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T00:05:26Z",
+  "updated_at": "2026-12-31T00:07:45Z",
   "ready": [
+    {
+      "id": "snack-shift/in-this-town-everybody-only-eats-candy-huss-huss-shorts",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "In This Town, Everybody Only Eats Candy 💩 huss huss #Shorts",
+      "description": "A candy town with very busy toilets, and one kid who eats broccoli. An original animated blocky story. Candy or broccoli?\n\n#inthistown #huss #story #funny #snacks #shorts",
+      "tags": [
+        "inthistown",
+        "huss",
+        "story",
+        "funny",
+        "animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "candy.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/in-this-town-everybody-only-eats-candy-huss-huss-shorts-c149df5e.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/in-this-town-everybody-only-eats-candy-huss-huss-shorts-thumbnail-582f1878.jpg",
+      "duration_seconds": 31.1,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 16293164,
+      "sha256": "c149df5e0f05ecc369af69dd40408852b9ae20ba25938817b78e00079ade0141",
+      "metadata_path": "deliverables/snack-shift/in-this-town-everybody-only-eats-candy-huss-huss-shorts/metadata.md",
+      "ready_at": "2026-12-31T00:07:45Z",
+      "uploader": "Claude"
+    },
     {
       "id": "the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it",
       "channel": "The Context Cut",
