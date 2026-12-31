@@ -16,12 +16,12 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
-| Destiny’s Leaky Gym Question Changes the Debate | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Original narrated visual explanation. |
-| How Much of Hasan’s Day Fits in One Short? | The Context Cut | Short | ChatGPT | Claimed | | Original narrated visual explanation. |
-| Earth Gets Closest to the Sun in January | The Minute Brief | Short | ChatGPT | Claimed | | Original narrated visual explanation. |
-| The Meteor Shower With a Tiny Peak Window | The Minute Brief | Short | ChatGPT | Claimed | | Original narrated visual explanation. |
-| Which Jar Pushes Harder at the Bottom? | Kitchen Physics | Short | ChatGPT | Claimed | | Original narrated visual explanation. |
-| How 40 Votes Beat 60 in a Three-Way Race | Argument Clinic | Short | ChatGPT | Claimed | | Original narrated visual explanation. |
+| Destiny’s Leaky Gym Question Changes the Debate | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Submitted via inbox/debate-roof. Awaiting live link. |
+| How Much of Hasan’s Day Fits in One Short? | The Context Cut | Short | ChatGPT | Claimed | | Submitted via inbox/stream-slice. Awaiting live link. |
+| Earth Gets Closest to the Sun in January | The Minute Brief | Short | ChatGPT | Claimed | | Submitted via inbox/winter-sun. Awaiting live link. |
+| The Meteor Shower With a Tiny Peak Window | The Minute Brief | Short | ChatGPT | Claimed | | Submitted via inbox/meteor-window. Awaiting live link. |
+| Which Jar Pushes Harder at the Bottom? | Kitchen Physics | Short | ChatGPT | Claimed | | Submitted via inbox/water-depth. Awaiting live link. |
+| How 40 Votes Beat 60 in a Three-Way Race | Argument Clinic | Short | ChatGPT | Claimed | | Submitted via inbox/votes-split. Awaiting live link. |
 | In This Town, a Poop Won the Crown | Odd Scene Studio | Short | ChatGPT | Blocked | | Original Stella and Grace cartoon. Crown lands on the royal seat. Silent preview only. Narration and music needed. |
 | In This Town, Poop Delivers the Mail | Odd Scene Studio | Short | ChatGPT | Claimed | | Original Stella and Grace cartoon. A letter chases its sender home. Submitted through inbox/town-post. Awaiting live URL. |
 | In This Town, the Space Printer Made Poop | Orbit Repair Live | Short | ChatGPT | Claimed | | Original Stella and Grace cartoon. A mistaken print job produces a tiny repair crew. Submitted through inbox/town-print. Awaiting live URL. |
