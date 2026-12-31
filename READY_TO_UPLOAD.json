@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T22:45:57Z",
+  "updated_at": "2026-12-31T22:46:03Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -374,33 +374,6 @@
       "sha256": "1397a0c694b6549f85efdcfe10a2ee246dbf3f7f8e4bdda2be5a2224ee17be8e",
       "metadata_path": "deliverables/pocket-paws-cinema/nobody-touches-the-box-shorts/metadata.md",
       "ready_at": "2026-12-31T04:50:04Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "reaction-room-shorts/one-gray-or-two-trust-your-eyes-shorts",
-      "channel": "Reaction Room Shorts",
-      "handle": "@ReactionRoomShortsTV",
-      "format": "Short",
-      "title": "One Gray or Two? Trust Your Eyes 👀 #Shorts",
-      "description": "One side of the bar looks lighter. Take the background away and check. Which did you pick?\n\n#opticalillusion #illusion #colorillusion #shorts",
-      "tags": [
-        "opticalillusion",
-        "illusion",
-        "brainteaser"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "bar.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/one-gray-or-two-trust-your-eyes-shorts-6c4e5fb1.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/one-gray-or-two-trust-your-eyes-shorts-thumbnail-2ff5b687.jpg",
-      "duration_seconds": 30.7,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 4040830,
-      "sha256": "6c4e5fb1f5e98e56f25fb865f45b8f54017d701d50a94f96adc42e37339fe64f",
-      "metadata_path": "deliverables/reaction-room-shorts/one-gray-or-two-trust-your-eyes-shorts/metadata.md",
-      "ready_at": "2026-12-31T16:51:23Z",
       "uploader": "Claude"
     },
     {
@@ -8298,6 +8271,34 @@
       "ready_at": "2026-12-29T18:14:37Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/watch?v=59AE1DKDs8o"
+    },
+    {
+      "id": "reaction-room-shorts/one-gray-or-two-trust-your-eyes-shorts",
+      "channel": "Reaction Room Shorts",
+      "handle": "@ReactionRoomShortsTV",
+      "format": "Short",
+      "title": "One Gray or Two? Trust Your Eyes 👀 #Shorts",
+      "description": "One side of the bar looks lighter. Take the background away and check. Which did you pick?\n\n#opticalillusion #illusion #colorillusion #shorts",
+      "tags": [
+        "opticalillusion",
+        "illusion",
+        "brainteaser"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "bar.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/one-gray-or-two-trust-your-eyes-shorts-6c4e5fb1.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/one-gray-or-two-trust-your-eyes-shorts-thumbnail-2ff5b687.jpg",
+      "duration_seconds": 30.7,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 4040830,
+      "sha256": "6c4e5fb1f5e98e56f25fb865f45b8f54017d701d50a94f96adc42e37339fe64f",
+      "metadata_path": "deliverables/reaction-room-shorts/one-gray-or-two-trust-your-eyes-shorts/metadata.md",
+      "ready_at": "2026-12-31T16:51:23Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/V6WupyT1wCY"
     }
   ],
   "held": [
