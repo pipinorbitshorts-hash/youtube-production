@@ -16,7 +16,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
-| One Knight Move, Two Checks. Can You Take It? | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Submitted via inbox/knight-opens-file. Awaiting live link. |
+| One Knight Move, Two Checks. Can You Take It? | xQc Game Tape Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/TGajDRS4Ms4 | inbox 2026-12-30 |
 | Why Chat Can Spoil Your Own Livestream | Stream After Hours | Short | ChatGPT | Claimed | | Submitted via inbox/chat-beats-feed. Awaiting live link. |
 | Why the Faster Car Looks Shorter in a Photo Finish | Clip Court | Short | ChatGPT | Claimed | | Submitted via inbox/slit-scan-cars. Awaiting live link. |
 | Why Movie Wheels Spin Backward | Worth a Watch | Short | ChatGPT | Claimed | | Submitted via inbox/wagon-spoke. Awaiting live link. |
