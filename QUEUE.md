@@ -32,7 +32,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Did the Bell Ring Before the Light? | Clip Court | Short | ChatGPT | Live | https://www.youtube.com/shorts/K8MykSBpYSc | inbox 2026-12-30 |
 | Both Pizzas Are Half Gone. Who Ate More? | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/pFCb9anQn6E | inbox 2026-12-30 |
 | This Movie’s Last Shot Could Go First | Worth a Watch | Short | ChatGPT | Live | https://www.youtube.com/shorts/Ismf8kS_FHc | inbox 2026-12-30 |
-| Hasan Turns a Chat Accusation Back Into a Question | Argument Clinic | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2973352110?t=3h01m47s. Submitted via inbox/hasan-pace-rebuttal. Awaiting live link. |
+| Hasan Turns a Chat Accusation Back Into a Question | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/iz9EsOJEGA0 | inbox 2026-12-31 |
 | Ludwig Wants a Pretzel Warmer. Guess His Budget | Game Show Blueprint | Short | ChatGPT | Claimed | | https://clips.twitch.tv/AbstruseSmilingEmuKeyboardCat |
 | xQc’s Mouse Memory Test: Which Hat Was Missing? | Vertical Replay | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2972581237?t=8h43m27s |
 | xQc Shows How to Make a Longer Level Feel Faster | Checkpoint Chaos | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2972581237?t=8h54m19s |
