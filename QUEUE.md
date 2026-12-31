@@ -418,6 +418,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | In This Town, Everybody Floats. So Does The Poop 💩 huss huss #Shorts | Orbit Repair Live | Short | Claude | Live | https://www.youtube.com/shorts/BQXEtzAVV4o | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/in-this-town-everybody-floats-so-does-the-poop-huss-huss-shorts-bf2be49a.mp4), [details](deliverables/orbit-repair-live/in-this-town-everybody-floats-so-does-the-poop-huss-huss-shorts/metadata.md). Claude uploads this one. Original blocky animation. Sound checked by levels, not by ear |
 | In This Town Everybody Only Eats Candy | Snack Shift | Short | Claude | Claimed | | |
 | In This Town Everybody Takes the Shortcut | Checkpoint Chaos | Short | Claude | Claimed | | |
+| In This Town Nobody Is Allowed to Laugh | Reaction Room Shorts | Short | Claude | Claimed | | |
 
 ### Statuses
 
