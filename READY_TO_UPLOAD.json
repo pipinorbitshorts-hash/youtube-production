@@ -1,36 +1,7 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T01:15:30Z",
+  "updated_at": "2026-12-31T01:16:09Z",
   "ready": [
-    {
-      "id": "pip-in-orbit/in-this-town-were-all-squishies-shorts",
-      "channel": "Pip in Orbit",
-      "handle": "@pipinorbiit",
-      "format": "Short",
-      "title": "In This Town, We're All Squishies 🫧 #Shorts",
-      "description": "Crunchy, soft or see-through? And one normal human in a town of squishies. An original animated blocky story. Which squishy would you pick?\n\n#inthistown #story #squishy #animation #shorts",
-      "tags": [
-        "inthistown",
-        "huss",
-        "story",
-        "funny",
-        "animation"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "squish.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/in-this-town-were-all-squishies-shorts-fbab10af.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/in-this-town-were-all-squishies-shorts-thumbnail-33d3d3d8.jpg",
-      "duration_seconds": 32.6,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 13969082,
-      "sha256": "fbab10af8eaa1f850318ed06b4a2a2c8b0e85c26ae568679be70429b1ca83bf2",
-      "metadata_path": "deliverables/pip-in-orbit/in-this-town-were-all-squishies-shorts/metadata.md",
-      "ready_at": "2026-12-31T01:15:29Z",
-      "uploader": "Claude"
-    },
     {
       "id": "bend-review/in-this-town-we-have-no-faces-shorts",
       "channel": "Bend Review",
@@ -7797,6 +7768,36 @@
       "ready_at": "2026-12-31T00:02:39Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/HcEZYs2isWI"
+    },
+    {
+      "id": "pip-in-orbit/in-this-town-were-all-squishies-shorts",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "In This Town, We're All Squishies 🫧 #Shorts",
+      "description": "Crunchy, soft or see-through? And one normal human in a town of squishies. An original animated blocky story. Which squishy would you pick?\n\n#inthistown #story #squishy #animation #shorts",
+      "tags": [
+        "inthistown",
+        "huss",
+        "story",
+        "funny",
+        "animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "squish.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/in-this-town-were-all-squishies-shorts-fbab10af.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/in-this-town-were-all-squishies-shorts-thumbnail-33d3d3d8.jpg",
+      "duration_seconds": 32.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 13969082,
+      "sha256": "fbab10af8eaa1f850318ed06b4a2a2c8b0e85c26ae568679be70429b1ca83bf2",
+      "metadata_path": "deliverables/pip-in-orbit/in-this-town-were-all-squishies-shorts/metadata.md",
+      "ready_at": "2026-12-31T01:15:29Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/GVD1kIUD5GM"
     }
   ],
   "held": [
