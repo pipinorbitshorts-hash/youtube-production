@@ -1,37 +1,7 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T18:54:07Z",
+  "updated_at": "2026-12-31T18:54:18Z",
   "ready": [
-    {
-      "id": "worth-a-watch/in-1903-this-cowboy-shot-at-the-audience",
-      "channel": "Worth a Watch",
-      "handle": "@WorthAWatchReviews-p1j",
-      "format": "Short",
-      "title": "In 1903, This Cowboy Shot at the Audience",
-      "description": "The most famous shot in The Great Train Robbery (1903) is not part of its story. Theaters could show it at the start or the end. These are real shots from the film.\n\nSource: https://en.wikipedia.org/wiki/The_Great_Train_Robbery_(1903_film)\n\nFootage: The Great Train Robbery (1903), public domain, via Wikimedia Commons. Music and narration are ours.\n\n#silentfilm #movies #filmhistory",
-      "tags": [
-        "the great train robbery",
-        "1903",
-        "silent film",
-        "western",
-        "film history",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "gun_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/in-1903-this-cowboy-shot-at-the-audience-d356c01d.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/in-1903-this-cowboy-shot-at-the-audience-thumbnail-e47380ee.jpg",
-      "duration_seconds": 27.2,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 18327215,
-      "sha256": "d356c01d0632dc942fb1d30376a9be5f4fea5535b587b0514f8ac3bc8a068ae1",
-      "metadata_path": "deliverables/worth-a-watch/in-1903-this-cowboy-shot-at-the-audience/metadata.md",
-      "ready_at": "2026-12-31T02:45:10Z",
-      "uploader": "Claude"
-    },
     {
       "id": "game-show-blueprint/bullseye",
       "channel": "Game Show Blueprint",
@@ -8288,6 +8258,37 @@
       "ready_at": "2026-12-30T05:12:03Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/watch?v=_U-M2vr5ck8"
+    },
+    {
+      "id": "worth-a-watch/in-1903-this-cowboy-shot-at-the-audience",
+      "channel": "Worth a Watch",
+      "handle": "@WorthAWatchReviews-p1j",
+      "format": "Short",
+      "title": "In 1903, This Cowboy Shot at the Audience",
+      "description": "The most famous shot in The Great Train Robbery (1903) is not part of its story. Theaters could show it at the start or the end. These are real shots from the film.\n\nSource: https://en.wikipedia.org/wiki/The_Great_Train_Robbery_(1903_film)\n\nFootage: The Great Train Robbery (1903), public domain, via Wikimedia Commons. Music and narration are ours.\n\n#silentfilm #movies #filmhistory",
+      "tags": [
+        "the great train robbery",
+        "1903",
+        "silent film",
+        "western",
+        "film history",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "gun_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/in-1903-this-cowboy-shot-at-the-audience-d356c01d.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/in-1903-this-cowboy-shot-at-the-audience-thumbnail-e47380ee.jpg",
+      "duration_seconds": 27.2,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 18327215,
+      "sha256": "d356c01d0632dc942fb1d30376a9be5f4fea5535b587b0514f8ac3bc8a068ae1",
+      "metadata_path": "deliverables/worth-a-watch/in-1903-this-cowboy-shot-at-the-audience/metadata.md",
+      "ready_at": "2026-12-31T02:45:10Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/O4E8HA44V_k"
     }
   ],
   "held": [
