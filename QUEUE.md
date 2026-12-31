@@ -32,6 +32,8 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Did the Bell Ring Before the Light? | Clip Court | Short | ChatGPT | Live | https://www.youtube.com/shorts/K8MykSBpYSc | inbox 2026-12-30 |
 | Both Pizzas Are Half Gone. Who Ate More? | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/pFCb9anQn6E | inbox 2026-12-30 |
 | This Movie’s Last Shot Could Go First | Worth a Watch | Short | ChatGPT | Live | https://www.youtube.com/shorts/Ismf8kS_FHc | inbox 2026-12-30 |
+| Hasan’s One Rule for Angry Game Critics | The Context Cut | Short | ChatGPT | Claimed | | Twitch 2973352110 part 6 |
+| Hasan Wonders If Chat Found an Alternate Hasan | The Context Cut | Short | ChatGPT | Claimed | | Twitch 2973352110 part 5 |
 | Why Hasan Took Politics to a Gaming Platform | The Context Cut | Short | ChatGPT | Live | https://www.youtube.com/shorts/D7tVAhRIu8I | inbox 2026-12-30 |
 | The Extra Chair in Destiny’s Marriage Argument | Destiny Debate Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/kT9-z-wERQ0 | inbox 2026-12-30 |
 | In This Town, the Moon Eats Missing Socks | Orbit Repair Live | Short | ChatGPT | Live | https://www.youtube.com/shorts/ePkxsa00T_0 | inbox 2026-12-30 |
