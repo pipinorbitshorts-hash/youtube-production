@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T14:58:15Z",
+  "updated_at": "2026-12-31T14:58:24Z",
   "ready": [
     {
       "id": "worth-a-watch/the-man-on-this-clock-is-missing-two-fingers",
@@ -118,35 +118,6 @@
       "sha256": "5ba4f05ed05b798c68f87ff379c6d66e99fce41efdb2395901a60afe597e2221",
       "metadata_path": "deliverables/vertical-replay/in-this-town-everybody-copies-each-other-huss-huss-shorts/metadata.md",
       "ready_at": "2026-12-31T00:24:58Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "reaction-room-shorts/in-this-town-nobody-is-allowed-to-laugh-huss-huss-shorts",
-      "channel": "Reaction Room Shorts",
-      "handle": "@ReactionRoomShortsTV",
-      "format": "Short",
-      "title": "In This Town, Nobody Is Allowed to Laugh 💩 huss huss #Shorts",
-      "description": "If you laugh, you float away. Then the mayor sat down. An original animated blocky story. Did you keep a straight face?\n\n#inthistown #huss #story #funny #trynottolaugh #shorts",
-      "tags": [
-        "inthistown",
-        "huss",
-        "story",
-        "funny",
-        "animation"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "laugh.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/in-this-town-nobody-is-allowed-to-laugh-huss-huss-shorts-812a5a64.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/in-this-town-nobody-is-allowed-to-laugh-huss-huss-shorts-thumbnail-1c554f81.jpg",
-      "duration_seconds": 31.5,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 13569451,
-      "sha256": "812a5a64d7130ef34e6a29235884742b15a459a2e4260aa479064d82f4c78a42",
-      "metadata_path": "deliverables/reaction-room-shorts/in-this-town-nobody-is-allowed-to-laugh-huss-huss-shorts/metadata.md",
-      "ready_at": "2026-12-31T00:18:25Z",
       "uploader": "Claude"
     },
     {
@@ -8160,6 +8131,36 @@
       "ready_at": "2026-12-31T00:02:09Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/Csmn5u9U6KM"
+    },
+    {
+      "id": "reaction-room-shorts/in-this-town-nobody-is-allowed-to-laugh-huss-huss-shorts",
+      "channel": "Reaction Room Shorts",
+      "handle": "@ReactionRoomShortsTV",
+      "format": "Short",
+      "title": "In This Town, Nobody Is Allowed to Laugh 💩 huss huss #Shorts",
+      "description": "If you laugh, you float away. Then the mayor sat down. An original animated blocky story. Did you keep a straight face?\n\n#inthistown #huss #story #funny #trynottolaugh #shorts",
+      "tags": [
+        "inthistown",
+        "huss",
+        "story",
+        "funny",
+        "animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "laugh.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/in-this-town-nobody-is-allowed-to-laugh-huss-huss-shorts-812a5a64.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/in-this-town-nobody-is-allowed-to-laugh-huss-huss-shorts-thumbnail-1c554f81.jpg",
+      "duration_seconds": 31.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 13569451,
+      "sha256": "812a5a64d7130ef34e6a29235884742b15a459a2e4260aa479064d82f4c78a42",
+      "metadata_path": "deliverables/reaction-room-shorts/in-this-town-nobody-is-allowed-to-laugh-huss-huss-shorts/metadata.md",
+      "ready_at": "2026-12-31T00:18:25Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/y-RUpJQoBf8"
     }
   ],
   "held": [
