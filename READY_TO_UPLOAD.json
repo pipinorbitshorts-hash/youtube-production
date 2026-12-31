@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T00:05:14Z",
+  "updated_at": "2026-12-31T00:05:26Z",
   "ready": [
     {
       "id": "the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it",
@@ -498,17 +498,17 @@
       ],
       "audience": "general",
       "upload_allowed": true,
-      "file_name": "the-moon-rolled-away.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-moon-rolled-away-from-pip-49007bac.mp4",
-      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/the-moon-rolled-away.mp4",
+      "file_name": "021.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-moon-rolled-away-from-pip-89ea7de0.mp4",
+      "drive_path": null,
       "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-moon-rolled-away-from-pip-thumbnail-bc0e3525.jpg",
       "duration_seconds": 34.0,
       "width": 1080,
       "height": 1920,
-      "size_bytes": 17406127,
-      "sha256": "49007bac95f2647a3464d4ffd78ca492b8262e1893fb38ec17ccd26292820030",
+      "size_bytes": 17272982,
+      "sha256": "89ea7de0f716759c6e6b590336fb12d96b38da37c26d53ea0637b4627ff1cf37",
       "metadata_path": "deliverables/pip-in-orbit/the-moon-rolled-away-from-pip/metadata.md",
-      "ready_at": "2026-12-29T13:33:39Z",
+      "ready_at": "2026-12-31T00:05:26Z",
       "uploader": "Claude"
     },
     {
