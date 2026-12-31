@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T04:49:43Z",
+  "updated_at": "2026-12-31T04:49:53Z",
   "ready": [
     {
       "id": "worth-a-watch/the-man-on-this-clock-is-missing-two-fingers",
@@ -1373,6 +1373,34 @@
       "sha256": "d7541161987b98782e1392f2ba40d3b419867b7da919f60d52ef9ac9b58ecec2",
       "metadata_path": "deliverables/snack-shift/only-one-snack-can-open-this-jar-shorts/metadata.md",
       "ready_at": "2026-12-31T04:49:42Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "pip-in-orbit/do-not-pop-the-gravity-bubble-shorts",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Do NOT Pop the Gravity Bubble 🫧 #Shorts",
+      "description": "One rule. Pip read it very carefully.\n\nOriginal animation, narration, music and sound.",
+      "tags": [
+        "pip",
+        "space",
+        "animation",
+        "cute robot"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pip-gravity-bubble.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/do-not-pop-the-gravity-bubble-shorts-6872b68c.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/do-not-pop-the-gravity-bubble-shorts-thumbnail-b8cc9187.jpg",
+      "duration_seconds": 32.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 10177674,
+      "sha256": "6872b68c7a2af36f704b72d0c61276997485ac1ef395095d827dddaa3384a341",
+      "metadata_path": "deliverables/pip-in-orbit/do-not-pop-the-gravity-bubble-shorts/metadata.md",
+      "ready_at": "2026-12-31T04:49:53Z",
       "uploader": "Claude"
     }
   ],
