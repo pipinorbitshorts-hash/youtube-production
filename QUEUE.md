@@ -457,6 +457,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Only One Snack Can Open This Jar | Snack Shift | Short | Claude | Claimed | | |
 | Do NOT Pop the Gravity Bubble | Pip in Orbit | Short | Claude | Claimed | | |
 | Nobody Touches the Box | Pocket Paws Cinema | Short | Claude | Claimed | | |
+| xQc Had a Draw With One Check | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
 
 ### Statuses
 
