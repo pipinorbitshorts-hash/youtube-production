@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T01:03:16Z",
+  "updated_at": "2026-12-31T01:04:50Z",
   "ready": [
     {
       "id": "bend-review/in-this-town-we-have-no-faces-shorts",
@@ -502,38 +502,6 @@
       "sha256": "01c46bfbf539877b457307ff659e171abb5c0793f2414de33513fc8f664f06ff",
       "metadata_path": "deliverables/xqc-game-tape-fan-review/two-checks-one-wins-a-bishop-xqc-played-the-other/metadata.md",
       "ready_at": "2026-12-30T04:48:04Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "pip-in-orbit/the-moon-is-winning-at-hide-and-seek",
-      "channel": "Pip in Orbit",
-      "handle": "@pipinorbiit",
-      "format": "Short",
-      "title": "The Moon Is Winning at Hide and Seek",
-      "description": "The Moon is terrible at hiding. Until it isn't.\nNobody ever looks up.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
-      "tags": [
-        "pip in orbit",
-        "robot",
-        "moon",
-        "hide and seek",
-        "animation",
-        "space",
-        "funny",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "016.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-moon-is-winning-at-hide-and-seek-00a75a5a.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-moon-is-winning-at-hide-and-seek-thumbnail-f22d4206.jpg",
-      "duration_seconds": 33.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 20991634,
-      "sha256": "00a75a5afe4d949b0075b9671366f625611aadb3a8a0ed86a79ba3ce6b883600",
-      "metadata_path": "deliverables/pip-in-orbit/the-moon-is-winning-at-hide-and-seek/metadata.md",
-      "ready_at": "2026-12-31T00:03:53Z",
       "uploader": "Claude"
     },
     {
@@ -7766,6 +7734,39 @@
       "ready_at": "2026-12-31T00:51:13Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/Bzoa-hXxTLA"
+    },
+    {
+      "id": "pip-in-orbit/the-moon-is-winning-at-hide-and-seek",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "The Moon Is Winning at Hide and Seek",
+      "description": "The Moon is terrible at hiding. Until it isn't.\nNobody ever looks up.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "robot",
+        "moon",
+        "hide and seek",
+        "animation",
+        "space",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "016.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-moon-is-winning-at-hide-and-seek-00a75a5a.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-moon-is-winning-at-hide-and-seek-thumbnail-f22d4206.jpg",
+      "duration_seconds": 33.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 20991634,
+      "sha256": "00a75a5afe4d949b0075b9671366f625611aadb3a8a0ed86a79ba3ce6b883600",
+      "metadata_path": "deliverables/pip-in-orbit/the-moon-is-winning-at-hide-and-seek/metadata.md",
+      "ready_at": "2026-12-31T00:03:53Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/SuF8_Mz0DOI"
     }
   ],
   "held": [
