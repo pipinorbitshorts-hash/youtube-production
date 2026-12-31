@@ -4,8 +4,8 @@
 - Channel: Pocket Paws Cinema (`@PocketPawsCinema`)
 - Format: Short, 1080x1920
 - Duration: 34.0 seconds
-- File name: follow-the-hamster.mp4
-- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/follow-the-hamster-740fb6b9.mp4
+- File name: 008.mp4
+- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/follow-the-hamster-7c3aef17.mp4
 - Thumbnail: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/follow-the-hamster-thumbnail-a637e642.jpg
 - Tags: hamster, cup game, follow the ball, challenge, funny animals, 3d animation, pocket paws
 
