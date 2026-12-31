@@ -35,7 +35,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Hasan Turns a Chat Accusation Back Into a Question | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/iz9EsOJEGA0 | inbox 2026-12-31 |
 | Ludwig Wants a Pretzel Warmer. Guess His Budget | Game Show Blueprint | Short | ChatGPT | Claimed | | https://clips.twitch.tv/AbstruseSmilingEmuKeyboardCat. Submitted via inbox/ludwig-pretzel-budget. Awaiting live link. |
 | xQc’s Mouse Memory Test: Which Hat Was Missing? | Vertical Replay | Short | ChatGPT | Live | https://www.youtube.com/shorts/99bCIXrsQQE | inbox 2026-12-31 |
-| xQc Shows How to Make a Longer Level Feel Faster | Checkpoint Chaos | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2972581237?t=8h54m19s. Submitted via inbox/xqc-slide-demo. Awaiting live link. |
+| xQc Shows How to Make a Longer Level Feel Faster | Checkpoint Chaos | Short | ChatGPT | Live | https://www.youtube.com/shorts/qzx3xPRiuz8 | inbox 2026-12-31 |
 | xQc Hears a Warning at the Worst Possible Time | Reaction Room Shorts | Short | ChatGPT | Live | https://www.youtube.com/shorts/EJCa7ffUC4Y | inbox 2026-12-31 |
 | Ludwig’s 3v2 Goes Wrong. Did You See the Angle? | Clip Court | Short | ChatGPT | Live | https://www.youtube.com/shorts/0UHtRNdcLcY | inbox 2026-12-31 |
 | Ludwig’s Merch Pitch Gets Interrupted by an Expense Claim | Stream After Hours | Short | ChatGPT | Claimed | | https://clips.twitch.tv/IgnorantBrightZucchiniFloof-76gCXeASEZQrFmMF. Submitted via inbox/ludwig-merch-interrupted. Awaiting live link. |
