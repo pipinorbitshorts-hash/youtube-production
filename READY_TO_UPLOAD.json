@@ -1,7 +1,36 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T00:51:43Z",
+  "updated_at": "2026-12-31T01:03:16Z",
   "ready": [
+    {
+      "id": "bend-review/in-this-town-we-have-no-faces-shorts",
+      "channel": "Bend Review",
+      "handle": "@BendReviewDashcam",
+      "format": "Short",
+      "title": "In This Town, We Have No Faces 👀 #Shorts",
+      "description": "A town of glowing nobodies, a shop, and one very grumpy lady. An original animated blocky story. What would you get back first?\n\n#inthistown #story #animation #shorts",
+      "tags": [
+        "inthistown",
+        "huss",
+        "story",
+        "funny",
+        "animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "faces.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/in-this-town-we-have-no-faces-shorts-d451e0dd.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/in-this-town-we-have-no-faces-shorts-thumbnail-f7beb1e6.jpg",
+      "duration_seconds": 30.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 9778838,
+      "sha256": "d451e0dd5f7cb5e4bcd51515ad3cff702c67a22c3a60333a266de347082bf35e",
+      "metadata_path": "deliverables/bend-review/in-this-town-we-have-no-faces-shorts/metadata.md",
+      "ready_at": "2026-12-31T01:03:16Z",
+      "uploader": "Claude"
+    },
     {
       "id": "vertical-replay/in-this-town-everybody-copies-each-other-huss-huss-shorts",
       "channel": "Vertical Replay",
