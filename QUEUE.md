@@ -419,6 +419,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | In This Town Everybody Only Eats Candy | Snack Shift | Short | Claude | Claimed | | |
 | In This Town Everybody Takes the Shortcut | Checkpoint Chaos | Short | Claude | Claimed | | |
 | In This Town Nobody Is Allowed to Laugh | Reaction Room Shorts | Short | Claude | Claimed | | |
+| In This Town Everybody Copies Each Other | Vertical Replay | Short | Claude | Claimed | | |
 
 ### Statuses
 
