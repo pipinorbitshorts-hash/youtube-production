@@ -48,7 +48,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | In This Town, the Moon Eats Missing Socks | Orbit Repair Live | Short | ChatGPT | Live | https://www.youtube.com/shorts/ePkxsa00T_0 | inbox 2026-12-30 |
 | Destiny’s Leaky Gym Question Changes the Debate | Destiny Debate Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/xXIdaAXUm-8 | inbox 2026-12-30 |
 | How Much of Hasan’s Day Fits in One Short? | The Context Cut | Short | ChatGPT | Live | https://www.youtube.com/shorts/5Tofb_Ltar4 | inbox 2026-12-30 |
-| Earth Gets Closest to the Sun in January | The Minute Brief | Short | ChatGPT | Claimed | | Submitted via inbox/winter-sun. Awaiting live link. |
+| Earth Gets Closest to the Sun in January | The Minute Brief | Short | ChatGPT | Live | https://www.youtube.com/shorts/m8hEzk4wgp0 | inbox 2026-12-31 |
 | The Meteor Shower With a Tiny Peak Window | The Minute Brief | Short | ChatGPT | Live | https://www.youtube.com/shorts/U09TdhNJh7c | inbox 2026-12-31 |
 | Which Jar Pushes Harder at the Bottom? | Kitchen Physics | Short | ChatGPT | Live | https://www.youtube.com/shorts/9L8Ie8Ui_aw | inbox 2026-12-30 |
 | How 40 Votes Beat 60 in a Three-Way Race | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/9iCdGuWJODc | inbox 2026-12-30 |
