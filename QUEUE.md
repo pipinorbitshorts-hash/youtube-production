@@ -477,6 +477,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pick a Door Before They Do | Checkpoint Chaos | Short | Claude | Live | https://www.youtube.com/shorts/PgWkMp0Mv3I | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/pick-a-door-before-they-do-f266116c.mp4), [details](deliverables/checkpoint-chaos/pick-a-door-before-they-do/metadata.md) |
 | Are These Lines Crooked? Look Again 👀 #Shorts | Reaction Room Shorts | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/are-these-lines-crooked-look-again-shorts-173375b8.mp4), [details](deliverables/reaction-room-shorts/are-these-lines-crooked-look-again-shorts/metadata.md). Claude uploads this one. Original animation and narration. Checked by stills and sound levels, not by ear |
 | One Gray or Two? Trust Your Eyes 👀 #Shorts | Reaction Room Shorts | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/one-gray-or-two-trust-your-eyes-shorts-6c4e5fb1.mp4), [details](deliverables/reaction-room-shorts/one-gray-or-two-trust-your-eyes-shorts/metadata.md). Claude uploads this one. Original animation and narration. Checked by stills and sound levels, not by ear |
+| Stella Cannot Blink at the Parade | Reaction Room Shorts | Short | Claude | Claimed | | |
 
 ### Statuses
 
