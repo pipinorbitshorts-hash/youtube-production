@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T16:51:24Z",
+  "updated_at": "2026-12-31T16:51:40Z",
   "ready": [
     {
       "id": "worth-a-watch/the-man-on-this-clock-is-missing-two-fingers",
@@ -1062,6 +1062,35 @@
       "sha256": "6c4e5fb1f5e98e56f25fb865f45b8f54017d701d50a94f96adc42e37339fe64f",
       "metadata_path": "deliverables/reaction-room-shorts/one-gray-or-two-trust-your-eyes-shorts/metadata.md",
       "ready_at": "2026-12-31T16:51:23Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "reaction-room-shorts/in-this-town-nobody-is-allowed-to-blink-huss-huss-shorts",
+      "channel": "Reaction Room Shorts",
+      "handle": "@ReactionRoomShortsTV",
+      "format": "Short",
+      "title": "In This Town, Nobody Is Allowed to Blink 👀 huss huss #Shorts",
+      "description": "If you blink, your house flips upside down. Then came the parade. An original animated blocky story. Could you make it without blinking?\n\n#inthistown #huss #story #funny #dontblink #shorts",
+      "tags": [
+        "inthistown",
+        "huss",
+        "story",
+        "funny",
+        "animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "blink.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/in-this-town-nobody-is-allowed-to-blink-huss-huss-shorts-d3eb5ebe.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/in-this-town-nobody-is-allowed-to-blink-huss-huss-shorts-thumbnail-27a8dfbe.jpg",
+      "duration_seconds": 31.2,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11927198,
+      "sha256": "d3eb5ebefadd92c15742e35df6d54c92585c4c515b602b677b889c4500455a63",
+      "metadata_path": "deliverables/reaction-room-shorts/in-this-town-nobody-is-allowed-to-blink-huss-huss-shorts/metadata.md",
+      "ready_at": "2026-12-31T16:51:40Z",
       "uploader": "Claude"
     }
   ],
