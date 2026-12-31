@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T16:56:45Z",
+  "updated_at": "2026-12-31T16:56:50Z",
   "ready": [
     {
       "id": "worth-a-watch/in-1903-this-cowboy-shot-at-the-audience",
@@ -30,35 +30,6 @@
       "sha256": "d356c01d0632dc942fb1d30376a9be5f4fea5535b587b0514f8ac3bc8a068ae1",
       "metadata_path": "deliverables/worth-a-watch/in-1903-this-cowboy-shot-at-the-audience/metadata.md",
       "ready_at": "2026-12-31T02:45:10Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "vertical-replay/in-this-town-everybody-copies-each-other-huss-huss-shorts",
-      "channel": "Vertical Replay",
-      "handle": "@VerticalReplayPuzzles",
-      "format": "Short",
-      "title": "In This Town, Everybody Copies Each Other 💩 huss huss #Shorts",
-      "description": "One kid steps in poop and so does the whole town. Except Zoe. An original animated blocky story. Watch it again and spot who copies late.\n\n#inthistown #huss #story #funny #replay #shorts",
-      "tags": [
-        "inthistown",
-        "huss",
-        "story",
-        "funny",
-        "animation"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "copy.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/in-this-town-everybody-copies-each-other-huss-huss-shorts-5ba4f05e.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/in-this-town-everybody-copies-each-other-huss-huss-shorts-thumbnail-a5800cd1.jpg",
-      "duration_seconds": 31.7,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 11316251,
-      "sha256": "5ba4f05ed05b798c68f87ff379c6d66e99fce41efdb2395901a60afe597e2221",
-      "metadata_path": "deliverables/vertical-replay/in-this-town-everybody-copies-each-other-huss-huss-shorts/metadata.md",
-      "ready_at": "2026-12-31T00:24:58Z",
       "uploader": "Claude"
     },
     {
@@ -8281,6 +8252,36 @@
       "ready_at": "2026-12-31T02:45:24Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/ZfS8fakJZY8"
+    },
+    {
+      "id": "vertical-replay/in-this-town-everybody-copies-each-other-huss-huss-shorts",
+      "channel": "Vertical Replay",
+      "handle": "@VerticalReplayPuzzles",
+      "format": "Short",
+      "title": "In This Town, Everybody Copies Each Other 💩 huss huss #Shorts",
+      "description": "One kid steps in poop and so does the whole town. Except Zoe. An original animated blocky story. Watch it again and spot who copies late.\n\n#inthistown #huss #story #funny #replay #shorts",
+      "tags": [
+        "inthistown",
+        "huss",
+        "story",
+        "funny",
+        "animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "copy.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/in-this-town-everybody-copies-each-other-huss-huss-shorts-5ba4f05e.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/in-this-town-everybody-copies-each-other-huss-huss-shorts-thumbnail-a5800cd1.jpg",
+      "duration_seconds": 31.7,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11316251,
+      "sha256": "5ba4f05ed05b798c68f87ff379c6d66e99fce41efdb2395901a60afe597e2221",
+      "metadata_path": "deliverables/vertical-replay/in-this-town-everybody-copies-each-other-huss-huss-shorts/metadata.md",
+      "ready_at": "2026-12-31T00:24:58Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/NFAPFKxEHMg"
     }
   ],
   "held": [
