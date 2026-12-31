@@ -22,7 +22,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Did the Bell Ring Before the Light? | Clip Court | Short | ChatGPT | Claimed | | Compare two signals frame by frame. Submitted via inbox/bell-review. Awaiting live link. |
 | Both Pizzas Are Half Gone. Who Ate More? | Argument Clinic | Short | ChatGPT | Claimed | | Compare areas of two different halves. Submitted via inbox/pizza-trap. Awaiting live link. |
 | This Movie’s Last Shot Could Go First | Worth a Watch | Short | ChatGPT | Claimed | | Move the close-up from the end to the beginning. Submitted via inbox/train-cut. Awaiting live link. |
-| Why Hasan Took Politics to a Gaming Platform | The Context Cut | Short | ChatGPT | Claimed | | Explain the platform choice through a chat diagram. Submitted via inbox/chat-loop. Awaiting live link. |
+| Why Hasan Took Politics to a Gaming Platform | The Context Cut | Short | ChatGPT | Live | https://www.youtube.com/shorts/D7tVAhRIu8I | inbox 2026-12-30 |
 | The Extra Chair in Destiny’s Marriage Argument | Destiny Debate Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/kT9-z-wERQ0 | inbox 2026-12-30 |
 | In This Town, the Moon Eats Missing Socks | Orbit Repair Live | Short | ChatGPT | Claimed | | Stella repairs a lunar laundry chute. Submitted via inbox/orbit-socks. Awaiting live link. |
 | Destiny’s Leaky Gym Question Changes the Debate | Destiny Debate Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/xXIdaAXUm-8 | inbox 2026-12-30 |
