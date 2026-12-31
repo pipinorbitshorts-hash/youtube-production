@@ -1,7 +1,36 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T00:43:06Z",
+  "updated_at": "2026-12-31T00:51:14Z",
   "ready": [
+    {
+      "id": "worth-a-watch/in-this-town-we-are-presents-shorts",
+      "channel": "Worth a Watch",
+      "handle": "@WorthAWatchReviews-p1j",
+      "format": "Short",
+      "title": "In This Town, We Are Presents 🎁 #Shorts",
+      "description": "A town of presents, one catch, and a friend found in the trash. An original animated blocky story. What was the best present you ever opened?\n\n#inthistown #story #presents #friendship #animation #shorts",
+      "tags": [
+        "inthistown",
+        "huss",
+        "story",
+        "funny",
+        "animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "gift.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/in-this-town-we-are-presents-shorts-bf894590.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/in-this-town-we-are-presents-shorts-thumbnail-32ff349c.jpg",
+      "duration_seconds": 31.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 13553934,
+      "sha256": "bf8945909b2a3e4dbd666e862a21d498056c47dbc133a4a54fd699a116e8b838",
+      "metadata_path": "deliverables/worth-a-watch/in-this-town-we-are-presents-shorts/metadata.md",
+      "ready_at": "2026-12-31T00:51:13Z",
+      "uploader": "Claude"
+    },
     {
       "id": "vertical-replay/in-this-town-everybody-copies-each-other-huss-huss-shorts",
       "channel": "Vertical Replay",
