@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T14:58:37Z",
+  "updated_at": "2026-12-31T14:58:42Z",
   "ready": [
     {
       "id": "worth-a-watch/the-man-on-this-clock-is-missing-two-fingers",
@@ -827,38 +827,6 @@
       "metadata_path": "deliverables/finance-stream-desk/your-401-k-limit-is-going-up-one-age-group-gets-more/metadata.md",
       "ready_at": "2026-12-29T09:05:18Z",
       "uploader": "ChatGPT"
-    },
-    {
-      "id": "reef-riddles/which-arm-is-holding-the-treasure",
-      "channel": "Reef Riddles",
-      "handle": "@ReefRiddlesShorts",
-      "format": "Short",
-      "title": "Which Arm Has The TREASURE? 🐙💎 3 Clues, 1 Answer",
-      "description": "Five shells, five arms, three clues. Can you work it out before the timer runs out?\n\nThe treasure may surprise you.\n\nOriginal 3D animation with original music. Narrated by a computer voice.\n\n#riddle #octopus #brainteaser #puzzle #shorts",
-      "tags": [
-        "riddle",
-        "octopus",
-        "logic puzzle",
-        "brain teaser",
-        "treasure",
-        "ocean",
-        "3d animation",
-        "reef riddles"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "which-arm-is-holding-the-treasure.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/which-arm-is-holding-the-treasure-d173c02d.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/which-arm-is-holding-the-treasure-thumbnail-92c786b4.jpg",
-      "duration_seconds": 36.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 30561792,
-      "sha256": "d173c02ddd70dad3bd0cee2a633a52330de1aa10bf6e4fa3b655aa6c2a6606ce",
-      "metadata_path": "deliverables/reef-riddles/which-arm-is-holding-the-treasure/metadata.md",
-      "ready_at": "2026-12-29T18:21:50Z",
-      "uploader": "Claude"
     },
     {
       "id": "stream-after-hours/one-in-7-5-trillion",
@@ -8163,6 +8131,39 @@
       "ready_at": "2026-12-31T00:11:50Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/78h5-TrXPcc"
+    },
+    {
+      "id": "reef-riddles/which-arm-is-holding-the-treasure",
+      "channel": "Reef Riddles",
+      "handle": "@ReefRiddlesShorts",
+      "format": "Short",
+      "title": "Which Arm Has The TREASURE? 🐙💎 3 Clues, 1 Answer",
+      "description": "Five shells, five arms, three clues. Can you work it out before the timer runs out?\n\nThe treasure may surprise you.\n\nOriginal 3D animation with original music. Narrated by a computer voice.\n\n#riddle #octopus #brainteaser #puzzle #shorts",
+      "tags": [
+        "riddle",
+        "octopus",
+        "logic puzzle",
+        "brain teaser",
+        "treasure",
+        "ocean",
+        "3d animation",
+        "reef riddles"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "which-arm-is-holding-the-treasure.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/which-arm-is-holding-the-treasure-d173c02d.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/which-arm-is-holding-the-treasure-thumbnail-92c786b4.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 30561792,
+      "sha256": "d173c02ddd70dad3bd0cee2a633a52330de1aa10bf6e4fa3b655aa6c2a6606ce",
+      "metadata_path": "deliverables/reef-riddles/which-arm-is-holding-the-treasure/metadata.md",
+      "ready_at": "2026-12-29T18:21:50Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/2hj_es3Aspo"
     }
   ],
   "held": [
