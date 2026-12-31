@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-30T23:59:06Z",
+  "updated_at": "2026-12-31T00:01:55Z",
   "ready": [
     {
       "id": "the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it",
@@ -589,17 +589,17 @@
       ],
       "audience": "general",
       "upload_allowed": true,
-      "file_name": "the-vending-machine-dropped-the-wrong-snack.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-vending-machine-dropped-the-wrong-snack-c4a4058d.mp4",
+      "file_name": "032.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-vending-machine-dropped-the-wrong-snack-dabacbe3.mp4",
       "drive_path": null,
       "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-vending-machine-dropped-the-wrong-snack-thumbnail-f6e283cf.jpg",
       "duration_seconds": 35.0,
       "width": 1080,
       "height": 1920,
-      "size_bytes": 12465787,
-      "sha256": "c4a4058d59645f26b8e8d0d566bd97fd5d2f257815f5c686cf0d9dc75e1490d4",
+      "size_bytes": 12378335,
+      "sha256": "dabacbe335ca91f8192df9118cc0b0fe7c9cb24770a12870fc2f3b32185c9634",
       "metadata_path": "deliverables/snack-shift/the-vending-machine-dropped-the-wrong-snack/metadata.md",
-      "ready_at": "2026-12-29T18:03:01Z",
+      "ready_at": "2026-12-31T00:01:55Z",
       "uploader": "Claude"
     },
     {
