@@ -1,36 +1,7 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T00:03:54Z",
+  "updated_at": "2026-12-31T00:04:05Z",
   "ready": [
-    {
-      "id": "odd-scene-studio/in-this-town-everybody-walks-backwards-huss-huss-shorts",
-      "channel": "Odd Scene Studio",
-      "handle": "@OddSceneStudioShorts",
-      "format": "Short",
-      "title": "In This Town, Everybody Walks Backwards 💩 huss huss #Shorts",
-      "description": "Everybody walks backwards, so nobody sees the poop. Except Nora. An original animated blocky story. Could you walk backwards all day?\n\n#inthistown #huss #story #funny #animation #shorts",
-      "tags": [
-        "inthistown",
-        "huss",
-        "story",
-        "funny",
-        "animation"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "odd.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/in-this-town-everybody-walks-backwards-huss-huss-shorts-14febbf6.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/in-this-town-everybody-walks-backwards-huss-huss-shorts-thumbnail-76f9cee5.jpg",
-      "duration_seconds": 33.3,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 16183963,
-      "sha256": "14febbf6faca41172a48821383a1a0d55f96fb05c9c6fe30fe42445baa6c80c8",
-      "metadata_path": "deliverables/odd-scene-studio/in-this-town-everybody-walks-backwards-huss-huss-shorts/metadata.md",
-      "ready_at": "2026-12-31T00:03:42Z",
-      "uploader": "Claude"
-    },
     {
       "id": "the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it",
       "channel": "The Context Cut",
@@ -7559,6 +7530,36 @@
       "ready_at": "2026-12-30T23:58:44Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/BQXEtzAVV4o"
+    },
+    {
+      "id": "odd-scene-studio/in-this-town-everybody-walks-backwards-huss-huss-shorts",
+      "channel": "Odd Scene Studio",
+      "handle": "@OddSceneStudioShorts",
+      "format": "Short",
+      "title": "In This Town, Everybody Walks Backwards 💩 huss huss #Shorts",
+      "description": "Everybody walks backwards, so nobody sees the poop. Except Nora. An original animated blocky story. Could you walk backwards all day?\n\n#inthistown #huss #story #funny #animation #shorts",
+      "tags": [
+        "inthistown",
+        "huss",
+        "story",
+        "funny",
+        "animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "odd.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/in-this-town-everybody-walks-backwards-huss-huss-shorts-14febbf6.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/in-this-town-everybody-walks-backwards-huss-huss-shorts-thumbnail-76f9cee5.jpg",
+      "duration_seconds": 33.3,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 16183963,
+      "sha256": "14febbf6faca41172a48821383a1a0d55f96fb05c9c6fe30fe42445baa6c80c8",
+      "metadata_path": "deliverables/odd-scene-studio/in-this-town-everybody-walks-backwards-huss-huss-shorts/metadata.md",
+      "ready_at": "2026-12-31T00:03:42Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/g3xgBUp_x64"
     }
   ],
   "held": [
