@@ -33,6 +33,10 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Both Pizzas Are Half Gone. Who Ate More? | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/pFCb9anQn6E | inbox 2026-12-30 |
 | This Movie’s Last Shot Could Go First | Worth a Watch | Short | ChatGPT | Live | https://www.youtube.com/shorts/Ismf8kS_FHc | inbox 2026-12-30 |
 | Hasan Turns a Chat Accusation Back Into a Question | Argument Clinic | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2973352110?t=3h01m47s. Submitted via inbox/hasan-pace-rebuttal. Awaiting live link. |
+| Ludwig Wants a Pretzel Warmer. Guess His Budget | Game Show Blueprint | Short | ChatGPT | Claimed | | https://clips.twitch.tv/AbstruseSmilingEmuKeyboardCat |
+| xQc’s Mouse Memory Test: Which Hat Was Missing? | Vertical Replay | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2972581237?t=8h43m27s |
+| xQc Shows How to Make a Longer Level Feel Faster | Checkpoint Chaos | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2972581237?t=8h54m19s |
+| xQc Hears a Warning at the Worst Possible Time | Reaction Room Shorts | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2972581237?t=8h17m30s |
 | Hasan Calls Him a Ski Villain. He Stays in Character | The Context Cut | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2973352110?t=5h38m37s. Submitted via inbox/hasan-ski-villain. Awaiting live link. |
 | Hasan Explains Old Guy Confidence | The Context Cut | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2973352110?t=0h22m49s. Submitted via inbox/hasan-old-guy-confidence. Awaiting live link. |
 | Hasan’s One Rule for Angry Game Critics | The Context Cut | Short | ChatGPT | Claimed | | Twitch 2973352110 part 6. Submitted via inbox/hasan-game-critics. Awaiting live link. |
