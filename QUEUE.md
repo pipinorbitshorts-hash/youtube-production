@@ -32,9 +32,9 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Did the Bell Ring Before the Light? | Clip Court | Short | ChatGPT | Live | https://www.youtube.com/shorts/K8MykSBpYSc | inbox 2026-12-30 |
 | Both Pizzas Are Half Gone. Who Ate More? | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/pFCb9anQn6E | inbox 2026-12-30 |
 | This Movie’s Last Shot Could Go First | Worth a Watch | Short | ChatGPT | Live | https://www.youtube.com/shorts/Ismf8kS_FHc | inbox 2026-12-30 |
-| Hasan Turns a Chat Accusation Back Into a Question | Argument Clinic | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2973352110?t=3h01m47s |
-| Hasan Calls Him a Ski Villain. He Stays in Character | The Context Cut | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2973352110?t=5h38m37s |
-| Hasan Explains Old Guy Confidence | The Context Cut | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2973352110?t=0h22m49s |
+| Hasan Turns a Chat Accusation Back Into a Question | Argument Clinic | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2973352110?t=3h01m47s. Submitted via inbox/hasan-pace-rebuttal. Awaiting live link. |
+| Hasan Calls Him a Ski Villain. He Stays in Character | The Context Cut | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2973352110?t=5h38m37s. Submitted via inbox/hasan-ski-villain. Awaiting live link. |
+| Hasan Explains Old Guy Confidence | The Context Cut | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2973352110?t=0h22m49s. Submitted via inbox/hasan-old-guy-confidence. Awaiting live link. |
 | Hasan’s One Rule for Angry Game Critics | The Context Cut | Short | ChatGPT | Claimed | | Twitch 2973352110 part 6. Submitted via inbox/hasan-game-critics. Awaiting live link. |
 | Hasan Wonders If Chat Found an Alternate Hasan | The Context Cut | Short | ChatGPT | Claimed | | Twitch 2973352110 part 5. Submitted via inbox/hasan-alternate-universe. Awaiting live link. |
 | Why Hasan Took Politics to a Gaming Platform | The Context Cut | Short | ChatGPT | Live | https://www.youtube.com/shorts/D7tVAhRIu8I | inbox 2026-12-30 |
