@@ -24,7 +24,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Why This Fish Sleeps in a Bag of Slime | Reef Riddles | Short | ChatGPT | Claimed | | Nighttime parasite defense. Submitted via inbox/night-cocoon. Awaiting live link. |
 | The Pet Fish That Added 500 Yen on Stream | Stream After Hours | Short | ChatGPT | Claimed | | Trace the input grid after the crash. Submitted via inbox/tank-controller. Awaiting live link. |
 | Did the Bell Ring Before the Light? | Clip Court | Short | ChatGPT | Live | https://www.youtube.com/shorts/K8MykSBpYSc | inbox 2026-12-30 |
-| Both Pizzas Are Half Gone. Who Ate More? | Argument Clinic | Short | ChatGPT | Claimed | | Compare areas of two different halves. Submitted via inbox/pizza-trap. Awaiting live link. |
+| Both Pizzas Are Half Gone. Who Ate More? | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/pFCb9anQn6E | inbox 2026-12-30 |
 | This Movie’s Last Shot Could Go First | Worth a Watch | Short | ChatGPT | Live | https://www.youtube.com/shorts/Ismf8kS_FHc | inbox 2026-12-30 |
 | Why Hasan Took Politics to a Gaming Platform | The Context Cut | Short | ChatGPT | Live | https://www.youtube.com/shorts/D7tVAhRIu8I | inbox 2026-12-30 |
 | The Extra Chair in Destiny’s Marriage Argument | Destiny Debate Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/kT9-z-wERQ0 | inbox 2026-12-30 |
