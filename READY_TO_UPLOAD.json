@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T04:44:24Z",
+  "updated_at": "2026-12-31T04:49:43Z",
   "ready": [
     {
       "id": "worth-a-watch/the-man-on-this-clock-is-missing-two-fingers",
@@ -1345,6 +1345,34 @@
       "sha256": "2d6412228d8083dca48f2814aa04fdc068022b23b4a00dc48a7f6d9fa5e4dcfc",
       "metadata_path": "deliverables/stream-after-hours/the-pixel-war/metadata.md",
       "ready_at": "2026-12-30T05:12:13Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "snack-shift/only-one-snack-can-open-this-jar-shorts",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Only One Snack Can Open This Jar 🍪🔒 #Shorts",
+      "description": "Donut tried. Gummy tried. Soda shook it. Then a tiny crumb tripped.\n\nOriginal animation, narration, music and sound.",
+      "tags": [
+        "snacks",
+        "animation",
+        "funny",
+        "cookies"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "jar-only-one-snack.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/only-one-snack-can-open-this-jar-shorts-d7541161.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/only-one-snack-can-open-this-jar-shorts-thumbnail-6a910bc7.jpg",
+      "duration_seconds": 31.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 7838207,
+      "sha256": "d7541161987b98782e1392f2ba40d3b419867b7da919f60d52ef9ac9b58ecec2",
+      "metadata_path": "deliverables/snack-shift/only-one-snack-can-open-this-jar-shorts/metadata.md",
+      "ready_at": "2026-12-31T04:49:42Z",
       "uploader": "Claude"
     }
   ],
