@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T00:02:25Z",
+  "updated_at": "2026-12-31T00:02:40Z",
   "ready": [
     {
       "id": "the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it",
@@ -528,17 +528,17 @@
       ],
       "audience": "general",
       "upload_allowed": true,
-      "file_name": "the-shopping-cart-has-no-brakes.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-shopping-cart-has-no-brakes-5b71e94a.mp4",
+      "file_name": "024.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-shopping-cart-has-no-brakes-c406e589.mp4",
       "drive_path": null,
       "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-shopping-cart-has-no-brakes-thumbnail-48252a90.jpg",
       "duration_seconds": 35.0,
       "width": 1080,
       "height": 1920,
-      "size_bytes": 21490364,
-      "sha256": "5b71e94a8ae0e29e29779cd8823d526546097b7cfd343a40dc25911d78121a14",
+      "size_bytes": 21326766,
+      "sha256": "c406e589e70a80099385b144a2e16aa6cf10eeb01bea9f2fd0b57c408d90d292",
       "metadata_path": "deliverables/snack-shift/the-shopping-cart-has-no-brakes/metadata.md",
-      "ready_at": "2026-12-29T18:33:07Z",
+      "ready_at": "2026-12-31T00:02:39Z",
       "uploader": "Claude"
     },
     {
