@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T00:03:42Z",
+  "updated_at": "2026-12-31T00:03:54Z",
   "ready": [
     {
       "id": "odd-scene-studio/in-this-town-everybody-walks-backwards-huss-huss-shorts",
@@ -436,17 +436,17 @@
       ],
       "audience": "general",
       "upload_allowed": true,
-      "file_name": "the-moon-is-winning-at-hide-and-seek.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-moon-is-winning-at-hide-and-seek-4d88a180.mp4",
-      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/the-moon-is-winning-at-hide-and-seek.mp4",
+      "file_name": "016.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-moon-is-winning-at-hide-and-seek-00a75a5a.mp4",
+      "drive_path": null,
       "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/the-moon-is-winning-at-hide-and-seek-thumbnail-f22d4206.jpg",
       "duration_seconds": 33.0,
       "width": 1080,
       "height": 1920,
-      "size_bytes": 21124371,
-      "sha256": "4d88a18043b1d371a5804620f85079a57a8603f864d7a8bb6a62b7066b3410f7",
+      "size_bytes": 20991634,
+      "sha256": "00a75a5afe4d949b0075b9671366f625611aadb3a8a0ed86a79ba3ce6b883600",
       "metadata_path": "deliverables/pip-in-orbit/the-moon-is-winning-at-hide-and-seek/metadata.md",
-      "ready_at": "2026-12-29T23:04:40Z",
+      "ready_at": "2026-12-31T00:03:53Z",
       "uploader": "Claude"
     },
     {
