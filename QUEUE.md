@@ -39,7 +39,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Which Jar Pushes Harder at the Bottom? | Kitchen Physics | Short | ChatGPT | Live | https://www.youtube.com/shorts/9L8Ie8Ui_aw | inbox 2026-12-30 |
 | How 40 Votes Beat 60 in a Three-Way Race | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/9iCdGuWJODc | inbox 2026-12-30 |
 | In This Town, a Poop Won the Crown | Odd Scene Studio | Short | ChatGPT | Blocked | | Original Stella and Grace cartoon. Crown lands on the royal seat. Silent preview only. Narration and music needed. |
-| In This Town, Poop Delivers the Mail | Odd Scene Studio | Short | ChatGPT | Claimed | | Original Stella and Grace cartoon. A letter chases its sender home. Submitted through inbox/town-post. Awaiting live URL. |
+| In This Town, Poop Delivers the Mail | Odd Scene Studio | Short | ChatGPT | Live | https://www.youtube.com/shorts/_WmNn3cLmqE | inbox 2026-12-31 |
 | In This Town, the Space Printer Made Poop | Orbit Repair Live | Short | ChatGPT | Live | https://www.youtube.com/shorts/Bfjs9jRRJac | inbox 2026-12-30 |
 | In This Town, a Poop Fixed the Moon | Orbit Repair Live | Short | ChatGPT | Blocked | | Original Stella and Grace cartoon. A moon leak gets a very unusual plug. Silent preview only. Narration and music needed. |
 | Land Exactly 7 With Two Throws 🎯 #Shorts | Game Show Blueprint | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/bullseye-8d847b89.mp4), [details](deliverables/game-show-blueprint/bullseye/metadata.md). 3D animation of a ChatGPT draft script. Sound checked by levels and speech recognition, not by ear |
