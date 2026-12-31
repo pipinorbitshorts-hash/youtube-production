@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T20:48:10Z",
+  "updated_at": "2026-12-31T20:48:21Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -234,42 +234,6 @@
       "sha256": "e676fc6176bf5a468ee42f22efb33567afceded63b470935e0d363022340a516",
       "metadata_path": "deliverables/xqc-game-tape-fan-review/checkmate-in-3-this-time-xqc-found-it/metadata.md",
       "ready_at": "2026-12-30T04:48:25Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "snack-shift/grandmas-great-escape",
-      "channel": "Snack Shift",
-      "handle": "@SnackShiftShorts",
-      "format": "Long",
-      "title": "Grandma's Great Escape",
-      "description": "Somebody is knocking from inside the cookie jar on top of the fridge. The snacks put together a team, a plan with five parts, and one very fizzy way up. The jar has a guard. The lid is the loudest in the house. And the cookie inside doesn't want rescuing at all. She wants to see the sunrise.\n\n0:00 The loudest lid in the house\n0:17 A knock from the jar\n1:02 The team\n1:59 The plan\n2:34 The climb\n3:07 The guard\n3:59 The lid\n4:50 Meet Grandma\n5:58 The rope problem\n7:01 Going down\n7:57 The hand\n8:57 The quiet dance\n10:17 A little crumbly\n11:19 The slow clock\n12:22 Up and up\n13:18 Sunrise\n14:24 Every Tuesday\n\nWould you have stayed in the jar? Tell us in the comments.\n\nNew night shifts on @SnackShiftShorts.\n\nOriginal animated story. Characters, music and sound effects made for this channel. Voices are computer generated.\n\n#SnackShift #Animation #Cookies",
-      "tags": [
-        "snack shift",
-        "animated snacks",
-        "funny animation",
-        "heist cartoon",
-        "cookie jar",
-        "grandma",
-        "sunrise",
-        "cartoon",
-        "kitchen",
-        "cookie",
-        "donut",
-        "family friendly"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "granny.final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/grandmas-great-escape-3c570d65.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/grandmas-great-escape-thumbnail-0c4f9b75.jpg",
-      "duration_seconds": 902.5,
-      "width": 1920,
-      "height": 1080,
-      "size_bytes": 90668075,
-      "sha256": "3c570d65a241b305c3bdfb7240aac06f10da445fe6ca89b9be34576df43be1f5",
-      "metadata_path": "deliverables/snack-shift/grandmas-great-escape/metadata.md",
-      "ready_at": "2026-12-29T18:07:49Z",
       "uploader": "Claude"
     },
     {
@@ -8292,6 +8256,43 @@
       "ready_at": "2026-12-29T23:33:28Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/watch?v=rtcF7Gqi-wY"
+    },
+    {
+      "id": "snack-shift/grandmas-great-escape",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Long",
+      "title": "Grandma's Great Escape",
+      "description": "Somebody is knocking from inside the cookie jar on top of the fridge. The snacks put together a team, a plan with five parts, and one very fizzy way up. The jar has a guard. The lid is the loudest in the house. And the cookie inside doesn't want rescuing at all. She wants to see the sunrise.\n\n0:00 The loudest lid in the house\n0:17 A knock from the jar\n1:02 The team\n1:59 The plan\n2:34 The climb\n3:07 The guard\n3:59 The lid\n4:50 Meet Grandma\n5:58 The rope problem\n7:01 Going down\n7:57 The hand\n8:57 The quiet dance\n10:17 A little crumbly\n11:19 The slow clock\n12:22 Up and up\n13:18 Sunrise\n14:24 Every Tuesday\n\nWould you have stayed in the jar? Tell us in the comments.\n\nNew night shifts on @SnackShiftShorts.\n\nOriginal animated story. Characters, music and sound effects made for this channel. Voices are computer generated.\n\n#SnackShift #Animation #Cookies",
+      "tags": [
+        "snack shift",
+        "animated snacks",
+        "funny animation",
+        "heist cartoon",
+        "cookie jar",
+        "grandma",
+        "sunrise",
+        "cartoon",
+        "kitchen",
+        "cookie",
+        "donut",
+        "family friendly"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "granny.final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/grandmas-great-escape-3c570d65.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/grandmas-great-escape-thumbnail-0c4f9b75.jpg",
+      "duration_seconds": 902.5,
+      "width": 1920,
+      "height": 1080,
+      "size_bytes": 90668075,
+      "sha256": "3c570d65a241b305c3bdfb7240aac06f10da445fe6ca89b9be34576df43be1f5",
+      "metadata_path": "deliverables/snack-shift/grandmas-great-escape/metadata.md",
+      "ready_at": "2026-12-29T18:07:49Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/watch?v=0iKIk9y7Rwo"
     }
   ],
   "held": [
