@@ -1,5 +1,5 @@
 import json,sys,subprocess
-V={'onion': ["In this town, we're all fruits.", 'And everyone eats us.', "But I'm an onion.", 'When somebody peels me, everyone cries.', 'So nobody loved me.', 'Except Lemon, Oil, and Lime.', 'Then one day, everyone loved me.', 'Everyone except me.', 'Because when my skin falls off, they cry.', 'But Lemon said, those can be happy tears.', 'So Lemon, Oil, and Lime gave me a big hug.', 'And now everyone loves me. Even me.', 'Huss, huss, huss!']}
+V={'energy': ['In this town, on your seventeenth birthday,', 'you get one hundred percent energy.', 'Watch this!', 'When you use it, you go flying into the sky!', "Until your dad says, you're grounded!", 'And you fall all the way through the ground,', 'and pop up in your childhood room.', 'Right next to your old teddy bear.', "Then, when you're ungrounded,", 'you power up again.', "But don't use up all your power,", 'or you get grounded.', 'Huss, huss, huss!']}
 for k,L in V.items():
     lines=[{'t':0,'text':s,'voice':'am_michael','speed':1.08} for s in L]
     p=f'out/{k}_v.plan.json';json.dump({'lines':lines},open(p,'w'))
