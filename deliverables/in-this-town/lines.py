@@ -1,5 +1,5 @@
 import json,sys,subprocess
-V={'squish':["In this town, we're all squishies.","And everyone uses us.","There are three kinds. Crunchy, soft, and see-through.","At five o'clock, everyone picks the crunchy one.","But one is different. Me.","I was born with no squishy power. I was a normal human.","All the squishies called me Hermit Boy.","Then one day, there was a human race.","Whoever is the most human wins Squishy of the Year.","The squishies sat down and cried.","So I went and raced.","Everyone wanted to be human, like me.","And everyone except me never got squished again."]}
+V={'onion': ["In this town, we're all fruits.", 'And everyone eats us.', "But I'm an onion.", 'When somebody peels me, everyone cries.', 'So nobody loved me.', 'Except Lemon, Oil, and Lime.', 'Then one day, everyone loved me.', 'Everyone except me.', 'Because when my skin falls off, they cry.', 'But Lemon said, those can be happy tears.', 'So Lemon, Oil, and Lime gave me a big hug.', 'And now everyone loves me. Even me.', 'Huss, huss, huss!']}
 for k,L in V.items():
     lines=[{'t':0,'text':s,'voice':'am_michael','speed':1.08} for s in L]
     p=f'out/{k}_v.plan.json';json.dump({'lines':lines},open(p,'w'))
