@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T16:51:52Z",
+  "updated_at": "2026-12-31T16:56:07Z",
   "ready": [
     {
       "id": "worth-a-watch/the-man-on-this-clock-is-missing-two-fingers",
@@ -441,39 +441,6 @@
       "sha256": "e676fc6176bf5a468ee42f22efb33567afceded63b470935e0d363022340a516",
       "metadata_path": "deliverables/xqc-game-tape-fan-review/checkmate-in-3-this-time-xqc-found-it/metadata.md",
       "ready_at": "2026-12-30T04:48:25Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "pip-in-orbit/pip-gave-a-planet-a-haircut",
-      "channel": "Pip in Orbit",
-      "handle": "@pipinorbiit",
-      "format": "Short",
-      "title": "Pip Gave a Planet a Haircut",
-      "description": "This planet has not seen anything in years.\nPip has scissors, clippers and no training.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
-      "tags": [
-        "pip in orbit",
-        "haircut",
-        "planet",
-        "barber",
-        "robot",
-        "space",
-        "animation",
-        "funny",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "043.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-gave-a-planet-a-haircut-5ad21846.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-gave-a-planet-a-haircut-thumbnail-edce9d2a.jpg",
-      "duration_seconds": 34.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 53797726,
-      "sha256": "5ad2184671941193113eb4c5fa56c929238a2e0955f662ac4877fdb62a256f07",
-      "metadata_path": "deliverables/pip-in-orbit/pip-gave-a-planet-a-haircut/metadata.md",
-      "ready_at": "2026-12-31T00:04:37Z",
       "uploader": "Claude"
     },
     {
@@ -8277,6 +8244,40 @@
       "ready_at": "2026-12-30T23:57:25Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/8hbWbS1H-tA"
+    },
+    {
+      "id": "pip-in-orbit/pip-gave-a-planet-a-haircut",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Gave a Planet a Haircut",
+      "description": "This planet has not seen anything in years.\nPip has scissors, clippers and no training.\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "haircut",
+        "planet",
+        "barber",
+        "robot",
+        "space",
+        "animation",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "043.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-gave-a-planet-a-haircut-5ad21846.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-gave-a-planet-a-haircut-thumbnail-edce9d2a.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 53797726,
+      "sha256": "5ad2184671941193113eb4c5fa56c929238a2e0955f662ac4877fdb62a256f07",
+      "metadata_path": "deliverables/pip-in-orbit/pip-gave-a-planet-a-haircut/metadata.md",
+      "ready_at": "2026-12-31T00:04:37Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/XypXSCs0QMI"
     }
   ],
   "held": [
