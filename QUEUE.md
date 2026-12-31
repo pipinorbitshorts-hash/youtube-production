@@ -16,6 +16,9 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
+| xQc Was Done With Tarkov. Then He Changed His Mind | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Twitch 2972581237 new cut. |
+| xQc Asked for Bigger Wheels and Ended Up With a Dragon | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Twitch 2972581237 new cut. |
+| xQc Tests Sound Effects at the Wrong Volume | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Twitch 2972581237 new cut. |
 | xQc Reviews His Own Game in Four Seconds | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Twitch 2972581237 fan edit. Submitted via inbox/xqc-game-review. Awaiting live link. |
 | xQc Scared His Friend With One Word | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Twitch 2972581237 fan edit. Submitted via inbox/xqc-one-word. Awaiting live link. |
 | xQc Asked What Was Exploding. Chat Had an Answer. | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Twitch 2972581237 fan edit. Submitted via inbox/xqc-explosion. Awaiting live link. |
