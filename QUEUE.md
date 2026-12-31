@@ -17,7 +17,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
 | Destiny’s Leaky Gym Question Changes the Debate | Destiny Debate Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/xXIdaAXUm-8 | inbox 2026-12-30 |
-| How Much of Hasan’s Day Fits in One Short? | The Context Cut | Short | ChatGPT | Claimed | | Submitted via inbox/stream-slice. Awaiting live link. |
+| How Much of Hasan’s Day Fits in One Short? | The Context Cut | Short | ChatGPT | Live | https://www.youtube.com/shorts/5Tofb_Ltar4 | inbox 2026-12-30 |
 | Earth Gets Closest to the Sun in January | The Minute Brief | Short | ChatGPT | Claimed | | Submitted via inbox/winter-sun. Awaiting live link. |
 | The Meteor Shower With a Tiny Peak Window | The Minute Brief | Short | ChatGPT | Claimed | | Submitted via inbox/meteor-window. Awaiting live link. |
 | Which Jar Pushes Harder at the Bottom? | Kitchen Physics | Short | ChatGPT | Live | https://www.youtube.com/shorts/9L8Ie8Ui_aw | inbox 2026-12-30 |
