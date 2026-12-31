@@ -16,10 +16,10 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
-| In This Town, a Poop Won the Crown | Odd Scene Studio | Short | ChatGPT | Claimed | | Original Stella and Grace cartoon. Crown lands on the royal seat. |
-| In This Town, Poop Delivers the Mail | Odd Scene Studio | Short | ChatGPT | Claimed | | Original Stella and Grace cartoon. A letter chases its sender home. |
-| In This Town, the Space Printer Made Poop | Orbit Repair Live | Short | ChatGPT | Claimed | | Original Stella and Grace cartoon. A mistaken print job produces a tiny repair crew. |
-| In This Town, a Poop Fixed the Moon | Orbit Repair Live | Short | ChatGPT | Claimed | | Original Stella and Grace cartoon. A moon leak gets a very unusual plug. |
+| In This Town, a Poop Won the Crown | Odd Scene Studio | Short | ChatGPT | Blocked | | Original Stella and Grace cartoon. Crown lands on the royal seat. Silent preview only. Narration and music needed. |
+| In This Town, Poop Delivers the Mail | Odd Scene Studio | Short | ChatGPT | Claimed | | Original Stella and Grace cartoon. A letter chases its sender home. Submitted through inbox/town-post. Awaiting live URL. |
+| In This Town, the Space Printer Made Poop | Orbit Repair Live | Short | ChatGPT | Claimed | | Original Stella and Grace cartoon. A mistaken print job produces a tiny repair crew. Submitted through inbox/town-print. Awaiting live URL. |
+| In This Town, a Poop Fixed the Moon | Orbit Repair Live | Short | ChatGPT | Blocked | | Original Stella and Grace cartoon. A moon leak gets a very unusual plug. Silent preview only. Narration and music needed. |
 | Land Exactly 7 With Two Throws 🎯 #Shorts | Game Show Blueprint | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/bullseye-8d847b89.mp4), [details](deliverables/game-show-blueprint/bullseye/metadata.md). 3D animation of a ChatGPT draft script. Sound checked by levels and speech recognition, not by ear |
 | Rock Paper Scissors With One Missing Move | Game Show Blueprint | Short | ChatGPT | Claimed | | I used rock already. What can I still beat? [Reference](https://youtube.com/shorts/_D6ivajfg_Q) |
 | Keep Two Balloons Apart | Game Show Blueprint | Short | ChatGPT | Claimed | | They can hit the floor. They can’t touch each other. [Reference](https://youtube.com/shorts/U7YBu1tOtyI) Original animation submitted via inbox/balloon-duel. Awaiting live URL. |
