@@ -21,7 +21,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Why the Faster Car Looks Shorter in a Photo Finish | Clip Court | Short | ChatGPT | Live | https://www.youtube.com/shorts/yriiOxWYzzE | inbox 2026-12-30 |
 | Why Movie Wheels Spin Backward | Worth a Watch | Short | ChatGPT | Claimed | | Submitted via inbox/wagon-spoke. Awaiting live link. |
 | Can Salt Lift an Egg Without Touching It? | Kitchen Physics | Short | ChatGPT | Live | https://www.youtube.com/shorts/W4uob36QigI | inbox 2026-12-30 |
-| Why This Fish Sleeps in a Bag of Slime | Reef Riddles | Short | ChatGPT | Claimed | | Nighttime parasite defense. Submitted via inbox/night-cocoon. Awaiting live link. |
+| Why This Fish Sleeps in a Bag of Slime | Reef Riddles | Short | ChatGPT | Live | https://www.youtube.com/shorts/-GB57YVhiek | inbox 2026-12-30 |
 | The Pet Fish That Added 500 Yen on Stream | Stream After Hours | Short | ChatGPT | Claimed | | Trace the input grid after the crash. Submitted via inbox/tank-controller. Awaiting live link. |
 | Did the Bell Ring Before the Light? | Clip Court | Short | ChatGPT | Live | https://www.youtube.com/shorts/K8MykSBpYSc | inbox 2026-12-30 |
 | Both Pizzas Are Half Gone. Who Ate More? | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/pFCb9anQn6E | inbox 2026-12-30 |
