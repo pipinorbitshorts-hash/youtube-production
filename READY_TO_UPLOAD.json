@@ -1,7 +1,35 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T01:04:59Z",
+  "updated_at": "2026-12-31T01:13:17Z",
   "ready": [
+    {
+      "id": "kitchen-physics/in-this-town-we-are-all-squishies-shorts",
+      "channel": "Kitchen Physics",
+      "handle": "@KitchenPhysicsExperiments",
+      "format": "Short",
+      "title": "In This Town, We Are All Squishies 🫧 #Shorts",
+      "description": "Crunchy, soft or see-through? And one normal human in a town of squishies. An original animated blocky story. Which squishy would you pick?\n\n#inthistown #story #squishy #animation #shorts",
+      "tags": [
+        "inthistown",
+        "squishy",
+        "story",
+        "animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "squish.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/in-this-town-we-are-all-squishies-shorts-fbab10af.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/in-this-town-we-are-all-squishies-shorts-thumbnail-33d3d3d8.jpg",
+      "duration_seconds": 32.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 13969082,
+      "sha256": "fbab10af8eaa1f850318ed06b4a2a2c8b0e85c26ae568679be70429b1ca83bf2",
+      "metadata_path": "deliverables/kitchen-physics/in-this-town-we-are-all-squishies-shorts/metadata.md",
+      "ready_at": "2026-12-31T01:13:17Z",
+      "uploader": "Claude"
+    },
     {
       "id": "bend-review/in-this-town-we-have-no-faces-shorts",
       "channel": "Bend Review",
