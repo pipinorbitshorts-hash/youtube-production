@@ -20,7 +20,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | xQc Scared His Friend With One Word | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Twitch 2972581237 fan edit. |
 | xQc Asked What Was Exploding. Chat Had an Answer. | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Twitch 2972581237 fan edit. |
 | One Knight Move, Two Checks. Can You Take It? | xQc Game Tape Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/TGajDRS4Ms4 | inbox 2026-12-30 |
-| Why Chat Can Spoil Your Own Livestream | Stream After Hours | Short | ChatGPT | Claimed | | Submitted via inbox/chat-beats-feed. Awaiting live link. |
+| Why Chat Can Spoil Your Own Livestream | Stream After Hours | Short | ChatGPT | Live | https://www.youtube.com/shorts/9vwkoG9FOiU | inbox 2026-12-31 |
 | Why the Faster Car Looks Shorter in a Photo Finish | Clip Court | Short | ChatGPT | Live | https://www.youtube.com/shorts/yriiOxWYzzE | inbox 2026-12-30 |
 | Why Movie Wheels Spin Backward | Worth a Watch | Short | ChatGPT | Claimed | | Submitted via inbox/wagon-spoke. Awaiting live link. |
 | Can Salt Lift an Egg Without Touching It? | Kitchen Physics | Short | ChatGPT | Live | https://www.youtube.com/shorts/W4uob36QigI | inbox 2026-12-30 |
