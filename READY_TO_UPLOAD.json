@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T00:04:50Z",
+  "updated_at": "2026-12-31T00:05:03Z",
   "ready": [
     {
       "id": "the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it",
@@ -681,17 +681,17 @@
       ],
       "audience": "general",
       "upload_allowed": true,
-      "file_name": "button-does-nothing.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-pressed-a-button-that-does-nothing-shorts-ab2ebb43.mp4",
-      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/button-does-nothing.mp4",
+      "file_name": "039.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-pressed-a-button-that-does-nothing-shorts-6aa05363.mp4",
+      "drive_path": null,
       "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-pressed-a-button-that-does-nothing-shorts-thumbnail-71459658.jpg",
       "duration_seconds": 34.0,
       "width": 1080,
       "height": 1920,
-      "size_bytes": 20143929,
-      "sha256": "ab2ebb43bd90ae167c9bb8109ed427571d49f29c81b338c2bcd7d4bc84f93678",
+      "size_bytes": 20006389,
+      "sha256": "6aa05363e943a317d878fce5578f6bf25fe14a91ac99f66976f1153e1d4251c9",
       "metadata_path": "deliverables/pip-in-orbit/pip-pressed-a-button-that-does-nothing-shorts/metadata.md",
-      "ready_at": "2026-12-29T09:06:16Z",
+      "ready_at": "2026-12-31T00:05:03Z",
       "uploader": "Claude"
     },
     {
