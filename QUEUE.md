@@ -435,6 +435,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | In This Town, We Have No Faces 👀 #Shorts | Bend Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/in-this-town-we-have-no-faces-shorts-d451e0dd.mp4), [details](deliverables/bend-review/in-this-town-we-have-no-faces-shorts/metadata.md). Claude uploads this one. Original blocky animation. Sound checked by levels, not by ear |
 | In This Town, We Are All Squishies 🫧 #Shorts | Kitchen Physics | Short | Claude | Blocked | | Moved to Pip in Orbit, don't post here |
 | In This Town, We're All Squishies 🫧 #Shorts | Pip in Orbit | Short | Claude | Live | https://www.youtube.com/shorts/GVD1kIUD5GM | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/in-this-town-were-all-squishies-shorts-fbab10af.mp4), [details](deliverables/pip-in-orbit/in-this-town-were-all-squishies-shorts/metadata.md). Claude uploads this one. Original blocky animation. Sound checked by levels, not by ear |
+| In This Town, We Are All Fruits 🧅 #Shorts | Pip in Orbit | Short | Claude | Claimed | | Claude uploads this one |
 
 ### Statuses
 
