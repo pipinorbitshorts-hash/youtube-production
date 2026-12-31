@@ -454,6 +454,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | In This Town, It's Illegal to Toot 💨 #Shorts | Snack Shift | Short | Claude | Live | https://www.youtube.com/shorts/UQXVy1lR02k | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/in-this-town-its-illegal-to-toot-shorts-581df697.mp4), [details](deliverables/snack-shift/in-this-town-its-illegal-to-toot-shorts/metadata.md). Claude uploads this one. Original blocky animation. Sound checked by levels, not by ear |
 | The Man on This Clock Is Missing Two Fingers | Worth a Watch | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/the-man-on-this-clock-is-missing-two-fingers-05832ae9.mp4), [details](deliverables/worth-a-watch/the-man-on-this-clock-is-missing-two-fingers/metadata.md) |
 | In 1903, This Cowboy Shot at the Audience | Worth a Watch | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/in-1903-this-cowboy-shot-at-the-audience-d356c01d.mp4), [details](deliverables/worth-a-watch/in-1903-this-cowboy-shot-at-the-audience/metadata.md) |
+| Only One Snack Can Open This Jar | Snack Shift | Short | Claude | Claimed | | |
 
 ### Statuses
 
