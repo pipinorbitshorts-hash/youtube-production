@@ -21,7 +21,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | xQc Tests Sound Effects at the Wrong Volume | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Twitch 2972581237 fan edit. Submitted via inbox/xqc-volume-test. Awaiting live link. |
 | xQc Reviews His Own Game in Four Seconds | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Twitch 2972581237 fan edit. Submitted via inbox/xqc-game-review. Awaiting live link. |
 | xQc Scared His Friend With One Word | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Twitch 2972581237 fan edit. Submitted via inbox/xqc-one-word. Awaiting live link. |
-| xQc Asked What Was Exploding. Chat Had an Answer. | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Twitch 2972581237 fan edit. Submitted via inbox/xqc-explosion. Awaiting live link. |
+| xQc Asked What Was Exploding. Chat Had an Answer. | xQc Game Tape Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/swZ-do5n-tc | inbox 2026-12-31 |
 | One Knight Move, Two Checks. Can You Take It? | xQc Game Tape Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/TGajDRS4Ms4 | inbox 2026-12-30 |
 | Why Chat Can Spoil Your Own Livestream | Stream After Hours | Short | ChatGPT | Live | https://www.youtube.com/shorts/9vwkoG9FOiU | inbox 2026-12-31 |
 | Why the Faster Car Looks Shorter in a Photo Finish | Clip Court | Short | ChatGPT | Live | https://www.youtube.com/shorts/yriiOxWYzzE | inbox 2026-12-30 |
