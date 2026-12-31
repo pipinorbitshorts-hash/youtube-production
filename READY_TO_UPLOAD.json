@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T18:53:46Z",
+  "updated_at": "2026-12-31T18:53:54Z",
   "ready": [
     {
       "id": "worth-a-watch/in-1903-this-cowboy-shot-at-the-audience",
@@ -329,41 +329,6 @@
       "sha256": "acc3dd0eaa39e0036cadc53f0d420cba8abebb1182c45f959ecaef63996a3086",
       "metadata_path": "deliverables/pip-in-orbit/pip-and-the-race-nobody-won/metadata.md",
       "ready_at": "2026-12-29T23:33:28Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "snack-shift/who-bit-the-birthday-cake",
-      "channel": "Snack Shift",
-      "handle": "@SnackShiftShorts",
-      "format": "Long",
-      "title": "Who Bit the Birthday Cake?",
-      "description": "Ten hours before the party, somebody takes a bite out of the birthday cake. Inspector Dill, a pickle in a very good hat, has until ten o'clock to find out who. Everybody has a secret. One of them keeps confessing. And the microwave is trying to say something.\n\n0:00 Somebody bit the cake\n0:20 Inspector Dill\n1:26 The clues\n2:43 The suspects\n3:58 The floor\n5:00 The accused\n6:18 One little question\n7:15 The witness\n8:06 The stakeout\n9:23 The repairs\n10:07 The hole\n11:35 The apology\n12:21 Don't move\n13:10 The party\n14:35 Case closed\n\nDid you guess who did it? Tell us when you worked it out.\n\nNew night shifts on @SnackShiftShorts.\n\nOriginal animated story. Characters, music and sound effects made for this channel. Voices are computer generated.\n\n#SnackShift #Animation #Mystery",
-      "tags": [
-        "snack shift",
-        "animated snacks",
-        "mystery for kids",
-        "funny animation",
-        "detective cartoon",
-        "birthday cake",
-        "whodunit",
-        "cartoon",
-        "kitchen",
-        "pickle",
-        "family friendly"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "cake.final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/who-bit-the-birthday-cake-7ba0f55d.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/who-bit-the-birthday-cake-thumbnail-31dd8e6e.jpg",
-      "duration_seconds": 901.9,
-      "width": 1920,
-      "height": 1080,
-      "size_bytes": 90983244,
-      "sha256": "7ba0f55ddd8f7244541ad23b288fc32344b4f658217f58a8311acf1499f8f1e7",
-      "metadata_path": "deliverables/snack-shift/who-bit-the-birthday-cake/metadata.md",
-      "ready_at": "2026-12-29T13:25:03Z",
       "uploader": "Claude"
     },
     {
@@ -8286,6 +8251,42 @@
       "ready_at": "2026-12-29T18:16:00Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/watch?v=68rag3_8YNc"
+    },
+    {
+      "id": "snack-shift/who-bit-the-birthday-cake",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Long",
+      "title": "Who Bit the Birthday Cake?",
+      "description": "Ten hours before the party, somebody takes a bite out of the birthday cake. Inspector Dill, a pickle in a very good hat, has until ten o'clock to find out who. Everybody has a secret. One of them keeps confessing. And the microwave is trying to say something.\n\n0:00 Somebody bit the cake\n0:20 Inspector Dill\n1:26 The clues\n2:43 The suspects\n3:58 The floor\n5:00 The accused\n6:18 One little question\n7:15 The witness\n8:06 The stakeout\n9:23 The repairs\n10:07 The hole\n11:35 The apology\n12:21 Don't move\n13:10 The party\n14:35 Case closed\n\nDid you guess who did it? Tell us when you worked it out.\n\nNew night shifts on @SnackShiftShorts.\n\nOriginal animated story. Characters, music and sound effects made for this channel. Voices are computer generated.\n\n#SnackShift #Animation #Mystery",
+      "tags": [
+        "snack shift",
+        "animated snacks",
+        "mystery for kids",
+        "funny animation",
+        "detective cartoon",
+        "birthday cake",
+        "whodunit",
+        "cartoon",
+        "kitchen",
+        "pickle",
+        "family friendly"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cake.final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/who-bit-the-birthday-cake-7ba0f55d.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/who-bit-the-birthday-cake-thumbnail-31dd8e6e.jpg",
+      "duration_seconds": 901.9,
+      "width": 1920,
+      "height": 1080,
+      "size_bytes": 90983244,
+      "sha256": "7ba0f55ddd8f7244541ad23b288fc32344b4f658217f58a8311acf1499f8f1e7",
+      "metadata_path": "deliverables/snack-shift/who-bit-the-birthday-cake/metadata.md",
+      "ready_at": "2026-12-29T13:25:03Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/watch?v=3ZBgAuzUG0Q"
     }
   ],
   "held": [
