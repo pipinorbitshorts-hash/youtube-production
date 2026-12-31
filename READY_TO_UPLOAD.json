@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T20:48:28Z",
+  "updated_at": "2026-12-31T20:48:33Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -469,33 +469,6 @@
       "sha256": "1397a0c694b6549f85efdcfe10a2ee246dbf3f7f8e4bdda2be5a2224ee17be8e",
       "metadata_path": "deliverables/pocket-paws-cinema/nobody-touches-the-box-shorts/metadata.md",
       "ready_at": "2026-12-31T04:50:04Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "reaction-room-shorts/are-these-lines-crooked-look-again-shorts",
-      "channel": "Reaction Room Shorts",
-      "handle": "@ReactionRoomShortsTV",
-      "format": "Short",
-      "title": "Are These Lines Crooked? Look Again 👀 #Shorts",
-      "description": "The lines look tilted. Slide the tiles and see what they really are. What did you see first?\n\n#opticalillusion #illusion #brainteaser #shorts",
-      "tags": [
-        "opticalillusion",
-        "illusion",
-        "brainteaser"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "cafe.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/are-these-lines-crooked-look-again-shorts-173375b8.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/are-these-lines-crooked-look-again-shorts-thumbnail-ce6b8fbf.jpg",
-      "duration_seconds": 30.4,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 3809871,
-      "sha256": "173375b85f97fdddc821fa5ad7a1a704fdb591c6704b385126a8642a76c0421e",
-      "metadata_path": "deliverables/reaction-room-shorts/are-these-lines-crooked-look-again-shorts/metadata.md",
-      "ready_at": "2026-12-31T16:51:14Z",
       "uploader": "Claude"
     },
     {
@@ -8294,6 +8267,34 @@
       "ready_at": "2026-12-30T05:12:13Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/watch?v=BdO4EMEDe_k"
+    },
+    {
+      "id": "reaction-room-shorts/are-these-lines-crooked-look-again-shorts",
+      "channel": "Reaction Room Shorts",
+      "handle": "@ReactionRoomShortsTV",
+      "format": "Short",
+      "title": "Are These Lines Crooked? Look Again 👀 #Shorts",
+      "description": "The lines look tilted. Slide the tiles and see what they really are. What did you see first?\n\n#opticalillusion #illusion #brainteaser #shorts",
+      "tags": [
+        "opticalillusion",
+        "illusion",
+        "brainteaser"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cafe.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/are-these-lines-crooked-look-again-shorts-173375b8.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/are-these-lines-crooked-look-again-shorts-thumbnail-ce6b8fbf.jpg",
+      "duration_seconds": 30.4,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 3809871,
+      "sha256": "173375b85f97fdddc821fa5ad7a1a704fdb591c6704b385126a8642a76c0421e",
+      "metadata_path": "deliverables/reaction-room-shorts/are-these-lines-crooked-look-again-shorts/metadata.md",
+      "ready_at": "2026-12-31T16:51:14Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/Sz9VKciPq0k"
     }
   ],
   "held": [
