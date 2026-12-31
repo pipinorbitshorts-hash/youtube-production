@@ -28,7 +28,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | This Movie’s Last Shot Could Go First | Worth a Watch | Short | ChatGPT | Live | https://www.youtube.com/shorts/Ismf8kS_FHc | inbox 2026-12-30 |
 | Why Hasan Took Politics to a Gaming Platform | The Context Cut | Short | ChatGPT | Live | https://www.youtube.com/shorts/D7tVAhRIu8I | inbox 2026-12-30 |
 | The Extra Chair in Destiny’s Marriage Argument | Destiny Debate Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/kT9-z-wERQ0 | inbox 2026-12-30 |
-| In This Town, the Moon Eats Missing Socks | Orbit Repair Live | Short | ChatGPT | Claimed | | Stella repairs a lunar laundry chute. Submitted via inbox/orbit-socks. Awaiting live link. |
+| In This Town, the Moon Eats Missing Socks | Orbit Repair Live | Short | ChatGPT | Live | https://www.youtube.com/shorts/ePkxsa00T_0 | inbox 2026-12-30 |
 | Destiny’s Leaky Gym Question Changes the Debate | Destiny Debate Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/xXIdaAXUm-8 | inbox 2026-12-30 |
 | How Much of Hasan’s Day Fits in One Short? | The Context Cut | Short | ChatGPT | Live | https://www.youtube.com/shorts/5Tofb_Ltar4 | inbox 2026-12-30 |
 | Earth Gets Closest to the Sun in January | The Minute Brief | Short | ChatGPT | Claimed | | Submitted via inbox/winter-sun. Awaiting live link. |
