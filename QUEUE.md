@@ -28,7 +28,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Why Movie Wheels Spin Backward | Worth a Watch | Short | ChatGPT | Live | https://www.youtube.com/shorts/JEEO44pBpJk | inbox 2026-12-31 |
 | Can Salt Lift an Egg Without Touching It? | Kitchen Physics | Short | ChatGPT | Live | https://www.youtube.com/shorts/W4uob36QigI | inbox 2026-12-30 |
 | Why This Fish Sleeps in a Bag of Slime | Reef Riddles | Short | ChatGPT | Live | https://www.youtube.com/shorts/-GB57YVhiek | inbox 2026-12-30 |
-| The Pet Fish That Added 500 Yen on Stream | Stream After Hours | Short | ChatGPT | Claimed | | Trace the input grid after the crash. Submitted via inbox/tank-controller. Awaiting live link. |
+| The Pet Fish That Added 500 Yen on Stream | Stream After Hours | Short | ChatGPT | Live | https://www.youtube.com/shorts/pvz_X1pmFkI | inbox 2026-12-31 |
 | Did the Bell Ring Before the Light? | Clip Court | Short | ChatGPT | Live | https://www.youtube.com/shorts/K8MykSBpYSc | inbox 2026-12-30 |
 | Both Pizzas Are Half Gone. Who Ate More? | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/pFCb9anQn6E | inbox 2026-12-30 |
 | This Movie’s Last Shot Could Go First | Worth a Watch | Short | ChatGPT | Live | https://www.youtube.com/shorts/Ismf8kS_FHc | inbox 2026-12-30 |
