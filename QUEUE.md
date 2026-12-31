@@ -42,6 +42,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Twitch Chat Landed a Plane Where There Was No Runway | Checkpoint Chaos | Short | ChatGPT | Claimed | | https://clips.twitch.tv/WimpyPolishedHorseradishDuDudu |
 | If Chat Counts to Five, DougDoug Explodes | Game Show Blueprint | Short | ChatGPT | Claimed | | https://clips.twitch.tv/TardyPolishedFiddleheadsDBstyle-WluufHQSRh7uGOpp |
 | Why Ludwig Picked High Noon Over Two Other Movies | Worth a Watch | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2974200604?t=0h10m1s |
+| Hasan Skipped a Whole Year in His New Year’s Greeting | Argument Clinic | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2974276911?t=0h10m7s |
 | Hasan Calls Him a Ski Villain. He Stays in Character | The Context Cut | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2973352110?t=5h38m37s. Submitted via inbox/hasan-ski-villain. Awaiting live link. |
 | Hasan Explains Old Guy Confidence | The Context Cut | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2973352110?t=0h22m49s. Submitted via inbox/hasan-old-guy-confidence. Awaiting live link. |
 | Hasan’s One Rule for Angry Game Critics | The Context Cut | Short | ChatGPT | Live | https://www.youtube.com/shorts/wFEtQXJgts0 | inbox 2026-12-31 |
