@@ -1,0 +1,47 @@
+{
+ "voice": 3,
+ "speed": 1.08,
+ "tail": 1.0,
+ "lines": [
+  {
+   "id": "k1",
+   "text": "Keep your eye on the ball. You get three rounds.",
+   "gap": 0.5
+  },
+  {
+   "id": "k2",
+   "text": "Round one.",
+   "gap": 2.7
+  },
+  {
+   "id": "k3",
+   "text": "Where is it? Left, middle, or right?",
+   "gap": 2.0
+  },
+  {
+   "id": "k4",
+   "text": "There. Round two, faster.",
+   "gap": 3.1
+  },
+  {
+   "id": "k5",
+   "text": "Call it now.",
+   "gap": 2.0
+  },
+  {
+   "id": "k6",
+   "text": "Last one. Don't blink.",
+   "gap": 3.3
+  },
+  {
+   "id": "k7",
+   "text": "Which cup? Lock it in.",
+   "gap": 2.2
+  },
+  {
+   "id": "k8",
+   "text": "That one. Did you get all three?",
+   "gap": 0.3
+  }
+ ]
+}
