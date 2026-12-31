@@ -1,5 +1,5 @@
 import json,sys,subprocess
-V={'wrap':["In this town, we're all wrapping paper.","We get used everywhere, for presents.","Birthday presents. Christmas presents.","But there's one catch.","The big people use us.","And when there's only a little piece left, they use it all on little things.","And when you're all out, you go in the trash can.","My friend ran out. Then she got a new self.","But she was different.","She was like a makeup brush that's been used lots of times.","Then one day, I found my old friend.","And I got my friend back."]}
+V={'gift':["In this town, we are presents.","Birthday presents and Christmas presents.","Santa and his elves make us, and we go under the tree.","But here's the catch.","When your present gets opened, your box gets thrown away.","That happened to my friend one time.","I really missed her.","I got a new friend, but I don't like her.","She is a brush. And I don't like her.","I want my old friend back.","Then one day, I found her in the trash.","Then I found another one. And another one.","Now everyone is out, everywhere. And I saved the world."]}
 for k,L in V.items():
     lines=[{'t':0,'text':s,'voice':'am_michael','speed':1.08} for s in L]
     p=f'out/{k}_v.plan.json';json.dump({'lines':lines},open(p,'w'))
