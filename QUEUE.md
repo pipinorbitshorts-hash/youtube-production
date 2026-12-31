@@ -475,6 +475,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | xQc Had One Check That Saved the Game | xQc Game Tape Fan Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game-dd99fd8b.mp4), [details](deliverables/xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game/metadata.md) |
 | Follow the Ball. Can You Get All 3 Rounds? | Vertical Replay | Short | Claude | Live | https://www.youtube.com/shorts/BCREykLbhKM | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/follow-the-ball-can-you-get-all-3-rounds-6dde0e83.mp4), [details](deliverables/vertical-replay/follow-the-ball-can-you-get-all-3-rounds/metadata.md) |
 | Pick a Door Before They Do | Checkpoint Chaos | Short | Claude | Live | https://www.youtube.com/shorts/PgWkMp0Mv3I | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/pick-a-door-before-they-do-f266116c.mp4), [details](deliverables/checkpoint-chaos/pick-a-door-before-they-do/metadata.md) |
+| Are These Lines Crooked? Look Again 👀 #Shorts | Reaction Room Shorts | Short | Claude | Claimed | | |
 
 ### Statuses
 
