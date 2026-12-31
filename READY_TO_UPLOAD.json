@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T00:01:55Z",
+  "updated_at": "2026-12-31T00:02:10Z",
   "ready": [
     {
       "id": "the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it",
@@ -651,17 +651,17 @@
       ],
       "audience": "general",
       "upload_allowed": true,
-      "file_name": "the-alarm-goes-off-if-anyone-moves.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-alarm-goes-off-if-anyone-moves-fa3680e4.mp4",
+      "file_name": "034.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-alarm-goes-off-if-anyone-moves-51e2b98c.mp4",
       "drive_path": null,
       "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-alarm-goes-off-if-anyone-moves-thumbnail-ddd4ab93.jpg",
       "duration_seconds": 36.0,
       "width": 1080,
       "height": 1920,
-      "size_bytes": 13840891,
-      "sha256": "fa3680e4746555198331cdbaef2ae1ab1289345742d0333073faae1837727964",
+      "size_bytes": 13809852,
+      "sha256": "51e2b98ca4afdbb592c3ed2f049d1ae389df38f25c92b7f6289814b5099cd7f7",
       "metadata_path": "deliverables/snack-shift/the-alarm-goes-off-if-anyone-moves/metadata.md",
-      "ready_at": "2026-12-29T18:37:39Z",
+      "ready_at": "2026-12-31T00:02:09Z",
       "uploader": "Claude"
     },
     {
