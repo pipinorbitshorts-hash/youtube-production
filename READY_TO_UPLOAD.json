@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T14:58:42Z",
+  "updated_at": "2026-12-31T14:58:52Z",
   "ready": [
     {
       "id": "worth-a-watch/the-man-on-this-clock-is-missing-two-fingers",
@@ -173,37 +173,6 @@
       "sha256": "8d847b89dc93c8422b89bacaf2a3ee744b7c17b8bd14ebf539fcac5688e8b5fb",
       "metadata_path": "deliverables/game-show-blueprint/bullseye/metadata.md",
       "ready_at": "2026-12-30T20:10:13Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "pocket-paws-cinema/whose-footprints-are-these",
-      "channel": "Pocket Paws Cinema",
-      "handle": "@PocketPawsCinema",
-      "format": "Short",
-      "title": "WHOSE Muddy Footprints Are These?! 👣🐶",
-      "description": "Muddy footprints across the clean floor. First small. Then bigger. Then up the wall.\n\nDog and cat follow them all the way to the biscuits.\n\nOriginal 3D animation with original music and sound effects.\n\n#mystery #dog #cat #animation #shorts",
-      "tags": [
-        "footprints",
-        "mystery",
-        "dog",
-        "cat",
-        "cute animals",
-        "3d animation",
-        "pocket paws"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "006.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/whose-footprints-are-these-d0e2281c.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/whose-footprints-are-these-thumbnail-4961c3a2.jpg",
-      "duration_seconds": 35.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 9180032,
-      "sha256": "d0e2281c1da22c5998ee964857e87979e9fa92675b5f10328b256eef7ca27e6e",
-      "metadata_path": "deliverables/pocket-paws-cinema/whose-footprints-are-these/metadata.md",
-      "ready_at": "2026-12-30T23:57:25Z",
       "uploader": "Claude"
     },
     {
@@ -8164,6 +8133,38 @@
       "ready_at": "2026-12-29T18:21:50Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/2hj_es3Aspo"
+    },
+    {
+      "id": "pocket-paws-cinema/whose-footprints-are-these",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "WHOSE Muddy Footprints Are These?! 👣🐶",
+      "description": "Muddy footprints across the clean floor. First small. Then bigger. Then up the wall.\n\nDog and cat follow them all the way to the biscuits.\n\nOriginal 3D animation with original music and sound effects.\n\n#mystery #dog #cat #animation #shorts",
+      "tags": [
+        "footprints",
+        "mystery",
+        "dog",
+        "cat",
+        "cute animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "006.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/whose-footprints-are-these-d0e2281c.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/whose-footprints-are-these-thumbnail-4961c3a2.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 9180032,
+      "sha256": "d0e2281c1da22c5998ee964857e87979e9fa92675b5f10328b256eef7ca27e6e",
+      "metadata_path": "deliverables/pocket-paws-cinema/whose-footprints-are-these/metadata.md",
+      "ready_at": "2026-12-30T23:57:25Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/8hbWbS1H-tA"
     }
   ],
   "held": [
