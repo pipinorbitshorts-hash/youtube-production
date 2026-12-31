@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T00:02:10Z",
+  "updated_at": "2026-12-31T00:02:25Z",
   "ready": [
     {
       "id": "the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it",
@@ -747,17 +747,17 @@
       ],
       "audience": "general",
       "upload_allowed": true,
-      "file_name": "something-huge-is-in-the-kitchen.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/something-huge-is-in-the-kitchen-6893ca89.mp4",
+      "file_name": "058.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/something-huge-is-in-the-kitchen-2135691d.mp4",
       "drive_path": null,
       "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/something-huge-is-in-the-kitchen-thumbnail-a300c8f1.jpg",
       "duration_seconds": 35.5,
       "width": 1080,
       "height": 1920,
-      "size_bytes": 16473416,
-      "sha256": "6893ca89fc5fd871f96d5b0def47ec6c352cb57cc339cd81fe0689232ec56e75",
+      "size_bytes": 16324648,
+      "sha256": "2135691d716feb258d313a62b3ea1f7667a735e70d24c649e2dcdb6a77e1758f",
       "metadata_path": "deliverables/snack-shift/something-huge-is-in-the-kitchen/metadata.md",
-      "ready_at": "2026-12-29T09:21:07Z",
+      "ready_at": "2026-12-31T00:02:24Z",
       "uploader": "Claude"
     },
     {
