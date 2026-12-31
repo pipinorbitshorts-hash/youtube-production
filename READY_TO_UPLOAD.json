@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T14:58:32Z",
+  "updated_at": "2026-12-31T14:58:37Z",
   "ready": [
     {
       "id": "worth-a-watch/the-man-on-this-clock-is-missing-two-fingers",
@@ -89,35 +89,6 @@
       "sha256": "5ba4f05ed05b798c68f87ff379c6d66e99fce41efdb2395901a60afe597e2221",
       "metadata_path": "deliverables/vertical-replay/in-this-town-everybody-copies-each-other-huss-huss-shorts/metadata.md",
       "ready_at": "2026-12-31T00:24:58Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "checkpoint-chaos/in-this-town-everybody-takes-the-shortcut-huss-huss-shorts",
-      "channel": "Checkpoint Chaos",
-      "handle": "@CheckpointChaosRuns",
-      "format": "Short",
-      "title": "In This Town, Everybody Takes the Shortcut 💩 huss huss #Shorts",
-      "description": "The shortcut is quick. The poop pit is quicker. An original animated blocky story. Stairs or shortcut?\n\n#inthistown #huss #obby #story #funny #shorts",
-      "tags": [
-        "inthistown",
-        "huss",
-        "story",
-        "funny",
-        "animation"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "short.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/in-this-town-everybody-takes-the-shortcut-huss-huss-shorts-844c87f8.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/in-this-town-everybody-takes-the-shortcut-huss-huss-shorts-thumbnail-fdfcbbaa.jpg",
-      "duration_seconds": 31.1,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 16309941,
-      "sha256": "844c87f8ed3bcf23649cd36056b5020c6db95d9f3e75b3deb91620aab98c06b8",
-      "metadata_path": "deliverables/checkpoint-chaos/in-this-town-everybody-takes-the-shortcut-huss-huss-shorts/metadata.md",
-      "ready_at": "2026-12-31T00:11:50Z",
       "uploader": "Claude"
     },
     {
@@ -8162,6 +8133,36 @@
       "ready_at": "2026-12-31T04:44:15Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/BCREykLbhKM"
+    },
+    {
+      "id": "checkpoint-chaos/in-this-town-everybody-takes-the-shortcut-huss-huss-shorts",
+      "channel": "Checkpoint Chaos",
+      "handle": "@CheckpointChaosRuns",
+      "format": "Short",
+      "title": "In This Town, Everybody Takes the Shortcut 💩 huss huss #Shorts",
+      "description": "The shortcut is quick. The poop pit is quicker. An original animated blocky story. Stairs or shortcut?\n\n#inthistown #huss #obby #story #funny #shorts",
+      "tags": [
+        "inthistown",
+        "huss",
+        "story",
+        "funny",
+        "animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "short.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/in-this-town-everybody-takes-the-shortcut-huss-huss-shorts-844c87f8.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/in-this-town-everybody-takes-the-shortcut-huss-huss-shorts-thumbnail-fdfcbbaa.jpg",
+      "duration_seconds": 31.1,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 16309941,
+      "sha256": "844c87f8ed3bcf23649cd36056b5020c6db95d9f3e75b3deb91620aab98c06b8",
+      "metadata_path": "deliverables/checkpoint-chaos/in-this-town-everybody-takes-the-shortcut-huss-huss-shorts/metadata.md",
+      "ready_at": "2026-12-31T00:11:50Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/78h5-TrXPcc"
     }
   ],
   "held": [
