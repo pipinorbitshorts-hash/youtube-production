@@ -1,5 +1,5 @@
 import json,sys,subprocess
-V={'pixels': ['In this town, we open baby pixels.', 'Little boxes with a tiny pixel baby inside.', 'Mine was super cute!', 'But if your pixel gets thrown away,', 'you get thrown away too.', 'Wait. What?!', 'Yep. Into the giant bin,', 'with all your childhood toys.', 'Then your parents fall down.', 'Boom! Right on their bottoms.', "Now you're stuck in your silly pajamas.", 'So hold on to your baby pixel!', 'Huss, huss, huss!']}
+V={'toot': ["In this town, it's illegal to toot.", 'One toot, and you sleep in jail.', 'My name is Stella, and I just ate three bowls of beans.', 'So I held it all morning.', 'I held it all through math class.', 'But at lunch... toot!', 'The police got there in two seconds.', 'In jail, I asked who made this law.', 'The guard whispered, the mayor did.', "That night, I snuck into the mayor's office.", 'There were air fresheners everywhere.', 'Hundreds of them.', 'Then the mayor walked in and sat down.', 'The whole building shook.', 'It was the biggest toot in history!', 'He made the law so nobody would find out it was him.', 'So I told the whole town.', 'Now the law is gone,', 'and the mayor has to sleep in a tent outside.', 'Huss, huss, huss!']}
 for k,L in V.items():
     lines=[{'t':0,'text':s,'voice':'am_michael','speed':1.08} for s in L]
     p=f'out/{k}_v.plan.json';json.dump({'lines':lines},open(p,'w'))
