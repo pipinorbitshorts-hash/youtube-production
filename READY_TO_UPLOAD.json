@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T00:04:05Z",
+  "updated_at": "2026-12-31T00:04:10Z",
   "ready": [
     {
       "id": "the-context-cut/he-bought-a-2-7m-house-and-the-internet-lost-it",
@@ -621,17 +621,17 @@
       ],
       "audience": "general",
       "upload_allowed": true,
-      "file_name": "fishing-in-a-black-hole.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-went-fishing-in-a-black-hole-44d0cc1c.mp4",
-      "drive_path": "YouTube Production/Ready to Upload/Pip in Orbit/fishing-in-a-black-hole.mp4",
+      "file_name": "033.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-went-fishing-in-a-black-hole-df6471f3.mp4",
+      "drive_path": null,
       "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-went-fishing-in-a-black-hole-thumbnail-6947eb0b.jpg",
       "duration_seconds": 35.0,
       "width": 1080,
       "height": 1920,
-      "size_bytes": 28879443,
-      "sha256": "44d0cc1cc7e38f9020ea97f84e4014178cb7d387a99960ca86b3c39cbc5c001e",
+      "size_bytes": 28739869,
+      "sha256": "df6471f3fa99f8f0c7eea1a873e54b40c440ebcb75f178eec865f3cb9d8d6120",
       "metadata_path": "deliverables/pip-in-orbit/pip-went-fishing-in-a-black-hole/metadata.md",
-      "ready_at": "2026-12-29T13:04:38Z",
+      "ready_at": "2026-12-31T00:04:10Z",
       "uploader": "Claude"
     },
     {
