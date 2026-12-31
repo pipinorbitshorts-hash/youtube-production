@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T05:03:12Z",
+  "updated_at": "2026-12-31T14:58:08Z",
   "ready": [
     {
       "id": "worth-a-watch/the-man-on-this-clock-is-missing-two-fingers",
@@ -589,36 +589,6 @@
       "sha256": "51e2b98ca4afdbb592c3ed2f049d1ae389df38f25c92b7f6289814b5099cd7f7",
       "metadata_path": "deliverables/snack-shift/the-alarm-goes-off-if-anyone-moves/metadata.md",
       "ready_at": "2026-12-31T00:02:09Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "pip-in-orbit/pip-pressed-a-button-that-does-nothing-shorts",
-      "channel": "Pip in Orbit",
-      "handle": "@pipinorbiit",
-      "format": "Short",
-      "title": "Pip Pressed a Button That Does Nothing 🔴 #Shorts",
-      "description": "The button did nothing. Pip was sure of it, 41 times in a row.\n\nWould you press it?\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
-      "tags": [
-        "pip in orbit",
-        "animation",
-        "space",
-        "button",
-        "cartoon",
-        "funny"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "039.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-pressed-a-button-that-does-nothing-shorts-6aa05363.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-pressed-a-button-that-does-nothing-shorts-thumbnail-71459658.jpg",
-      "duration_seconds": 34.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 20006389,
-      "sha256": "6aa05363e943a317d878fce5578f6bf25fe14a91ac99f66976f1153e1d4251c9",
-      "metadata_path": "deliverables/pip-in-orbit/pip-pressed-a-button-that-does-nothing-shorts/metadata.md",
-      "ready_at": "2026-12-31T00:05:03Z",
       "uploader": "Claude"
     },
     {
@@ -8158,6 +8128,37 @@
       "ready_at": "2026-12-31T01:03:16Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/sCvaoCXQGOI"
+    },
+    {
+      "id": "pip-in-orbit/pip-pressed-a-button-that-does-nothing-shorts",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Pressed a Button That Does Nothing 🔴 #Shorts",
+      "description": "The button did nothing. Pip was sure of it, 41 times in a row.\n\nWould you press it?\n\nOriginal animation, music and sound effects.\n\n#PipInOrbit #Animation #Space #Shorts",
+      "tags": [
+        "pip in orbit",
+        "animation",
+        "space",
+        "button",
+        "cartoon",
+        "funny"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "039.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-pressed-a-button-that-does-nothing-shorts-6aa05363.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-pressed-a-button-that-does-nothing-shorts-thumbnail-71459658.jpg",
+      "duration_seconds": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 20006389,
+      "sha256": "6aa05363e943a317d878fce5578f6bf25fe14a91ac99f66976f1153e1d4251c9",
+      "metadata_path": "deliverables/pip-in-orbit/pip-pressed-a-button-that-does-nothing-shorts/metadata.md",
+      "ready_at": "2026-12-31T00:05:03Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/w6gkE-OvJFo"
     }
   ],
   "held": [
