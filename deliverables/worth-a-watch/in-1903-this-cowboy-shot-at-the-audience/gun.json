@@ -1,0 +1,10 @@
+{"credit":"The Great Train Robbery (1903) · public domain","segs":[
+{"t":0,"src":794,"z":1.15,"head":"HE SHOOTS\nAT YOU"},
+{"t":"g2","src":20,"head":"1903","col":"#ffd23f"},
+{"t":"g3","src":46,"head":"TIE UP, HOLD UP,\nCLEAN OUT"},
+{"t":"g3:stop","src":365,"rate":1.3,"head":"STOP THE TRAIN"},
+{"t":"g4","src":700,"head":"NOT THE WEST","col":"#ff5a5a"},
+{"t":"g5","src":752,"head":"THE POSSE"},
+{"t":"g6","src":790,"head":"NOT PART OF\nTHE STORY"},
+{"t":"g7","src":798,"rate":0.6,"z":1.3,"head":"FIRST OR LAST?","col":"#ffd23f"},
+{"t":"g8","src":792,"head":"WORTH A WATCH?\nYES","col":"#ffd23f"}]}
