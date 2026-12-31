@@ -1,0 +1,55 @@
+{
+ "voice": 6,
+ "speed": 1.1,
+ "tail": 1.0,
+ "lines": [
+  {
+   "id": "x1",
+   "text": "xQc is losing here. One queen check saves him.",
+   "gap": 0.3,
+   "say": "X Q C is losing here. One queen check saves him."
+  },
+  {
+   "id": "x2",
+   "text": "He's White, and Black's king is hiding in the corner.",
+   "gap": 0.25
+  },
+  {
+   "id": "x3",
+   "text": "Find the check that saves the game.",
+   "gap": 3.1
+  },
+  {
+   "id": "x4",
+   "text": "xQc traded bishops instead. The computer says that was losing badly.",
+   "gap": 0.5,
+   "say": "X Q C traded bishops instead. The computer says that was losing badly."
+  },
+  {
+   "id": "x5",
+   "text": "Rewind. The save was queen takes the pawn, with check.",
+   "gap": 0.5
+  },
+  {
+   "id": "x6",
+   "text": "The king has one square. Check again. He has to step back.",
+   "gap": 0.45
+  },
+  {
+   "id": "x7",
+   "text": "Check again, and it repeats forever. That's a draw.",
+   "gap": 0.55
+  },
+  {
+   "id": "x8",
+   "text": "And here's the twist. xQc didn't need it. Six moves later, he gave checkmate.",
+   "gap": 0.4,
+   "say": "And here's the twist. X Q C didn't need it. Six moves later, he gave checkmate."
+  },
+  {
+   "id": "x9",
+   "text": "Would you have taken the draw?",
+   "gap": 0.2
+  }
+ ]
+}

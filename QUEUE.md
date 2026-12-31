@@ -457,7 +457,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Only One Snack Can Open This Jar | Snack Shift | Short | Claude | Claimed | | |
 | Do NOT Pop the Gravity Bubble | Pip in Orbit | Short | Claude | Claimed | | |
 | Nobody Touches the Box | Pocket Paws Cinema | Short | Claude | Claimed | | |
-| xQc Had a Draw With One Check | xQc Game Tape Fan Review | Short | Claude | Claimed | | |
+| xQc Had One Check That Saved the Game | xQc Game Tape Fan Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game-dd99fd8b.mp4), [details](deliverables/xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game/metadata.md) |
 | Follow the Ball: Three Rounds | Vertical Replay | Short | Claude | Claimed | | |
 | Five Doors, One Is the Floor | Checkpoint Chaos | Short | Claude | Claimed | | |
 
