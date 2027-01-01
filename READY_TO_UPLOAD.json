@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T09:15:12Z",
+  "updated_at": "2027-01-01T09:15:20Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -1224,16 +1224,16 @@
       "audience": "general",
       "upload_allowed": true,
       "file_name": "rugs.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/clip-rugs-7c9d21cb.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/clip-rugs-e6825b54.mp4",
       "drive_path": null,
       "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/clip-rugs-thumbnail-1195b4ca.jpg",
-      "duration_seconds": 25.4,
+      "duration_seconds": 31.7,
       "width": 1080,
       "height": 1920,
-      "size_bytes": 11460992,
-      "sha256": "7c9d21cbbc2e1ea417e9f0596be609a9c25396cf328f32cd104d26e20fb8c7af",
+      "size_bytes": 14121770,
+      "sha256": "e6825b542e4b38ea32be769df828c513c5e5b36c519a05240c53cf180f6aaab2",
       "metadata_path": "deliverables/worth-a-watch/clip-rugs/metadata.md",
-      "ready_at": "2027-01-01T09:11:02Z",
+      "ready_at": "2027-01-01T09:15:20Z",
       "uploader": "Claude"
     }
   ],

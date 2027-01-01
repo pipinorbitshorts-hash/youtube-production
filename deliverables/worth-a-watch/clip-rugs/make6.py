@@ -15,7 +15,8 @@ V={
  vo('Quick. Point at where you think it is right now.','octo',(27,O(660,200,1000,820)),(31,O(640,230,1000,820))),
  vo('Did you keep your finger on it? The sand makes a perfect curtain.','octo',(34,O(660,300,1000,820))),
  vo('And there it is again, sitting in the sand like nothing happened.','octo',(43,O(560,300)),(46,O(660,190)),(50,O(640,290))),
- vo('Later it settles in, half buried. Would you have spotted this one?','octo',(63,O(560,380)),(66,O(600,360)))],
+vo('Octopuses are experts at this. No shell, so hiding is the armor.','octo',(48,O(660,190)),(51,O(660,230))),
+  vo('Later it settles in, half buried. Would you have spotted this one?','octo',(63,O(560,380)),(66,O(600,360)))],
  title="Where Did This Octopus Go? 🐙 #Shorts",tags='octopus,deepsea,ocean,camouflage,noaa',desc="A Pinnoctopus buries itself on Penguin Bank, Hawaii, filmed by a remotely operated vehicle. Footage: NOAA Ocean Exploration, Beyond the Blue expedition, 2025. Not endorsed by NOAA."),
 'nots':dict(ch='Destiny',top='COUNT THE\\N"NOT SATISFIED"',credit='1960 presidential debate, public domain copy',prog=[(48,MAJ),(45,MIN),(41,MAJ),(43,MAJ)],segs=[
  vo('Debate tactic of the day: repetition. Count how many times Kennedy says it.','deb',(119,K),(126,K)),
@@ -40,7 +41,8 @@ V={
  vo('With no sound, the angry words just appear on screen. That is the soundtrack.','felix',(115.5,F)),
  vo('But while the cat is out dancing, guess who takes over the kitchen.','felix',(134,F),(151,F),(159,F)),
  vo('The mice. They strip it bare.','felix',(172,F)),
- vo('Then he gets home, and it does not go well. Would you watch the whole thing?','felix',(201,F),(204,F))],
+vo('Look how much is moving. Every frame of this was drawn by hand, more than a century ago.','felix',(176,F),(187,F)),
+  vo('Then he gets home, and it does not go well. Would you watch the whole thing?','felix',(201,F),(204,F))],
  title="The Cartoon Cat Before Felix Was Famous 🐈‍⬛ #Shorts",tags='cartoon,felix,1919,silentfilm,animation',desc="Feline Follies (1919), Pat Sullivan studio, a public domain cartoon featuring the cat who became Felix. Narrated review."),
 'rugs':dict(ch='Worth a Watch',top='CHAPLIN VS\\NHIS OWN HOUSE',credit='One A.M., 1916, public domain',prog=[(43,MAJ),(48,MAJ),(45,MIN),(41,MAJ)],segs=[
  vo('In nineteen sixteen, Charlie Chaplin made a film that is mostly one man against one house.','oneam',(190,C),(196,C)),
@@ -48,7 +50,8 @@ V={
  vo('Because the rugs have other plans.','oneam',(213,C),(220,C),(231,C)),
  vo('Then there is a round table. He just wants what is on the other side.','oneam',(272,C),(281,C),(287,C)),
  vo('The table starts turning, and he starts walking, and neither one gives up.','oneam',(291,C),(300,C),(305,C)),
- vo('No dialogue, no stunt edits to explain it. You get it instantly. Worth a watch?','oneam',(311,C),(262,C))],
+vo('Watch his feet. Every slip is timed by a real person, doing it for real, in one wide shot.','oneam',(295,C),(303,C)),
+  vo('No dialogue, no stunt edits to explain it. You get it instantly. Worth a watch?','oneam',(311,C),(262,C))],
  title="A Man, A Rug And A Spinning Table (1916) #Shorts",tags='chaplin,silentfilm,comedy,classicfilm,1916',desc="Charlie Chaplin in One A.M. (1916), a public domain short. Narrated review."),
 }
 exec(tail)
