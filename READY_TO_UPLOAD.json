@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T13:18:21Z",
+  "updated_at": "2027-01-01T13:18:36Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -1570,6 +1570,35 @@
       "sha256": "7c7034c5a7af65045c9190d5ebd2be4a7dcdfb1f00a710f4c7d131dc4d71b195",
       "metadata_path": "deliverables/checkpoint-chaos/clip-capsule/metadata.md",
       "ready_at": "2027-01-01T13:18:20Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "the-minute-brief/clip-launch",
+      "channel": "The Minute Brief",
+      "handle": "@TheMinuteBriefShorts",
+      "format": "Short",
+      "title": "The Day Four People Left For The Moon 🚀 #Shorts",
+      "description": "The Artemis II launch from Kennedy Space Center on April 1, 2026, in slow motion. Footage: NASA. Not endorsed by NASA. Narration is a computer voice.",
+      "tags": [
+        "artemis",
+        "nasa",
+        "launch",
+        "moon",
+        "rocket"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "launch.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/clip-launch-b15ab4d5.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/clip-launch-thumbnail-452dd437.jpg",
+      "duration_seconds": 31.3,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 10179657,
+      "sha256": "b15ab4d5ddce6b1b66bb915d2cb15a6f855fec5500b2eb0950543de3f526ceea",
+      "metadata_path": "deliverables/the-minute-brief/clip-launch/metadata.md",
+      "ready_at": "2027-01-01T13:18:36Z",
       "uploader": "Claude"
     }
   ],
