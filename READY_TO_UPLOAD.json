@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T09:18:36Z",
+  "updated_at": "2027-01-01T09:18:48Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -1315,6 +1315,29 @@
       "sha256": "8c7d74bd9a764e9d5ce715ee8b974c66a7e3c2ad017e7c8b7f974ae7ebf7916b",
       "metadata_path": "deliverables/pip-in-orbit/space-olympics-which-event-makes-no-sense/metadata.md",
       "ready_at": "2027-01-01T09:18:36Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "snack-shift/why-astronauts-skip-bread",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Why Astronauts Skip Bread 🌮",
+      "description": "Why so much space food goes on tortillas.\n\nFootage: NASA (\"What Do Astronauts Eat In Space?\", 2025): https://images.nasa.gov/details/What%20Do%20Astronauts%20Eat%20In%20Space\nNASA does not endorse this channel. Narration is a synthetic voice.\n\n#Shorts",
+      "tags": [],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "bread.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/why-astronauts-skip-bread-d9497520.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/why-astronauts-skip-bread-thumbnail-fa81bf50.jpg",
+      "duration_seconds": 29.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 13040027,
+      "sha256": "d9497520ab4079c11f7a7c2dc47856b8e46a73162198eb447376cd856900572d",
+      "metadata_path": "deliverables/snack-shift/why-astronauts-skip-bread/metadata.md",
+      "ready_at": "2027-01-01T09:18:47Z",
       "uploader": "Claude"
     }
   ],
