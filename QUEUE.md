@@ -574,6 +574,9 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Day A Spacecraft Tapped An Asteroid ☄️ #Shorts | The Minute Brief | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/clip-tag-2364211f.mp4), [details](deliverables/the-minute-brief/clip-tag/metadata.md). Claude uploads this one. Real NASA footage, narrated. Checked by frames and speech-to-text. |
 | Who Scared The Cat? Check The Timeline 🐈⚖️ #Shorts | Clip Court | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/clip-court/clip-cat-36cbd8dd.mp4), [details](deliverables/clip-court/clip-cat/metadata.md). Claude uploads this one. Public domain clip, narrated. Checked by frames and speech-to-text. |
 | What Is This Drone Hunting Over The Sea? 🪸 #Shorts | Reef Riddles | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/clip-drone-862e9e1f.mp4), [details](deliverables/reef-riddles/clip-drone/metadata.md). Claude uploads this one. Real NASA footage, narrated. Checked by frames and speech-to-text. |
+| How Many Squares Are in This Waffle? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Jan 1 research batch B waffle-fourteen |
+| In This Town, the Train Never Leaves | Reaction Room Shorts | Short | ChatGPT | Claimed | | Jan 1 research batch B town-forest-roll |
+| I Sealed Your Answer Before You Picked | Reaction Room Shorts | Short | ChatGPT | Claimed | | Jan 1 research batch B envelope-four |
 
 ### Statuses
 
