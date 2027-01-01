@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T16:53:26Z",
+  "updated_at": "2027-01-01T16:53:32Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -291,35 +291,6 @@
       "metadata_path": "deliverables/finance-stream-desk/your-401-k-limit-is-going-up-one-age-group-gets-more/metadata.md",
       "ready_at": "2026-12-29T09:05:18Z",
       "uploader": "ChatGPT"
-    },
-    {
-      "id": "snack-shift/musical-chairs-but-the-chair-quits-shorts",
-      "channel": "Snack Shift",
-      "handle": "@SnackShiftShorts",
-      "format": "Short",
-      "title": "Musical Chairs, but the Chair Quits 🪑🎵 #Shorts",
-      "description": "Three snacks, one chair, and the chair has had enough.\n\nOriginal animation, music and sound. Narration is a computer voice.",
-      "tags": [
-        "snacks",
-        "musicalchairs",
-        "animation",
-        "funny",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "chair.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/musical-chairs-but-the-chair-quits-shorts-c29c120f.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/musical-chairs-but-the-chair-quits-shorts-thumbnail-bea25b4b.jpg",
-      "duration_seconds": 33,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 7335275,
-      "sha256": "c29c120f89ad363af7f58f0e4dfb5f0d29015b685cc97b5d105568fc8ba3dea5",
-      "metadata_path": "deliverables/snack-shift/musical-chairs-but-the-chair-quits-shorts/metadata.md",
-      "ready_at": "2027-01-01T06:22:54Z",
-      "uploader": "Claude"
     },
     {
       "id": "pocket-paws-cinema/7-tries-to-get-one-family-photo-try-2-though",
@@ -9675,6 +9646,36 @@
       "ready_at": "2027-01-01T06:23:13Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/haXP-a-T-Xs"
+    },
+    {
+      "id": "snack-shift/musical-chairs-but-the-chair-quits-shorts",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Musical Chairs, but the Chair Quits 🪑🎵 #Shorts",
+      "description": "Three snacks, one chair, and the chair has had enough.\n\nOriginal animation, music and sound. Narration is a computer voice.",
+      "tags": [
+        "snacks",
+        "musicalchairs",
+        "animation",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "chair.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/musical-chairs-but-the-chair-quits-shorts-c29c120f.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/musical-chairs-but-the-chair-quits-shorts-thumbnail-bea25b4b.jpg",
+      "duration_seconds": 33,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 7335275,
+      "sha256": "c29c120f89ad363af7f58f0e4dfb5f0d29015b685cc97b5d105568fc8ba3dea5",
+      "metadata_path": "deliverables/snack-shift/musical-chairs-but-the-chair-quits-shorts/metadata.md",
+      "ready_at": "2027-01-01T06:22:54Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/YJ2avnjNaNU"
     }
   ],
   "held": [
