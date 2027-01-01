@@ -551,6 +551,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Student Lunar Mining Robots Lineup | Vertical Replay | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
 | Underwater Moonwalk Fall Recovery Levels | Checkpoint Chaos | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
 | 2021 Cold-Stunned Sea Turtle Release Brief | The Minute Brief | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
+| Space Station Weightlifting With Crewmates Verdict | Clip Court | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
 
 ### Statuses
 
