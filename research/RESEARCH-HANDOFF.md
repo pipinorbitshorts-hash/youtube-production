@@ -284,6 +284,27 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
 - Make it: Host style scoring of three moves. Use only if Vertical Replay skips this clip.
 
+### 4. You Cannot Ragebait a Professional
+- Status: researched
+- Source: [Ludwig video](https://www.youtube.com/watch?v=rmwjgwcn2ZY)
+- Timestamps: not watched yet, so no timestamps
+- Permission: Streamer footage: permission NOT confirmed. Ask the creator, or use their official clip rules, before using
+- Make it: One bait, one response, score it.
+
+### 5. Streamer School Fight
+- Status: researched
+- Source: [Ludwig video](https://www.youtube.com/watch?v=HZZRmoeeO2Q)
+- Timestamps: not watched yet, so no timestamps
+- Permission: Streamer footage: permission NOT confirmed. Ask the creator, or use their official clip rules, before using
+- Make it: Recap with both sides.
+
+### 6. Losing $3 Million
+- Status: researched
+- Source: [Ludwig video](https://www.youtube.com/watch?v=RUEx6DHaT-Y)
+- Timestamps: not watched yet, so no timestamps
+- Permission: Streamer footage: permission NOT confirmed. Ask the creator, or use their official clip rules, before using
+- Make it: Explain the story in 40 s; check every number against the video.
+
 ## Destiny Debate Fan Review
 
 ### 1. Find the Debate Move in 10 Seconds
@@ -401,26 +422,7 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 
 ## Stream After Hours
 
-### 1. You Cannot Ragebait a Professional
-- Status: researched
-- Source: [Ludwig video](https://www.youtube.com/watch?v=rmwjgwcn2ZY)
-- Timestamps: not watched yet, so no timestamps
-- Permission: Streamer footage: permission NOT confirmed. Ask the creator, or use their official clip rules, before using
-- Make it: One bait, one response, score it.
-
-### 2. Streamer School Fight
-- Status: researched
-- Source: [Ludwig video](https://www.youtube.com/watch?v=HZZRmoeeO2Q)
-- Timestamps: not watched yet, so no timestamps
-- Permission: Streamer footage: permission NOT confirmed. Ask the creator, or use their official clip rules, before using
-- Make it: Recap with both sides.
-
-### 3. Losing $3 Million
-- Status: researched
-- Source: [Ludwig video](https://www.youtube.com/watch?v=RUEx6DHaT-Y)
-- Timestamps: not watched yet, so no timestamps
-- Permission: Streamer footage: permission NOT confirmed. Ask the creator, or use their official clip rules, before using
-- Make it: Explain the story in 40 s; check every number against the video.
+Ludwig ideas moved to Game Show Blueprint (@LudwigFormatFanReview). This channel needs new ideas about broader streaming stories, checked against QUEUE.md.
 
 ## Worth a Watch
 
