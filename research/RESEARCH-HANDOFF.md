@@ -22,7 +22,7 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Make it: Open on the ball. Ask: why is the face inside upside down? Answer: the ball of water bends light like a lens. Pip reacts in one corner.
 
 ### 2. Space Olympics: Which Event Is Impossible?
-- Status: ready for production
+- Status: completed (queued as Space Olympics: Which Event Makes No Sense?)
 - Source: [NASA Olympics on the International Space Stat](https://images.nasa.gov/details/Olympics%20on%20the%20International%20Space%20Station)
 - Timestamps: 0:10-0:16 passing the torch; 0:45-0:55 flips and a long jump; 1:03-1:20 weightlifting; 1:46-2:05 closing group
 - Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel. Do not use Olympic rings or branding in titles or overlays
@@ -52,7 +52,7 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Make it: Hook: they waited months for one bite. Viewer guesses who reacts first. Keep claims to what is visible.
 
 ### 2. Why Astronauts Skip Bread
-- Status: ready for production
+- Status: completed (queued)
 - Source: [NASA What Do Astronauts Eat In Space](https://images.nasa.gov/details/What%20Do%20Astronauts%20Eat%20In%20Space)
 - Timestamps: 0:07-0:14 rehydrating food; 0:18-0:22 floating cake; 0:26-0:37 sauce on tortillas; 0:44-0:50 tortilla pizza
 - Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
@@ -82,7 +82,7 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Make it: First flight practice. Viewer guesses whether it leaves the nest.
 
 ### 3. Rescued Turtles Go Home
-- Status: ready for production
+- Status: researched (footage already used by the Minute Brief)
 - Source: [NASA KSC-20210226-MH-CSH01-0001-Rescued_Sea_T](https://images.nasa.gov/details/KSC-20210226-MH-CSH01-0001-Rescued_Sea_Turtles_Arrival_at_LLF_Released_at_Playalinda_Beach-3269767)
 - Timestamps: 0:10-0:30 plane arrives with boxes; 1:18-1:45 carried to the beach; 2:00-2:25 carried into the waves; 2:50-3:00 release
 - Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel. The release was done under a wildlife permit; keep that wording honest
