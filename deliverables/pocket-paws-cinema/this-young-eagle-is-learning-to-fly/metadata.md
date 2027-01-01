@@ -3,9 +3,9 @@
 
 - Channel: Pocket Paws Cinema (`@PocketPawsCinema`)
 - Format: Short, 1080x1920
-- Duration: 21.9 seconds
+- Duration: 31.5 seconds
 - File name: eagle.mp4
-- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/this-young-eagle-is-learning-to-fly-a9bb49b3.mp4
+- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/this-young-eagle-is-learning-to-fly-beb6b795.mp4
 - Thumbnail: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/this-young-eagle-is-learning-to-fly-thumbnail-2391c0e8.jpg
 
 ## Description
