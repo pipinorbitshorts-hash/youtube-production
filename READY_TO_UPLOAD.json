@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T09:29:40Z",
+  "updated_at": "2027-01-01T09:29:53Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -1367,6 +1367,35 @@
       "sha256": "34c2b2489d98f83cea9da5aeba9976b15c01aa1457156f292e7a6ffcd12e818e",
       "metadata_path": "deliverables/kitchen-physics/clip-gloves/metadata.md",
       "ready_at": "2027-01-01T09:29:40Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "vertical-replay/clip-deluge",
+      "channel": "Vertical Replay",
+      "handle": "@VerticalReplayPuzzles",
+      "format": "Short",
+      "title": "Why Does NASA Flood Its Own Launch Pad? 🌊 #Shorts",
+      "description": "A water flow test of the ignition overpressure and sound protection system at Launch Pad 39B for Artemis II. Footage: NASA. Not endorsed by NASA. Narration is a computer voice.",
+      "tags": [
+        "nasa",
+        "launchpad",
+        "artemis",
+        "engineering",
+        "water"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "deluge.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/clip-deluge-0cef5ce3.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/clip-deluge-thumbnail-63152030.jpg",
+      "duration_seconds": 30.8,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 22930387,
+      "sha256": "0cef5ce36fc3475b8391e4c6b36b4fd359d93f556bc925f40cf0cb2f9023204b",
+      "metadata_path": "deliverables/vertical-replay/clip-deluge/metadata.md",
+      "ready_at": "2027-01-01T09:29:53Z",
       "uploader": "Claude"
     }
   ],
