@@ -519,16 +519,16 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Which Gate Did the Comet Skip? | Vertical Replay | Short | ChatGPT | Claimed | | Original visual challenge. Submitted via inbox/gate-fake. Awaiting live link. |
 | Can You Find the Only 8 Before the Grid Spins? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original visual challenge. Submitted via inbox/hidden-eight. Awaiting live link. |
 | Which Symbol Flashed Twice in a Row? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original visual challenge. Submitted via inbox/flash-order. Awaiting live link. |
-| Why Soda Bubbles Keep Coming From One Spot | Kitchen Physics | Short | ChatGPT | Claimed | | Channel-specific original. |
-| Which Pizza Has More Crust for the Same Area? | Kitchen Physics | Short | ChatGPT | Claimed | | Channel-specific original. |
-| Destiny’s Feedback Loop About Universities | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Channel-specific original. |
-| Destiny Thinks Your Feed Is Sorting You | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Channel-specific original. |
-| Who Can Rewind a Live Twitch Stream? | Stream After Hours | Short | ChatGPT | Claimed | | Channel-specific original. |
-| One YouTube Live Stream, Two Different Frames | Stream After Hours | Short | ChatGPT | Claimed | | Channel-specific original. |
-| The Discount That Does Not Cancel Out | Argument Clinic | Short | ChatGPT | Claimed | | Channel-specific original. |
-| How Both Teams Can Win More and Still Lose Overall | Argument Clinic | Short | ChatGPT | Claimed | | Channel-specific original. |
-| Did the Ball Teleport Between Frames? | Clip Court | Short | ChatGPT | Claimed | | Channel-specific original. |
-| Which Cup Moved During the Cut? | Clip Court | Short | ChatGPT | Claimed | | Channel-specific original. |
+| Why Soda Bubbles Keep Coming From One Spot | Kitchen Physics | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-why-soda-bubbles-keep-coming-from-on. Awaiting live link. |
+| Which Pizza Has More Crust for the Same Area? | Kitchen Physics | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-which-pizza-has-more-crust-for-the-s. Awaiting live link. |
+| Destiny’s Feedback Loop About Universities | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-destiny-s-feedback-loop-about-univer. Awaiting live link. |
+| Destiny Thinks Your Feed Is Sorting You | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-destiny-thinks-your-feed-is-sorting. Awaiting live link. |
+| Who Can Rewind a Live Twitch Stream? | Stream After Hours | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-who-can-rewind-a-live-twitch-stream. Awaiting live link. |
+| One YouTube Live Stream, Two Different Frames | Stream After Hours | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-one-youtube-live-stream-two-differen. Awaiting live link. |
+| The Discount That Does Not Cancel Out | Argument Clinic | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-the-discount-that-does-not-cancel-ou. Awaiting live link. |
+| How Both Teams Can Win More and Still Lose Overall | Argument Clinic | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-how-both-teams-can-win-more-and-stil. Awaiting live link. |
+| Did the Ball Teleport Between Frames? | Clip Court | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-did-the-ball-teleport-between-frames. Awaiting live link. |
+| Which Cup Moved During the Cut? | Clip Court | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-which-cup-moved-during-the-cut. Awaiting live link. |
 | How One Cut Turns a Button Into a Suspect | Worth a Watch | Short | ChatGPT | Claimed | | Channel-specific original. |
 | The Empty Chair That Changes the Ending | Worth a Watch | Short | ChatGPT | Claimed | | Channel-specific original. |
 | Which Hermit Crab Gets the Last Shell? | Reef Riddles | Short | ChatGPT | Claimed | | Channel-specific original. |
