@@ -540,6 +540,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | What Happens to Congress at Noon on January 3? | The Minute Brief | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-what-happens-to-congress-at-noon-on. Awaiting live link. |
 | Why Your Grocery Bill Can Rise When Inflation Slows | Finance Stream Desk | Short | ChatGPT | Claimed | | Finished private preview in ChatGPT Library. Held while Finance publishing is paused. Illustrative prices only. Do not submit. |
 | Same Price, Smaller Box. How Much More Per Ounce? | Finance Stream Desk | Short | ChatGPT | Claimed | | Finished private preview in ChatGPT Library. Held while Finance publishing is paused. Illustrative prices only. Do not submit. |
+| Hubble STIS Repair: 111 Tiny Screws (NASA footage) | Orbit Repair Live | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
 
 ### Statuses
 
