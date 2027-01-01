@@ -15,7 +15,7 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 ## Pip in Orbit
 
 ### 1. The Water Ball That Flips a Face
-- Status: ready for production
+- Status: completed (queued as Who Is Trapped Upside Down In This Water?)
 - Source: [NASA art002m1200950026_SHARED_Returned_0025_Z](https://images.nasa.gov/details/art002m1200950026_SHARED_Returned_0025_Z9_019_Wiseman)
 - Timestamps: 0:00-0:08 ball floats in front of a crew member; 0:17-0:29 a face shows upside down inside it; 0:30-0:42 it wobbles free
 - Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
@@ -38,7 +38,7 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 ## Snack Shift
 
 ### 1. First Chili Pepper Taste Test in Space
-- Status: ready for production
+- Status: completed (queued as The First Chili Pepper Taste Test In Space)
 - Source: [NASA Plant_Habitat-04_Harvest](https://images.nasa.gov/details/Plant_Habitat-04_Harvest)
 - Timestamps: 1:02-1:18 peppers on the table; 1:20-2:05 crew shares them; 2:12-3:30 reactions
 - Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
@@ -68,7 +68,7 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Make it: Narrate as a one-round boxing match: cat against handle. Downloaded and watched (17 s, 640x480).
 
 ### 2. Baby Eagle Tries Its Wings
-- Status: ready for production
+- Status: completed (queued as This Young Eagle Is Learning To Fly)
 - Source: [NASA KSC-20260313-MH-JBS01-0001-Wildlife_Vide](https://images.nasa.gov/details/KSC-20260313-MH-JBS01-0001-Wildlife_Video_Bald_Eagles_BROLL-M19993)
 - Timestamps: 0:35-0:44 parent watches two young birds; 0:47-1:10 young eagle flaps and hops; 1:10-1:22 lifts off and lands
 - Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
@@ -84,7 +84,7 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 ## Kitchen Physics
 
 ### 1. A Ball of Water Is a Lens
-- Status: ready for production
+- Status: researched (clip used by Pip)
 - Source: [NASA art002m1200950026_SHARED_Returned_0025_Z](https://images.nasa.gov/details/art002m1200950026_SHARED_Returned_0025_Z9_019_Wiseman)
 - Timestamps: 0:17-0:29
 - Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
@@ -129,8 +129,8 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 
 ## Reaction Room Shorts
 
-### 1. Did the Eagle Fly or Fake It?
-- Status: ready for production
+### 1. Did the Eagle Fly or Fake It? (same clip as the finished Pocket Paws Short, pick another)
+- Status: researched
 - Source: [NASA KSC-20260313-MH-JBS01-0001-Wildlife_Vide](https://images.nasa.gov/details/KSC-20260313-MH-JBS01-0001-Wildlife_Video_Bald_Eagles_BROLL-M19993)
 - Timestamps: 0:47-1:22
 - Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
@@ -420,7 +420,7 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Make it: What can go wrong with one glove?
 
 ### 3. Harvest Day in Orbit
-- Status: ready for production
+- Status: researched (clip used by Snack Shift)
 - Source: [NASA Plant_Habitat-04_Harvest](https://images.nasa.gov/details/Plant_Habitat-04_Harvest)
 - Timestamps: 0:00-0:53 tending the plant chamber
 - Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
