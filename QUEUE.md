@@ -581,7 +581,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | What Is This Drone Hunting Over The Sea? 🪸 #Shorts | Reef Riddles | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/clip-drone-862e9e1f.mp4), [details](deliverables/reef-riddles/clip-drone/metadata.md). Claude uploads this one. Real NASA footage, narrated. Checked by frames and speech-to-text. |
 | How Many Squares Are in This Waffle? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/waffle-fourteen. Awaiting live link. |
 | In This Town, the Train Never Leaves | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/town-forest-roll. Awaiting live link. |
-| I Sealed Your Answer Before You Picked | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/envelope-four. Awaiting live link. |
+| I Sealed Your Answer Before You Picked | Reaction Room Shorts | Short | ChatGPT | Live | https://www.youtube.com/shorts/GtqlNRiqrAc | inbox 2027-01-01 |
 | How a Sneeze Survived on Paper | Worth a Watch | Short | ChatGPT | Claimed | | Submitted via inbox/ott-paper. Awaiting live link. |
 | Watch the Edges of This Dancing Dress | Worth a Watch | Short | ChatGPT | Claimed | | Submitted via inbox/silk-edges. Awaiting live link. |
 | What Twitch Shows After You Go Offline | Stream After Hours | Short | ChatGPT | Claimed | | Submitted via inbox/offline-recaps. Awaiting live link. |
