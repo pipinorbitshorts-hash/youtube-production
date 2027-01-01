@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T06:23:03Z",
+  "updated_at": "2027-01-01T06:23:13Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -405,6 +405,35 @@
       "sha256": "fd0909300f090d7e75f4f87af7377e0b9be4c273a14985e6672295954d039121",
       "metadata_path": "deliverables/pip-in-orbit/pip-did-the-same-jump-on-4-worlds-shorts/metadata.md",
       "ready_at": "2027-01-01T06:23:03Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "pip-in-orbit/pip-needs-one-bar-of-signal-shorts",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Needs ONE Bar of Signal 📶🌙 #Shorts",
+      "description": "Pip climbed higher and higher for one bar. The problem was much smaller.\n\nOriginal animation, music and sound. Narration is a computer voice.",
+      "tags": [
+        "pip",
+        "space",
+        "moon",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "signal.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-needs-one-bar-of-signal-shorts-4d51f52a.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-needs-one-bar-of-signal-shorts-thumbnail-ade45b2d.jpg",
+      "duration_seconds": 33.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6192750,
+      "sha256": "4d51f52aefee04e4818a3aeaa3a198537bdd7fdd25a9b4d50bedcb8ac03f3d6c",
+      "metadata_path": "deliverables/pip-in-orbit/pip-needs-one-bar-of-signal-shorts/metadata.md",
+      "ready_at": "2027-01-01T06:23:13Z",
       "uploader": "Claude"
     }
   ],
