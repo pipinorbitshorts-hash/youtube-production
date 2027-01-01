@@ -609,6 +609,15 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | If This Lid Gets Stuck, No Parachutes 🪂 #Shorts | Orbit Repair Live | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/clip-cover-5f20e9d7.mp4), [details](deliverables/orbit-repair-live/clip-cover/metadata.md). Claude uploads this one. Real footage, narrated. Checked by frames and speech-to-text. |
 | Count The Suckers On This Octopus Arm 🐙 #Shorts | Reef Riddles | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/clip-suckers-966f5967.mp4), [details](deliverables/reef-riddles/clip-suckers/metadata.md). Claude uploads this one. Real footage, narrated. Checked by frames and speech-to-text. |
 | Buster Keaton Built A Smart House In 1922 🏠⚡ #Shorts | Worth a Watch | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/clip-house-087e92e0.mp4), [details](deliverables/worth-a-watch/clip-house/metadata.md). Claude uploads this one. Real footage, narrated. Checked by frames and speech-to-text. |
+| The First Chili Pepper Taste Test In Space 🌶️ | Orbit Repair Live | Short | Claude | Ready to upload | | Corrected copy of the one on Snack Shift. Held until that one is removed. |
+| A Yo-Yo in Space Shows a Skater's Secret 🪀 #Shorts | Orbit Repair Live | Short | Claude | Ready to upload | | Corrected copy of the one on Kitchen Physics. Held until that one is removed. |
+| This Is What Fire Does in Space 🔥 | Orbit Repair Live | Short | Claude | Ready to upload | | Corrected copy of the one on Kitchen Physics. Held until that one is removed. |
+| Never Let Space Water Near Your Face 💧 | Orbit Repair Live | Short | Claude | Ready to upload | | Corrected copy of the one on Kitchen Physics. Held until that one is removed. |
+| Court Of Space: Was That A Legal Lift? 🏋️ #Shorts | Orbit Repair Live | Short | Claude | Ready to upload | | Corrected copy of the one on Clip Court. Held until that one is removed. |
+| Do All The Parachutes Open? Call It 🪂 #Shorts | Orbit Repair Live | Short | Claude | Ready to upload | | Corrected copy of the one on Vertical Replay. Held until that one is removed. |
+| Astronaut Moon Training Has LEVELS 🌕 #Shorts | Orbit Repair Live | Short | Claude | Ready to upload | | Corrected copy of the one on Checkpoint Chaos. Held until that one is removed. |
+| The Sun Threw Something Toward Mars ☀️ #Shorts | Orbit Repair Live | Short | Claude | Ready to upload | | Corrected copy of the one on Odd Scene Studio. Held until that one is removed. |
+| 1960: Count How Often Kennedy Says "Not Satisfied" #Shorts | Argument Clinic | Short | Claude | Ready to upload | | Corrected copy of the one on Destiny Debate Fan Review. Held until that one is removed. |
 
 ### Statuses
 
