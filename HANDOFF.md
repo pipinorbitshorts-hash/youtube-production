@@ -1,5 +1,7 @@
 # Handing over videos
 
+**Ayden’s January 1 production priority for all chats and Claude.** Prioritize fresh Snack Shift originals and stronger openings across the network. Claude owns Snack Shift. Start with a visible food-character mishap in the first second, give the character a clear goal, and pay off the joke on screen. Test different jokes and avoid duplicate premises. Review recent retention and viewed-versus-swiped data privately where available. Keep the current channel assignments, daily limits, sync checks and route checks. Never use spare capacity for unrelated uploads.
+
 `QUEUE.md` says who is making what. `READY_TO_UPLOAD.json` lists the finished videos waiting for upload.
 
 **Sync and the real moment — all producers (Ayden, 2027-01-01).** Speech, narration and captions must line up with the picture: check lips against the voice and each caption against the words, including after any trim, speed change or join. A Short about a moment must show the actual on-screen clip of that moment, within the existing copyright and permission rules. If it is out of sync, or the clip cannot be shown, hold it instead of queueing or adding it to `inbox/`.
