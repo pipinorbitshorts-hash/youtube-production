@@ -16,6 +16,8 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
+| In This Town, Every House Has Two Numbers | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original visual puzzle |
+| One Punch, How Many Holes? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original visual puzzle |
 | What Just Flew Off This Spinning Blade? | Odd Scene Studio | Short | ChatGPT | Claimed | | NASA footage. Submitted via GitHub inbox. Awaiting live URL. |
 | Why NASA Broke a Rocket Tank on Purpose | Worth a Watch | Short | ChatGPT | Claimed | | NASA footage. Submitted via GitHub inbox. Awaiting live URL. |
 | xQc Was Done With Tarkov. Then He Changed His Mind | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Twitch 2972581237 fan edit. Submitted via inbox/xqc-tarkov-verdict. Awaiting live link. |
