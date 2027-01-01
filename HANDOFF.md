@@ -2,6 +2,8 @@
 
 `QUEUE.md` says who is making what. `READY_TO_UPLOAD.json` lists the finished videos waiting for upload.
 
+**Snack Shift (@SnackShiftShorts) — all producers including Claude.** Only original snack-character comedy belongs here. A food word in the title does not qualify a clip. Never assign real space footage, astronauts, NASA stories, or science explainers to Snack Shift, including space food and growing peppers in orbit. Check the actual video, narration and branding before assigning a channel. Keep uncertain matches on hold. The space pepper taste test already went live on Snack Shift. Do not retry it there. Keep the astronaut bread and seed-to-pepper videos held until a suitable destination and matching edit are verified. Check HOLD.json even when a row still says ready.
+
 **All production chats and Claude — Ludwig routing.** Game Show Blueprint is the display name of @LudwigFormatFanReview (UC3RlHrHeS8k3Y3ZSh8v4bNg). Only Ludwig-focused edits belong there. Keep generic game shows and puzzles off this handle. Never send Ludwig videos to Clip Court, Stream After Hours, or spare channels. If authorization is unavailable, leave the correct files pending. Check both upload lists before making another copy. For all creators, match the subject and on-screen branding to the dedicated handle before submission.
 
 ## Channel assignments and pilot stories
