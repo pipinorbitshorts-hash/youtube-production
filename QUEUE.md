@@ -18,9 +18,9 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
-| Can You Spot the Strongest Winds in This Hurricane? | Worth a Watch | Short | ChatGPT | Claimed | | NASA archival footage |
-| What Happens When Two Loops on the Sun Cross? | Orbit Repair Live | Short | ChatGPT | Claimed | | NASA archival footage |
-| Which Side Is Hot? Watch the First Bubbles | Kitchen Physics | Short | ChatGPT | Claimed | | NASA archival footage |
+| Can You Spot the Strongest Winds in This Hurricane? | Worth a Watch | Short | ChatGPT | Claimed | | Submitted via inbox/dorian-eye. Awaiting live URL. |
+| What Happens When Two Loops on the Sun Cross? | Orbit Repair Live | Short | ChatGPT | Claimed | | Submitted via inbox/solar-crossing. Awaiting live URL. |
+| Which Side Is Hot? Watch the First Bubbles | Kitchen Physics | Short | ChatGPT | Claimed | | Submitted via inbox/boiling-clue. Awaiting live URL. |
 | In This Town, Every House Has Two Numbers | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox. Awaiting live URL. |
 | One Punch, How Many Holes? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox. Awaiting live URL. |
 | What Just Flew Off This Spinning Blade? | Odd Scene Studio | Short | ChatGPT | Claimed | | NASA footage. Submitted via GitHub inbox. Awaiting live URL. |
