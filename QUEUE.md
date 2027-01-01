@@ -591,6 +591,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Space Olympics: Which Event Makes No Sense? 🏋️ | Pip in Orbit | Short | Claude | Claimed | | Real NASA footage, narrated |
 | Why Astronauts Skip Bread 🌮 | Snack Shift | Short | Claude | Claimed | | Real NASA footage, narrated |
 | These Rescued Sea Turtles Are Going Home 🐢 | Pocket Paws Cinema | Short | Claude | Claimed | | Real NASA footage, narrated |
+| Kennedy Not Satisfied repetition 1960 | Destiny Debate Fan Review | Short | Claude | Claimed | | Claude uploads this one. 1960 debate, original audio plus narration. |
 
 ### Statuses
 
