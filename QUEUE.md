@@ -624,10 +624,10 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Three Snacks, One Very High Shelf 🍪⭐ #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/top-shelf-snack-tower-7bb2bd06.mp4), [details](deliverables/snack-shift/top-shelf-snack-tower/metadata.md). Claude uploads this one. Original snack cartoon. Checked by stills and speech-to-text. |
 | One Extra Coin Makes This Jump Impossible | Checkpoint Chaos | Short | ChatGPT | Claimed | | Original animation. Submitted via inbox/chaos-last-coin. Awaiting live URL. |
 | The Only Teammate Is Your Last Run | Checkpoint Chaos | Short | ChatGPT | Claimed | | Original animation. Submitted via inbox/chaos-ghost-gate. Awaiting live URL. |
-| Does a Wet Lawn Prove It Rained? | Argument Clinic | Short | ChatGPT | Claimed | | Original animated challenge. |
-| Would You Stay for a Movie You Hate? | Argument Clinic | Short | ChatGPT | Claimed | | Original animated challenge. |
-| Which Domino Never Got Touched? | Clip Court | Short | ChatGPT | Claimed | | Original animated challenge. |
-| Did the Red Box Really Move Backward? | Clip Court | Short | ChatGPT | Claimed | | Original animated challenge. |
+| Does a Wet Lawn Prove It Rained? | Argument Clinic | Short | ChatGPT | Claimed | | Original animation. Submitted via inbox/wet-lawn-proof. Awaiting live URL. |
+| Would You Stay for a Movie You Hate? | Argument Clinic | Short | ChatGPT | Claimed | | Original animation. Submitted via inbox/ticket-trap. Awaiting live URL. |
+| Which Domino Never Got Touched? | Clip Court | Short | ChatGPT | Claimed | | Original animation. Submitted via inbox/domino-evidence. Awaiting live URL. |
+| Did the Red Box Really Move Backward? | Clip Court | Short | ChatGPT | Claimed | | Original animation. Submitted via inbox/box-reference. Awaiting live URL. |
 
 ### Statuses
 
