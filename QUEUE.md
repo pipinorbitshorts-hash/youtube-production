@@ -16,8 +16,8 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
-| What Just Flew Off This Spinning Blade? | Odd Scene Studio | Short | ChatGPT | Claimed | | NASA test footage |
-| Why NASA Broke a Rocket Tank on Purpose | Worth a Watch | Short | ChatGPT | Claimed | | NASA test footage |
+| What Just Flew Off This Spinning Blade? | Odd Scene Studio | Short | ChatGPT | Claimed | | NASA footage. Submitted via GitHub inbox. Awaiting live URL. |
+| Why NASA Broke a Rocket Tank on Purpose | Worth a Watch | Short | ChatGPT | Claimed | | NASA footage. Submitted via GitHub inbox. Awaiting live URL. |
 | xQc Was Done With Tarkov. Then He Changed His Mind | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Twitch 2972581237 fan edit. Submitted via inbox/xqc-tarkov-verdict. Awaiting live link. |
 | xQc Asked for Bigger Wheels and Ended Up With a Dragon | xQc Game Tape Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/XrmlvK9zAjM | inbox 2026-12-31 |
 | xQc Tests Sound Effects at the Wrong Volume | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Twitch 2972581237 fan edit. Submitted via inbox/xqc-volume-test. Awaiting live link. |
