@@ -544,6 +544,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Hubble Mirror Flaw Fix, Servicing Mission 1 (NASA footage) | Orbit Repair Live | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
 | July 2014 Solar Flare Eruption (SDO footage) | Odd Scene Studio | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
 | Lunar Transit Seen by SDO, January 2014 (SDO footage) | Odd Scene Studio | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
+| Space Station Yo-Yo: Angular Momentum (NASA footage) | Kitchen Physics | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
 
 ### Statuses
 
