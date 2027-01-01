@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T07:45:37Z",
+  "updated_at": "2027-01-01T08:22:52Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -914,6 +914,35 @@
       "sha256": "c02490505beff2a8c40acbfc5c554decb3c814e91e69fbd57067ce97fbbb9a5c",
       "metadata_path": "deliverables/clip-court/nasa-lift/metadata.md",
       "ready_at": "2027-01-01T07:45:37Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "game-show-blueprint/clip-secret",
+      "channel": "Game Show Blueprint",
+      "handle": "@LudwigFormatFanReview",
+      "format": "Short",
+      "title": "A Secret Word, A Duck, And $100 🦆 #Shorts",
+      "description": "The secret word from You Bet Your Life with Groucho Marx, a 1950s quiz show. Original audio with narration. Footage from a copy marked public domain on the Internet Archive. Narration is a computer voice.",
+      "tags": [
+        "gameshow",
+        "groucho",
+        "classictv",
+        "secretword",
+        "quiz"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "secret.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/clip-secret-b9c3b6f2.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/clip-secret-thumbnail-0147bc9a.jpg",
+      "duration_seconds": 35.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 15549311,
+      "sha256": "b9c3b6f2d3c4d6f880f9860dca77e2e9137db398b68aa5c4a2bed728ad66cb94",
+      "metadata_path": "deliverables/game-show-blueprint/clip-secret/metadata.md",
+      "ready_at": "2027-01-01T08:22:52Z",
       "uploader": "Claude"
     }
   ],
