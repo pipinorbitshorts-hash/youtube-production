@@ -562,6 +562,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | In This Town, Everyone Is a Door | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/town-sofa-door. Awaiting live link. |
 | Can You Catch the Fake Ticket? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/ticket-star. Awaiting live link. |
 | A Secret Word, A Duck, And $100 🦆 #Shorts | Game Show Blueprint | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/clip-secret-b9c3b6f2.mp4), [details](deliverables/game-show-blueprint/clip-secret/metadata.md). Claude uploads this one. Archive film, narrated. Checked by frames and speech-to-text. |
+| Groucho Music Round: Name The Song Risk (1950s clip) | Game Show Blueprint | Short | Claude | Claimed | | Claude uploads this one. Archive film, narrated. |
 
 ### Statuses
 
