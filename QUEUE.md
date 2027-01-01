@@ -48,6 +48,8 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Hasan’s One Rule for Angry Game Critics | The Context Cut | Short | ChatGPT | Live | https://www.youtube.com/shorts/wFEtQXJgts0 | inbox 2026-12-31 |
 | Hasan Wonders If Chat Found an Alternate Hasan | The Context Cut | Short | ChatGPT | Live | https://www.youtube.com/shorts/Ing9FxCzXyw | inbox 2026-12-31 |
 | Why Hasan Took Politics to a Gaming Platform | The Context Cut | Short | ChatGPT | Live | https://www.youtube.com/shorts/D7tVAhRIu8I | inbox 2026-12-30 |
+| Destiny Asks What Should Count Against You in Court | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | https://kick.com/destiny/videos/01a2c8e9-3f38-7ab2-bef6-7e54d6700557 |
+| Destiny Reads a Game Test Where One Base Got Zero Ore | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | https://kick.com/destiny/videos/01a2caaf-bae0-7ae4-a507-d9354031ef2e |
 | The Extra Chair in Destiny’s Marriage Argument | Destiny Debate Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/kT9-z-wERQ0 | inbox 2026-12-30 |
 | In This Town, the Moon Eats Missing Socks | Orbit Repair Live | Short | ChatGPT | Live | https://www.youtube.com/shorts/ePkxsa00T_0 | inbox 2026-12-30 |
 | Destiny’s Leaky Gym Question Changes the Debate | Destiny Debate Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/xXIdaAXUm-8 | inbox 2026-12-30 |
