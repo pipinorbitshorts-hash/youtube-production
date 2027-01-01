@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2026-12-31T22:46:10Z",
+  "updated_at": "2027-01-01T01:14:44Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -319,34 +319,6 @@
       "metadata_path": "deliverables/finance-stream-desk/your-401-k-limit-is-going-up-one-age-group-gets-more/metadata.md",
       "ready_at": "2026-12-29T09:05:18Z",
       "uploader": "ChatGPT"
-    },
-    {
-      "id": "snack-shift/only-one-snack-can-open-this-jar-shorts",
-      "channel": "Snack Shift",
-      "handle": "@SnackShiftShorts",
-      "format": "Short",
-      "title": "Only One Snack Can Open This Jar 🍪🔒 #Shorts",
-      "description": "Donut tried. Gummy tried. Soda shook it. Then a tiny crumb tripped.\n\nOriginal animation, narration, music and sound.",
-      "tags": [
-        "snacks",
-        "animation",
-        "funny",
-        "cookies"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "jar-only-one-snack.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/only-one-snack-can-open-this-jar-shorts-d7541161.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/only-one-snack-can-open-this-jar-shorts-thumbnail-6a910bc7.jpg",
-      "duration_seconds": 31.5,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 7838207,
-      "sha256": "d7541161987b98782e1392f2ba40d3b419867b7da919f60d52ef9ac9b58ecec2",
-      "metadata_path": "deliverables/snack-shift/only-one-snack-can-open-this-jar-shorts/metadata.md",
-      "ready_at": "2026-12-31T04:49:42Z",
-      "uploader": "Claude"
     },
     {
       "id": "reaction-room-shorts/in-this-town-nobody-is-allowed-to-blink-huss-huss-shorts",
@@ -8300,6 +8272,35 @@
       "ready_at": "2026-12-31T04:50:04Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/GwFmh8suIj0"
+    },
+    {
+      "id": "snack-shift/only-one-snack-can-open-this-jar-shorts",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Only One Snack Can Open This Jar 🍪🔒 #Shorts",
+      "description": "Donut tried. Gummy tried. Soda shook it. Then a tiny crumb tripped.\n\nOriginal animation, narration, music and sound.",
+      "tags": [
+        "snacks",
+        "animation",
+        "funny",
+        "cookies"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "jar-only-one-snack.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/only-one-snack-can-open-this-jar-shorts-d7541161.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/only-one-snack-can-open-this-jar-shorts-thumbnail-6a910bc7.jpg",
+      "duration_seconds": 31.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 7838207,
+      "sha256": "d7541161987b98782e1392f2ba40d3b419867b7da919f60d52ef9ac9b58ecec2",
+      "metadata_path": "deliverables/snack-shift/only-one-snack-can-open-this-jar-shorts/metadata.md",
+      "ready_at": "2026-12-31T04:49:42Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/XmYr4oPxvAU"
     }
   ],
   "held": [
