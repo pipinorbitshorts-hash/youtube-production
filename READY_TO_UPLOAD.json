@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T13:19:06Z",
+  "updated_at": "2027-01-01T13:19:20Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -1657,6 +1657,35 @@
       "sha256": "966f59676938d7e5fb67ebfe025c5eadb8c1aa5c1a9d0c9daf6f205001419d2d",
       "metadata_path": "deliverables/reef-riddles/clip-suckers/metadata.md",
       "ready_at": "2027-01-01T13:19:06Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "worth-a-watch/clip-house",
+      "channel": "Worth a Watch",
+      "handle": "@WorthAWatchReviews-p1j",
+      "format": "Short",
+      "title": "Buster Keaton Built A Smart House In 1922 🏠⚡ #Shorts",
+      "description": "Buster Keaton in The Electric House (1922). Narrated review. Footage from a copy marked public domain on the Internet Archive. Narration is a computer voice.",
+      "tags": [
+        "busterkeaton",
+        "silentfilm",
+        "comedy",
+        "classicfilm",
+        "1922"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "house.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/clip-house-087e92e0.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/clip-house-thumbnail-31aab4f0.jpg",
+      "duration_seconds": 30.7,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 13400521,
+      "sha256": "087e92e05c89e3a312e56d125b089440cde3d294ce8b3de38edf5d7a70c47a42",
+      "metadata_path": "deliverables/worth-a-watch/clip-house/metadata.md",
+      "ready_at": "2027-01-01T13:19:19Z",
       "uploader": "Claude"
     }
   ],
