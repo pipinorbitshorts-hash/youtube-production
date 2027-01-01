@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T20:47:50Z",
+  "updated_at": "2027-01-01T20:47:57Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -522,35 +522,6 @@
       "sha256": "707c940f54f5f8a1b398fa087ae51808c3a31fc685fcf937a306a438f2687943",
       "metadata_path": "deliverables/reef-riddles/clip-octo/metadata.md",
       "ready_at": "2027-01-01T09:15:02Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "worth-a-watch/clip-rugs",
-      "channel": "Worth a Watch",
-      "handle": "@WorthAWatchReviews-p1j",
-      "format": "Short",
-      "title": "A Man, A Rug And A Spinning Table (1916) #Shorts",
-      "description": "Charlie Chaplin in One A.M. (1916), a public domain short. Narrated review. Narration is a computer voice.",
-      "tags": [
-        "chaplin",
-        "silentfilm",
-        "comedy",
-        "classicfilm",
-        "1916"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "rugs.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/clip-rugs-e6825b54.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/clip-rugs-thumbnail-1195b4ca.jpg",
-      "duration_seconds": 31.7,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 14121770,
-      "sha256": "e6825b542e4b38ea32be769df828c513c5e5b36c519a05240c53cf180f6aaab2",
-      "metadata_path": "deliverables/worth-a-watch/clip-rugs/metadata.md",
-      "ready_at": "2027-01-01T09:15:20Z",
       "uploader": "Claude"
     },
     {
@@ -9696,6 +9667,36 @@
       "ready_at": "2027-01-01T07:11:52Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/T5OJszeMmKo"
+    },
+    {
+      "id": "worth-a-watch/clip-rugs",
+      "channel": "Worth a Watch",
+      "handle": "@WorthAWatchReviews-p1j",
+      "format": "Short",
+      "title": "A Man, A Rug And A Spinning Table (1916) #Shorts",
+      "description": "Charlie Chaplin in One A.M. (1916), a public domain short. Narrated review. Narration is a computer voice.",
+      "tags": [
+        "chaplin",
+        "silentfilm",
+        "comedy",
+        "classicfilm",
+        "1916"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "rugs.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/clip-rugs-e6825b54.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/clip-rugs-thumbnail-1195b4ca.jpg",
+      "duration_seconds": 31.7,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14121770,
+      "sha256": "e6825b542e4b38ea32be769df828c513c5e5b36c519a05240c53cf180f6aaab2",
+      "metadata_path": "deliverables/worth-a-watch/clip-rugs/metadata.md",
+      "ready_at": "2027-01-01T09:15:20Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/dpilfLfeUw8"
     }
   ],
   "held": [
