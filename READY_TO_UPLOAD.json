@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T18:56:07Z",
+  "updated_at": "2027-01-01T18:56:13Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -376,29 +376,6 @@
       "sha256": "76f9762cc76fe075eeff487c810ad8cdb1ac58ef57268702753233facef1411d",
       "metadata_path": "deliverables/reaction-room-shorts/illusion-lilac/metadata.md",
       "ready_at": "2027-01-01T07:11:52Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "pocket-paws-cinema/this-young-eagle-is-learning-to-fly",
-      "channel": "Pocket Paws Cinema",
-      "handle": "@PocketPawsCinema",
-      "format": "Short",
-      "title": "This Young Eagle Is Learning To Fly 🦅",
-      "description": "A young bald eagle practices with its wings at NASA Kennedy Space Center in Florida.\n\nFootage: NASA (\"Wildlife Video - Bald Eagles\", 2026): https://images.nasa.gov/details/KSC-20260313-MH-JBS01-0001-Wildlife_Video_Bald_Eagles_BROLL-M19993\nNASA does not endorse this channel. Narration is a synthetic voice.\n\n#Shorts",
-      "tags": [],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "eagle.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/this-young-eagle-is-learning-to-fly-beb6b795.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/this-young-eagle-is-learning-to-fly-thumbnail-2391c0e8.jpg",
-      "duration_seconds": 31.5,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 21311641,
-      "sha256": "beb6b795325408f39ca2b6cd17698048c64d7f8c9ad3aa9d7b270b81d6147b77",
-      "metadata_path": "deliverables/pocket-paws-cinema/this-young-eagle-is-learning-to-fly/metadata.md",
-      "ready_at": "2027-01-01T07:37:35Z",
       "uploader": "Claude"
     },
     {
@@ -9690,6 +9667,30 @@
       "ready_at": "2027-01-01T07:08:22Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/oBW4nU03qW0"
+    },
+    {
+      "id": "pocket-paws-cinema/this-young-eagle-is-learning-to-fly",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "This Young Eagle Is Learning To Fly 🦅",
+      "description": "A young bald eagle practices with its wings at NASA Kennedy Space Center in Florida.\n\nFootage: NASA (\"Wildlife Video - Bald Eagles\", 2026): https://images.nasa.gov/details/KSC-20260313-MH-JBS01-0001-Wildlife_Video_Bald_Eagles_BROLL-M19993\nNASA does not endorse this channel. Narration is a synthetic voice.\n\n#Shorts",
+      "tags": [],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "eagle.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/this-young-eagle-is-learning-to-fly-beb6b795.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/this-young-eagle-is-learning-to-fly-thumbnail-2391c0e8.jpg",
+      "duration_seconds": 31.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 21311641,
+      "sha256": "beb6b795325408f39ca2b6cd17698048c64d7f8c9ad3aa9d7b270b81d6147b77",
+      "metadata_path": "deliverables/pocket-paws-cinema/this-young-eagle-is-learning-to-fly/metadata.md",
+      "ready_at": "2027-01-01T07:37:35Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/Pxz10Tyd9mw"
     }
   ],
   "held": [
