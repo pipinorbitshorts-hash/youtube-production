@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T18:56:18Z",
+  "updated_at": "2027-01-01T18:56:22Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -405,35 +405,6 @@
       "sha256": "d2bdc6727cd4e62e2227ad44eed2dae9de196adabcbd08e50551769227260779",
       "metadata_path": "deliverables/vertical-replay/nasa-robots/metadata.md",
       "ready_at": "2027-01-01T07:45:05Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "the-minute-brief/nasa-turtle",
-      "channel": "The Minute Brief",
-      "handle": "@TheMinuteBriefShorts",
-      "format": "Short",
-      "title": "Why These Sea Turtles Took A Plane 🐢✈️ #Shorts",
-      "description": "On February 26, 2021, rehabilitated cold stunned sea turtles were flown to Florida and released at Playalinda Beach, Canaveral National Seashore, under wildlife permits.\n\nFootage: NASA. Narration is a computer voice. This video is not made or endorsed by NASA.",
-      "tags": [
-        "turtles",
-        "news",
-        "florida",
-        "rescue",
-        "animals"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "turtle.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/nasa-turtle-74486a7b.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/nasa-turtle-thumbnail-60c08f29.jpg",
-      "duration_seconds": 31.3,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 15264650,
-      "sha256": "74486a7b02ab7bcb26468ddab361a3f6b6c8cbc52b6a6b7401bd06fb6786f078",
-      "metadata_path": "deliverables/the-minute-brief/nasa-turtle/metadata.md",
-      "ready_at": "2027-01-01T07:45:27Z",
       "uploader": "Claude"
     },
     {
@@ -9692,6 +9663,36 @@
       "ready_at": "2027-01-01T08:23:44Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/uvqAtFgkzac"
+    },
+    {
+      "id": "the-minute-brief/nasa-turtle",
+      "channel": "The Minute Brief",
+      "handle": "@TheMinuteBriefShorts",
+      "format": "Short",
+      "title": "Why These Sea Turtles Took A Plane 🐢✈️ #Shorts",
+      "description": "On February 26, 2021, rehabilitated cold stunned sea turtles were flown to Florida and released at Playalinda Beach, Canaveral National Seashore, under wildlife permits.\n\nFootage: NASA. Narration is a computer voice. This video is not made or endorsed by NASA.",
+      "tags": [
+        "turtles",
+        "news",
+        "florida",
+        "rescue",
+        "animals"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "turtle.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/nasa-turtle-74486a7b.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/nasa-turtle-thumbnail-60c08f29.jpg",
+      "duration_seconds": 31.3,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 15264650,
+      "sha256": "74486a7b02ab7bcb26468ddab361a3f6b6c8cbc52b6a6b7401bd06fb6786f078",
+      "metadata_path": "deliverables/the-minute-brief/nasa-turtle/metadata.md",
+      "ready_at": "2027-01-01T07:45:27Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/izlASBSj6V8"
     }
   ],
   "held": [
