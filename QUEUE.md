@@ -620,7 +620,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | 1960: Count How Often Kennedy Says "Not Satisfied" #Shorts | Argument Clinic | Short | Claude | Ready to upload | | Corrected copy of the one on Destiny Debate Fan Review. Held until that one is removed. |
 | xQc Finds Out Why Amazon Keeps Emailing Him | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | User-requested corrected edit of GUpeatWWvb4. Continuous screen and facecam. Submitted via inbox/xqc-ohio-screen. Awaiting live URL. |
 | Popcorn Cannot Play Red Light, Green Light 🍿🚦 #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/popcorn-red-light-green-light-9749f761.mp4), [details](deliverables/snack-shift/popcorn-red-light-green-light/metadata.md). Claude uploads this one. Original snack cartoon. Checked by stills and speech-to-text. |
-| Snack tower reaches for the top shelf star | Snack Shift | Short | Claude | Claimed | | Claude uploads this one. Original snack cartoon. |
+| Three Snacks, One Very High Shelf 🍪⭐ #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/top-shelf-snack-tower-7bb2bd06.mp4), [details](deliverables/snack-shift/top-shelf-snack-tower/metadata.md). Claude uploads this one. Original snack cartoon. Checked by stills and speech-to-text. |
 
 ### Statuses
 

@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T21:22:19Z",
+  "updated_at": "2027-01-01T21:22:31Z",
   "ready": [
     {
       "id": "orbit-repair-live/the-first-chili-pepper-taste-test-in-space",
@@ -1142,6 +1142,34 @@
       "sha256": "9749f7618f086c0e54bd529b569d6fdc6d6fbc8a3c1952e7af0fb0e63936fd5e",
       "metadata_path": "deliverables/snack-shift/popcorn-red-light-green-light/metadata.md",
       "ready_at": "2027-01-01T21:22:18Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "snack-shift/top-shelf-snack-tower",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Three Snacks, One Very High Shelf 🍪⭐ #Shorts",
+      "description": "A snack tower, a golden star, and one very sleepy egg.\n\nOriginal animation, music and sound. Narration is a computer voice.\n\n#snacks #animation #funny #tower #shorts",
+      "tags": [
+        "snacks",
+        "animation",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "top-shelf-snack-tower.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/top-shelf-snack-tower-7bb2bd06.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/top-shelf-snack-tower-thumbnail-2dda7762.jpg",
+      "duration_seconds": 33.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 7553688,
+      "sha256": "7bb2bd064b3ff93030e733429e9ea5edd897121bf3ab7e0e2a299f84c4dd46b4",
+      "metadata_path": "deliverables/snack-shift/top-shelf-snack-tower/metadata.md",
+      "ready_at": "2027-01-01T21:22:30Z",
       "uploader": "Claude"
     }
   ],
