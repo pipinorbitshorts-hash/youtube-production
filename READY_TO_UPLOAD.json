@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T09:15:47Z",
+  "updated_at": "2027-01-01T09:18:36Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -1292,6 +1292,29 @@
       "sha256": "e6f58921789a7d37a8cf3c9fdb58c98f94f0b7949277a21278e6850746e4021a",
       "metadata_path": "deliverables/destiny-debate-fan-review/clip-rect/metadata.md",
       "ready_at": "2027-01-01T09:15:47Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "pip-in-orbit/space-olympics-which-event-makes-no-sense",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Space Olympics: Which Event Makes No Sense? 🏋️",
+      "description": "Astronauts held their own Olympics on the space station.\n\nFootage: NASA (\"Olympics on the International Space Station\", 2024): https://images.nasa.gov/details/Olympics%20on%20the%20International%20Space%20Station\nNASA does not endorse this channel. Narration is a synthetic voice.\n\n#Shorts",
+      "tags": [],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "olym.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/space-olympics-which-event-makes-no-sense-8c7d74bd.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/space-olympics-which-event-makes-no-sense-thumbnail-76fe6b68.jpg",
+      "duration_seconds": 28.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 19161740,
+      "sha256": "8c7d74bd9a764e9d5ce715ee8b974c66a7e3c2ad017e7c8b7f974ae7ebf7916b",
+      "metadata_path": "deliverables/pip-in-orbit/space-olympics-which-event-makes-no-sense/metadata.md",
+      "ready_at": "2027-01-01T09:18:36Z",
       "uploader": "Claude"
     }
   ],
