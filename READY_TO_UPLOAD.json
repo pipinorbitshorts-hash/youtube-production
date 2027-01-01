@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T18:55:58Z",
+  "updated_at": "2027-01-01T18:56:02Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -291,35 +291,6 @@
       "metadata_path": "deliverables/finance-stream-desk/your-401-k-limit-is-going-up-one-age-group-gets-more/metadata.md",
       "ready_at": "2026-12-29T09:05:18Z",
       "uploader": "ChatGPT"
-    },
-    {
-      "id": "orbit-repair-live/nasa-screws",
-      "channel": "Orbit Repair Live",
-      "handle": "@OrbitRepairLive",
-      "format": "Short",
-      "title": "111 Screws, Space Gloves, No Dropping Any 🔩 #Shorts",
-      "description": "In May 2009, on the last Hubble servicing mission, astronaut Mike Massimino removed 111 tiny screws to repair the Space Telescope Imaging Spectrograph. The closing line is the original audio from NASA's Hubble Tool Time.\n\nFootage: NASA Goddard. Narration is a computer voice. This video is not made or endorsed by NASA.",
-      "tags": [
-        "nasa",
-        "hubble",
-        "spacewalk",
-        "astronaut",
-        "space"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "screws.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/nasa-screws-ce0c442f.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/nasa-screws-thumbnail-a7c8f74a.jpg",
-      "duration_seconds": 33.9,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 17463401,
-      "sha256": "ce0c442f19514faf533084555f0732a2f1f41747734a2c5b0690cdf020eafee0",
-      "metadata_path": "deliverables/orbit-repair-live/nasa-screws/metadata.md",
-      "ready_at": "2027-01-01T07:07:57Z",
-      "uploader": "Claude"
     },
     {
       "id": "orbit-repair-live/nasa-mirror",
@@ -9688,6 +9659,36 @@
       "ready_at": "2027-01-01T08:43:43Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/eFOOOy0fkQI"
+    },
+    {
+      "id": "orbit-repair-live/nasa-screws",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
+      "format": "Short",
+      "title": "111 Screws, Space Gloves, No Dropping Any 🔩 #Shorts",
+      "description": "In May 2009, on the last Hubble servicing mission, astronaut Mike Massimino removed 111 tiny screws to repair the Space Telescope Imaging Spectrograph. The closing line is the original audio from NASA's Hubble Tool Time.\n\nFootage: NASA Goddard. Narration is a computer voice. This video is not made or endorsed by NASA.",
+      "tags": [
+        "nasa",
+        "hubble",
+        "spacewalk",
+        "astronaut",
+        "space"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "screws.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/nasa-screws-ce0c442f.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/nasa-screws-thumbnail-a7c8f74a.jpg",
+      "duration_seconds": 33.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 17463401,
+      "sha256": "ce0c442f19514faf533084555f0732a2f1f41747734a2c5b0690cdf020eafee0",
+      "metadata_path": "deliverables/orbit-repair-live/nasa-screws/metadata.md",
+      "ready_at": "2027-01-01T07:07:57Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/UzgpC-JnNoA"
     }
   ],
   "held": [
