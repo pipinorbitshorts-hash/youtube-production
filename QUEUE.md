@@ -570,6 +570,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | How Do You Fly With Almost No Air? 🚁 #Shorts | Kitchen Physics | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/clip-heli-cfdd17ce.mp4), [details](deliverables/kitchen-physics/clip-heli/metadata.md). Claude uploads this one. Real NASA footage, narrated. Checked by frames and speech-to-text. |
 | Landing On Mars Has 4 Levels And No Retries 🪂 #Shorts | Checkpoint Chaos | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/clip-land-d08d9509.mp4), [details](deliverables/checkpoint-chaos/clip-land/metadata.md). Claude uploads this one. Real NASA footage, narrated. Checked by frames and speech-to-text. |
 | The Day A Spacecraft Tapped An Asteroid ☄️ #Shorts | The Minute Brief | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/clip-tag-2364211f.mp4), [details](deliverables/the-minute-brief/clip-tag/metadata.md). Claude uploads this one. Real NASA footage, narrated. Checked by frames and speech-to-text. |
+| Cat At The Window Mystery Verdict (public domain clip) | Clip Court | Short | Claude | Claimed | | Claude uploads this one. Public domain clip, narrated. |
 
 ### Statuses
 
