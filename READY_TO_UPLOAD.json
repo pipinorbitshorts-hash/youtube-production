@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T08:23:45Z",
+  "updated_at": "2027-01-01T08:23:59Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -1059,6 +1059,35 @@
       "sha256": "72dd23860832c4351d479ab20694e9a38a12006047e9d678c8c1f44e4f863b99",
       "metadata_path": "deliverables/bend-review/clip-race/metadata.md",
       "ready_at": "2027-01-01T08:23:44Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "bend-review/clip-build",
+      "channel": "Bend Review",
+      "handle": "@BendReviewDashcam",
+      "format": "Short",
+      "title": "Would You Ride A Car You Built Yourself? 🛠️ #Shorts",
+      "description": "How young racers built and checked their gravity cars for the 1936 All American Soap Box Derby in Akron, Ohio. Public domain film from the Internet Archive. Narration is a computer voice.",
+      "tags": [
+        "soapboxderby",
+        "vintage",
+        "diy",
+        "1936",
+        "driving"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "build.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/clip-build-e8446ef2.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/clip-build-thumbnail-055c9288.jpg",
+      "duration_seconds": 30.3,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14869297,
+      "sha256": "e8446ef252f06bd8e1e5b408785239200d2e8e8225c888e7993f015aaba02a35",
+      "metadata_path": "deliverables/bend-review/clip-build/metadata.md",
+      "ready_at": "2027-01-01T08:23:59Z",
       "uploader": "Claude"
     }
   ],
