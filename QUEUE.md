@@ -604,6 +604,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Guess What Is In This Space Pouch 👀 #Shorts | Reaction Room Shorts | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/clip-pouch-a78df86b.mp4), [details](deliverables/reaction-room-shorts/clip-pouch/metadata.md). Claude uploads this one. NASA footage, narrated. Checked by frames and speech-to-text. |
 | Is That A Face In The Rocks? 🐙 #Shorts | Reaction Room Shorts | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/clip-face-d5385ac2.mp4), [details](deliverables/reaction-room-shorts/clip-face/metadata.md). Claude uploads this one. NOAA footage, narrated. Checked by frames and speech-to-text. |
 | xQc Reads the Chomp Kart Ohio Warning | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Twitch 2974282403 at 9h22m10s Submitted via inbox/xqc-chomp-ohio. Awaiting live link. |
+| Capsule recovery into ship level (NASA) | Checkpoint Chaos | Short | Claude | Claimed | | Claude uploads this one. Real footage, narrated. |
 
 ### Statuses
 
