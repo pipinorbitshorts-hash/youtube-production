@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T08:23:32Z",
+  "updated_at": "2027-01-01T08:23:45Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -1030,6 +1030,35 @@
       "sha256": "8498e1d1375ef0287376628018005abed7bdabaea04b66bf7841fa70a7c872ff",
       "metadata_path": "deliverables/argument-clinic/clip-things/metadata.md",
       "ready_at": "2027-01-01T08:23:31Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "bend-review/clip-race",
+      "channel": "Bend Review",
+      "handle": "@BendReviewDashcam",
+      "format": "Short",
+      "title": "No Engine. Pick Your Lane Before The Drop 🏁 #Shorts",
+      "description": "Gravity racers at the 1936 All American Soap Box Derby in Akron, Ohio. Public domain film from the Internet Archive. Narration is a computer voice.",
+      "tags": [
+        "soapboxderby",
+        "racing",
+        "vintage",
+        "1936",
+        "driving"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "race.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/clip-race-72dd2386.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/clip-race-thumbnail-5b814173.jpg",
+      "duration_seconds": 30.4,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 19336964,
+      "sha256": "72dd23860832c4351d479ab20694e9a38a12006047e9d678c8c1f44e4f863b99",
+      "metadata_path": "deliverables/bend-review/clip-race/metadata.md",
+      "ready_at": "2027-01-01T08:23:44Z",
       "uploader": "Claude"
     }
   ],
