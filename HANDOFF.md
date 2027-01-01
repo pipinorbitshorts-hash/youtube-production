@@ -4,6 +4,8 @@
 
 ## For ChatGPT: videos, pictures and banners
 
+**Streamer clips.** Match the featured streamer to the dedicated channel before editing. Hasan → The Context Cut (@HasanMediaFanReview), xQc → @xQcGameTapeFanReview, Ludwig → Game Show Blueprint (@LudwigFormatFanReview), Destiny → @DestinyDebateFanReview. Check the on-screen branding, queue row and JSON handle together. Do not spread clips across unrelated channels based on topic or available slots. Hold uncertain matches outside the active upload queue.
+
 **Videos.** You make videos for every channel except Snack Shift, Pip in Orbit, Pocket Paws Cinema (Claude makes those) and Finance Stream Desk (paused). Don't upload them yourself. With your GitHub connector, add two files to `main`, using the same name (lowercase letters, numbers and hyphens):
 
 - `inbox/find-the-odd-shell.mp4`: the finished video, under 90 MB. A Short is vertical; anything longer must stay under 14:55.
