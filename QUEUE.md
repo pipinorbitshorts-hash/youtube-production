@@ -586,7 +586,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Why Destiny Wouldn’t Tell Everyone to Stream | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Submitted via inbox/one-slot. Awaiting live link. |
 | Destiny’s Two Tests Before a Debate | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Submitted via inbox/debate-tests. Awaiting live link. |
 | Where Did This Octopus Go? 🐙 #Shorts | Reef Riddles | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/clip-octo-e4b6b072.mp4), [details](deliverables/reef-riddles/clip-octo/metadata.md). Claude uploads this one. NOAA footage, narrated. Checked by frames and speech-to-text. |
-| Feline Follies 1919 narrated | Worth a Watch | Short | Claude | Claimed | | Claude uploads this one. Public domain cartoon, narrated. |
+| The Cartoon Cat Before Felix Was Famous 🐈‍⬛ #Shorts | Worth a Watch | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/clip-felix-cd1943c0.mp4), [details](deliverables/worth-a-watch/clip-felix/metadata.md). Claude uploads this one. Public domain cartoon, narrated. Checked by frames and speech-to-text. |
 
 ### Statuses
 
