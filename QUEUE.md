@@ -50,7 +50,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Ludwig’s Merch Pitch Gets Interrupted by an Expense Claim | Game Show Blueprint | Short | ChatGPT | Claimed | | https://clips.twitch.tv/IgnorantBrightZucchiniFloof-76gCXeASEZQrFmMF. Submitted via inbox/ludwig-merch-interrupted. Awaiting live link. |
 | Twitch Chat Landed a Plane Where There Was No Runway | Checkpoint Chaos | Short | ChatGPT | Claimed | | https://clips.twitch.tv/WimpyPolishedHorseradishDuDudu. Submitted via inbox/doug-dirt-landing. DougDoug approved for Checkpoint Chaos. |
 | If Chat Counts to Five, DougDoug Explodes | Checkpoint Chaos | Short | ChatGPT | Live | https://www.youtube.com/shorts/C-wfttdk5ck | inbox 2026-12-31 |
-| Why Ludwig Picked High Noon Over Two Other Movies | Game Show Blueprint | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2974200604?t=0h10m1s. Submitted via inbox/ludwig-high-noon-choice. Awaiting live link. |
+| Why Ludwig Picked High Noon Over Two Other Movies | Game Show Blueprint | Short | ChatGPT | Live | https://www.youtube.com/shorts/NyfZNGTEPWI | inbox 2027-01-01 |
 | Hasan Skipped a Whole Year in His New Year’s Greeting | The Context Cut | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2974276911?t=0h10m7s. Submitted via inbox/hasan-skips-a-year. Awaiting live link. |
 | Hasan Calls Him a Ski Villain. He Stays in Character | The Context Cut | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2973352110?t=5h38m37s. Submitted via inbox/hasan-ski-villain. Awaiting live link. |
 | Hasan Explains Old Guy Confidence | The Context Cut | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2973352110?t=0h22m49s. Submitted via inbox/hasan-old-guy-confidence. Awaiting live link. |
