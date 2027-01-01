@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T13:18:50Z",
+  "updated_at": "2027-01-01T13:19:06Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -1628,6 +1628,35 @@
       "sha256": "5f20e9d70005e6af29c42a0392cdd7fd1221034a73ced35f4e66209f10316c17",
       "metadata_path": "deliverables/orbit-repair-live/clip-cover/metadata.md",
       "ready_at": "2027-01-01T13:18:50Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "reef-riddles/clip-suckers",
+      "channel": "Reef Riddles",
+      "handle": "@ReefRiddlesShorts",
+      "format": "Short",
+      "title": "Count The Suckers On This Octopus Arm 🐙 #Shorts",
+      "description": "A Muusoctopus on the Kodiak-Bowie Seamount Chain, Gulf of Alaska, at 3,180 meters. Footage: NOAA Ocean Exploration, 2023. Not endorsed by NOAA. Narration is a computer voice.",
+      "tags": [
+        "octopus",
+        "count",
+        "puzzle",
+        "deepsea",
+        "noaa"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "suckers.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/clip-suckers-966f5967.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/clip-suckers-thumbnail-1df2e4df.jpg",
+      "duration_seconds": 31.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 19614253,
+      "sha256": "966f59676938d7e5fb67ebfe025c5eadb8c1aa5c1a9d0c9daf6f205001419d2d",
+      "metadata_path": "deliverables/reef-riddles/clip-suckers/metadata.md",
+      "ready_at": "2027-01-01T13:19:06Z",
       "uploader": "Claude"
     }
   ],
