@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T12:18:22Z",
+  "updated_at": "2027-01-01T12:18:34Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -1512,6 +1512,35 @@
       "sha256": "a78df86b69368214b93a0cadfb59be2c912d58f3008eb398d42c00127c108d9d",
       "metadata_path": "deliverables/reaction-room-shorts/clip-pouch/metadata.md",
       "ready_at": "2027-01-01T12:18:21Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "reaction-room-shorts/clip-face",
+      "channel": "Reaction Room Shorts",
+      "handle": "@ReactionRoomShortsTV",
+      "format": "Short",
+      "title": "Is That A Face In The Rocks? 🐙 #Shorts",
+      "description": "A deep-sea octopus in Quinault Canyon off Washington, filmed at 1,598 meters. Footage: NOAA Ocean Exploration, 2023. Not endorsed by NOAA. Narration is a computer voice.",
+      "tags": [
+        "illusion",
+        "octopus",
+        "deepsea",
+        "face",
+        "noaa"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "face.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/clip-face-d5385ac2.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/clip-face-thumbnail-f559f65d.jpg",
+      "duration_seconds": 31.1,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 17062809,
+      "sha256": "d5385ac2f173c73776bc9d76c5dc1446396117fdf75d014ac5dce1eba3b8a248",
+      "metadata_path": "deliverables/reaction-room-shorts/clip-face/metadata.md",
+      "ready_at": "2027-01-01T12:18:33Z",
       "uploader": "Claude"
     }
   ],
