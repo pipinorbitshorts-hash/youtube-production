@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T18:55:28Z",
+  "updated_at": "2027-01-01T18:55:33Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -630,35 +630,6 @@
       "sha256": "c02490505beff2a8c40acbfc5c554decb3c814e91e69fbd57067ce97fbbb9a5c",
       "metadata_path": "deliverables/clip-court/nasa-lift/metadata.md",
       "ready_at": "2027-01-01T07:45:37Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "argument-clinic/clip-english",
-      "channel": "Argument Clinic",
-      "handle": "@ArgumentClinicDebates",
-      "format": "Short",
-      "title": "Groucho Asks: Do You Even Speak English? 😅 #Shorts",
-      "description": "A quick exchange from You Bet Your Life with Groucho Marx, a 1950s show, with a short note on how the tease works. Footage from a copy marked public domain on the Internet Archive. Narration is a computer voice.",
-      "tags": [
-        "groucho",
-        "comeback",
-        "argument",
-        "classictv",
-        "comedy"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "english.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/clip-english-12a45ca0.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/clip-english-thumbnail-aef04d7f.jpg",
-      "duration_seconds": 35.2,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 14274589,
-      "sha256": "12a45ca082ca106a91d4bdad53a5c2556cd1ceed9d3520aad737059cef651459",
-      "metadata_path": "deliverables/argument-clinic/clip-english/metadata.md",
-      "ready_at": "2027-01-01T08:23:17Z",
       "uploader": "Claude"
     },
     {
@@ -9681,6 +9652,36 @@
       "ready_at": "2027-01-01T09:15:33Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/ktDlRwjE2tA"
+    },
+    {
+      "id": "argument-clinic/clip-english",
+      "channel": "Argument Clinic",
+      "handle": "@ArgumentClinicDebates",
+      "format": "Short",
+      "title": "Groucho Asks: Do You Even Speak English? 😅 #Shorts",
+      "description": "A quick exchange from You Bet Your Life with Groucho Marx, a 1950s show, with a short note on how the tease works. Footage from a copy marked public domain on the Internet Archive. Narration is a computer voice.",
+      "tags": [
+        "groucho",
+        "comeback",
+        "argument",
+        "classictv",
+        "comedy"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "english.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/clip-english-12a45ca0.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/clip-english-thumbnail-aef04d7f.jpg",
+      "duration_seconds": 35.2,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14274589,
+      "sha256": "12a45ca082ca106a91d4bdad53a5c2556cd1ceed9d3520aad737059cef651459",
+      "metadata_path": "deliverables/argument-clinic/clip-english/metadata.md",
+      "ready_at": "2027-01-01T08:23:17Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/9yUvuBwFoUA"
     }
   ],
   "held": [
