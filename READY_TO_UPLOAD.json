@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T13:19:20Z",
+  "updated_at": "2027-01-01T14:55:54Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -348,35 +348,6 @@
       "sha256": "c29c120f89ad363af7f58f0e4dfb5f0d29015b685cc97b5d105568fc8ba3dea5",
       "metadata_path": "deliverables/snack-shift/musical-chairs-but-the-chair-quits-shorts/metadata.md",
       "ready_at": "2027-01-01T06:22:54Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "pip-in-orbit/pip-did-the-same-jump-on-4-worlds-shorts",
-      "channel": "Pip in Orbit",
-      "handle": "@pipinorbiit",
-      "format": "Short",
-      "title": "Pip Did the Same Jump on 4 Worlds 🚀🪐 #Shorts",
-      "description": "One jump, four gravities. The last one is a problem.\n\nHeights follow surface gravity compared with Earth: Jupiter about 2.5 times, the Moon about one sixth, Pluto about one sixteenth. Jupiter has no solid ground, so that one is pretend.\n\nOriginal animation, music and sound. Narration is a computer voice.",
-      "tags": [
-        "pip",
-        "space",
-        "gravity",
-        "animation",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "worlds.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-did-the-same-jump-on-4-worlds-shorts-fd090930.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-did-the-same-jump-on-4-worlds-shorts-thumbnail-d843218d.jpg",
-      "duration_seconds": 34,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 5905155,
-      "sha256": "fd0909300f090d7e75f4f87af7377e0b9be4c273a14985e6672295954d039121",
-      "metadata_path": "deliverables/pip-in-orbit/pip-did-the-same-jump-on-4-worlds-shorts/metadata.md",
-      "ready_at": "2027-01-01T06:23:03Z",
       "uploader": "Claude"
     },
     {
@@ -9671,6 +9642,36 @@
       "ready_at": "2026-12-31T18:31:28Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/-F0yBtI7cd8"
+    },
+    {
+      "id": "pip-in-orbit/pip-did-the-same-jump-on-4-worlds-shorts",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Pip Did the Same Jump on 4 Worlds 🚀🪐 #Shorts",
+      "description": "One jump, four gravities. The last one is a problem.\n\nHeights follow surface gravity compared with Earth: Jupiter about 2.5 times, the Moon about one sixth, Pluto about one sixteenth. Jupiter has no solid ground, so that one is pretend.\n\nOriginal animation, music and sound. Narration is a computer voice.",
+      "tags": [
+        "pip",
+        "space",
+        "gravity",
+        "animation",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "worlds.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-did-the-same-jump-on-4-worlds-shorts-fd090930.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-did-the-same-jump-on-4-worlds-shorts-thumbnail-d843218d.jpg",
+      "duration_seconds": 34,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 5905155,
+      "sha256": "fd0909300f090d7e75f4f87af7377e0b9be4c273a14985e6672295954d039121",
+      "metadata_path": "deliverables/pip-in-orbit/pip-did-the-same-jump-on-4-worlds-shorts/metadata.md",
+      "ready_at": "2027-01-01T06:23:03Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/5d1eDSse8Gs"
     }
   ],
   "held": [
