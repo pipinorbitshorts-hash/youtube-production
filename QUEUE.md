@@ -513,7 +513,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Hasan Makes Chat Guess Before He Shows the Answer | Reaction Room Shorts | Short | ChatGPT | Live | https://www.youtube.com/shorts/Tbm5e7xrj20 | inbox 2026-12-31 |
 | Hasan Refuses to Spoil a Movie. The Viewer Watches It at Work | Worth a Watch | Short | ChatGPT | Live | https://www.youtube.com/shorts/DNjJI4iR5Ds | inbox 2026-12-31 |
 | Hasan Has One Answer When HR Is Chasing You | The Context Cut | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/hasan-hr-reply. Awaiting live link. |
-| Hasan Turns a Chat Accusation Back Into a Question | The Context Cut | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/hasan-chat-question. Awaiting live link. |
+| Hasan Turns a Chat Accusation Back Into a Question | The Context Cut | Short | ChatGPT | Live | https://www.youtube.com/shorts/GPwNoDJBZDQ | inbox 2027-01-01 |
 | xQc’s Mouse Memory Test: Which Hat Was Missing? | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/xqc-hat-memory. Awaiting live link. |
 | xQc Shows How to Make a Longer Level Feel Faster | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/xqc-level-pacing. Awaiting live link. |
 | xQc Hears a Warning at the Worst Possible Time | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/xqc-oil-alert. Awaiting live link. |
