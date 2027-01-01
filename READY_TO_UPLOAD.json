@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T09:31:40Z",
+  "updated_at": "2027-01-01T12:18:09Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -1454,6 +1454,35 @@
       "sha256": "ea518324e488c216e8d68fb35a6318ec5d33c7a63ca257269c220b8ef5442a9e",
       "metadata_path": "deliverables/reef-riddles/clip-ghost/metadata.md",
       "ready_at": "2027-01-01T09:30:17Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "snack-shift/clip-pepper",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Seed To Pepper In Space: How Many Days? 🌶️ #Shorts",
+      "description": "Chile peppers grown in the Advanced Plant Habitat on the International Space Station in 2021. Footage: NASA. Not endorsed by NASA. Narration is a computer voice.",
+      "tags": [
+        "space",
+        "peppers",
+        "astronaut",
+        "food",
+        "nasa"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pepper.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/clip-pepper-2a68fe16.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/clip-pepper-thumbnail-8846c211.jpg",
+      "duration_seconds": 32.8,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 17090909,
+      "sha256": "2a68fe16d0fea941b78553abaac003539558c8282120db2361f9d1d8103108a0",
+      "metadata_path": "deliverables/snack-shift/clip-pepper/metadata.md",
+      "ready_at": "2027-01-01T12:18:09Z",
       "uploader": "Claude"
     }
   ],
