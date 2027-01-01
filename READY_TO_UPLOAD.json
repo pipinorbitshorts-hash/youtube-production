@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T06:23:34Z",
+  "updated_at": "2027-01-01T07:07:58Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -499,6 +499,35 @@
       "sha256": "877c0c5990d841327ba61ba406ff417f98f0bc247791063336f27fe2e23ca81a",
       "metadata_path": "deliverables/pocket-paws-cinema/7-tries-to-get-one-family-photo-try-2-though/metadata.md",
       "ready_at": "2027-01-01T06:23:33Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "orbit-repair-live/nasa-screws",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
+      "format": "Short",
+      "title": "111 Screws, Space Gloves, No Dropping Any 🔩 #Shorts",
+      "description": "In May 2009, on the last Hubble servicing mission, astronaut Mike Massimino removed 111 tiny screws to repair the Space Telescope Imaging Spectrograph. The closing line is the original audio from NASA's Hubble Tool Time.\n\nFootage: NASA Goddard. Narration is a computer voice. This video is not made or endorsed by NASA.",
+      "tags": [
+        "nasa",
+        "hubble",
+        "spacewalk",
+        "astronaut",
+        "space"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "screws.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/nasa-screws-ce0c442f.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/nasa-screws-thumbnail-a7c8f74a.jpg",
+      "duration_seconds": 33.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 17463401,
+      "sha256": "ce0c442f19514faf533084555f0732a2f1f41747734a2c5b0690cdf020eafee0",
+      "metadata_path": "deliverables/orbit-repair-live/nasa-screws/metadata.md",
+      "ready_at": "2027-01-01T07:07:57Z",
       "uploader": "Claude"
     }
   ],
