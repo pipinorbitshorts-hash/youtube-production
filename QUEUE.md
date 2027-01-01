@@ -503,7 +503,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Hasan Spots a Public TV Twist in His Merch Story | Clip Court | Short | ChatGPT | Live | https://www.youtube.com/shorts/m8zXNT2t3p4 | inbox 2026-12-31 |
 | Hasan Makes Chat Guess Before He Shows the Answer | Reaction Room Shorts | Short | ChatGPT | Live | https://www.youtube.com/shorts/Tbm5e7xrj20 | inbox 2026-12-31 |
 | Hasan Refuses to Spoil a Movie. The Viewer Watches It at Work | Worth a Watch | Short | ChatGPT | Live | https://www.youtube.com/shorts/DNjJI4iR5Ds | inbox 2026-12-31 |
-| Hasan Has One Answer When HR Is Chasing You | Stream After Hours | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2973352110?t=0h30m56s Submitted via inbox/hasan-hr-reply. Awaiting live link. |
+| Hasan Has One Answer When HR Is Chasing You | The Context Cut | Short | ChatGPT | In production | | Upload held. Replace Stream After Hours graphic with Hasan branding before enabling @HasanMediaFanReview in inbox/hasan-hr-reply.json. https://www.twitch.tv/videos/2973352110?t=0h30m56s |
 
 ### Statuses
 
