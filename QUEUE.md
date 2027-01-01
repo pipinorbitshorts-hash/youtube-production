@@ -543,7 +543,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Which Hermit Crab Gets the Last Shell? | Reef Riddles | Short | ChatGPT | Live | https://www.youtube.com/shorts/kCey6mL0N1k | inbox 2027-01-01 |
 | Find the Seahorse Facing the Wrong Way | Reef Riddles | Short | ChatGPT | Live | https://www.youtube.com/shorts/Br51VNt8r78 | inbox 2027-01-01 |
 | How Can Astronauts See 16 Sunrises in a Day? | Orbit Repair Live | Short | ChatGPT | Live | https://www.youtube.com/shorts/DDnNhDT9KMM | inbox 2027-01-01 |
-| The Satellite That Fixes Its Aim Without Fuel | Orbit Repair Live | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-the-satellite-that-fixes-its-aim-wit. Awaiting live link. |
+| The Satellite That Fixes Its Aim Without Fuel | Orbit Repair Live | Short | ChatGPT | Live | https://www.youtube.com/shorts/WRVoDHbULFM | inbox 2027-01-01 |
 | Why the Moon Looks Dark in Front of Earth | Odd Scene Studio | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-why-the-moon-looks-dark-in-front-of. Awaiting live link. |
 | The Ring That Raced Away From Tonga | Odd Scene Studio | Short | ChatGPT | Live | https://www.youtube.com/shorts/1Wl8tehRmQY | inbox 2027-01-01 |
 | What Happens to Congress at Noon on January 3? | The Minute Brief | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-what-happens-to-congress-at-noon-on. Awaiting live link. |
