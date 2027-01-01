@@ -492,11 +492,11 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Make it: Deadpan airport story. Only if Pocket Paws uses different shots.
 
 ### 3. Puppy Chases Kitten
-- Status: researched
+- Status: ready for production
 - Source: [Archive item](https://archive.org/details/PuppyChasesKitten)
-- Timestamps: not watched yet, so no timestamps (51 s)
+- Timestamps: 0:00-0:17 cat sits in the window looking around; 0:19-0:22 a dog barges in and the cat is gone; 0:38-0:45 the dog is back looking for it (watched)
 - Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace)
-- Make it: Nature documentary voice over a living room chase.
+- Make it: Nature documentary voice over a standoff at the window.
 
 ## The Minute Brief
 
