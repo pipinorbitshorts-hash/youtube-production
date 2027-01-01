@@ -555,6 +555,10 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Who Is Trapped Upside Down In This Water? 💧 | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/who-is-trapped-upside-down-in-this-water-282eb335.mp4), [details](deliverables/pip-in-orbit/who-is-trapped-upside-down-in-this-water/metadata.md) |
 | The First Chili Pepper Taste Test In Space 🌶️ | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-first-chili-pepper-taste-test-in-space-50ada520.mp4), [details](deliverables/snack-shift/the-first-chili-pepper-taste-test-in-space/metadata.md) |
 | This Young Eagle Is Learning To Fly 🦅 | Pocket Paws Cinema | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/this-young-eagle-is-learning-to-fly-beb6b795.mp4), [details](deliverables/pocket-paws-cinema/this-young-eagle-is-learning-to-fly/metadata.md) |
+| In This Town, Turning Right Is Illegal | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original research adaptation town-left-turn. |
+| How Many Times Does This Coin Spin? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original research adaptation rolling-coin. |
+| In This Town, Everyone Is a Door | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original research adaptation town-sofa-door. |
+| Can You Catch the Fake Ticket? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original research adaptation ticket-star. |
 
 ### Statuses
 
