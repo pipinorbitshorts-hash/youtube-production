@@ -1,14 +1,12 @@
 {
-  "channel": "",
+  "channel": "@VerticalReplayPuzzles",
   "title": "Keep Two Balloons Apart",
   "description": "Six seconds. The floor is legal, but the balloons cannot touch. A slow replay reveals the narrowest gap in this animated challenge.",
   "tags": [
-    "game show",
+    "replay challenge",
     "skill challenge",
     "animation",
     "Shorts"
   ],
-  "format": "Short",
-  "previous_channel": "@LudwigFormatFanReview",
-  "hold": "Unassigned game challenge. No publishing until the destination and branding match."
+  "format": "Short"
 }
