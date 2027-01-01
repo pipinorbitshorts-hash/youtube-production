@@ -542,7 +542,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Empty Chair That Changes the Ending | Worth a Watch | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-the-empty-chair-that-changes-the-end. Awaiting live link. |
 | Which Hermit Crab Gets the Last Shell? | Reef Riddles | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-which-hermit-crab-gets-the-last-shel. Awaiting live link. |
 | Find the Seahorse Facing the Wrong Way | Reef Riddles | Short | ChatGPT | Live | https://www.youtube.com/shorts/Br51VNt8r78 | inbox 2027-01-01 |
-| How Can Astronauts See 16 Sunrises in a Day? | Orbit Repair Live | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-how-can-astronauts-see-16-sunrises-i. Awaiting live link. |
+| How Can Astronauts See 16 Sunrises in a Day? | Orbit Repair Live | Short | ChatGPT | Live | https://www.youtube.com/shorts/DDnNhDT9KMM | inbox 2027-01-01 |
 | The Satellite That Fixes Its Aim Without Fuel | Orbit Repair Live | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-the-satellite-that-fixes-its-aim-wit. Awaiting live link. |
 | Why the Moon Looks Dark in Front of Earth | Odd Scene Studio | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-why-the-moon-looks-dark-in-front-of. Awaiting live link. |
 | The Ring That Raced Away From Tonga | Odd Scene Studio | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-the-ring-that-raced-away-from-tonga. Awaiting live link. |
