@@ -591,7 +591,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Space Olympics: Which Event Makes No Sense? 🏋️ | Pip in Orbit | Short | Claude | Claimed | | Real NASA footage, narrated |
 | Why Astronauts Skip Bread 🌮 | Snack Shift | Short | Claude | Claimed | | Real NASA footage, narrated |
 | These Rescued Sea Turtles Are Going Home 🐢 | Pocket Paws Cinema | Short | Claude | Claimed | | Real NASA footage, narrated |
-| Kennedy Not Satisfied repetition 1960 | Destiny Debate Fan Review | Short | Claude | Claimed | | Claude uploads this one. 1960 debate, original audio plus narration. |
+| 1960: Count How Often Kennedy Says "Not Satisfied" #Shorts | Destiny Debate Fan Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/destiny-debate-fan-review/clip-nots-35f5776a.mp4), [details](deliverables/destiny-debate-fan-review/clip-nots/metadata.md). Claude uploads this one. 1960 debate, original audio plus narration. Checked by frames and speech-to-text. |
 
 ### Statuses
 
