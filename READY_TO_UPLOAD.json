@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T12:18:34Z",
+  "updated_at": "2027-01-01T13:18:21Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -1541,6 +1541,35 @@
       "sha256": "d5385ac2f173c73776bc9d76c5dc1446396117fdf75d014ac5dce1eba3b8a248",
       "metadata_path": "deliverables/reaction-room-shorts/clip-face/metadata.md",
       "ready_at": "2027-01-01T12:18:33Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "checkpoint-chaos/clip-capsule",
+      "channel": "Checkpoint Chaos",
+      "handle": "@CheckpointChaosRuns",
+      "format": "Short",
+      "title": "Final Level: Park A Space Capsule Inside A Ship 🚢 #Shorts",
+      "description": "Recovery of the uncrewed Artemis I Orion capsule into a ship's flooded deck. Footage: NASA. Not endorsed by NASA. Narration is a computer voice.",
+      "tags": [
+        "space",
+        "nasa",
+        "artemis",
+        "recovery",
+        "ocean"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "capsule.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/clip-capsule-7c7034c5.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/clip-capsule-thumbnail-68d1bca5.jpg",
+      "duration_seconds": 33.8,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 20379692,
+      "sha256": "7c7034c5a7af65045c9190d5ebd2be4a7dcdfb1f00a710f4c7d131dc4d71b195",
+      "metadata_path": "deliverables/checkpoint-chaos/clip-capsule/metadata.md",
+      "ready_at": "2027-01-01T13:18:20Z",
       "uploader": "Claude"
     }
   ],
