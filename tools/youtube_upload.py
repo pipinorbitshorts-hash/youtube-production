@@ -94,6 +94,17 @@ def call(url, data=None, headers=None, method=None, raw=False):
         raise Stop(f"Google answered {e.code}: {text}") from None
 
 
+def wrong_channel(handle, title, text):
+    """Rules for the mix-ups that have happened (see HANDOFF.md)."""
+    words = f"{title} {text}"
+    if handle == "@snackshiftshorts" and re.search(r"\b(nasa|astronauts?|space station|spaceflight)\b", words, re.I):
+        return "space videos belong on Orbit Repair Live"
+    if handle == "@destinydebatefanreview" and "destiny" not in words.lower():
+        return "only videos about Destiny go on that channel"
+    if any(re.search(rf"\b{n}\b", title, re.I) and handle not in ok for n, ok in CREATORS.items()):
+        return "that creator has their own channel"
+
+
 def norm(title):
     return re.sub(r"[^a-z0-9]+", "", re.sub(r"#\w+", "", title.lower().replace("\u2019", "'")))
 
@@ -147,6 +158,8 @@ def check(v, vid, handle, titles):
         raise Stop(f"{vid} isn't waiting in READY_TO_UPLOAD.json.")
     if vid in HOLD:
         raise Stop(f"{vid} is on hold in HOLD.json.")
+    if wrong_channel(handle, v["title"], v.get("description", "")):
+        raise Stop(f"{vid}: {wrong_channel(handle, v['title'], v.get('description', ''))}.")
     if not v.get("upload_allowed"):
         raise Stop(f"{vid} is paused.")
     if v["handle"].lower() != handle:
@@ -211,6 +224,10 @@ def pick(videos, titles, today):
     for v in videos:
         if not NOT_BEFORE.get(v["id"], "") <= today <= NOT_AFTER.get(v["id"], "9") or v["id"] in HOLD or not v.get("video_url"):
             continue
+        why = "handle" in v and wrong_channel(v["handle"].lower(), v["title"], v.get("description", ""))
+        if why:
+            note(f"Skipped {v['id']}: {why}.")
+            continue
         name = norm(v["title"])
         near = next((t for t in titles if t == name or difflib.SequenceMatcher(None, t, name).ratio() > 0.9), None)
         if near is None:
@@ -256,8 +273,8 @@ def post_inbox(auth, handle, titles, today):
         if not (key and len(title) <= 100 and 0 < len(text) <= 5000 and not set("<>") & set(title + text)
                 and isinstance(tags, list) and all(isinstance(t, str) for t in tags)):
             why = "the title, description or tags aren't usable"
-        elif any(re.search(rf"\b{n}\b", title, re.I) and handle not in ok for n, ok in CREATORS.items()):
-            why = "that creator has their own channel"
+        elif wrong_channel(handle, title, text):
+            why = wrong_channel(handle, title, text)
         elif data[4:8] != b"ftyp" or len(data) < 100_000:
             why = "that isn't a real MP4"
         elif row and (row["Owner"] != "ChatGPT" or row["Status"] == "Live") or key in listed:
