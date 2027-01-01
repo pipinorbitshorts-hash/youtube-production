@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T01:14:54Z",
+  "updated_at": "2027-01-01T05:06:37Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -319,35 +319,6 @@
       "metadata_path": "deliverables/finance-stream-desk/your-401-k-limit-is-going-up-one-age-group-gets-more/metadata.md",
       "ready_at": "2026-12-29T09:05:18Z",
       "uploader": "ChatGPT"
-    },
-    {
-      "id": "reaction-room-shorts/in-this-town-everybody-has-to-whisper-huss-huss-shorts",
-      "channel": "Reaction Room Shorts",
-      "handle": "@ReactionRoomShortsTV",
-      "format": "Short",
-      "title": "In This Town, Everybody Has to Whisper 🎈 huss huss #Shorts",
-      "description": "Talk loud and a balloon takes your voice. Then Grace stepped in something. An original animated blocky story. Could you whisper all day?\n\n#inthistown #huss #story #funny #whisper #shorts",
-      "tags": [
-        "inthistown",
-        "huss",
-        "story",
-        "funny",
-        "animation"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "whisper.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/in-this-town-everybody-has-to-whisper-huss-huss-shorts-51a576e8.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/in-this-town-everybody-has-to-whisper-huss-huss-shorts-thumbnail-a89045f5.jpg",
-      "duration_seconds": 30.6,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 11524629,
-      "sha256": "51a576e8f3af69853066ea2fee715933ab0808d05945390aae7a6ce5b776030e",
-      "metadata_path": "deliverables/reaction-room-shorts/in-this-town-everybody-has-to-whisper-huss-huss-shorts/metadata.md",
-      "ready_at": "2026-12-31T18:31:28Z",
-      "uploader": "Claude"
     }
   ],
   "uploaded": [
@@ -8302,6 +8273,36 @@
       "ready_at": "2026-12-31T16:51:40Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/V84GcIfg0-k"
+    },
+    {
+      "id": "reaction-room-shorts/in-this-town-everybody-has-to-whisper-huss-huss-shorts",
+      "channel": "Reaction Room Shorts",
+      "handle": "@ReactionRoomShortsTV",
+      "format": "Short",
+      "title": "In This Town, Everybody Has to Whisper 🎈 huss huss #Shorts",
+      "description": "Talk loud and a balloon takes your voice. Then Grace stepped in something. An original animated blocky story. Could you whisper all day?\n\n#inthistown #huss #story #funny #whisper #shorts",
+      "tags": [
+        "inthistown",
+        "huss",
+        "story",
+        "funny",
+        "animation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "whisper.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/in-this-town-everybody-has-to-whisper-huss-huss-shorts-51a576e8.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/in-this-town-everybody-has-to-whisper-huss-huss-shorts-thumbnail-a89045f5.jpg",
+      "duration_seconds": 30.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11524629,
+      "sha256": "51a576e8f3af69853066ea2fee715933ab0808d05945390aae7a6ce5b776030e",
+      "metadata_path": "deliverables/reaction-room-shorts/in-this-town-everybody-has-to-whisper-huss-huss-shorts/metadata.md",
+      "ready_at": "2026-12-31T18:31:28Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/-F0yBtI7cd8"
     }
   ],
   "held": [
