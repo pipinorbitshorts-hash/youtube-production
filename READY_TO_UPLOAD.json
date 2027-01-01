@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T08:35:10Z",
+  "updated_at": "2027-01-01T08:35:21Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -1117,6 +1117,35 @@
       "sha256": "cfdd17ce95bc2e91f40d183d7d78d4b95dd0ca9fb315f7b0bae0c282dbfd45d5",
       "metadata_path": "deliverables/kitchen-physics/clip-heli/metadata.md",
       "ready_at": "2027-01-01T08:35:09Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "checkpoint-chaos/clip-land",
+      "channel": "Checkpoint Chaos",
+      "handle": "@CheckpointChaosRuns",
+      "format": "Short",
+      "title": "Landing On Mars Has 4 Levels And No Retries 🪂 #Shorts",
+      "description": "Perseverance landed on Mars on February 18, 2021. These are its onboard camera views.\n\nFootage: NASA/JPL-Caltech. This video is not made or endorsed by NASA. Narration is a computer voice.",
+      "tags": [
+        "mars",
+        "landing",
+        "levels",
+        "nasa",
+        "space"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "land.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/clip-land-d08d9509.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/clip-land-thumbnail-ed62ab14.jpg",
+      "duration_seconds": 33.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 17410275,
+      "sha256": "d08d9509aa70f5db5122fd91ee32c368aba162192f8349d1e2fac5d77a9cf4f3",
+      "metadata_path": "deliverables/checkpoint-chaos/clip-land/metadata.md",
+      "ready_at": "2027-01-01T08:35:21Z",
       "uploader": "Claude"
     }
   ],
