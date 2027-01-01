@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T20:48:02Z",
+  "updated_at": "2027-01-01T20:48:06Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -291,35 +291,6 @@
       "metadata_path": "deliverables/finance-stream-desk/your-401-k-limit-is-going-up-one-age-group-gets-more/metadata.md",
       "ready_at": "2026-12-29T09:05:18Z",
       "uploader": "ChatGPT"
-    },
-    {
-      "id": "orbit-repair-live/nasa-mirror",
-      "channel": "Orbit Repair Live",
-      "handle": "@OrbitRepairLive",
-      "format": "Short",
-      "title": "Hubble Launched Blurry. Then Astronauts Went Up 🔭 #Shorts",
-      "description": "Hubble's mirror was too flat at the edge by a tiny fraction of a hair's width. In 1993, astronauts installed corrective optics during five spacewalks.\n\nFootage: NASA Goddard, Hubble Tool Time. Narration is a computer voice. This video is not made or endorsed by NASA.",
-      "tags": [
-        "nasa",
-        "hubble",
-        "spacewalk",
-        "telescope",
-        "space"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "mirror.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/nasa-mirror-e23d9795.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/nasa-mirror-thumbnail-cf866cf5.jpg",
-      "duration_seconds": 34.5,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 20181185,
-      "sha256": "e23d9795eb819663ebf8b9bf86024084e869109c3d97845fbb28fa90cd438979",
-      "metadata_path": "deliverables/orbit-repair-live/nasa-mirror/metadata.md",
-      "ready_at": "2027-01-01T07:08:11Z",
-      "uploader": "Claude"
     },
     {
       "id": "orbit-repair-live/nasa-bite",
@@ -9698,6 +9669,36 @@
       "ready_at": "2027-01-01T09:15:02Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/6mFusdY9eDU"
+    },
+    {
+      "id": "orbit-repair-live/nasa-mirror",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
+      "format": "Short",
+      "title": "Hubble Launched Blurry. Then Astronauts Went Up 🔭 #Shorts",
+      "description": "Hubble's mirror was too flat at the edge by a tiny fraction of a hair's width. In 1993, astronauts installed corrective optics during five spacewalks.\n\nFootage: NASA Goddard, Hubble Tool Time. Narration is a computer voice. This video is not made or endorsed by NASA.",
+      "tags": [
+        "nasa",
+        "hubble",
+        "spacewalk",
+        "telescope",
+        "space"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "mirror.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/nasa-mirror-e23d9795.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/nasa-mirror-thumbnail-cf866cf5.jpg",
+      "duration_seconds": 34.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 20181185,
+      "sha256": "e23d9795eb819663ebf8b9bf86024084e869109c3d97845fbb28fa90cd438979",
+      "metadata_path": "deliverables/orbit-repair-live/nasa-mirror/metadata.md",
+      "ready_at": "2027-01-01T07:08:11Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/lUqZzMrilJE"
     }
   ],
   "held": [
