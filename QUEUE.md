@@ -534,7 +534,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Destiny Thinks Your Feed Is Sorting You | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-destiny-thinks-your-feed-is-sorting. Awaiting live link. |
 | Who Can Rewind a Live Twitch Stream? | Stream After Hours | Short | ChatGPT | Live | https://www.youtube.com/shorts/TFZyookD19o | inbox 2027-01-01 |
 | One YouTube Live Stream, Two Different Frames | Stream After Hours | Short | ChatGPT | Live | https://www.youtube.com/shorts/JJK73b06994 | inbox 2027-01-01 |
-| The Discount That Does Not Cancel Out | Argument Clinic | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-the-discount-that-does-not-cancel-ou. Awaiting live link. |
+| The Discount That Does Not Cancel Out | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/t3ura1dM560 | inbox 2027-01-01 |
 | How Both Teams Can Win More and Still Lose Overall | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/X7CT7ZvsOPU | inbox 2027-01-01 |
 | Did the Ball Teleport Between Frames? | Clip Court | Short | ChatGPT | Live | https://www.youtube.com/shorts/g_bCyWvz6Dc | inbox 2027-01-01 |
 | Which Cup Moved During the Cut? | Clip Court | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-which-cup-moved-during-the-cut. Awaiting live link. |
