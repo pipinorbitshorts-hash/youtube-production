@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T07:44:54Z",
+  "updated_at": "2027-01-01T07:45:05Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -798,6 +798,35 @@
       "sha256": "d022b6ec03e0b8242dcb1a7aa70e96cb886fc6aa995e6eda3bb8ffac72e64a9d",
       "metadata_path": "deliverables/vertical-replay/nasa-chute/metadata.md",
       "ready_at": "2027-01-01T07:44:54Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "vertical-replay/nasa-robots",
+      "channel": "Vertical Replay",
+      "handle": "@VerticalReplayPuzzles",
+      "format": "Short",
+      "title": "Pick ONE Robot To Dig On The Moon 🤖 #Shorts",
+      "description": "Student built robots at NASA's Lunabotics mining competition in 2022. No winner is shown or claimed here.\n\nFootage: NASA. Narration is a computer voice. This video is not made or endorsed by NASA.",
+      "tags": [
+        "nasa",
+        "robots",
+        "moon",
+        "engineering",
+        "students"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "robots.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/nasa-robots-d2bdc672.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/nasa-robots-thumbnail-1f6f8ca5.jpg",
+      "duration_seconds": 32.3,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 15957440,
+      "sha256": "d2bdc6727cd4e62e2227ad44eed2dae9de196adabcbd08e50551769227260779",
+      "metadata_path": "deliverables/vertical-replay/nasa-robots/metadata.md",
+      "ready_at": "2027-01-01T07:45:05Z",
       "uploader": "Claude"
     }
   ],
