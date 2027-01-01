@@ -538,6 +538,8 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Why the Moon Looks Dark in Front of Earth | Odd Scene Studio | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-why-the-moon-looks-dark-in-front-of. Awaiting live link. |
 | The Ring That Raced Away From Tonga | Odd Scene Studio | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-the-ring-that-raced-away-from-tonga. Awaiting live link. |
 | What Happens to Congress at Noon on January 3? | The Minute Brief | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-what-happens-to-congress-at-noon-on. Awaiting live link. |
+| Why Your Grocery Bill Can Rise When Inflation Slows | Finance Stream Desk | Short | ChatGPT | Claimed | | Pilot only. Publishing paused. Illustrative prices. |
+| Same Price, Smaller Box. How Much More Per Ounce? | Finance Stream Desk | Short | ChatGPT | Claimed | | Pilot only. Publishing paused. Illustrative prices. |
 
 ### Statuses
 
