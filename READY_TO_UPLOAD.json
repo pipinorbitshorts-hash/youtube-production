@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T06:23:13Z",
+  "updated_at": "2027-01-01T06:23:24Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -434,6 +434,38 @@
       "sha256": "4d51f52aefee04e4818a3aeaa3a198537bdd7fdd25a9b4d50bedcb8ac03f3d6c",
       "metadata_path": "deliverables/pip-in-orbit/pip-needs-one-bar-of-signal-shorts/metadata.md",
       "ready_at": "2027-01-01T06:23:13Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "pocket-paws-cinema/the-snow-has-ears-his-first-snow-day",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "The Snow Has EARS 🐱❄️ His First Snow Day",
+      "description": "The snow was a little deeper than he expected.\n\nWatch the ears.\n\nOriginal 3D animation with original music and sound effects. Narration is a computer voice.\n\n#kitten #snow #dog #funnyanimals #shorts",
+      "tags": [
+        "kitten in snow",
+        "first snow",
+        "funny kitten",
+        "dog and cat",
+        "snow day",
+        "cute animals",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "snow.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-snow-has-ears-his-first-snow-day-ac5dd262.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/the-snow-has-ears-his-first-snow-day-thumbnail-8af460fb.jpg",
+      "duration_seconds": 35.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 19923383,
+      "sha256": "ac5dd262c43ba732cbd3e5ef80dc5ac42ccb4658d8f74926a26c64ad30252a37",
+      "metadata_path": "deliverables/pocket-paws-cinema/the-snow-has-ears-his-first-snow-day/metadata.md",
+      "ready_at": "2027-01-01T06:23:24Z",
       "uploader": "Claude"
     }
   ],
