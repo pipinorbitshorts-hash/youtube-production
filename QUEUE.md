@@ -540,7 +540,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Which Cup Moved During the Cut? | Clip Court | Short | ChatGPT | Live | https://www.youtube.com/shorts/P9z_C9X8E60 | inbox 2027-01-01 |
 | How One Cut Turns a Button Into a Suspect | Worth a Watch | Short | ChatGPT | Live | https://www.youtube.com/shorts/HqHxec06NnY | inbox 2027-01-01 |
 | The Empty Chair That Changes the Ending | Worth a Watch | Short | ChatGPT | Live | https://www.youtube.com/shorts/29kLN5w2_P4 | inbox 2027-01-01 |
-| Which Hermit Crab Gets the Last Shell? | Reef Riddles | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-which-hermit-crab-gets-the-last-shel. Awaiting live link. |
+| Which Hermit Crab Gets the Last Shell? | Reef Riddles | Short | ChatGPT | Live | https://www.youtube.com/shorts/kCey6mL0N1k | inbox 2027-01-01 |
 | Find the Seahorse Facing the Wrong Way | Reef Riddles | Short | ChatGPT | Live | https://www.youtube.com/shorts/Br51VNt8r78 | inbox 2027-01-01 |
 | How Can Astronauts See 16 Sunrises in a Day? | Orbit Repair Live | Short | ChatGPT | Live | https://www.youtube.com/shorts/DDnNhDT9KMM | inbox 2027-01-01 |
 | The Satellite That Fixes Its Aim Without Fuel | Orbit Repair Live | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-the-satellite-that-fixes-its-aim-wit. Awaiting live link. |
