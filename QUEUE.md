@@ -606,6 +606,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | xQc Reads the Chomp Kart Ohio Warning | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Twitch 2974282403 at 9h22m10s Submitted via inbox/xqc-chomp-ohio. Awaiting live link. |
 | Final Level: Park A Space Capsule Inside A Ship 🚢 #Shorts | Checkpoint Chaos | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/clip-capsule-7c7034c5.mp4), [details](deliverables/checkpoint-chaos/clip-capsule/metadata.md). Claude uploads this one. Real footage, narrated. Checked by frames and speech-to-text. |
 | The Day Four People Left For The Moon 🚀 #Shorts | The Minute Brief | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/clip-launch-b15ab4d5.mp4), [details](deliverables/the-minute-brief/clip-launch/metadata.md). Claude uploads this one. Real footage, narrated. Checked by frames and speech-to-text. |
+| Orion cover jettison test (NASA) | Orbit Repair Live | Short | Claude | Claimed | | Claude uploads this one. Real footage, narrated. |
 
 ### Statuses
 
