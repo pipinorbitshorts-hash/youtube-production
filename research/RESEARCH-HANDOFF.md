@@ -113,19 +113,19 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 
 ## Reef Riddles
 
-### 1. Find the Octopus Before It Moves
-- Status: researched
-- Source: [NOAA Ocean Explorer octopus clips](https://oceanexplorer.noaa.gov/okeanos/explorations/ex1605/dailyupdates/media/video/0509-octopus/0509-octopus.html)
-- Timestamps: the NOAA page links found by search are dead (404 on 2027-01-01); find a current one
-- Permission: NOAA material is usually public domain; check each page credit. Site is not reachable from this workspace
-- Make it: Freeze, ask viewers to find it, then play the movement.
+### 1. Where Did the Octopus Go?
+- Status: ready for production
+- Source: [NOAA: Octopus, 2025](https://oceanexplorer.noaa.gov/multimedia/octopus-3/)
+- Timestamps: 0:00-0:20 small orange octopus on sand; 0:22-0:30 buries itself in a cloud; 0:38-0:55 seen again, half hidden. End card after 1:00
+- Permission: NOAA Ocean Exploration footage, generally public domain: credit "NOAA Ocean Exploration", no NOAA logo as branding; check the credit line on the page
+- Make it: Circle nothing at first. It vanishes, viewer points to where it is.
 
-### 2. The Shy Octopus
-- Status: researched
-- Source: [NOAA dive video](https://oceanexplorer.noaa.gov/okeanos/explorations/ex1703/dailyupdates/media/video/dive10_octopus/octopus.html)
-- Timestamps: the NOAA page links found by search are dead (404 on 2027-01-01); find a current one
-- Permission: Same as above
-- Make it: Viewer guesses: hide, swim or squirt?
+### 2. This Octopus Looks Like It Has a Face
+- Status: ready for production
+- Source: [NOAA: Perfectly Framed, 2023](https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-express-ex2301-gallery-media-ex2301-dive07-octopus3/)
+- Timestamps: 0:00-0:35 octopus sits in a rock nook, camera moves closer; crop out the lower left text in the first seconds
+- Permission: NOAA Ocean Exploration footage, generally public domain: credit "NOAA Ocean Exploration", no NOAA logo as branding; check the credit line on the page
+- Make it: What do you see: a face, a mask or an octopus? Then say which end is the head.
 
 ### 3. Which Turtle Reaches the Sea?
 - Status: ready for production
@@ -133,6 +133,20 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Timestamps: 2:00-2:25; 2:50-3:00
 - Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
 - Make it: Use only if Pocket Paws does not use the turtle clip.
+
+### 4. The Ghost White Octopus With Huge Eyes
+- Status: ready for production
+- Source: [NOAA: Octopus, Seascape Alaska](https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2304-gallery-media-dive05-octopus/)
+- Timestamps: 0:00-0:22 very close pass; 0:28-0:55 arms spread out on the sand
+- Permission: NOAA Ocean Exploration footage, generally public domain: credit "NOAA Ocean Exploration", no NOAA logo as branding; check the credit line on the page
+- Make it: Guess how deep it lives, then give the depth from the page (read it there first).
+
+### 5. Count the Suckers
+- Status: ready for production
+- Source: [NOAA: Octopus, August 30 2023](https://oceanexplorer.noaa.gov/multimedia/video-shorts-ex2306-octopus2/)
+- Timestamps: 0:00-0:15 eye and siphon close up; 0:15-0:30 curled arms with suckers. About 2 miles down (3,180 m, on screen)
+- Permission: NOAA Ocean Exploration footage, generally public domain: credit "NOAA Ocean Exploration", no NOAA logo as branding; check the credit line on the page
+- Make it: Freeze on one curled arm and let viewers guess the count in view.
 
 ## Reaction Room Shorts
 
