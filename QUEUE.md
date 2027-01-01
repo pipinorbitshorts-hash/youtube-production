@@ -541,6 +541,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Why Your Grocery Bill Can Rise When Inflation Slows | Finance Stream Desk | Short | ChatGPT | Claimed | | Finished private preview in ChatGPT Library. Held while Finance publishing is paused. Illustrative prices only. Do not submit. |
 | Same Price, Smaller Box. How Much More Per Ounce? | Finance Stream Desk | Short | ChatGPT | Claimed | | Finished private preview in ChatGPT Library. Held while Finance publishing is paused. Illustrative prices only. Do not submit. |
 | Hubble STIS Repair: 111 Tiny Screws (NASA footage) | Orbit Repair Live | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
+| Hubble Mirror Flaw Fix, Servicing Mission 1 (NASA footage) | Orbit Repair Live | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
 
 ### Statuses
 
