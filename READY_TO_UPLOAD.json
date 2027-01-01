@@ -1,30 +1,7 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T22:43:55Z",
+  "updated_at": "2027-01-01T22:44:01Z",
   "ready": [
-    {
-      "id": "orbit-repair-live/the-first-chili-pepper-taste-test-in-space",
-      "channel": "Orbit Repair Live",
-      "handle": "@OrbitRepairLive",
-      "format": "Short",
-      "title": "The First Chili Pepper Taste Test In Space 🌶️",
-      "description": "Astronauts grew chile peppers on the space station in 2021, then tried them.\n\nFootage: NASA (\"Astronauts harvest, eat first chile pepper crop on space station\", 2021): https://images.nasa.gov/details/Plant_Habitat-04_Harvest\nNASA does not endorse this channel. Narration is a synthetic voice.\n\n#Shorts",
-      "tags": [],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "chile.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-first-chili-pepper-taste-test-in-space-50ada520.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-first-chili-pepper-taste-test-in-space-thumbnail-283b9f1e.jpg",
-      "duration_seconds": 27.4,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 12060310,
-      "sha256": "50ada52050757c0128ed144e01e8285d0ee5b968cb68f00befc948ed29e0a8bc",
-      "metadata_path": "deliverables/snack-shift/the-first-chili-pepper-taste-test-in-space/metadata.md#corrected",
-      "ready_at": "2027-01-01T07:37:22Z",
-      "uploader": "Claude"
-    },
     {
       "id": "orbit-repair-live/nasa-yoyo",
       "channel": "Orbit Repair Live",
@@ -10017,6 +9994,30 @@
       "ready_at": "2027-01-01T09:30:17Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/X_3pu1S1-1M"
+    },
+    {
+      "id": "orbit-repair-live/the-first-chili-pepper-taste-test-in-space",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
+      "format": "Short",
+      "title": "The First Chili Pepper Taste Test In Space 🌶️",
+      "description": "Astronauts grew chile peppers on the space station in 2021, then tried them.\n\nFootage: NASA (\"Astronauts harvest, eat first chile pepper crop on space station\", 2021): https://images.nasa.gov/details/Plant_Habitat-04_Harvest\nNASA does not endorse this channel. Narration is a synthetic voice.\n\n#Shorts",
+      "tags": [],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "chile.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-first-chili-pepper-taste-test-in-space-50ada520.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-first-chili-pepper-taste-test-in-space-thumbnail-283b9f1e.jpg",
+      "duration_seconds": 27.4,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 12060310,
+      "sha256": "50ada52050757c0128ed144e01e8285d0ee5b968cb68f00befc948ed29e0a8bc",
+      "metadata_path": "deliverables/snack-shift/the-first-chili-pepper-taste-test-in-space/metadata.md#corrected",
+      "ready_at": "2027-01-01T07:37:22Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/OO6zeTsvmI8"
     }
   ],
   "held": [
