@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T08:23:59Z",
+  "updated_at": "2027-01-01T08:35:10Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -1088,6 +1088,35 @@
       "sha256": "e8446ef252f06bd8e1e5b408785239200d2e8e8225c888e7993f015aaba02a35",
       "metadata_path": "deliverables/bend-review/clip-build/metadata.md",
       "ready_at": "2027-01-01T08:23:59Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "kitchen-physics/clip-heli",
+      "channel": "Kitchen Physics",
+      "handle": "@KitchenPhysicsExperiments",
+      "format": "Short",
+      "title": "How Do You Fly With Almost No Air? 🚁 #Shorts",
+      "description": "Ingenuity's first flight on Mars, April 19, 2021, filmed by the Perseverance rover.\n\nFootage: NASA/JPL-Caltech. This video is not made or endorsed by NASA. Narration is a computer voice.",
+      "tags": [
+        "mars",
+        "physics",
+        "helicopter",
+        "science",
+        "space"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "heli.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/clip-heli-cfdd17ce.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/clip-heli-thumbnail-afca1579.jpg",
+      "duration_seconds": 34.2,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11730281,
+      "sha256": "cfdd17ce95bc2e91f40d183d7d78d4b95dd0ca9fb315f7b0bae0c282dbfd45d5",
+      "metadata_path": "deliverables/kitchen-physics/clip-heli/metadata.md",
+      "ready_at": "2027-01-01T08:35:09Z",
       "uploader": "Claude"
     }
   ],
