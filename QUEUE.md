@@ -514,6 +514,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Hasan Spots a Public TV Twist in His Merch Story | The Context Cut | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/hasan-tv-design. Awaiting live link. |
 | Hasan Makes Chat Guess Before He Shows the Answer | The Context Cut | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/hasan-chat-count. Awaiting live link. |
 | Hasan Refuses to Spoil a Movie. The Viewer Watches It at Work | The Context Cut | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/hasan-spoiler-phone. Awaiting live link. |
+| Trump Said Cuba Posed a Threat. What Evidence Was Public? | The Minute Brief | Short | ChatGPT | Claimed | | Dec 28 strikes. White House statement, AP and Reuters reporting through Dec 31. |
 
 ### Statuses
 
