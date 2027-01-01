@@ -44,3 +44,7 @@ Name the channel exactly: the uploader refuses inbox videos about xQc, Hasan, De
 | Vertical Replay | Pick ONE Robot To Dig On The Moon 🤖 #Shorts |
 | Worth a Watch | A Man, A Rug And A Spinning Table (1916) #Shorts |
 | Worth a Watch | The Cartoon Cat Before Felix Was Famous 🐈‍⬛ #Shorts |
+| Kitchen Physics | Why Won't This Water Fall Off Her Hands? 💧 #Shorts |
+| Vertical Replay | Why Does NASA Flood Its Own Launch Pad? 🌊 #Shorts |
+| Bend Review | NASA Dropped An Air Taxi On Purpose 💥 #Shorts |
+| Reef Riddles | How Deep Does This Ghost Octopus Live? 👻🐙 #Shorts |
