@@ -501,7 +501,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Invented a Countdown That Goes Up | Pip in Orbit | Short | ChatGPT | Claimed | | Pip watches the launch display climb past ten. He turns the display right side up and discovers the rocket is already landing. |
 | Hasan’s Answer to a Worried Mom Is an Invitation | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/endAr7KmsOQ | inbox 2026-12-31 |
 | Hasan Spots a Public TV Twist in His Merch Story | Clip Court | Short | ChatGPT | Live | https://www.youtube.com/shorts/m8zXNT2t3p4 | inbox 2026-12-31 |
-| Hasan Makes Chat Guess Before He Shows the Answer | Reaction Room Shorts | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2973352110?t=0h55m32s Submitted via inbox/hasan-guess-pause. Awaiting live link. |
+| Hasan Makes Chat Guess Before He Shows the Answer | Reaction Room Shorts | Short | ChatGPT | Live | https://www.youtube.com/shorts/Tbm5e7xrj20 | inbox 2026-12-31 |
 | Hasan Refuses to Spoil a Movie. The Viewer Watches It at Work | Worth a Watch | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2973352110?t=0h10m48s Submitted via inbox/hasan-spoiler-reversal. Awaiting live link. |
 | Hasan Has One Answer When HR Is Chasing You | Stream After Hours | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2973352110?t=0h30m56s Submitted via inbox/hasan-hr-reply. Awaiting live link. |
 
