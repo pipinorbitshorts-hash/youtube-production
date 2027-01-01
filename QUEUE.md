@@ -515,10 +515,10 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Hasan Makes Chat Guess Before He Shows the Answer | The Context Cut | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/hasan-chat-count. Awaiting live link. |
 | Hasan Refuses to Spoil a Movie. The Viewer Watches It at Work | The Context Cut | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/hasan-spoiler-phone. Awaiting live link. |
 | Trump Said Cuba Posed a Threat. What Evidence Was Public? | The Minute Brief | Short | ChatGPT | Claimed | | AP, Reuters, White House. Submitted via inbox/cuba-drone-evidence-dec28. Awaiting live link. |
-| Which Wall Did the Gold Puck Hit Twice? | Vertical Replay | Short | ChatGPT | Claimed | | Original visual challenge. |
-| Which Gate Did the Comet Skip? | Vertical Replay | Short | ChatGPT | Claimed | | Original visual challenge. |
-| Can You Find the Only 8 Before the Grid Spins? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original visual challenge. |
-| Which Symbol Flashed Twice in a Row? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original visual challenge. |
+| Which Wall Did the Gold Puck Hit Twice? | Vertical Replay | Short | ChatGPT | Claimed | | Original visual challenge. Submitted via inbox/wall-bank. Awaiting live link. |
+| Which Gate Did the Comet Skip? | Vertical Replay | Short | ChatGPT | Claimed | | Original visual challenge. Submitted via inbox/gate-fake. Awaiting live link. |
+| Can You Find the Only 8 Before the Grid Spins? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original visual challenge. Submitted via inbox/hidden-eight. Awaiting live link. |
+| Which Symbol Flashed Twice in a Row? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original visual challenge. Submitted via inbox/flash-order. Awaiting live link. |
 
 ### Statuses
 
