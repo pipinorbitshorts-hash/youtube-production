@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T07:28:49Z",
+  "updated_at": "2027-01-01T07:29:03Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -746,6 +746,29 @@
       "sha256": "8d2d683b4ef12458664946c7079e715a443bef635e0d02ef3d57f7d560d757f0",
       "metadata_path": "deliverables/snack-shift/the-first-chili-pepper-taste-test-in-space/metadata.md",
       "ready_at": "2027-01-01T07:28:49Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "pocket-paws-cinema/this-young-eagle-is-learning-to-fly",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "This Young Eagle Is Learning To Fly 🦅",
+      "description": "A young bald eagle practices with its wings at NASA Kennedy Space Center in Florida.\n\nFootage: NASA (\"Wildlife Video - Bald Eagles\", 2026): https://images.nasa.gov/details/KSC-20260313-MH-JBS01-0001-Wildlife_Video_Bald_Eagles_BROLL-M19993\nNASA does not endorse this channel. Narration is a synthetic voice.\n\n#Shorts",
+      "tags": [],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "eagle.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/this-young-eagle-is-learning-to-fly-a9bb49b3.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/this-young-eagle-is-learning-to-fly-thumbnail-2391c0e8.jpg",
+      "duration_seconds": 21.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 15815696,
+      "sha256": "a9bb49b348c78bfbf240739d28f052e7d7ce41e6dd3412cb9757920d55972ea9",
+      "metadata_path": "deliverables/pocket-paws-cinema/this-young-eagle-is-learning-to-fly/metadata.md",
+      "ready_at": "2027-01-01T07:29:02Z",
       "uploader": "Claude"
     }
   ],

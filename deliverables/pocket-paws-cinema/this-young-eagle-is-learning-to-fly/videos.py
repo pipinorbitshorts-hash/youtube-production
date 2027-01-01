@@ -1,0 +1,26 @@
+# line: (spoken text, source start seconds, 'full' or width/height of the crop, horizontal position 0-1)
+V={
+'water':dict(src='water',lines=[
+('Why is there a tiny face, upside down, inside that water?',19,'full',.52),
+('This is not a glass marble. It is plain water, floating inside a spacecraft.',0.3,'full',.46),
+('Up there, water does not settle into a puddle. It pulls itself into a ball.',30.5,'full',.52),
+('The curves of that ball bend and bounce the light.',23,'full',.52),
+('So a picture inside it can show up upside down.',26.5,'full',.52),
+('Watch it wobble, and the picture wobbles with it.',33.5,'full',.52),
+('So look closely. Who do you think is in there?',37.5,'full',.52)]),
+'chile':dict(src='chile',lines=[
+('These astronauts waited months for one bite of this.',84,1.0,.35),
+('Chili peppers, grown on the space station.',63,1.0,.5),
+('The plants started growing in July. The harvest came in late October.',22,1.0,.5),
+('Nobody can run to the store up there, so fresh food is a big deal.',40,1.0,.4),
+('Then came the taste test.',97,1.0,.5),
+('The crew digs in. Watch the faces.',132,1.0,.6),
+('Would you try the first space pepper?',168,1.0,.6)]),
+'eagle':dict(src='eagle',lines=[
+('This young eagle has giant wings, and it is still learning to use them.',50,1.0,.45),
+('Home is a huge nest at the Kennedy Space Center in Florida.',11,1.0,.5),
+('A grown up is watching from the next branch.',36,1.0,.35),
+('Step one. Flap. Flap harder.',58,1.0,.45),
+('Step two. Hop. Do you think it takes off?',66,1.0,.45),
+('Up it goes! Just above the branch, feet dangling.',73,1.0,.45),
+('Not bad for practice. Same time tomorrow?',82,1.0,.5)])}
