@@ -521,7 +521,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | 1 Second Left: How Ludwig's Stream Almost Ended | Game Show Blueprint | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/ludwig-last-second. Awaiting live link. |
 | Hasan’s Answer to a Worried Mom Is an Invitation | The Context Cut | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/hasan-parent-invite. Awaiting live link. |
 | Hasan Spots a Public TV Twist in His Merch Story | The Context Cut | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/hasan-tv-design. Awaiting live link. |
-| Hasan Makes Chat Guess Before He Shows the Answer | The Context Cut | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/hasan-chat-count. Awaiting live link. |
+| Hasan Makes Chat Guess Before He Shows the Answer | The Context Cut | Short | ChatGPT | Live | https://www.youtube.com/shorts/v4qdQe8fcP4 | inbox 2027-01-01 |
 | Hasan Refuses to Spoil a Movie. The Viewer Watches It at Work | The Context Cut | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/hasan-spoiler-phone. Awaiting live link. |
 | Trump Said Cuba Posed a Threat. What Evidence Was Public? | The Minute Brief | Short | ChatGPT | Claimed | | AP, Reuters, White House. Submitted via inbox/cuba-drone-evidence-dec28. Awaiting live link. |
 | Which Wall Did the Gold Puck Hit Twice? | Vertical Replay | Short | ChatGPT | Claimed | | Original visual challenge. Submitted via inbox/wall-bank. Awaiting live link. |
