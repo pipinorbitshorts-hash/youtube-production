@@ -499,6 +499,9 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Tries to Return a Shooting Star | Pip in Orbit | Short | ChatGPT | Claimed | | Pip mails a fallen star home. It races back faster each time. The address sticker is stuck to his glove. |
 | Pip Follows a Trail of Spare Buttons | Pip in Orbit | Short | ChatGPT | Claimed | | Every button matches his control panel. The trail leads to a baby robot building its first smile. |
 | Pip Invented a Countdown That Goes Up | Pip in Orbit | Short | ChatGPT | Claimed | | Pip watches the launch display climb past ten. He turns the display right side up and discovers the rocket is already landing. |
+| Hasan’s Answer to a Worried Mom Is an Invitation | Argument Clinic | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2973352110?t=0h46m22s |
+| Hasan Spots a Public TV Twist in His Merch Story | Clip Court | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2973352110?t=0h46m35s |
+| Hasan Makes Chat Guess Before He Shows the Answer | Reaction Room Shorts | Short | ChatGPT | Claimed | | https://www.twitch.tv/videos/2973352110?t=0h55m32s |
 
 ### Statuses
 
