@@ -619,6 +619,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Sun Threw Something Toward Mars ☀️ #Shorts | Orbit Repair Live | Short | Claude | Ready to upload | | Corrected copy of the one on Odd Scene Studio. Held until that one is removed. |
 | 1960: Count How Often Kennedy Says "Not Satisfied" #Shorts | Argument Clinic | Short | Claude | Ready to upload | | Corrected copy of the one on Destiny Debate Fan Review. Held until that one is removed. |
 | xQc Finds Out Why Amazon Keeps Emailing Him | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | User-requested corrected edit of GUpeatWWvb4. Continuous screen and facecam. Submitted via inbox/xqc-ohio-screen. Awaiting live URL. |
+| Popcorn red light green light | Snack Shift | Short | Claude | Claimed | | Claude uploads this one. Original snack cartoon. |
 
 ### Statuses
 
