@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T18:56:22Z",
+  "updated_at": "2027-01-01T20:44:58Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -322,9 +322,9 @@
       "uploader": "Claude"
     },
     {
-      "id": "odd-scene-studio/nasa-bite",
-      "channel": "Odd Scene Studio",
-      "handle": "@OddSceneStudioShorts",
+      "id": "orbit-repair-live/nasa-bite",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
       "format": "Short",
       "title": "Something Took a Bite Out of the Sun 🌑 #Shorts",
       "description": "NASA's Solar Dynamics Observatory saw the Moon cross the Sun on January 30, 2014. Colors are false color ultraviolet, and the footage is a time lapse.\n\nFootage: NASA SDO. Narration is a computer voice. This video is not made or endorsed by NASA.",
@@ -379,9 +379,9 @@
       "uploader": "Claude"
     },
     {
-      "id": "vertical-replay/nasa-robots",
-      "channel": "Vertical Replay",
-      "handle": "@VerticalReplayPuzzles",
+      "id": "orbit-repair-live/nasa-robots",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
       "format": "Short",
       "title": "Pick ONE Robot To Dig On The Moon 🤖 #Shorts",
       "description": "Student built robots at NASA's Lunabotics mining competition in 2022. No winner is shown or claimed here.\n\nFootage: NASA. Narration is a computer voice. This video is not made or endorsed by NASA.",
@@ -466,9 +466,9 @@
       "uploader": "Claude"
     },
     {
-      "id": "kitchen-physics/clip-heli",
-      "channel": "Kitchen Physics",
-      "handle": "@KitchenPhysicsExperiments",
+      "id": "orbit-repair-live/clip-heli",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
       "format": "Short",
       "title": "How Do You Fly With Almost No Air? 🚁 #Shorts",
       "description": "Ingenuity's first flight on Mars, April 19, 2021, filmed by the Perseverance rover.\n\nFootage: NASA/JPL-Caltech. This video is not made or endorsed by NASA. Narration is a computer voice.",
@@ -495,9 +495,9 @@
       "uploader": "Claude"
     },
     {
-      "id": "checkpoint-chaos/clip-land",
-      "channel": "Checkpoint Chaos",
-      "handle": "@CheckpointChaosRuns",
+      "id": "orbit-repair-live/clip-land",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
       "format": "Short",
       "title": "Landing On Mars Has 4 Levels And No Retries 🪂 #Shorts",
       "description": "Perseverance landed on Mars on February 18, 2021. These are its onboard camera views.\n\nFootage: NASA/JPL-Caltech. This video is not made or endorsed by NASA. Narration is a computer voice.",
@@ -524,9 +524,9 @@
       "uploader": "Claude"
     },
     {
-      "id": "the-minute-brief/clip-tag",
-      "channel": "The Minute Brief",
-      "handle": "@TheMinuteBriefShorts",
+      "id": "orbit-repair-live/clip-tag",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
       "format": "Short",
       "title": "The Day A Spacecraft Tapped An Asteroid ☄️ #Shorts",
       "description": "On October 20, 2020, NASA's OSIRIS-REx touched asteroid Bennu to collect a sample, which reached Earth in September 2023. Some shots are artist concept, as labeled.\n\nFootage: NASA Goddard. This video is not made or endorsed by NASA. Narration is a computer voice.",
@@ -640,9 +640,9 @@
       "uploader": "Claude"
     },
     {
-      "id": "destiny-debate-fan-review/clip-rect",
-      "channel": "Destiny Debate Fan Review",
-      "handle": "@DestinyDebateFanReview",
+      "id": "argument-clinic/clip-rect",
+      "channel": "Argument Clinic",
+      "handle": "@ArgumentClinicDebates",
       "format": "Short",
       "title": "Nixon Agreed With Kennedy First. Watch Why #Shorts",
       "description": "Fan review of a debate move, using the first Kennedy-Nixon debate, 1960. Original audio with narration, shortened. Footage from a copy marked public domain on the Internet Archive. Narration is a computer voice.",
@@ -669,9 +669,9 @@
       "uploader": "Claude"
     },
     {
-      "id": "pip-in-orbit/space-olympics-which-event-makes-no-sense",
-      "channel": "Pip in Orbit",
-      "handle": "@pipinorbiit",
+      "id": "orbit-repair-live/space-olympics-which-event-makes-no-sense",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
       "format": "Short",
       "title": "Space Olympics: Which Event Makes No Sense? 🏋️",
       "description": "Astronauts held their own Olympics on the space station.\n\nFootage: NASA (\"Olympics on the International Space Station\", 2024): https://images.nasa.gov/details/Olympics%20on%20the%20International%20Space%20Station\nNASA does not endorse this channel. Narration is a synthetic voice.\n\n#Shorts",
@@ -692,9 +692,9 @@
       "uploader": "Claude"
     },
     {
-      "id": "snack-shift/why-astronauts-skip-bread",
-      "channel": "Snack Shift",
-      "handle": "@SnackShiftShorts",
+      "id": "orbit-repair-live/why-astronauts-skip-bread",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
       "format": "Short",
       "title": "Why Astronauts Skip Bread 🌮",
       "description": "Why so much space food goes on tortillas.\n\nFootage: NASA (\"What Do Astronauts Eat In Space?\", 2025): https://images.nasa.gov/details/What%20Do%20Astronauts%20Eat%20In%20Space\nNASA does not endorse this channel. Narration is a synthetic voice.\n\n#Shorts",
@@ -715,9 +715,9 @@
       "uploader": "Claude"
     },
     {
-      "id": "kitchen-physics/clip-gloves",
-      "channel": "Kitchen Physics",
-      "handle": "@KitchenPhysicsExperiments",
+      "id": "orbit-repair-live/clip-gloves",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
       "format": "Short",
       "title": "Why Won't This Water Fall Off Her Hands? 💧 #Shorts",
       "description": "Water behaving on the International Space Station. Footage: NASA STEMonstrations, Properties of Water. Not endorsed by NASA. Narration is a computer voice.",
@@ -744,9 +744,9 @@
       "uploader": "Claude"
     },
     {
-      "id": "vertical-replay/clip-deluge",
-      "channel": "Vertical Replay",
-      "handle": "@VerticalReplayPuzzles",
+      "id": "orbit-repair-live/clip-deluge",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
       "format": "Short",
       "title": "Why Does NASA Flood Its Own Launch Pad? 🌊 #Shorts",
       "description": "A water flow test of the ignition overpressure and sound protection system at Launch Pad 39B for Artemis II. Footage: NASA. Not endorsed by NASA. Narration is a computer voice.",
@@ -831,9 +831,9 @@
       "uploader": "Claude"
     },
     {
-      "id": "snack-shift/clip-pepper",
-      "channel": "Snack Shift",
-      "handle": "@SnackShiftShorts",
+      "id": "orbit-repair-live/clip-pepper",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
       "format": "Short",
       "title": "Seed To Pepper In Space: How Many Days? 🌶️ #Shorts",
       "description": "Chile peppers grown in the Advanced Plant Habitat on the International Space Station in 2021. Footage: NASA. Not endorsed by NASA. Narration is a computer voice.",
@@ -860,9 +860,9 @@
       "uploader": "Claude"
     },
     {
-      "id": "reaction-room-shorts/clip-pouch",
-      "channel": "Reaction Room Shorts",
-      "handle": "@ReactionRoomShortsTV",
+      "id": "orbit-repair-live/clip-pouch",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
       "format": "Short",
       "title": "Guess What Is In This Space Pouch 👀 #Shorts",
       "description": "A food pouch at the space station's rehydration station. Footage: NASA, What Do Astronauts Eat In Space. Not endorsed by NASA. Narration is a computer voice.",
@@ -918,9 +918,9 @@
       "uploader": "Claude"
     },
     {
-      "id": "checkpoint-chaos/clip-capsule",
-      "channel": "Checkpoint Chaos",
-      "handle": "@CheckpointChaosRuns",
+      "id": "orbit-repair-live/clip-capsule",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
       "format": "Short",
       "title": "Final Level: Park A Space Capsule Inside A Ship 🚢 #Shorts",
       "description": "Recovery of the uncrewed Artemis I Orion capsule into a ship's flooded deck. Footage: NASA. Not endorsed by NASA. Narration is a computer voice.",
@@ -947,9 +947,9 @@
       "uploader": "Claude"
     },
     {
-      "id": "the-minute-brief/clip-launch",
-      "channel": "The Minute Brief",
-      "handle": "@TheMinuteBriefShorts",
+      "id": "orbit-repair-live/clip-launch",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
       "format": "Short",
       "title": "The Day Four People Left For The Moon 🚀 #Shorts",
       "description": "The Artemis II launch from Kennedy Space Center on April 1, 2026, in slow motion. Footage: NASA. Not endorsed by NASA. Narration is a computer voice.",
