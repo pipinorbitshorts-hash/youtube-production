@@ -529,7 +529,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Can You Find the Only 8 Before the Grid Spins? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original visual challenge. Submitted via inbox/hidden-eight. Awaiting live link. |
 | Which Symbol Flashed Twice in a Row? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original visual challenge. Submitted via inbox/flash-order. Awaiting live link. |
 | Why Soda Bubbles Keep Coming From One Spot | Kitchen Physics | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-why-soda-bubbles-keep-coming-from-on. Awaiting live link. |
-| Which Pizza Has More Crust for the Same Area? | Kitchen Physics | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-which-pizza-has-more-crust-for-the-s. Awaiting live link. |
+| Which Pizza Has More Crust for the Same Area? | Kitchen Physics | Short | ChatGPT | Live | https://www.youtube.com/shorts/SCGdJfzl7uA | inbox 2027-01-01 |
 | Destiny’s Feedback Loop About Universities | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-destiny-s-feedback-loop-about-univer. Awaiting live link. |
 | Destiny Thinks Your Feed Is Sorting You | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-destiny-thinks-your-feed-is-sorting. Awaiting live link. |
 | Who Can Rewind a Live Twitch Stream? | Stream After Hours | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-who-can-rewind-a-live-twitch-stream. Awaiting live link. |
