@@ -26,6 +26,9 @@ PER_DAY = {}
 # Videos ChatGPT drops into inbox/ (see HANDOFF.md) never go to these channels.
 NO_INBOX = {"@pipinorbiit", "@snackshiftshorts", "@pocketpawscinema", "@financestreamdesk"}
 INBOX_PER_DAY = 2
+# An inbox video whose title names one of these only goes to these channels.
+CREATORS = {"ludwig": {"@ludwigformatfanreview", "@streamafterhoursrecaps"}, "xqc": {"@xqcgametapefanreview"},
+            "hasan": {"@hasanmediafanreview"}, "destiny": {"@destinydebatefanreview"}}
 LONG = 15 * 60   # seconds; YouTube removes longer videos from channels without a verified phone
 # Handle -> names of its secrets: client ID, client secret, refresh token.
 # Pip in Orbit has its own Google app. Every other channel shares one app.
@@ -253,6 +256,8 @@ def post_inbox(auth, handle, titles, today):
         if not (key and len(title) <= 100 and 0 < len(text) <= 5000 and not set("<>") & set(title + text)
                 and isinstance(tags, list) and all(isinstance(t, str) for t in tags)):
             why = "the title, description or tags aren't usable"
+        elif any(re.search(rf"\b{n}\b", title, re.I) and handle not in ok for n, ok in CREATORS.items()):
+            why = "that creator has their own channel"
         elif data[4:8] != b"ftyp" or len(data) < 100_000:
             why = "that isn't a real MP4"
         elif row and (row["Owner"] != "ChatGPT" or row["Status"] == "Live") or key in listed:
