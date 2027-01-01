@@ -569,6 +569,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Would You Ride A Car You Built Yourself? 🛠️ #Shorts | Bend Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/clip-build-e8446ef2.mp4), [details](deliverables/bend-review/clip-build/metadata.md). Claude uploads this one. Archive film, narrated. Checked by frames and speech-to-text. |
 | How Do You Fly With Almost No Air? 🚁 #Shorts | Kitchen Physics | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/clip-heli-cfdd17ce.mp4), [details](deliverables/kitchen-physics/clip-heli/metadata.md). Claude uploads this one. Real NASA footage, narrated. Checked by frames and speech-to-text. |
 | Landing On Mars Has 4 Levels And No Retries 🪂 #Shorts | Checkpoint Chaos | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/clip-land-d08d9509.mp4), [details](deliverables/checkpoint-chaos/clip-land/metadata.md). Claude uploads this one. Real NASA footage, narrated. Checked by frames and speech-to-text. |
+| OSIRIS-REx Bennu Touch-And-Go Brief (NASA footage) | The Minute Brief | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage, narrated. |
 
 ### Statuses
 
