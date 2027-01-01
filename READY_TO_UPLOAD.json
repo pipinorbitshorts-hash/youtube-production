@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T16:53:32Z",
+  "updated_at": "2027-01-01T16:54:29Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -291,39 +291,6 @@
       "metadata_path": "deliverables/finance-stream-desk/your-401-k-limit-is-going-up-one-age-group-gets-more/metadata.md",
       "ready_at": "2026-12-29T09:05:18Z",
       "uploader": "ChatGPT"
-    },
-    {
-      "id": "pocket-paws-cinema/7-tries-to-get-one-family-photo-try-2-though",
-      "channel": "Pocket Paws Cinema",
-      "handle": "@PocketPawsCinema",
-      "format": "Short",
-      "title": "7 Tries To Get ONE Family Photo 📸🐐 (Try 2 Though)",
-      "description": "A cat, a dog, a goat, a duckling and a hedgehog. All they had to do was sit still.\n\nWhich try would you keep?\n\nOriginal 3D animation with original music and sound effects. Narration is a computer voice.\n\n#funnyanimals #familyphoto #goat #cuteanimals #shorts",
-      "tags": [
-        "funny animals",
-        "family photo fail",
-        "goat",
-        "cat",
-        "dog",
-        "duckling",
-        "hedgehog",
-        "3d animation",
-        "pocket paws"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "photo.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/7-tries-to-get-one-family-photo-try-2-though-877c0c59.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/7-tries-to-get-one-family-photo-try-2-though-thumbnail-8faace96.jpg",
-      "duration_seconds": 37.6,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 16273790,
-      "sha256": "877c0c5990d841327ba61ba406ff417f98f0bc247791063336f27fe2e23ca81a",
-      "metadata_path": "deliverables/pocket-paws-cinema/7-tries-to-get-one-family-photo-try-2-though/metadata.md",
-      "ready_at": "2027-01-01T06:23:33Z",
-      "uploader": "Claude"
     },
     {
       "id": "orbit-repair-live/nasa-screws",
@@ -9676,6 +9643,40 @@
       "ready_at": "2027-01-01T06:22:54Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/YJ2avnjNaNU"
+    },
+    {
+      "id": "pocket-paws-cinema/7-tries-to-get-one-family-photo-try-2-though",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "7 Tries To Get ONE Family Photo 📸🐐 (Try 2 Though)",
+      "description": "A cat, a dog, a goat, a duckling and a hedgehog. All they had to do was sit still.\n\nWhich try would you keep?\n\nOriginal 3D animation with original music and sound effects. Narration is a computer voice.\n\n#funnyanimals #familyphoto #goat #cuteanimals #shorts",
+      "tags": [
+        "funny animals",
+        "family photo fail",
+        "goat",
+        "cat",
+        "dog",
+        "duckling",
+        "hedgehog",
+        "3d animation",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "photo.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/7-tries-to-get-one-family-photo-try-2-though-877c0c59.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/7-tries-to-get-one-family-photo-try-2-though-thumbnail-8faace96.jpg",
+      "duration_seconds": 37.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 16273790,
+      "sha256": "877c0c5990d841327ba61ba406ff417f98f0bc247791063336f27fe2e23ca81a",
+      "metadata_path": "deliverables/pocket-paws-cinema/7-tries-to-get-one-family-photo-try-2-though/metadata.md",
+      "ready_at": "2027-01-01T06:23:33Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/O88sj-tnnRE"
     }
   ],
   "held": [
