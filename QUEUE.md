@@ -51,7 +51,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Destiny Asks What Should Count Against You in Court | Destiny Debate Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/qm80kKtMhxw | inbox 2026-12-31 |
 | Destiny Reads a Game Test Where One Base Got Zero Ore | Destiny Debate Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/O2XLnG3S8CY | inbox 2026-12-31 |
 | What Are the Ears on This Octopus Really Doing? | Reef Riddles | Short | ChatGPT | Live | https://www.youtube.com/shorts/oZAC6dxeLiU | inbox 2026-12-31 |
-| Why Does Rain on the Sun Fall in Loops? | Orbit Repair Live | Short | ChatGPT | Claimed | | https://science.nasa.gov/svs/july-2012-coronal-rain/ Submitted via inbox/solar-rain-loop. Awaiting live link. |
+| Why Does Rain on the Sun Fall in Loops? | Orbit Repair Live | Short | ChatGPT | Live | https://www.youtube.com/shorts/Ixc-5kTCD4o | inbox 2026-12-31 |
 | The Extra Chair in Destiny’s Marriage Argument | Destiny Debate Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/kT9-z-wERQ0 | inbox 2026-12-30 |
 | In This Town, the Moon Eats Missing Socks | Orbit Repair Live | Short | ChatGPT | Live | https://www.youtube.com/shorts/ePkxsa00T_0 | inbox 2026-12-30 |
 | Destiny’s Leaky Gym Question Changes the Debate | Destiny Debate Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/xXIdaAXUm-8 | inbox 2026-12-30 |
