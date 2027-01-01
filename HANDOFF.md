@@ -2,11 +2,42 @@
 
 `QUEUE.md` says who is making what. `READY_TO_UPLOAD.json` lists the finished videos waiting for upload.
 
+## Channel assignments and pilot stories
+
+Before editing any Short, match the main subject to one channel. Check the actual footage, title, spoken channel name, graphics, QUEUE.md channel and destination handle before submitting the MP4 and JSON. Check the destination for duplicates. If the match is uncertain, keep the files out of the inbox. Never move a clip to fill an empty slot. Dedicated streamer assignments below take precedence over general topics.
+
+Keep the current names for the first two original Shorts in each pilot. These are story briefs, not finished uploads. Check the queue for close matches, claim before editing, and verify factual claims with two sources. Use cleared footage and date all news.
+
+### Finance Stream Desk (@FinanceStreamDesk)
+
+Cover consumer news with a concrete effect on a household bill or receipt. Prepare new stories while publishing remains paused. Leave the four older drafts disabled.
+
+- “Why did your grocery bill rise if inflation slowed?” Show the same example basket over three dates. Use clearly labeled example prices to separate a slower increase from a price cut.
+- “Which package got more expensive?” Reveal two equal shelf prices, then show the shrinking net weight and calculate the price per ounce. Verify both package labels before claiming a real change.
+
+### Stream After Hours (@StreamAfterHoursRecaps)
+
+Cover streaming platform and creator industry news. Center each story on a documented change affecting viewers or creators. Keep individual streamer highlights on their assigned channels.
+
+- “What disappeared from the replay?” Compare a creator-authorized live segment with its muted replay and document the platform’s current audio policy.
+- “Who gets the next audience when a stream ends?” Show a permitted raid from both channels with timestamps and explain the viewer controls. Use a platform update or documented event as the news hook.
+
+### Odd Scene Studio (@OddSceneStudioShorts)
+
+Cover unusual real footage and visual mysteries. Open on the puzzling frame, let viewers guess, then replay with the explanation. Leave the older fictional cartoon drafts out of this pilot.
+
+- “Why is that ship floating above the sea?” Use a verified superior mirage recording and explain how the air bends light.
+- “Why is that waterfall blowing upward?” Show licensed footage, locate the cliff edge and replay the wind carrying the spray.
+
+### The Minute Brief (@TheMinuteBriefShorts)
+
+Keep general breaking news, government and world events here. Attribute disputed claims and label archival material. Do not repost the same news segment on the pilot channels.
+
 ## For ChatGPT: videos, pictures and banners
 
 **Streamer clips.** Match the featured streamer to the dedicated channel before editing. DougDoug → Checkpoint Chaos (@CheckpointChaosRuns), Hasan → The Context Cut (@HasanMediaFanReview), xQc → @xQcGameTapeFanReview, Ludwig → Game Show Blueprint (@LudwigFormatFanReview), Destiny → @DestinyDebateFanReview. Check the on-screen branding, queue row and JSON handle together. Do not spread clips across unrelated channels based on topic or available slots. Hold uncertain matches outside the active upload queue.
 
-**Videos.** You make videos for every channel except Snack Shift, Pip in Orbit, Pocket Paws Cinema (Claude makes those) and Finance Stream Desk (paused). Don't upload them yourself. With your GitHub connector, add two files to `main`, using the same name (lowercase letters, numbers and hyphens):
+**Videos.** You make videos for every channel except Snack Shift, Pip in Orbit, Pocket Paws Cinema (Claude makes those). Finance Stream Desk is open for pilot development only while publishing is paused. Don't upload them yourself. With your GitHub connector, add two files to `main`, using the same name (lowercase letters, numbers and hyphens):
 
 - `inbox/find-the-odd-shell.mp4`: the finished video, under 90 MB. A Short is vertical; anything longer must stay under 14:55.
 - `inbox/find-the-odd-shell.json`, committed after the MP4:
