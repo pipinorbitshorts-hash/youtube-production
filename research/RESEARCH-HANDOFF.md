@@ -35,6 +35,13 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
 - Make it: Hook: this astronaut is falling on purpose. Explain the giant training pool in plain words.
 
+### 4. The Tiny Helicopter on Another Planet
+- Status: ready for production
+- Source: [Ingenuity first flight](https://images.nasa.gov/details/JPL-20210419-TECHf-0001-First%20Video%20of%20NASA%E2%80%99s%20Ingenuity%20Mars%20Helicopter%20in%20Flight)
+- Timestamps: 0:12-0:20 lifts off; 0:20-0:35 hovers; 0:35-0:42 lands. The helicopter is very small in frame, so crop and enlarge it
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, no implied endorsement. Mute the original audio (it may contain music)
+- Make it: Find the dot. Will it get off the ground on Mars? First flight was April 2021.
+
 ## Snack Shift
 
 ### 1. First Chili Pepper Taste Test in Space
@@ -171,6 +178,13 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Permission: Original animation
 - Make it: The five earlier scripts stay there; none is produced yet.
 
+### 4. The Ground Is Coming: Mars Landing Cameras
+- Status: ready for production
+- Source: [Perseverance descent and touchdown, onboard cameras](https://images.nasa.gov/details/JPL-20210222-M2020f-0001-Perseverance%20Rover%E2%80%99s%20Descent%20and%20Touchdown%20on%20Mars)
+- Timestamps: 0:08-0:25 parachute opens; 0:28-0:35 heat shield falls away; 2:40-3:00 rover lowered on cables over dust
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, no implied endorsement. Mute the original audio (it may contain music)
+- Make it: Open on the parachute. Viewer guesses how the rover gets down the last few meters. Reveal the cables.
+
 ## Vertical Replay
 
 ### 1. Will All the Parachutes Open?
@@ -201,6 +215,13 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, no implied endorsement
 - Make it: Guess what is about to happen to the launch pad before 0:10. Reveal: water protects the pad from heat and sound.
 
+### 5. Asteroid Touch: Did It Sink or Bounce?
+- Status: ready for production
+- Source: [OSIRIS-REx touches asteroid Bennu](https://images.nasa.gov/details/GSFC_20201021_M13745_TAG)
+- Timestamps: 0:23-0:33 real camera: the arm hits and rocks explode outward; 0:36-0:48 control room cheers. 0:00-0:22 includes artist concepts, so do not present those as real
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, no implied endorsement. Mute the original audio (it may contain music)
+- Make it: Freeze at 0:23 and ask what happens to the ground. Replay the burst slowly.
+
 ## Checkpoint Chaos
 
 ### 1. Level 1: Land the Capsule
@@ -230,6 +251,13 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Timestamps: same shots as the Bend Review idea; use on one channel only
 - Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, no implied endorsement
 - Make it: Game overlay: release, impact, check the passengers.
+
+### 5. Final Level: Park a Space Capsule Inside a Ship
+- Status: ready for production
+- Source: [Artemis I splashdown recovery](https://images.nasa.gov/details/KSC-20221211-VP-MWC01-001-ARTEMIS-SPLASHDOWN-RECOVERY-3312491)
+- Timestamps: 0:13-0:25 boats reach the capsule; 0:30-0:45 towed toward the ship; 0:56-1:10 pulled into the flooded deck; 1:13-1:22 settles on its stand
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, no implied endorsement. Mute the original audio (it may contain music)
+- Make it: Game checkpoints: hook, tow, dock, park. Uncrewed test flight, so say nobody was inside.
 
 ## Bend Review
 
@@ -477,6 +505,13 @@ Ludwig ideas moved to Game Show Blueprint (@LudwigFormatFanReview). This channel
 - Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, no implied endorsement
 - Make it: What happens if the string is let go? Check the exact release in the slow motion before claiming it.
 
+### 5. The Sun Throws a Flare
+- Status: ready for production
+- Source: [SDO firework flare](https://images.nasa.gov/details/GSFC_20140709_SDO_m11605_Firework_Flare)
+- Timestamps: 0:12-0:18 flash in three colors; 0:20-0:35 loops erupting
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, no implied endorsement. Mute the original audio (it may contain music). Say the colors are added to show different light
+- Make it: Ask which color shows the real Sun. Reveal: these are filtered views.
+
 ## Odd Scene Studio
 
 ### 1. Office Party, No Floor
@@ -522,3 +557,10 @@ Ludwig ideas moved to Game Show Blueprint (@LudwigFormatFanReview). This channel
 - Timestamps: n/a
 - Permission: Original graphics
 - Make it: Only with a new, dated, sourced number.
+
+### 4. Artemis II Leaves the Pad
+- Status: ready for production
+- Source: [Artemis II launch, slow motion](https://images.nasa.gov/details/KSC-04012026-C4829)
+- Timestamps: 0:18-0:25 first steam; 0:35-1:05 liftoff; 1:20-2:30 cloud swallows the pad; 5:10-5:50 rocket arcing
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, no implied endorsement. Mute the original audio (it may contain music)
+- Make it: Dated story: April 1, 2026. Confirm the date on the NASA page before saying it.
