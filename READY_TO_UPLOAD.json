@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T20:47:57Z",
+  "updated_at": "2027-01-01T20:48:02Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -493,35 +493,6 @@
       "sha256": "2364211fad04decfb0dae8eaa6540aa020d1761f137e1b323ba0b84ceb37702b",
       "metadata_path": "deliverables/the-minute-brief/clip-tag/metadata.md",
       "ready_at": "2027-01-01T08:35:33Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "reef-riddles/clip-octo",
-      "channel": "Reef Riddles",
-      "handle": "@ReefRiddlesShorts",
-      "format": "Short",
-      "title": "Where Did This Octopus Go? 🐙 #Shorts",
-      "description": "A Pinnoctopus buries itself on Penguin Bank, Hawaii, filmed by a remotely operated vehicle. Footage: NOAA Ocean Exploration, Beyond the Blue expedition, 2025. Not endorsed by NOAA. Narration is a computer voice.",
-      "tags": [
-        "octopus",
-        "deepsea",
-        "ocean",
-        "camouflage",
-        "noaa"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "octo.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/clip-octo-707c940f.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/clip-octo-thumbnail-9a9fb8ad.jpg",
-      "duration_seconds": 31.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 23218268,
-      "sha256": "707c940f54f5f8a1b398fa087ae51808c3a31fc685fcf937a306a438f2687943",
-      "metadata_path": "deliverables/reef-riddles/clip-octo/metadata.md",
-      "ready_at": "2027-01-01T09:15:02Z",
       "uploader": "Claude"
     },
     {
@@ -9697,6 +9668,36 @@
       "ready_at": "2027-01-01T09:15:20Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/dpilfLfeUw8"
+    },
+    {
+      "id": "reef-riddles/clip-octo",
+      "channel": "Reef Riddles",
+      "handle": "@ReefRiddlesShorts",
+      "format": "Short",
+      "title": "Where Did This Octopus Go? 🐙 #Shorts",
+      "description": "A Pinnoctopus buries itself on Penguin Bank, Hawaii, filmed by a remotely operated vehicle. Footage: NOAA Ocean Exploration, Beyond the Blue expedition, 2025. Not endorsed by NOAA. Narration is a computer voice.",
+      "tags": [
+        "octopus",
+        "deepsea",
+        "ocean",
+        "camouflage",
+        "noaa"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "octo.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/clip-octo-707c940f.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/clip-octo-thumbnail-9a9fb8ad.jpg",
+      "duration_seconds": 31.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 23218268,
+      "sha256": "707c940f54f5f8a1b398fa087ae51808c3a31fc685fcf937a306a438f2687943",
+      "metadata_path": "deliverables/reef-riddles/clip-octo/metadata.md",
+      "ready_at": "2027-01-01T09:15:02Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/6mFusdY9eDU"
     }
   ],
   "held": [
