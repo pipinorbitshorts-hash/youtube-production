@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T12:18:09Z",
+  "updated_at": "2027-01-01T12:18:22Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -1483,6 +1483,35 @@
       "sha256": "2a68fe16d0fea941b78553abaac003539558c8282120db2361f9d1d8103108a0",
       "metadata_path": "deliverables/snack-shift/clip-pepper/metadata.md",
       "ready_at": "2027-01-01T12:18:09Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "reaction-room-shorts/clip-pouch",
+      "channel": "Reaction Room Shorts",
+      "handle": "@ReactionRoomShortsTV",
+      "format": "Short",
+      "title": "Guess What Is In This Space Pouch 👀 #Shorts",
+      "description": "A food pouch at the space station's rehydration station. Footage: NASA, What Do Astronauts Eat In Space. Not endorsed by NASA. Narration is a computer voice.",
+      "tags": [
+        "guess",
+        "space",
+        "astronaut",
+        "food",
+        "riddle"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "pouch.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/clip-pouch-a78df86b.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/clip-pouch-thumbnail-16ea9fc4.jpg",
+      "duration_seconds": 30.8,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 16120373,
+      "sha256": "a78df86b69368214b93a0cadfb59be2c912d58f3008eb398d42c00127c108d9d",
+      "metadata_path": "deliverables/reaction-room-shorts/clip-pouch/metadata.md",
+      "ready_at": "2027-01-01T12:18:21Z",
       "uploader": "Claude"
     }
   ],
