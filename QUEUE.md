@@ -579,6 +579,12 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | How Many Squares Are in This Waffle? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/waffle-fourteen. Awaiting live link. |
 | In This Town, the Train Never Leaves | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/town-forest-roll. Awaiting live link. |
 | I Sealed Your Answer Before You Picked | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/envelope-four. Awaiting live link. |
+| How a Sneeze Survived on Paper | Worth a Watch | Short | ChatGPT | Claimed | | Original Jan1B ott-paper |
+| Watch the Edges of This Dancing Dress | Worth a Watch | Short | ChatGPT | Claimed | | Original Jan1B silk-edges |
+| What Twitch Shows After You Go Offline | Stream After Hours | Short | ChatGPT | Claimed | | Original Jan1B offline-recaps |
+| Why a 25-Person Raid Can Break a 50-Viewer Limit | Stream After Hours | Short | ChatGPT | Claimed | | Original Jan1B raid-cutoff |
+| Why Destiny Wouldn’t Tell Everyone to Stream | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Original Jan1B one-slot |
+| Destiny’s Two Tests Before a Debate | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Original Jan1B debate-tests |
 
 ### Statuses
 
