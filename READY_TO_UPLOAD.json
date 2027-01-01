@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T18:56:02Z",
+  "updated_at": "2027-01-01T18:56:07Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -319,35 +319,6 @@
       "sha256": "e23d9795eb819663ebf8b9bf86024084e869109c3d97845fbb28fa90cd438979",
       "metadata_path": "deliverables/orbit-repair-live/nasa-mirror/metadata.md",
       "ready_at": "2027-01-01T07:08:11Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "odd-scene-studio/nasa-fire",
-      "channel": "Odd Scene Studio",
-      "handle": "@OddSceneStudioShorts",
-      "format": "Short",
-      "title": "The Sun Threw Something Toward Mars ☀️ #Shorts",
-      "description": "A solar flare and eruption on July 8, 2014, seen by NASA's Solar Dynamics Observatory. The material became a coronal mass ejection headed toward Mars. Colors are false color ultraviolet.\n\nFootage: NASA SDO and Goddard. Narration is a computer voice. This video is not made or endorsed by NASA.",
-      "tags": [
-        "nasa",
-        "sun",
-        "solarflare",
-        "mars",
-        "space"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "fire.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/nasa-fire-3579b784.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/nasa-fire-thumbnail-e9036fd7.jpg",
-      "duration_seconds": 31.1,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 19051268,
-      "sha256": "3579b784102374508c8ab58f74bb805200a5ea6cab648eb469ce7e1ab77e80ea",
-      "metadata_path": "deliverables/odd-scene-studio/nasa-fire/metadata.md",
-      "ready_at": "2027-01-01T07:08:22Z",
       "uploader": "Claude"
     },
     {
@@ -9689,6 +9660,36 @@
       "ready_at": "2027-01-01T07:07:57Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/UzgpC-JnNoA"
+    },
+    {
+      "id": "odd-scene-studio/nasa-fire",
+      "channel": "Odd Scene Studio",
+      "handle": "@OddSceneStudioShorts",
+      "format": "Short",
+      "title": "The Sun Threw Something Toward Mars ☀️ #Shorts",
+      "description": "A solar flare and eruption on July 8, 2014, seen by NASA's Solar Dynamics Observatory. The material became a coronal mass ejection headed toward Mars. Colors are false color ultraviolet.\n\nFootage: NASA SDO and Goddard. Narration is a computer voice. This video is not made or endorsed by NASA.",
+      "tags": [
+        "nasa",
+        "sun",
+        "solarflare",
+        "mars",
+        "space"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "fire.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/nasa-fire-3579b784.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/nasa-fire-thumbnail-e9036fd7.jpg",
+      "duration_seconds": 31.1,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 19051268,
+      "sha256": "3579b784102374508c8ab58f74bb805200a5ea6cab648eb469ce7e1ab77e80ea",
+      "metadata_path": "deliverables/odd-scene-studio/nasa-fire/metadata.md",
+      "ready_at": "2027-01-01T07:08:22Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/oBW4nU03qW0"
     }
   ],
   "held": [
