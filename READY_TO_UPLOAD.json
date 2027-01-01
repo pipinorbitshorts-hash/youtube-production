@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T07:08:44Z",
+  "updated_at": "2027-01-01T07:11:44Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -644,6 +644,34 @@
       "sha256": "ac9c9a8bec45956f9301adb3821e69cccf530554a462150381a533a19789c948",
       "metadata_path": "deliverables/kitchen-physics/nasa-yoyo/metadata.md",
       "ready_at": "2027-01-01T07:08:44Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "reaction-room-shorts/illusion-feet",
+      "channel": "Reaction Room Shorts",
+      "handle": "@ReactionRoomShortsTV",
+      "format": "Short",
+      "title": "Which Block Is Winning? Look Closely 👀 #Shorts",
+      "description": "The stepping feet illusion: a yellow block and a dark blue block move at exactly the same speed, but over stripes they seem to take turns. Animation made for this channel. Narration is a computer voice.",
+      "tags": [
+        "illusion",
+        "opticalillusion",
+        "puzzle",
+        "brain"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "feet.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/illusion-feet-e20283a9.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/illusion-feet-thumbnail-241309a1.jpg",
+      "duration_seconds": 30.8,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 1601056,
+      "sha256": "e20283a9ff66036541ab16bf3104b5d3270d366270a9649cfd51a8bc7330f525",
+      "metadata_path": "deliverables/reaction-room-shorts/illusion-feet/metadata.md",
+      "ready_at": "2027-01-01T07:11:44Z",
       "uploader": "Claude"
     }
   ],
