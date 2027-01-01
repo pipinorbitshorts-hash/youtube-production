@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T08:22:52Z",
+  "updated_at": "2027-01-01T08:23:05Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -943,6 +943,35 @@
       "sha256": "b9c3b6f2d3c4d6f880f9860dca77e2e9137db398b68aa5c4a2bed728ad66cb94",
       "metadata_path": "deliverables/game-show-blueprint/clip-secret/metadata.md",
       "ready_at": "2027-01-01T08:22:52Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "game-show-blueprint/clip-tune",
+      "channel": "Game Show Blueprint",
+      "handle": "@LudwigFormatFanReview",
+      "format": "Short",
+      "title": "Would You Risk The $100 Question? 🎵 #Shorts",
+      "description": "A music round from You Bet Your Life with Groucho Marx, a 1950s quiz show. Original dialogue with narration; the songs themselves are left out. Footage from a copy marked public domain on the Internet Archive. Narration is a computer voice.",
+      "tags": [
+        "gameshow",
+        "groucho",
+        "classictv",
+        "music",
+        "quiz"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "tune.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/clip-tune-ef11a129.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/clip-tune-thumbnail-72f62e05.jpg",
+      "duration_seconds": 35.7,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 13872499,
+      "sha256": "ef11a129e8be450d94e25be2ebe7e61aa01a90f97c4ed8b4dc8d9db0fb427487",
+      "metadata_path": "deliverables/game-show-blueprint/clip-tune/metadata.md",
+      "ready_at": "2027-01-01T08:23:05Z",
       "uploader": "Claude"
     }
   ],
