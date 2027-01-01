@@ -538,7 +538,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | How Both Teams Can Win More and Still Lose Overall | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/X7CT7ZvsOPU | inbox 2027-01-01 |
 | Did the Ball Teleport Between Frames? | Clip Court | Short | ChatGPT | Live | https://www.youtube.com/shorts/g_bCyWvz6Dc | inbox 2027-01-01 |
 | Which Cup Moved During the Cut? | Clip Court | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-which-cup-moved-during-the-cut. Awaiting live link. |
-| How One Cut Turns a Button Into a Suspect | Worth a Watch | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-how-one-cut-turns-a-button-into-a-su. Awaiting live link. |
+| How One Cut Turns a Button Into a Suspect | Worth a Watch | Short | ChatGPT | Live | https://www.youtube.com/shorts/HqHxec06NnY | inbox 2027-01-01 |
 | The Empty Chair That Changes the Ending | Worth a Watch | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-the-empty-chair-that-changes-the-end. Awaiting live link. |
 | Which Hermit Crab Gets the Last Shell? | Reef Riddles | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-which-hermit-crab-gets-the-last-shel. Awaiting live link. |
 | Find the Seahorse Facing the Wrong Way | Reef Riddles | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-find-the-seahorse-facing-the-wrong-w. Awaiting live link. |
