@@ -588,6 +588,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Where Did This Octopus Go? 🐙 #Shorts | Reef Riddles | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/clip-octo-e4b6b072.mp4), [details](deliverables/reef-riddles/clip-octo/metadata.md). Claude uploads this one. NOAA footage, narrated. Checked by frames and speech-to-text. |
 | The Cartoon Cat Before Felix Was Famous 🐈‍⬛ #Shorts | Worth a Watch | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/clip-felix-cd1943c0.mp4), [details](deliverables/worth-a-watch/clip-felix/metadata.md). Claude uploads this one. Public domain cartoon, narrated. Checked by frames and speech-to-text. |
 | A Man, A Rug And A Spinning Table (1916) #Shorts | Worth a Watch | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/clip-rugs-7c9d21cb.mp4), [details](deliverables/worth-a-watch/clip-rugs/metadata.md). Claude uploads this one. Public domain film, narrated. Checked by frames and speech-to-text. |
+| Space Olympics: Which Event Makes No Sense? 🏋️ | Pip in Orbit | Short | Claude | Claimed | | Real NASA footage, narrated |
 
 ### Statuses
 
