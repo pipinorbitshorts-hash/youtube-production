@@ -3,9 +3,9 @@
 
 - Channel: Snack Shift (`@SnackShiftShorts`)
 - Format: Short, 1080x1920
-- Duration: 21.1 seconds
+- Duration: 27.4 seconds
 - File name: chile.mp4
-- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-first-chili-pepper-taste-test-in-space-8d2d683b.mp4
+- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-first-chili-pepper-taste-test-in-space-50ada520.mp4
 - Thumbnail: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-first-chili-pepper-taste-test-in-space-thumbnail-283b9f1e.jpg
 
 ## Description

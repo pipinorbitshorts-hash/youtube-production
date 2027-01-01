@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T07:37:11Z",
+  "updated_at": "2027-01-01T07:37:22Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -736,16 +736,16 @@
       "audience": "general",
       "upload_allowed": true,
       "file_name": "chile.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-first-chili-pepper-taste-test-in-space-8d2d683b.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-first-chili-pepper-taste-test-in-space-50ada520.mp4",
       "drive_path": null,
       "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-first-chili-pepper-taste-test-in-space-thumbnail-283b9f1e.jpg",
-      "duration_seconds": 21.1,
+      "duration_seconds": 27.4,
       "width": 1080,
       "height": 1920,
-      "size_bytes": 9496284,
-      "sha256": "8d2d683b4ef12458664946c7079e715a443bef635e0d02ef3d57f7d560d757f0",
+      "size_bytes": 12060310,
+      "sha256": "50ada52050757c0128ed144e01e8285d0ee5b968cb68f00befc948ed29e0a8bc",
       "metadata_path": "deliverables/snack-shift/the-first-chili-pepper-taste-test-in-space/metadata.md",
-      "ready_at": "2027-01-01T07:28:49Z",
+      "ready_at": "2027-01-01T07:37:22Z",
       "uploader": "Claude"
     },
     {
