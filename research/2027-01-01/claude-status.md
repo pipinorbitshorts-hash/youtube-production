@@ -51,3 +51,8 @@ Name the channel exactly: the uploader refuses inbox videos about xQc, Hasan, De
 | Snack Shift | Seed To Pepper In Space: How Many Days? 🌶️ #Shorts |
 | Reaction Room Shorts | Guess What Is In This Space Pouch 👀 #Shorts |
 | Reaction Room Shorts | Is That A Face In The Rocks? 🐙 #Shorts |
+| Checkpoint Chaos | Final Level: Park A Space Capsule Inside A Ship 🚢 #Shorts |
+| The Minute Brief | The Day Four People Left For The Moon 🚀 #Shorts |
+| Orbit Repair Live | If This Lid Gets Stuck, No Parachutes 🪂 #Shorts |
+| Reef Riddles | Count The Suckers On This Octopus Arm 🐙 #Shorts |
+| Worth a Watch | Buster Keaton Built A Smart House In 1922 🏠⚡ #Shorts |
