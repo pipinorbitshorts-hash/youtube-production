@@ -115,7 +115,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | One Skewer Never Moves | Vertical Replay | Short | ChatGPT | Claimed | | Which stripe stays under the fork? [Reference](https://youtube.com/shorts/szjMljK0eqk) |
 | The Bike Hidden by the Number Board | Bend Review | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-the-bike-hidden-by-the-number-board. Awaiting live link. |
 | Who Crossed the Painted Line First? | Bend Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/CnOPqrkQgmE | inbox 2026-12-30 |
-| One Car Looks Faster From Both Cameras | Bend Review | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-one-car-looks-faster-from-both-camer. Awaiting live link. |
+| One Car Looks Faster From Both Cameras | Bend Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/W4sjkQ0Dbxk | inbox 2027-01-01 |
 | The Fence That Makes a Car Look Slow | Bend Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/k63ZKDG3fk8 | inbox 2026-12-30 |
 | What Fell Off Before the Turn? | Bend Review | Short | ChatGPT | Claimed | | Can you find the first loose piece? [Reference](https://youtube.com/shorts/xvPr_H5hvtA) |
 | Which Tire Touched the Curb? | Bend Review | Short | ChatGPT | Claimed | | Check the stripe behind the wheel. [Reference](https://youtube.com/shorts/Iwhi3NdIXCg) |
