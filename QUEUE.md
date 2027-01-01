@@ -590,6 +590,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | A Man, A Rug And A Spinning Table (1916) #Shorts | Worth a Watch | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/clip-rugs-7c9d21cb.mp4), [details](deliverables/worth-a-watch/clip-rugs/metadata.md). Claude uploads this one. Public domain film, narrated. Checked by frames and speech-to-text. |
 | Space Olympics: Which Event Makes No Sense? 🏋️ | Pip in Orbit | Short | Claude | Claimed | | Real NASA footage, narrated |
 | Why Astronauts Skip Bread 🌮 | Snack Shift | Short | Claude | Claimed | | Real NASA footage, narrated |
+| These Rescued Sea Turtles Are Going Home 🐢 | Pocket Paws Cinema | Short | Claude | Claimed | | Real NASA footage, narrated |
 
 ### Statuses
 
