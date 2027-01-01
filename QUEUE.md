@@ -585,6 +585,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Why a 25-Person Raid Can Break a 50-Viewer Limit | Stream After Hours | Short | ChatGPT | Claimed | | Submitted via inbox/raid-cutoff. Awaiting live link. |
 | Why Destiny Wouldn’t Tell Everyone to Stream | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Submitted via inbox/one-slot. Awaiting live link. |
 | Destiny’s Two Tests Before a Debate | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Submitted via inbox/debate-tests. Awaiting live link. |
+| Where Did The Octopus Go (NOAA footage) | Reef Riddles | Short | Claude | Claimed | | Claude uploads this one. NOAA footage, narrated. |
 
 ### Statuses
 
