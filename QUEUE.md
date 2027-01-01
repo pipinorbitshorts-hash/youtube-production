@@ -622,6 +622,8 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | xQc Finds Out Why Amazon Keeps Emailing Him | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | User-requested corrected edit of GUpeatWWvb4. Continuous screen and facecam. Submitted via inbox/xqc-ohio-screen. Awaiting live URL. |
 | Popcorn Cannot Play Red Light, Green Light 🍿🚦 #Shorts | Snack Shift | Short | Claude | Live | https://www.youtube.com/shorts/9ORQXOCF4b0 | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/popcorn-red-light-green-light-9749f761.mp4), [details](deliverables/snack-shift/popcorn-red-light-green-light/metadata.md). Claude uploads this one. Original snack cartoon. Checked by stills and speech-to-text. |
 | Three Snacks, One Very High Shelf 🍪⭐ #Shorts | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/top-shelf-snack-tower-7bb2bd06.mp4), [details](deliverables/snack-shift/top-shelf-snack-tower/metadata.md). Claude uploads this one. Original snack cartoon. Checked by stills and speech-to-text. |
+| One Extra Coin Makes This Jump Impossible | Checkpoint Chaos | Short | ChatGPT | Claimed | | Original platform puzzle. |
+| The Only Teammate Is Your Last Run | Checkpoint Chaos | Short | ChatGPT | Claimed | | Original platform puzzle. |
 
 ### Statuses
 
