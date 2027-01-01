@@ -549,6 +549,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | A Green Dot Will Appear. It Isn't There 🟢 #Shorts | Reaction Room Shorts | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/illusion-lilac-76f9762c.mp4), [details](deliverables/reaction-room-shorts/illusion-lilac/metadata.md). Claude uploads this one. Animated illusion, narrated. Checked by frames and speech-to-text. |
 | Crew Dragon Parachute Drop Test Countdown | Vertical Replay | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
 | Student Lunar Mining Robots Lineup | Vertical Replay | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
+| Underwater Moonwalk Fall Recovery Levels | Checkpoint Chaos | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
 
 ### Statuses
 
