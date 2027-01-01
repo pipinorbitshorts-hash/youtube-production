@@ -54,7 +54,7 @@ Keep general breaking news, government and world events here. Attribute disputed
 }
 ```
 
-`channel` is the handle from the Channels table in `QUEUE.md`. `format` is `Short` or `Long`. The title is at most 100 characters, and the title and description can't contain `<` or `>`.
+`channel` is the handle from the Channels table in `QUEUE.md`. Use the channel the video is about, and never another one to get around the limit of 2 a day; extra videos just wait. Ludwig videos go to `@LudwigFormatFanReview`, listed as "Game Show Blueprint" (the same channel). xQc, Hasan and Destiny videos go to their own fan review channels. `format` is `Short` or `Long`. The title is at most 100 characters, and the title and description can't contain `<` or `>`.
 
 GitHub posts it at that channel's next turn (every two hours, 7 AM to 9 PM in Denver), at most 2 of yours per channel per day. It then records the link in `QUEUE.md` and deletes both files, so don't add them again. It skips a title that is already on the channel or in the queue. Check `QUEUE.md` before you make something, so you don't repeat an idea. Everything you add is public at once, even before it posts.
 
