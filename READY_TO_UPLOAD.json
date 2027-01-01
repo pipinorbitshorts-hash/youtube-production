@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T08:23:17Z",
+  "updated_at": "2027-01-01T08:23:32Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -1001,6 +1001,35 @@
       "sha256": "12a45ca082ca106a91d4bdad53a5c2556cd1ceed9d3520aad737059cef651459",
       "metadata_path": "deliverables/argument-clinic/clip-english/metadata.md",
       "ready_at": "2027-01-01T08:23:17Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "argument-clinic/clip-things",
+      "channel": "Argument Clinic",
+      "handle": "@ArgumentClinicDebates",
+      "format": "Short",
+      "title": "\"There Are No Other Things\" 😂 #Shorts",
+      "description": "Groucho Marx rejects an excuse on You Bet Your Life, a 1950s show, and we look at why it is funny but not a real argument. Footage from a copy marked public domain on the Internet Archive. Narration is a computer voice.",
+      "tags": [
+        "groucho",
+        "argument",
+        "excuses",
+        "classictv",
+        "comedy"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "things.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/clip-things-8498e1d1.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/clip-things-thumbnail-eb45d50f.jpg",
+      "duration_seconds": 35.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14149577,
+      "sha256": "8498e1d1375ef0287376628018005abed7bdabaea04b66bf7841fa70a7c872ff",
+      "metadata_path": "deliverables/argument-clinic/clip-things/metadata.md",
+      "ready_at": "2027-01-01T08:23:31Z",
       "uploader": "Claude"
     }
   ],
