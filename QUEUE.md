@@ -78,7 +78,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Square That Cannot Fit Sideways | Checkpoint Chaos | Short | ChatGPT | Claimed | | Which corner needs to cross first? [Reference](https://youtube.com/shorts/DvfDyvvGf9g) |
 | Build a Bridge With Your Last Step | Checkpoint Chaos | Short | ChatGPT | Live | https://www.youtube.com/shorts/iGn3zUHBmTw | inbox 2026-12-30 |
 | The Wall Has One Moving Hole | Checkpoint Chaos | Short | ChatGPT | Live | https://www.youtube.com/shorts/ZNG4i_MSJyQ | inbox 2026-12-30 |
-| The Gate Only Opens on Your Echo | Checkpoint Chaos | Short | ChatGPT | Claimed | | Can your last lap unlock this one? [Reference](https://youtube.com/shorts/0AgE1vH-U2c) |
+| The Gate Only Opens on Your Echo | Checkpoint Chaos | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-the-gate-only-opens-on-your-echo. Awaiting live link. |
 | Finish With Exactly One Coin | Checkpoint Chaos | Short | ChatGPT | Claimed | | The finish line rejects two coins. [Reference](https://youtube.com/shorts/HADMUKHxqfU) |
 | The Barrier Copies Your Jump | Checkpoint Chaos | Short | ChatGPT | Claimed | | What happens if you crouch instead? [Reference](https://youtube.com/shorts/TgW2qI2WSTA) |
 | Two Cars Share One Steering Wheel | Checkpoint Chaos | Short | ChatGPT | Claimed | | Can one turn save both cars? [Reference](https://youtube.com/shorts/Vl7eVTZzGjA) |
@@ -529,9 +529,9 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | How Both Teams Can Win More and Still Lose Overall | Argument Clinic | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-how-both-teams-can-win-more-and-stil. Awaiting live link. |
 | Did the Ball Teleport Between Frames? | Clip Court | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-did-the-ball-teleport-between-frames. Awaiting live link. |
 | Which Cup Moved During the Cut? | Clip Court | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-which-cup-moved-during-the-cut. Awaiting live link. |
-| How One Cut Turns a Button Into a Suspect | Worth a Watch | Short | ChatGPT | Claimed | | Channel-specific original. |
-| The Empty Chair That Changes the Ending | Worth a Watch | Short | ChatGPT | Claimed | | Channel-specific original. |
-| Which Hermit Crab Gets the Last Shell? | Reef Riddles | Short | ChatGPT | Claimed | | Channel-specific original. |
+| How One Cut Turns a Button Into a Suspect | Worth a Watch | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-how-one-cut-turns-a-button-into-a-su. Awaiting live link. |
+| The Empty Chair That Changes the Ending | Worth a Watch | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-the-empty-chair-that-changes-the-end. Awaiting live link. |
+| Which Hermit Crab Gets the Last Shell? | Reef Riddles | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-which-hermit-crab-gets-the-last-shel. Awaiting live link. |
 | Find the Seahorse Facing the Wrong Way | Reef Riddles | Short | ChatGPT | Claimed | | Channel-specific original. |
 | How Can Astronauts See 16 Sunrises in a Day? | Orbit Repair Live | Short | ChatGPT | Claimed | | Channel-specific original. |
 | The Satellite That Fixes Its Aim Without Fuel | Orbit Repair Live | Short | ChatGPT | Claimed | | Channel-specific original. |
