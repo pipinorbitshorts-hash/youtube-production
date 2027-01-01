@@ -566,6 +566,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Groucho Asks: Do You Even Speak English? 😅 #Shorts | Argument Clinic | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/clip-english-12a45ca0.mp4), [details](deliverables/argument-clinic/clip-english/metadata.md). Claude uploads this one. Archive film, narrated. Checked by frames and speech-to-text. |
 | "There Are No Other Things" 😂 #Shorts | Argument Clinic | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/clip-things-8498e1d1.mp4), [details](deliverables/argument-clinic/clip-things/metadata.md). Claude uploads this one. Archive film, narrated. Checked by frames and speech-to-text. |
 | No Engine. Pick Your Lane Before The Drop 🏁 #Shorts | Bend Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/clip-race-72dd2386.mp4), [details](deliverables/bend-review/clip-race/metadata.md). Claude uploads this one. Archive film, narrated. Checked by frames and speech-to-text. |
+| 1936 Derby Homemade Cars Build And Weigh-In (archive film) | Bend Review | Short | Claude | Claimed | | Claude uploads this one. Archive film, narrated. |
 
 ### Statuses
 
