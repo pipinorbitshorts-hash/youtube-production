@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T07:11:52Z",
+  "updated_at": "2027-01-01T07:28:36Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -700,6 +700,29 @@
       "sha256": "76f9762cc76fe075eeff487c810ad8cdb1ac58ef57268702753233facef1411d",
       "metadata_path": "deliverables/reaction-room-shorts/illusion-lilac/metadata.md",
       "ready_at": "2027-01-01T07:11:52Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "pip-in-orbit/who-is-trapped-upside-down-in-this-water",
+      "channel": "Pip in Orbit",
+      "handle": "@pipinorbiit",
+      "format": "Short",
+      "title": "Who Is Trapped Upside Down In This Water? 💧",
+      "description": "Real water floating in a spacecraft. The curves of the ball bend and bounce light, so a picture inside it can show up upside down.\n\nFootage: NASA (\"Fun with Water Bubbles\", April 4, 2026): https://images.nasa.gov/details/art002m1200950026_SHARED_Returned_0025_Z9_019_Wiseman\nNASA does not endorse this channel. Narration is a synthetic voice.\n\n#Shorts",
+      "tags": [],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "water.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/who-is-trapped-upside-down-in-this-water-faaf46cc.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/who-is-trapped-upside-down-in-this-water-thumbnail-825e556a.jpg",
+      "duration_seconds": 25.2,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 11536270,
+      "sha256": "faaf46cc324908161d1fb9cdaa2f7ac6dc4f8a3dcf3567f6aaf3984dfc32f519",
+      "metadata_path": "deliverables/pip-in-orbit/who-is-trapped-upside-down-in-this-water/metadata.md",
+      "ready_at": "2027-01-01T07:28:36Z",
       "uploader": "Claude"
     }
   ],
