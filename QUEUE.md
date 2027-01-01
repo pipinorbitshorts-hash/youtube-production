@@ -104,9 +104,9 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Which Crate Lost a Row? | Vertical Replay | Short | ChatGPT | Claimed | | Watch the handles when they rotate. [Reference](https://youtube.com/shorts/2lJ-piZBcQc) |
 | Can Both Arrows Point North? | Vertical Replay | Short | ChatGPT | Claimed | | What if only the paper turns? [Reference](https://youtube.com/shorts/o14OT8UeTqg) |
 | One Skewer Never Moves | Vertical Replay | Short | ChatGPT | Claimed | | Which stripe stays under the fork? [Reference](https://youtube.com/shorts/szjMljK0eqk) |
-| The Bike Hidden by the Number Board | Bend Review | Short | ChatGPT | Claimed | | When does the front wheel reappear? [Reference](https://youtube.com/shorts/8P_hbLEH5Z8) |
+| The Bike Hidden by the Number Board | Bend Review | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-the-bike-hidden-by-the-number-board. Awaiting live link. |
 | Who Crossed the Painted Line First? | Bend Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/CnOPqrkQgmE | inbox 2026-12-30 |
-| One Car Looks Faster From Both Cameras | Bend Review | Short | ChatGPT | Claimed | | Which camera is moving? [Reference](https://youtube.com/shorts/c0Nm6U3O4EQ) |
+| One Car Looks Faster From Both Cameras | Bend Review | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-one-car-looks-faster-from-both-camer. Awaiting live link. |
 | The Fence That Makes a Car Look Slow | Bend Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/k63ZKDG3fk8 | inbox 2026-12-30 |
 | What Fell Off Before the Turn? | Bend Review | Short | ChatGPT | Claimed | | Can you find the first loose piece? [Reference](https://youtube.com/shorts/xvPr_H5hvtA) |
 | Which Tire Touched the Curb? | Bend Review | Short | ChatGPT | Claimed | | Check the stripe behind the wheel. [Reference](https://youtube.com/shorts/Iwhi3NdIXCg) |
@@ -532,12 +532,12 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | How One Cut Turns a Button Into a Suspect | Worth a Watch | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-how-one-cut-turns-a-button-into-a-su. Awaiting live link. |
 | The Empty Chair That Changes the Ending | Worth a Watch | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-the-empty-chair-that-changes-the-end. Awaiting live link. |
 | Which Hermit Crab Gets the Last Shell? | Reef Riddles | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-which-hermit-crab-gets-the-last-shel. Awaiting live link. |
-| Find the Seahorse Facing the Wrong Way | Reef Riddles | Short | ChatGPT | Claimed | | Channel-specific original. |
-| How Can Astronauts See 16 Sunrises in a Day? | Orbit Repair Live | Short | ChatGPT | Claimed | | Channel-specific original. |
-| The Satellite That Fixes Its Aim Without Fuel | Orbit Repair Live | Short | ChatGPT | Claimed | | Channel-specific original. |
-| Why the Moon Looks Dark in Front of Earth | Odd Scene Studio | Short | ChatGPT | Claimed | | Channel-specific original. |
-| The Ring That Raced Away From Tonga | Odd Scene Studio | Short | ChatGPT | Claimed | | Channel-specific original. |
-| What Happens to Congress at Noon on January 3? | The Minute Brief | Short | ChatGPT | Claimed | | Channel-specific original. |
+| Find the Seahorse Facing the Wrong Way | Reef Riddles | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-find-the-seahorse-facing-the-wrong-w. Awaiting live link. |
+| How Can Astronauts See 16 Sunrises in a Day? | Orbit Repair Live | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-how-can-astronauts-see-16-sunrises-i. Awaiting live link. |
+| The Satellite That Fixes Its Aim Without Fuel | Orbit Repair Live | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-the-satellite-that-fixes-its-aim-wit. Awaiting live link. |
+| Why the Moon Looks Dark in Front of Earth | Odd Scene Studio | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-why-the-moon-looks-dark-in-front-of. Awaiting live link. |
+| The Ring That Raced Away From Tonga | Odd Scene Studio | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-the-ring-that-raced-away-from-tonga. Awaiting live link. |
+| What Happens to Congress at Noon on January 3? | The Minute Brief | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-what-happens-to-congress-at-noon-on. Awaiting live link. |
 
 ### Statuses
 
