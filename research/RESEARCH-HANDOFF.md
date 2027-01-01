@@ -104,6 +104,13 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Permission: Own footage
 - Make it: Guess which kernel pops first, then explain steam pressure. ChatGPT or earlier videos may already cover popcorn; check QUEUE.md titles first.
 
+### 4. Water Gloves: Why It Sticks to Her Hands
+- Status: ready for production
+- Source: [NASA STEMonstrations: Properties of Water](https://images.nasa.gov/details/jsc2023m000117-STEMonstrations_Properties_of_Water_social)
+- Timestamps: 2:52-3:00 floating ball; 3:10-3:55 water moves from cloth to hands and coats them; 4:20-4:28 rose drinking dyed water
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, no implied endorsement. Use only the station shots, not the stock-looking inserts
+- Make it: Open on the water coated hands. Explain sticking to skin and to itself.
+
 ## Reef Riddles
 
 ### 1. Find the Octopus Before It Moves
@@ -173,6 +180,13 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel; student faces appear, so keep comments about the machines
 - Make it: Pick a robot from its build. No winner claim unless the footage shows it.
 
+### 4. How Much Water Is Too Much?
+- Status: ready for production
+- Source: [Artemis II water deluge test, drone view](https://images.nasa.gov/details/KSC-20231024-RV-JBP01-0001-Artemis_II_Water_Deluge_Test_Drone_Direct-M1718)
+- Timestamps: 0:10-0:16 first gush; 0:18-0:40 the platform disappears, rainbow at 0:27; 0:45-1:00 drains
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, no implied endorsement
+- Make it: Guess what is about to happen to the launch pad before 0:10. Reveal: water protects the pad from heat and sound.
+
 ## Checkpoint Chaos
 
 ### 1. Level 1: Land the Capsule
@@ -196,6 +210,13 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace)
 - Make it: Pick your car in the first second, then follow it.
 
+### 4. Boss Level: Survive the Drop
+- Status: ready for production
+- Source: [NASA air taxi drop test, 2025](https://images.nasa.gov/details/LRC-2025-V-06242025-RVLT-Gantry-Drop-Test-With-Slate-V0002050)
+- Timestamps: same shots as the Bend Review idea; use on one channel only
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, no implied endorsement
+- Make it: Game overlay: release, impact, check the passengers.
+
 ## Bend Review
 
 ### 1. Soap Box Racers, 1936: Who Crashes?
@@ -218,6 +239,13 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Timestamps: 0:00-0:26 lineup and first moves; 1:05-1:35 car 90 takes hits; 2:00-2:10 smoke; 2:30-2:45 last cars moving (car 76). Watched
 - Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace)
 - Make it: Only if Checkpoint Chaos does not take this clip.
+
+### 4. They Dropped a Whole Air Taxi on Purpose
+- Status: ready for production
+- Source: [NASA air taxi drop test, 2025](https://images.nasa.gov/details/LRC-2025-V-06242025-RVLT-Gantry-Drop-Test-With-Slate-V0002050)
+- Timestamps: 1:12-1:20 hanging then falling; 1:20-1:24 hit and slide (wide); 1:32-1:35 side view hit; 1:39-1:43 crash test dummies inside. Skip the 0:00-0:20 text card
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, no implied endorsement
+- Make it: Hook on the hanging cabin. Viewer guesses: do the seats stay put? Dummies only.
 
 ## Game Show Blueprint
 
@@ -425,6 +453,13 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Timestamps: 0:00-0:53 tending the plant chamber
 - Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
 - Make it: Maintenance shift style. Skip if Snack Shift uses the same shots.
+
+### 4. Yo-Yo Physics on the Space Station
+- Status: ready for production
+- Source: [NASA STEMonstrations: Centripetal Force](https://images.nasa.gov/details/jsc2022m000063-STEMonstrations_Centripetal_Force_social)
+- Timestamps: 1:35-1:48 swinging; 1:50-2:25 top-down orbit of the yo-yo; 2:28-2:35 slow motion
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, no implied endorsement
+- Make it: What happens if the string is let go? Check the exact release in the slow motion before claiming it.
 
 ## Odd Scene Studio
 
