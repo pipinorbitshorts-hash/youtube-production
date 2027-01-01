@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T13:18:36Z",
+  "updated_at": "2027-01-01T13:18:50Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -1599,6 +1599,35 @@
       "sha256": "b15ab4d5ddce6b1b66bb915d2cb15a6f855fec5500b2eb0950543de3f526ceea",
       "metadata_path": "deliverables/the-minute-brief/clip-launch/metadata.md",
       "ready_at": "2027-01-01T13:18:36Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "orbit-repair-live/clip-cover",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
+      "format": "Short",
+      "title": "If This Lid Gets Stuck, No Parachutes 🪂 #Shorts",
+      "description": "The Forward Bay Cover jettison test on the Orion environmental test article at NASA's Neil Armstrong Test Facility, November 2024. Footage: NASA. Not endorsed by NASA. Narration is a computer voice.",
+      "tags": [
+        "nasa",
+        "orion",
+        "engineering",
+        "slowmotion",
+        "parachute"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cover.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/clip-cover-5f20e9d7.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/orbit-repair-live/clip-cover-thumbnail-5f6c6f16.jpg",
+      "duration_seconds": 34.1,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14157251,
+      "sha256": "5f20e9d70005e6af29c42a0392cdd7fd1221034a73ced35f4e66209f10316c17",
+      "metadata_path": "deliverables/orbit-repair-live/clip-cover/metadata.md",
+      "ready_at": "2027-01-01T13:18:50Z",
       "uploader": "Claude"
     }
   ],
