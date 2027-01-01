@@ -563,7 +563,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Can You Catch the Fake Ticket? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/ticket-star. Awaiting live link. |
 | A Secret Word, A Duck, And $100 🦆 #Shorts | Game Show Blueprint | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/clip-secret-b9c3b6f2.mp4), [details](deliverables/game-show-blueprint/clip-secret/metadata.md). Claude uploads this one. Archive film, narrated. Checked by frames and speech-to-text. |
 | Would You Risk The $100 Question? 🎵 #Shorts | Game Show Blueprint | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/game-show-blueprint/clip-tune-ef11a129.mp4), [details](deliverables/game-show-blueprint/clip-tune/metadata.md). Claude uploads this one. Archive film, narrated. Checked by frames and speech-to-text. |
-| Groucho English Major Tease Exchange (1950s clip) | Argument Clinic | Short | Claude | Claimed | | Claude uploads this one. Archive film, narrated. |
+| Groucho Asks: Do You Even Speak English? 😅 #Shorts | Argument Clinic | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/argument-clinic/clip-english-12a45ca0.mp4), [details](deliverables/argument-clinic/clip-english/metadata.md). Claude uploads this one. Archive film, narrated. Checked by frames and speech-to-text. |
 
 ### Statuses
 
