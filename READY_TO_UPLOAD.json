@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T18:55:50Z",
+  "updated_at": "2027-01-01T18:55:54Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -486,35 +486,6 @@
       "sha256": "d2bdc6727cd4e62e2227ad44eed2dae9de196adabcbd08e50551769227260779",
       "metadata_path": "deliverables/vertical-replay/nasa-robots/metadata.md",
       "ready_at": "2027-01-01T07:45:05Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "checkpoint-chaos/nasa-dive",
-      "channel": "Checkpoint Chaos",
-      "handle": "@CheckpointChaosRuns",
-      "format": "Short",
-      "title": "Astronaut Moon Training Has LEVELS 🌕 #Shorts",
-      "description": "NASA spacewalk training in a giant pool, where divers adjust the suits to one sixth gravity to practice moonwalking.\n\nFootage: NASA. Narration is a computer voice. This video is not made or endorsed by NASA.",
-      "tags": [
-        "nasa",
-        "astronaut",
-        "moon",
-        "training",
-        "levels"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "dive.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/nasa-dive-590b9068.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/nasa-dive-thumbnail-881e0a37.jpg",
-      "duration_seconds": 32.5,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 19716164,
-      "sha256": "590b9068d43ee95f6373450ca1cea2da668beb9e8440015da4f4fedd09394c2b",
-      "metadata_path": "deliverables/checkpoint-chaos/nasa-dive/metadata.md",
-      "ready_at": "2027-01-01T07:45:17Z",
       "uploader": "Claude"
     },
     {
@@ -9686,6 +9657,36 @@
       "ready_at": "2027-01-01T07:44:54Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/h12_cBVQduI"
+    },
+    {
+      "id": "checkpoint-chaos/nasa-dive",
+      "channel": "Checkpoint Chaos",
+      "handle": "@CheckpointChaosRuns",
+      "format": "Short",
+      "title": "Astronaut Moon Training Has LEVELS 🌕 #Shorts",
+      "description": "NASA spacewalk training in a giant pool, where divers adjust the suits to one sixth gravity to practice moonwalking.\n\nFootage: NASA. Narration is a computer voice. This video is not made or endorsed by NASA.",
+      "tags": [
+        "nasa",
+        "astronaut",
+        "moon",
+        "training",
+        "levels"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "dive.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/nasa-dive-590b9068.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/checkpoint-chaos/nasa-dive-thumbnail-881e0a37.jpg",
+      "duration_seconds": 32.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 19716164,
+      "sha256": "590b9068d43ee95f6373450ca1cea2da668beb9e8440015da4f4fedd09394c2b",
+      "metadata_path": "deliverables/checkpoint-chaos/nasa-dive/metadata.md",
+      "ready_at": "2027-01-01T07:45:17Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/bxF0xJHHs7I"
     }
   ],
   "held": [
