@@ -1,0 +1,473 @@
+# Research handoff: every channel
+
+Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Claude threads. No view counts or private analytics belong here.
+
+## How to read this
+
+- **researched**: idea and source found, but something is still unchecked (footage not watched, license or permission not confirmed, or site not reachable).
+- **ready for production**: footage was downloaded and watched here (contact sheets), times are approximate to about 5 seconds, and reuse is covered by the note. Check exact in and out points while editing.
+- **completed**: a finished MP4 is in QUEUE.md.
+- Claim the title with tools/video_queue.py before making it. One clip should go to one channel only.
+- Finance Stream Desk is paused, so it has no ideas here.
+- Earlier Reaction Room research is kept unchanged in [2026-12-31/RESEARCH-HANDOFF.md](2026-12-31/RESEARCH-HANDOFF.md).
+- Internet Archive file downloads, NOAA and NHTSA sites are not reachable from the Claude cloud workspace yet.
+
+## Pip in Orbit
+
+### 1. The Water Ball That Flips a Face
+- Status: ready for production
+- Source: [NASA art002m1200950026_SHARED_Returned_0025_Z](https://images.nasa.gov/details/art002m1200950026_SHARED_Returned_0025_Z9_019_Wiseman)
+- Timestamps: 0:00-0:08 ball floats in front of a crew member; 0:17-0:29 a face shows upside down inside it; 0:30-0:42 it wobbles free
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Open on the ball. Ask: why is the face inside upside down? Answer: the ball of water bends light like a lens. Pip reacts in one corner.
+
+### 2. Space Olympics: Which Event Is Impossible?
+- Status: ready for production
+- Source: [NASA Olympics on the International Space Stat](https://images.nasa.gov/details/Olympics%20on%20the%20International%20Space%20Station)
+- Timestamps: 0:10-0:16 passing the torch; 0:45-0:55 flips and a long jump; 1:03-1:20 weightlifting; 1:46-2:05 closing group
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel. Do not use Olympic rings or branding in titles or overlays
+- Make it: Viewer guesses which event makes no sense without weight (weightlifting). Reveal at 1:03.
+
+### 3. This Is How You Practice Falling on the Moon
+- Status: ready for production
+- Source: [NASA jsc2026m000112_NASA_Astronauts_Train_for](https://images.nasa.gov/details/jsc2026m000112_NASA_Astronauts_Train_for_Walking_on_Lunar_Surface-SOCIAL)
+- Timestamps: 3:50-4:10 divers flip a suited astronaut; 5:55-6:25 fall recovery test; 7:30-8:05 pair walking with a cart
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Hook: this astronaut is falling on purpose. Explain the giant training pool in plain words.
+
+## Snack Shift
+
+### 1. First Chili Pepper Taste Test in Space
+- Status: ready for production
+- Source: [NASA Plant_Habitat-04_Harvest](https://images.nasa.gov/details/Plant_Habitat-04_Harvest)
+- Timestamps: 1:02-1:18 peppers on the table; 1:20-2:05 crew shares them; 2:12-3:30 reactions
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Hook: they waited months for one bite. Viewer guesses who reacts first. Keep claims to what is visible.
+
+### 2. Why Astronauts Skip Bread
+- Status: ready for production
+- Source: [NASA What Do Astronauts Eat In Space](https://images.nasa.gov/details/What%20Do%20Astronauts%20Eat%20In%20Space)
+- Timestamps: 0:07-0:14 rehydrating food; 0:18-0:22 floating cake; 0:26-0:37 sauce on tortillas; 0:44-0:50 tortilla pizza
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Open on sauce going onto a tortilla. Guess why tortillas and not bread (crumbs float into equipment).
+
+### 3. Grow a Pepper Without Gravity
+- Status: ready for production
+- Source: [NASA Peppers Timelapse Longe Rev 7](https://images.nasa.gov/details/Peppers%20Timelapse%20Longe%20Rev%207)
+- Timestamps: 0:00-0:05 one seed; 0:12-0:23 seedlings; 0:33-0:48 plants fill the chamber; 0:50-0:55 red peppers
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Speed-run from seed to pepper with a guess at the number of days (137). The original has burned-in captions, so crop them or cover them cleanly.
+
+## Pocket Paws Cinema
+
+### 1. Bag Cat Has One Enemy: The Handle
+- Status: researched
+- Source: Wikimedia Commons, [File:Cat in a Bag](https://commons.wikimedia.org/wiki/File:Cat_in_a_Bag.webm)
+- Timestamps: 0:00-0:03 stare with the handle on its nose; 0:04-0:09 first grab; 0:10-0:15 full attack; 0:15-0:17 retreats into the bag
+- Permission: License and author still need to be read on the file page before use
+- Make it: Narrate as a one-round boxing match: cat against handle. Downloaded and watched (17 s, 640x480).
+
+### 2. Baby Eagle Tries Its Wings
+- Status: ready for production
+- Source: [NASA KSC-20260313-MH-JBS01-0001-Wildlife_Vide](https://images.nasa.gov/details/KSC-20260313-MH-JBS01-0001-Wildlife_Video_Bald_Eagles_BROLL-M19993)
+- Timestamps: 0:35-0:44 parent watches two young birds; 0:47-1:10 young eagle flaps and hops; 1:10-1:22 lifts off and lands
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: First flight practice. Viewer guesses whether it leaves the nest.
+
+### 3. Rescued Turtles Go Home
+- Status: ready for production
+- Source: [NASA KSC-20210226-MH-CSH01-0001-Rescued_Sea_T](https://images.nasa.gov/details/KSC-20210226-MH-CSH01-0001-Rescued_Sea_Turtles_Arrival_at_LLF_Released_at_Playalinda_Beach-3269767)
+- Timestamps: 0:10-0:30 plane arrives with boxes; 1:18-1:45 carried to the beach; 2:00-2:25 carried into the waves; 2:50-3:00 release
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel. The release was done under a wildlife permit; keep that wording honest
+- Make it: Hook: these passengers flew first class and cannot swim yet today. Payoff is the release.
+
+## Kitchen Physics
+
+### 1. A Ball of Water Is a Lens
+- Status: ready for production
+- Source: [NASA art002m1200950026_SHARED_Returned_0025_Z](https://images.nasa.gov/details/art002m1200950026_SHARED_Returned_0025_Z9_019_Wiseman)
+- Timestamps: 0:17-0:29
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Same clip as the Pip idea: use it on only one of the two channels. Test it at home with a glass of water and a drawn arrow.
+
+### 2. Why Space Food Gets Rehydrated
+- Status: ready for production
+- Source: [NASA What Do Astronauts Eat In Space](https://images.nasa.gov/details/What%20Do%20Astronauts%20Eat%20In%20Space)
+- Timestamps: 0:07-0:14 water goes into a sealed pouch; 1:02-1:10 food lab and packets
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Dry food is light; water is added on board. Guess what is in the red pouch.
+
+### 3. What Makes Popcorn Burst
+- Status: researched
+- Source: Your own slow motion phone footage (no reuse question)
+- Timestamps: record 10 s at 240 fps
+- Permission: Own footage
+- Make it: Guess which kernel pops first, then explain steam pressure. ChatGPT or earlier videos may already cover popcorn; check QUEUE.md titles first.
+
+## Reef Riddles
+
+### 1. Find the Octopus Before It Moves
+- Status: researched
+- Source: [NOAA Ocean Explorer octopus clips](https://oceanexplorer.noaa.gov/okeanos/explorations/ex1605/dailyupdates/media/video/0509-octopus/0509-octopus.html)
+- Timestamps: not watched yet, so no timestamps
+- Permission: NOAA material is usually public domain; check each page credit. Site is not reachable from this workspace
+- Make it: Freeze, ask viewers to find it, then play the movement.
+
+### 2. The Shy Octopus
+- Status: researched
+- Source: [NOAA dive video](https://oceanexplorer.noaa.gov/okeanos/explorations/ex1703/dailyupdates/media/video/dive10_octopus/octopus.html)
+- Timestamps: not watched yet, so no timestamps
+- Permission: Same as above
+- Make it: Viewer guesses: hide, swim or squirt?
+
+### 3. Which Turtle Reaches the Sea?
+- Status: ready for production
+- Source: [NASA KSC-20210226-MH-CSH01-0001-Rescued_Sea_T](https://images.nasa.gov/details/KSC-20210226-MH-CSH01-0001-Rescued_Sea_Turtles_Arrival_at_LLF_Released_at_Playalinda_Beach-3269767)
+- Timestamps: 2:00-2:25; 2:50-3:00
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Use only if Pocket Paws does not use the turtle clip.
+
+## Reaction Room Shorts
+
+### 1. Did the Eagle Fly or Fake It?
+- Status: ready for production
+- Source: [NASA KSC-20260313-MH-JBS01-0001-Wildlife_Vide](https://images.nasa.gov/details/KSC-20260313-MH-JBS01-0001-Wildlife_Video_Bald_Eagles_BROLL-M19993)
+- Timestamps: 0:47-1:22
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Freeze at 1:05, viewers guess, reveal. Only one channel should use the eagle clip.
+
+### 2. Guess What the Red Pouch Is
+- Status: ready for production
+- Source: [NASA What Do Astronauts Eat In Space](https://images.nasa.gov/details/What%20Do%20Astronauts%20Eat%20In%20Space)
+- Timestamps: 0:07-0:14
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Guess, then reveal on screen in the next shot.
+
+### 3. Four Illusion and "In This Town" Scripts
+- Status: researched
+- Source: research/2026-12-31/RESEARCH-HANDOFF.md (kept)
+- Timestamps: not footage based
+- Permission: Original animation
+- Make it: The five earlier scripts stay there; none is produced yet.
+
+## Vertical Replay
+
+### 1. Will All the Parachutes Open?
+- Status: ready for production
+- Source: [NASA KSC-20190918-VP-MWC01-SPACEX-PARACHUTE](https://images.nasa.gov/details/KSC-20190918-VP-MWC01-SPACEX-PARACHUTE)
+- Timestamps: 0:00-0:06 capsule drops from a helicopter; 0:27-0:35 main chutes stretch out; 0:38-0:55 they open; 1:18-1:27 touchdown
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Countdown guess before 0:38. Original has small captions; crop below them.
+
+### 2. Space Gymnastics Replay
+- Status: ready for production
+- Source: [NASA Olympics on the International Space Stat](https://images.nasa.gov/details/Olympics%20on%20the%20International%20Space%20Station)
+- Timestamps: 0:45-0:55; 1:25-1:35
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Score each move, slow replay, viewer votes.
+
+### 3. Robot Diggers: Which One Would You Trust?
+- Status: ready for production
+- Source: [NASA KSC-20220523-MH-CSH01_0001-Lunabotics_Co](https://images.nasa.gov/details/KSC-20220523-MH-CSH01_0001-Lunabotics_Coverage-3305343)
+- Timestamps: 0:50-1:00 and 1:45 machines up close; 3:30-3:40 carrying a robot; 13:10-13:30 tall digger
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel; student faces appear, so keep comments about the machines
+- Make it: Pick a robot from its build. No winner claim unless the footage shows it.
+
+## Checkpoint Chaos
+
+### 1. Level 1: Land the Capsule
+- Status: ready for production
+- Source: [NASA KSC-20190918-VP-MWC01-SPACEX-PARACHUTE](https://images.nasa.gov/details/KSC-20190918-VP-MWC01-SPACEX-PARACHUTE)
+- Timestamps: 0:00-0:16 tumble and small chutes; 0:38-0:55; 1:18-1:27
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Game style overlay: checkpoint 1 stop the spin, 2 open chutes, 3 land.
+
+### 2. Astronaut Obstacle Level, Underwater
+- Status: ready for production
+- Source: [NASA jsc2026m000112_NASA_Astronauts_Train_for](https://images.nasa.gov/details/jsc2026m000112_NASA_Astronauts_Train_for_Walking_on_Lunar_Surface-SOCIAL)
+- Timestamps: 5:55-6:25 get up after a fall; 8:06-8:30 lander elevator rig
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Each task is a checkpoint with a guess: pass or fail.
+
+### 3. Demolition Derby Last Car Moving
+- Status: researched
+- Source: [Trumansburg fair 2008](https://archive.org/details/Demolition_Derby-2008_County_Fair_Trumansburg_NY)
+- Timestamps: not watched yet, so no timestamps (165 s long)
+- Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace)
+- Make it: Pick your car in the first second, then follow it.
+
+## Bend Review
+
+### 1. Soap Box Racers, 1936: Who Crashes?
+- Status: researched
+- Source: [All-American Soap Box Derby 1936](https://archive.org/details/AllAmeri1936)
+- Timestamps: not watched yet, so no timestamps (10 min 26 s)
+- Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace)
+- Make it: Freeze before each bend and ask who holds the line.
+
+### 2. Vintage Crash Test, What Breaks First?
+- Status: researched
+- Source: [NHTSA file downloads](https://www.nhtsa.gov/node/97996/1736) and [1970s-80s test films](https://beautifulpublicdata.com/vehicle-crash-test-films-from-the-1980s)
+- Timestamps: not watched yet, so no timestamps
+- Permission: US government test films are usually public domain; confirm the specific film
+- Make it: Guess the first part to fail. Factual, no gore, dummies only.
+
+### 3. Derby Hit Review
+- Status: researched
+- Source: [Trumansburg fair 2008](https://archive.org/details/Demolition_Derby-2008_County_Fair_Trumansburg_NY)
+- Timestamps: not watched yet, so no timestamps
+- Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace)
+- Make it: Only if Checkpoint Chaos does not take this clip.
+
+## Game Show Blueprint
+
+### 1. Groucho Asks, Can You Answer First?
+- Status: researched
+- Source: [You Bet Your Life](https://archive.org/details/You_Bet_Your_Life_Groucho)
+- Timestamps: not watched yet, so no timestamps (29 min)
+- Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace)
+- Make it: One question, three second timer, then the real answer.
+
+### 2. The Secret Word Drops
+- Status: researched
+- Source: [Secret word item](https://archive.org/details/Wall_1950s-game-show)
+- Timestamps: not watched yet, so no timestamps
+- Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace)
+- Make it: Viewers watch for someone to say the word.
+
+### 3. Gold Medal Round in Zero Gravity
+- Status: ready for production
+- Source: [NASA Olympics on the International Space Stat](https://images.nasa.gov/details/Olympics%20on%20the%20International%20Space%20Station)
+- Timestamps: 0:53-1:20
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Host style scoring of three moves. Use only if Vertical Replay skips this clip.
+
+## Destiny Debate Fan Review
+
+### 1. Find the Debate Move in 10 Seconds
+- Status: researched
+- Source: [Destiny official YouTube channel](https://www.youtube.com/@destiny) (pick a debate he posted)
+- Timestamps: not watched yet, so no timestamps
+- Permission: Streamer footage: permission NOT confirmed. Ask the creator, or use their official clip rules, before using
+- Make it: Play one exchange, pause, name the move, ask who answered it.
+
+### 2. 1960: Who Dodged the Question?
+- Status: researched
+- Source: [Kennedy-Nixon part 1](https://archive.org/details/1960_kennedy-nixon_1), [part 2](https://archive.org/details/1960_kennedy-nixon_2)
+- Timestamps: not watched yet, so no timestamps (16 min per part)
+- Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace). Network rights may exist
+- Make it: Use as the history comparison for a debate-skill lesson. Stay even-handed.
+
+### 3. Panel Title Picks a Side
+- Status: researched
+- Source: research/2026-12-30/destiny-panel.md (already claimed by ChatGPT)
+- Timestamps: see that file
+- Permission: Streamer footage: permission NOT confirmed. Ask the creator, or use their official clip rules, before using
+- Make it: Listed so nobody repeats it.
+
+## Argument Clinic
+
+### 1. Spot the Dodge, 1960 Edition
+- Status: researched
+- Source: [Kennedy-Nixon part 2](https://archive.org/details/1960_kennedy-nixon_2)
+- Timestamps: not watched yet, so no timestamps
+- Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace). Do not reuse the same exchange as the Destiny idea
+- Make it: Name one technique and ask viewers if it worked.
+
+### 2. You Bet Your Life Comeback
+- Status: researched
+- Source: [You Bet Your Life collection](https://archive.org/details/ybylcollection)
+- Timestamps: not watched yet, so no timestamps
+- Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace)
+- Make it: Best reply contest: pause before the comeback.
+
+### 3. Two Roommates, One Last Slice
+- Status: researched
+- Source: Original live action you film (no reuse question)
+- Timestamps: script it at 30 s
+- Permission: Own footage
+- Make it: Viewer votes who argued better. Needs people who agree to be filmed.
+
+## Clip Court
+
+### 1. The Case of the Banned Streamer
+- Status: researched
+- Source: [Sportskeeda report](https://www.sportskeeda.com/esports/xqc-responds-fans-ddos-ed-nopixel-gta-rp-sever), [win.gg report](https://win.gg/news/xqc-apologizes-after-permanent-ban-from-nopixel-gta-rp-server/)
+- Timestamps: news based
+- Permission: Ayden says they have permission for xQc clips (Dec 31). No footage is in this workspace yet
+- Make it: Existing script in the xQc notes: evidence for each side, viewers vote.
+
+### 2. Court of Space: Was That a Fair Lift?
+- Status: ready for production
+- Source: [NASA Olympics on the International Space Stat](https://images.nasa.gov/details/Olympics%20on%20the%20International%20Space%20Station)
+- Timestamps: 1:03-1:20
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Judge the weightlifting attempt. Use only if no other channel takes this cut.
+
+### 3. Derby Replay Verdict
+- Status: researched
+- Source: [Soap box 1936](https://archive.org/details/AllAmeri1936)
+- Timestamps: not watched yet, so no timestamps
+- Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace)
+- Make it: Who caused the bump? Needs a bump in the footage; watch first.
+
+## The Context Cut
+
+### 1. Chat Exploded Here: Hasan, Dec 30 (moment A)
+- Status: researched
+- Source: [Hasan VOD 2973352110](https://www.twitch.tv/videos/2973352110)
+- Timestamps: 3:08:45-3:09:50 (found from chat activity, footage not watched)
+- Permission: Streamer footage: permission NOT confirmed. Ask the creator, or use their official clip rules, before using
+- Make it: Watch first. Give the setup, the moment and what chat missed.
+
+### 2. Moment B
+- Status: researched
+- Source: same VOD
+- Timestamps: 0:55:15-0:56:20 (chat activity, not watched)
+- Permission: Streamer footage: permission NOT confirmed. Ask the creator, or use their official clip rules, before using
+- Make it: Same method.
+
+### 3. Moment C
+- Status: researched
+- Source: same VOD
+- Timestamps: 2:16:45-2:17:50 (chat activity, not watched)
+- Permission: Streamer footage: permission NOT confirmed. Ask the creator, or use their official clip rules, before using
+- Make it: Same method. ChatGPT already uses 0:22:49 and 5:38:37; do not repeat those.
+
+## xQc Game Tape Fan Review
+
+### 1. xQc and the Face at The Game Awards
+- Status: researched
+- Source: [Fan upload](https://www.youtube.com/watch?v=TgtI3_14RII); find the original in his stream of that night
+- Timestamps: not watched yet, so no timestamps
+- Permission: Ayden says they have permission for xQc clips (Dec 31). No footage is in this workspace yet
+- Make it: Reaction to the reaction: what he saw, why it got him.
+
+### 2. xQc Answers the AI Callout
+- Status: researched
+- Source: [Fan upload](https://www.youtube.com/watch?v=x26WF_JcjUI); find the original VOD
+- Timestamps: not watched yet, so no timestamps
+- Permission: Ayden says they have permission for xQc clips (Dec 31). No footage is in this workspace yet
+- Make it: Two sides, viewers pick. Check the claim in the title before repeating it.
+
+### 3. xQc Vibe Codes a Game
+- Status: researched
+- Source: [Asmongold video about it](https://www.youtube.com/watch?v=eOXDUqKcsDo)
+- Timestamps: not watched yet, so no timestamps
+- Permission: Ayden says they have permission for xQc clips (Dec 31). No footage is in this workspace yet; Asmongold footage is not covered
+- Make it: Then and now: what he promised, what ran.
+
+## Stream After Hours
+
+### 1. You Cannot Ragebait a Professional
+- Status: researched
+- Source: [Ludwig video](https://www.youtube.com/watch?v=rmwjgwcn2ZY)
+- Timestamps: not watched yet, so no timestamps
+- Permission: Streamer footage: permission NOT confirmed. Ask the creator, or use their official clip rules, before using
+- Make it: One bait, one response, score it.
+
+### 2. Streamer School Fight
+- Status: researched
+- Source: [Ludwig video](https://www.youtube.com/watch?v=HZZRmoeeO2Q)
+- Timestamps: not watched yet, so no timestamps
+- Permission: Streamer footage: permission NOT confirmed. Ask the creator, or use their official clip rules, before using
+- Make it: Recap with both sides.
+
+### 3. Losing $3 Million
+- Status: researched
+- Source: [Ludwig video](https://www.youtube.com/watch?v=RUEx6DHaT-Y)
+- Timestamps: not watched yet, so no timestamps
+- Permission: Streamer footage: permission NOT confirmed. Ask the creator, or use their official clip rules, before using
+- Make it: Explain the story in 40 s; check every number against the video.
+
+## Worth a Watch
+
+### 1. The Wall Falls and He Does Not Move
+- Status: researched
+- Source: [Steamboat Bill Jr. on Commons](https://commons.wikimedia.org/wiki/File:Steamboat_Bill_Jr._(1928).webm)
+- Timestamps: not watched yet, so no timestamps here (scripted earlier, check QUEUE.md before making)
+- Permission: US public domain (1928 film)
+- Make it: Would you stand there? Then why this film is worth it.
+
+### 2. Zombie Movie Nobody Owns
+- Status: researched
+- Source: [Night of the Living Dead on Commons](https://commons.wikimedia.org/wiki/File:Night_of_the_Living_Dead_(1968).webm)
+- Timestamps: not watched yet, so no timestamps (scripted earlier, check QUEUE.md)
+- Permission: Public domain in the US
+- Make it: One copyright-notice mistake, one famous film.
+
+### 3. The Lost Kitten, 1938
+- Status: researched
+- Source: [Pudgy cartoon](https://archive.org/details/PudgyAndTheLostKitten)
+- Timestamps: not watched yet, so no timestamps
+- Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace)
+- Make it: Old cartoon review with one honest verdict. Animation, so lower priority.
+
+## Orbit Repair Live
+
+### 1. Jettison: The Last Piece Must Fly Off
+- Status: ready for production
+- Source: [NASA High Speed of FBC Deployment](https://images.nasa.gov/details/High%20Speed%20of%20FBC%20Deployment)
+- Timestamps: 0:00-1:10 high speed cover release (watch and pick the 3 s release)
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Guess which way it goes. Check the exact moment before editing.
+
+### 2. Practice Spacewalk Underwater
+- Status: ready for production
+- Source: [NASA jsc2026m000112_NASA_Astronauts_Train_for](https://images.nasa.gov/details/jsc2026m000112_NASA_Astronauts_Train_for_Walking_on_Lunar_Surface-SOCIAL)
+- Timestamps: 4:16-5:10 tool work; 2:08-2:35 suiting up
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: What can go wrong with one glove?
+
+### 3. Harvest Day in Orbit
+- Status: ready for production
+- Source: [NASA Plant_Habitat-04_Harvest](https://images.nasa.gov/details/Plant_Habitat-04_Harvest)
+- Timestamps: 0:00-0:53 tending the plant chamber
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Maintenance shift style. Skip if Snack Shift uses the same shots.
+
+## Odd Scene Studio
+
+### 1. Office Party, No Floor
+- Status: ready for production
+- Source: [NASA Olympics on the International Space Stat](https://images.nasa.gov/details/Olympics%20on%20the%20International%20Space%20Station)
+- Timestamps: 1:25-2:05
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Dry narration of a very strange workplace.
+
+### 2. Turtles Take a Private Jet
+- Status: ready for production
+- Source: [NASA KSC-20210226-MH-CSH01-0001-Rescued_Sea_T](https://images.nasa.gov/details/KSC-20210226-MH-CSH01-0001-Rescued_Sea_Turtles_Arrival_at_LLF_Released_at_Playalinda_Beach-3269767)
+- Timestamps: 0:10-1:10
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Deadpan airport story. Only if Pocket Paws uses different shots.
+
+### 3. Puppy Chases Kitten
+- Status: researched
+- Source: [Archive item](https://archive.org/details/PuppyChasesKitten)
+- Timestamps: not watched yet, so no timestamps (51 s)
+- Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace)
+- Make it: Nature documentary voice over a living room chase.
+
+## The Minute Brief
+
+### 1. Artemis II Crew Plays With Water
+- Status: ready for production
+- Source: [NASA art002m1200950026_SHARED_Returned_0025_Z](https://images.nasa.gov/details/art002m1200950026_SHARED_Returned_0025_Z9_019_Wiseman)
+- Timestamps: 0:00-0:12
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Dated news style: April 4, 2026. State only what the NASA record says.
+
+### 2. Rescued Sea Turtles Released in Florida
+- Status: ready for production
+- Source: [NASA KSC-20210226-MH-CSH01-0001-Rescued_Sea_T](https://images.nasa.gov/details/KSC-20210226-MH-CSH01-0001-Rescued_Sea_Turtles_Arrival_at_LLF_Released_at_Playalinda_Beach-3269767)
+- Timestamps: 1:18-1:45; 2:50-3:00
+- Permission: NASA footage, generally free to reuse under NASA media guidelines: credit NASA, no NASA logo, never imply an astronaut or NASA endorses the channel
+- Make it: Say clearly it happened on February 26, 2021.
+
+### 3. Stream Record Brief
+- Status: researched
+- Source: research already delivered in earlier long videos
+- Timestamps: n/a
+- Permission: Original graphics
+- Make it: Only with a new, dated, sourced number.
