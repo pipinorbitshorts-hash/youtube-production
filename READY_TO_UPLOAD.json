@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T09:18:48Z",
+  "updated_at": "2027-01-01T09:29:40Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -1338,6 +1338,35 @@
       "sha256": "d9497520ab4079c11f7a7c2dc47856b8e46a73162198eb447376cd856900572d",
       "metadata_path": "deliverables/snack-shift/why-astronauts-skip-bread/metadata.md",
       "ready_at": "2027-01-01T09:18:47Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "kitchen-physics/clip-gloves",
+      "channel": "Kitchen Physics",
+      "handle": "@KitchenPhysicsExperiments",
+      "format": "Short",
+      "title": "Why Won't This Water Fall Off Her Hands? 💧 #Shorts",
+      "description": "Water behaving on the International Space Station. Footage: NASA STEMonstrations, Properties of Water. Not endorsed by NASA. Narration is a computer voice.",
+      "tags": [
+        "water",
+        "space",
+        "physics",
+        "cohesion",
+        "nasa"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "gloves.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/clip-gloves-34c2b248.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/clip-gloves-thumbnail-10b8a61b.jpg",
+      "duration_seconds": 31.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 16568474,
+      "sha256": "34c2b2489d98f83cea9da5aeba9976b15c01aa1457156f292e7a6ffcd12e818e",
+      "metadata_path": "deliverables/kitchen-physics/clip-gloves/metadata.md",
+      "ready_at": "2027-01-01T09:29:40Z",
       "uploader": "Claude"
     }
   ],
