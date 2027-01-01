@@ -3,9 +3,9 @@
 
 - Channel: Worth a Watch (`@WorthAWatchReviews-p1j`)
 - Format: Short, 1080x1920
-- Duration: 27.0 seconds
+- Duration: 33.0 seconds
 - File name: felix.mp4
-- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/clip-felix-cd1943c0.mp4
+- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/clip-felix-0085f79f.mp4
 - Thumbnail: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/worth-a-watch/clip-felix-thumbnail-ae2ae30c.jpg
 - Tags: cartoon, felix, 1919, silentfilm, animation
 
