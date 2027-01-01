@@ -561,6 +561,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | How Many Times Does This Coin Spin? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/rolling-coin. Awaiting live link. |
 | In This Town, Everyone Is a Door | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/town-sofa-door. Awaiting live link. |
 | Can You Catch the Fake Ticket? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/ticket-star. Awaiting live link. |
+| Groucho Secret Word Duck Round (1950s quiz clip) | Game Show Blueprint | Short | Claude | Claimed | | Claude uploads this one. Archive film, narrated. |
 
 ### Statuses
 
