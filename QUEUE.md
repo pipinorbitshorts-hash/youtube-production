@@ -553,7 +553,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | 2021 Cold-Stunned Sea Turtle Release Brief | The Minute Brief | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
 | Space Station Weightlifting With Crewmates Verdict | Clip Court | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
 | Who Is Trapped Upside Down In This Water? 💧 | Pip in Orbit | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/who-is-trapped-upside-down-in-this-water-faaf46cc.mp4), [details](deliverables/pip-in-orbit/who-is-trapped-upside-down-in-this-water/metadata.md) |
-| The First Chili Pepper Taste Test In Space 🌶️ | Snack Shift | Short | Claude | Claimed | | Real NASA footage, narrated |
+| The First Chili Pepper Taste Test In Space 🌶️ | Snack Shift | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/the-first-chili-pepper-taste-test-in-space-8d2d683b.mp4), [details](deliverables/snack-shift/the-first-chili-pepper-taste-test-in-space/metadata.md) |
 
 ### Statuses
 
