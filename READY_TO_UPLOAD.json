@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T20:47:41Z",
+  "updated_at": "2027-01-01T20:47:46Z",
   "ready": [
     {
       "id": "xqc-game-tape-fan-review/xqc-had-one-check-that-saved-the-game",
@@ -521,35 +521,6 @@
       "sha256": "2364211fad04decfb0dae8eaa6540aa020d1761f137e1b323ba0b84ceb37702b",
       "metadata_path": "deliverables/the-minute-brief/clip-tag/metadata.md",
       "ready_at": "2027-01-01T08:35:33Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "clip-court/clip-cat",
-      "channel": "Clip Court",
-      "handle": "@ClipCourtBreakdowns",
-      "format": "Short",
-      "title": "Who Scared The Cat? Check The Timeline 🐈⚖️ #Shorts",
-      "description": "A short clip marked public domain on the Internet Archive. The camera is blocked at the key moment, so the verdict is open. Narration is a computer voice.",
-      "tags": [
-        "cat",
-        "dog",
-        "mystery",
-        "verdict",
-        "funny"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "cat.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/clip-court/clip-cat-36cbd8dd.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/clip-court/clip-cat-thumbnail-80a9b8f0.jpg",
-      "duration_seconds": 34.1,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 15392959,
-      "sha256": "36cbd8dd32f0529f33fe0e8347baeeb211fec76438675ee0ddd57f35eb8668f0",
-      "metadata_path": "deliverables/clip-court/clip-cat/metadata.md",
-      "ready_at": "2027-01-01T08:35:44Z",
       "uploader": "Claude"
     },
     {
@@ -9694,6 +9665,36 @@
       "ready_at": "2027-01-01T08:23:31Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/ShL66-JkVv0"
+    },
+    {
+      "id": "clip-court/clip-cat",
+      "channel": "Clip Court",
+      "handle": "@ClipCourtBreakdowns",
+      "format": "Short",
+      "title": "Who Scared The Cat? Check The Timeline 🐈⚖️ #Shorts",
+      "description": "A short clip marked public domain on the Internet Archive. The camera is blocked at the key moment, so the verdict is open. Narration is a computer voice.",
+      "tags": [
+        "cat",
+        "dog",
+        "mystery",
+        "verdict",
+        "funny"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "cat.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/clip-court/clip-cat-36cbd8dd.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/clip-court/clip-cat-thumbnail-80a9b8f0.jpg",
+      "duration_seconds": 34.1,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 15392959,
+      "sha256": "36cbd8dd32f0529f33fe0e8347baeeb211fec76438675ee0ddd57f35eb8668f0",
+      "metadata_path": "deliverables/clip-court/clip-cat/metadata.md",
+      "ready_at": "2027-01-01T08:35:44Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/zwaELuXGvdE"
     }
   ],
   "held": [
