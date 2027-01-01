@@ -18,6 +18,8 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
+| In This Town, Clocks Have One Hand | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original visual puzzle |
+| Which Wire Rings the Bell? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original visual puzzle |
 | Can You Follow the Star Through Five Swaps? | Vertical Replay | Short | ChatGPT | Claimed | | Submitted via inbox/star-five-swaps. Awaiting live URL. |
 | Can You Spot the Strongest Winds in This Hurricane? | Worth a Watch | Short | ChatGPT | Claimed | | Submitted via inbox/dorian-eye. Awaiting live URL. |
 | What Happens When Two Loops on the Sun Cross? | Orbit Repair Live | Short | ChatGPT | Claimed | | Submitted via inbox/solar-crossing. Awaiting live URL. |
