@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T22:43:29Z",
+  "updated_at": "2027-01-01T22:43:37Z",
   "ready": [
     {
       "id": "orbit-repair-live/the-first-chili-pepper-taste-test-in-space",
@@ -227,35 +227,6 @@
       "sha256": "3579b784102374508c8ab58f74bb805200a5ea6cab648eb469ce7e1ab77e80ea",
       "metadata_path": "deliverables/odd-scene-studio/nasa-fire/metadata.md#corrected",
       "ready_at": "2027-01-01T07:08:22Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "argument-clinic/clip-nots",
-      "channel": "Argument Clinic",
-      "handle": "@ArgumentClinicDebates",
-      "format": "Short",
-      "title": "1960: Count How Often Kennedy Says \"Not Satisfied\" #Shorts",
-      "description": "Fan review of a debate move, using the first Kennedy-Nixon debate, 1960. Original audio with narration, shortened. Footage from a copy marked public domain on the Internet Archive. Narration is a computer voice.",
-      "tags": [
-        "debate",
-        "kennedy",
-        "nixon",
-        "1960",
-        "rhetoric"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "nots.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/destiny-debate-fan-review/clip-nots-35f5776a.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/destiny-debate-fan-review/clip-nots-thumbnail-b2463af6.jpg",
-      "duration_seconds": 37.0,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 18107114,
-      "sha256": "35f5776a6beba41536ed18aa7100a240a42716345f6a9e2a6a258a8fc7a82c6c",
-      "metadata_path": "deliverables/destiny-debate-fan-review/clip-nots/metadata.md#corrected",
-      "ready_at": "2027-01-01T09:15:33Z",
       "uploader": "Claude"
     },
     {
@@ -10013,6 +9984,36 @@
       "ready_at": "2027-01-01T21:22:18Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/9ORQXOCF4b0"
+    },
+    {
+      "id": "argument-clinic/clip-nots",
+      "channel": "Argument Clinic",
+      "handle": "@ArgumentClinicDebates",
+      "format": "Short",
+      "title": "1960: Count How Often Kennedy Says \"Not Satisfied\" #Shorts",
+      "description": "Fan review of a debate move, using the first Kennedy-Nixon debate, 1960. Original audio with narration, shortened. Footage from a copy marked public domain on the Internet Archive. Narration is a computer voice.",
+      "tags": [
+        "debate",
+        "kennedy",
+        "nixon",
+        "1960",
+        "rhetoric"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "nots.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/destiny-debate-fan-review/clip-nots-35f5776a.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/destiny-debate-fan-review/clip-nots-thumbnail-b2463af6.jpg",
+      "duration_seconds": 37.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 18107114,
+      "sha256": "35f5776a6beba41536ed18aa7100a240a42716345f6a9e2a6a258a8fc7a82c6c",
+      "metadata_path": "deliverables/destiny-debate-fan-review/clip-nots/metadata.md#corrected",
+      "ready_at": "2027-01-01T09:15:33Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/qwl5LHOP1Pk"
     }
   ],
   "held": [
