@@ -2,6 +2,8 @@
 
 `QUEUE.md` says who is making what. `READY_TO_UPLOAD.json` lists the finished videos waiting for upload.
 
+**Sync and the real moment — all producers (Ayden, 2027-01-01).** Speech, narration and captions must line up with the picture: check lips against the voice and each caption against the words, including after any trim, speed change or join. A Short about a moment must show the actual on-screen clip of that moment, within the existing copyright and permission rules. If it is out of sync, or the clip cannot be shown, hold it instead of queueing or adding it to `inbox/`.
+
 **Before submitting any batch**, run `python scripts/check_routes.py` from the repository root on the proposed changes. Review every flag and check footage, spoken names and title cards against the destination. The check is manual. Original “In This Town” Shorts default to Reaction Room Shorts (@ReactionRoomShortsTV). Keep generic game challenges off Ludwig. Original replay puzzles go to Vertical Replay (@VerticalReplayPuzzles). No generic streamer highlights on Stream After Hours. If a creator or series is unclear, preserve the file for review. Never use a different channel for spare upload capacity.
 
 **Space routing for all producers.** Real space footage, spaceflight, NASA missions, astronauts, lunar robotics and space food go to Orbit Repair Live (@OrbitRepairLive). Check the footage and narration, not just title words. Keep fictional Pip cartoons on Pip in Orbit. Destiny Debate Fan Review requires Destiny himself or analysis of his actual arguments. Generic debate analysis goes to Argument Clinic. For rerouted videos follow the active READY_TO_UPLOAD.json channel and handle. Original storage paths are retained for file integrity. Do not recreate old IDs.
