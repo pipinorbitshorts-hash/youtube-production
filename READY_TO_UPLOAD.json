@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T22:44:01Z",
+  "updated_at": "2027-01-01T22:44:07Z",
   "ready": [
     {
       "id": "orbit-repair-live/nasa-yoyo",
@@ -772,35 +772,6 @@
       "sha256": "0cef5ce36fc3475b8391e4c6b36b4fd359d93f556bc925f40cf0cb2f9023204b",
       "metadata_path": "deliverables/vertical-replay/clip-deluge/metadata.md",
       "ready_at": "2027-01-01T09:29:53Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "bend-review/clip-taxi",
-      "channel": "Bend Review",
-      "handle": "@BendReviewDashcam",
-      "format": "Short",
-      "title": "NASA Dropped An Air Taxi On Purpose 💥 #Shorts",
-      "description": "A full-scale air taxi style cabin with crash test dummies is drop tested at NASA Langley's Landing and Impact Research Facility. Footage: NASA. Not endorsed by NASA. Narration is a computer voice.",
-      "tags": [
-        "nasa",
-        "airtaxi",
-        "crashtest",
-        "engineering",
-        "aviation"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "taxi.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/clip-taxi-26156ae0.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/clip-taxi-thumbnail-0a323aaa.jpg",
-      "duration_seconds": 30.2,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 16422561,
-      "sha256": "26156ae01a36eb0f68a4a98a5b44df239d88ae2aec0274d6bb0d408e691bf245",
-      "metadata_path": "deliverables/bend-review/clip-taxi/metadata.md",
-      "ready_at": "2027-01-01T09:30:05Z",
       "uploader": "Claude"
     },
     {
@@ -10018,6 +9989,36 @@
       "ready_at": "2027-01-01T07:37:22Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/OO6zeTsvmI8"
+    },
+    {
+      "id": "bend-review/clip-taxi",
+      "channel": "Bend Review",
+      "handle": "@BendReviewDashcam",
+      "format": "Short",
+      "title": "NASA Dropped An Air Taxi On Purpose 💥 #Shorts",
+      "description": "A full-scale air taxi style cabin with crash test dummies is drop tested at NASA Langley's Landing and Impact Research Facility. Footage: NASA. Not endorsed by NASA. Narration is a computer voice.",
+      "tags": [
+        "nasa",
+        "airtaxi",
+        "crashtest",
+        "engineering",
+        "aviation"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "taxi.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/clip-taxi-26156ae0.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/clip-taxi-thumbnail-0a323aaa.jpg",
+      "duration_seconds": 30.2,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 16422561,
+      "sha256": "26156ae01a36eb0f68a4a98a5b44df239d88ae2aec0274d6bb0d408e691bf245",
+      "metadata_path": "deliverables/bend-review/clip-taxi/metadata.md",
+      "ready_at": "2027-01-01T09:30:05Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/QtTnGh89VW4"
     }
   ],
   "held": [
