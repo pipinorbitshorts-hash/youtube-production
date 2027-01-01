@@ -28,7 +28,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | xQc Was Done With Tarkov. Then He Changed His Mind | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Twitch 2972581237 fan edit. Submitted via inbox/xqc-tarkov-verdict. Awaiting live link. |
 | xQc Asked for Bigger Wheels and Ended Up With a Dragon | xQc Game Tape Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/XrmlvK9zAjM | inbox 2026-12-31 |
 | xQc Tests Sound Effects at the Wrong Volume | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Twitch 2972581237 fan edit. Submitted via inbox/xqc-volume-test. Awaiting live link. |
-| xQc Reviews His Own Game in Four Seconds | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Twitch 2972581237 fan edit. Submitted via inbox/xqc-game-review. Awaiting live link. |
+| xQc Reviews His Own Game in Four Seconds | xQc Game Tape Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/py7NC8vLeN4 | inbox 2027-01-01 |
 | xQc Scared His Friend With One Word | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Twitch 2972581237 fan edit. Submitted via inbox/xqc-one-word. Awaiting live link. |
 | xQc Asked What Was Exploding. Chat Had an Answer. | xQc Game Tape Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/swZ-do5n-tc | inbox 2026-12-31 |
 | One Knight Move, Two Checks. Can You Take It? | xQc Game Tape Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/TGajDRS4Ms4 | inbox 2026-12-30 |
