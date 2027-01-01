@@ -4,6 +4,7 @@ First it wiggles. Then it blows sand everywhere.
 Quick. Point at where you think it is right now.
 Did you keep your finger on it? The sand makes a perfect curtain.
 And there it is again, sitting in the sand like nothing happened.
+Octopuses are experts at this. No shell, so hiding is the armor.
 Later it settles in, half buried. Would you have spotted this one?
 
 - octo at 13.0
@@ -18,5 +19,7 @@ Later it settles in, half buried. Would you have spotted this one?
 - octo at 43.0
 - octo at 46.0
 - octo at 50.0
+- octo at 48.0
+- octo at 51.0
 - octo at 63.0
 - octo at 66.0

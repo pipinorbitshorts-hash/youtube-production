@@ -3,10 +3,10 @@
 
 - Channel: Reef Riddles (`@ReefRiddlesShorts`)
 - Format: Short, 1080x1920
-- Duration: 26.2 seconds
+- Duration: 31.0 seconds
 - File name: octo.mp4
-- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/clip-octo-e4b6b072.mp4
-- Thumbnail: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/clip-octo-thumbnail-7c4df00f.jpg
+- MP4: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/clip-octo-707c940f.mp4
+- Thumbnail: https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/clip-octo-thumbnail-9a9fb8ad.jpg
 - Tags: octopus, deepsea, ocean, camouflage, noaa
 
 ## Description
