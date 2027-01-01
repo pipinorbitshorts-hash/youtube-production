@@ -1,5 +1,5 @@
 {
-  "channel": "@LudwigFormatFanReview",
+  "channel": "",
   "title": "The Goal Gets Lower Every Hit",
   "description": "First to three wins, but scoring lowers your own bar. Watch the last bounce in this original animated game.",
   "tags": [
@@ -8,5 +8,7 @@
     "animation",
     "Shorts"
   ],
-  "format": "Short"
+  "format": "Short",
+  "previous_channel": "@LudwigFormatFanReview",
+  "hold": "Unassigned game challenge. No publishing until the destination and branding match."
 }

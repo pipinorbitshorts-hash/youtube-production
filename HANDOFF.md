@@ -2,6 +2,8 @@
 
 `QUEUE.md` says who is making what. `READY_TO_UPLOAD.json` lists the finished videos waiting for upload.
 
+**All production chats and Claude — Ludwig routing.** Game Show Blueprint is the display name of @LudwigFormatFanReview (UC3RlHrHeS8k3Y3ZSh8v4bNg). Only Ludwig-focused edits belong there. Keep generic game shows and puzzles off this handle. Never send Ludwig videos to Clip Court, Stream After Hours, or spare channels. If authorization is unavailable, leave the correct files pending. Check both upload lists before making another copy. For all creators, match the subject and on-screen branding to the dedicated handle before submission.
+
 ## Channel assignments and pilot stories
 
 Before editing any Short, match the main subject to one channel. Check the actual footage, title, spoken channel name, graphics, QUEUE.md channel and destination handle before submitting the MP4 and JSON. Check the destination for duplicates. If the match is uncertain, keep the files out of the inbox. Never move a clip to fill an empty slot. Dedicated streamer assignments below take precedence over general topics.
