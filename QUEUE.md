@@ -550,6 +550,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Crew Dragon Parachute Drop Test Countdown | Vertical Replay | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
 | Student Lunar Mining Robots Lineup | Vertical Replay | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
 | Underwater Moonwalk Fall Recovery Levels | Checkpoint Chaos | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
+| 2021 Cold-Stunned Sea Turtle Release Brief | The Minute Brief | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
 
 ### Statuses
 
