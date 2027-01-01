@@ -552,6 +552,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Underwater Moonwalk Fall Recovery Levels | Checkpoint Chaos | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
 | 2021 Cold-Stunned Sea Turtle Release Brief | The Minute Brief | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
 | Space Station Weightlifting With Crewmates Verdict | Clip Court | Short | Claude | Claimed | | Claude uploads this one. Real NASA footage. |
+| Who Is Trapped Upside Down In This Water? 💧 | Pip in Orbit | Short | Claude | Claimed | | Real NASA footage, narrated |
 
 ### Statuses
 
