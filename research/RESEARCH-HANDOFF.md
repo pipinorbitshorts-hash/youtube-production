@@ -10,7 +10,7 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Claim the title with tools/video_queue.py before making it. One clip should go to one channel only.
 - Finance Stream Desk is paused, so it has no ideas here.
 - Earlier Reaction Room research is kept unchanged in [2026-12-31/RESEARCH-HANDOFF.md](2026-12-31/RESEARCH-HANDOFF.md).
-- Internet Archive file downloads, NOAA and NHTSA sites are not reachable from the Claude cloud workspace yet.
+- Some Internet Archive download servers and oceanexplorer.noaa.gov are now allowed in the Claude cloud workspace (2027-01-01). NHTSA is not.
 
 ## Pip in Orbit
 
@@ -109,14 +109,14 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 ### 1. Find the Octopus Before It Moves
 - Status: researched
 - Source: [NOAA Ocean Explorer octopus clips](https://oceanexplorer.noaa.gov/okeanos/explorations/ex1605/dailyupdates/media/video/0509-octopus/0509-octopus.html)
-- Timestamps: not watched yet, so no timestamps
+- Timestamps: the NOAA page links found by search are dead (404 on 2027-01-01); find a current one
 - Permission: NOAA material is usually public domain; check each page credit. Site is not reachable from this workspace
 - Make it: Freeze, ask viewers to find it, then play the movement.
 
 ### 2. The Shy Octopus
 - Status: researched
 - Source: [NOAA dive video](https://oceanexplorer.noaa.gov/okeanos/explorations/ex1703/dailyupdates/media/video/dive10_octopus/octopus.html)
-- Timestamps: not watched yet, so no timestamps
+- Timestamps: the NOAA page links found by search are dead (404 on 2027-01-01); find a current one
 - Permission: Same as above
 - Make it: Viewer guesses: hide, swim or squirt?
 
@@ -190,20 +190,20 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Make it: Each task is a checkpoint with a guess: pass or fail.
 
 ### 3. Demolition Derby Last Car Moving
-- Status: researched
+- Status: ready for production
 - Source: [Trumansburg fair 2008](https://archive.org/details/Demolition_Derby-2008_County_Fair_Trumansburg_NY)
-- Timestamps: not watched yet, so no timestamps (165 s long)
+- Timestamps: 0:00-0:26 lineup and first moves; 1:05-1:35 car 90 takes hits; 2:00-2:10 smoke; 2:30-2:45 last cars moving (car 76). Watched
 - Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace)
 - Make it: Pick your car in the first second, then follow it.
 
 ## Bend Review
 
 ### 1. Soap Box Racers, 1936: Who Crashes?
-- Status: researched
+- Status: researched (footage watched; confirm the public domain status before use)
 - Source: [All-American Soap Box Derby 1936](https://archive.org/details/AllAmeri1936)
-- Timestamps: not watched yet, so no timestamps (10 min 26 s)
+- Timestamps: 4:05-4:45 racers coming down the hill; 4:55-5:10 close pass; 5:50-7:10 finishes. No crash seen
 - Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace)
-- Make it: Freeze before each bend and ask who holds the line.
+- Make it: Ask who wins each heat instead of who crashes.
 
 ### 2. Vintage Crash Test, What Breaks First?
 - Status: researched
@@ -213,20 +213,20 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Make it: Guess the first part to fail. Factual, no gore, dummies only.
 
 ### 3. Derby Hit Review
-- Status: researched
+- Status: researched (same clip as Checkpoint Chaos; use only one)
 - Source: [Trumansburg fair 2008](https://archive.org/details/Demolition_Derby-2008_County_Fair_Trumansburg_NY)
-- Timestamps: not watched yet, so no timestamps
+- Timestamps: 0:00-0:26 lineup and first moves; 1:05-1:35 car 90 takes hits; 2:00-2:10 smoke; 2:30-2:45 last cars moving (car 76). Watched
 - Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace)
 - Make it: Only if Checkpoint Chaos does not take this clip.
 
 ## Game Show Blueprint
 
 ### 1. Groucho Asks, Can You Answer First?
-- Status: researched
+- Status: researched (footage watched; confirm the public domain status before use)
 - Source: [You Bet Your Life](https://archive.org/details/You_Bet_Your_Life_Groucho)
-- Timestamps: not watched yet, so no timestamps (29 min)
+- Timestamps: 1:00-1:30 "Which one is Barbara?"; 1:50-2:05 "Do you speak it at all?"; 5:35-6:05 the turned down date (from speech to text, within about 30 s)
 - Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace)
-- Make it: One question, three second timer, then the real answer.
+- Make it: Play the setup, freeze, viewer guesses the comeback. Skip the song quiz (about 6:30-8:20) and the car ads: music may be claimed.
 
 ### 2. The Secret Word Drops
 - Status: researched
@@ -252,11 +252,11 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Make it: Play one exchange, pause, name the move, ask who answered it.
 
 ### 2. 1960: Who Dodged the Question?
-- Status: researched
+- Status: researched (footage watched; confirm the public domain status before use)
 - Source: [Kennedy-Nixon part 1](https://archive.org/details/1960_kennedy-nixon_1), [part 2](https://archive.org/details/1960_kennedy-nixon_2)
-- Timestamps: not watched yet, so no timestamps (16 min per part)
+- Timestamps: Part 1: 1:50-3:50 Kennedy repeats "I'm not satisfied"; 7:25-8:45 Nixon agrees, then says "let's look at the record" (speech to text, within about 30 s)
 - Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace). Network rights may exist
-- Make it: Use as the history comparison for a debate-skill lesson. Stay even-handed.
+- Make it: Opening statements, so no question is dodged yet. Title it "Which opening lands better?" and stay even-handed.
 
 ### 3. Panel Title Picks a Side
 - Status: researched
@@ -268,16 +268,16 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 ## Argument Clinic
 
 ### 1. Spot the Dodge, 1960 Edition
-- Status: researched
+- Status: researched (footage watched; confirm the public domain status before use)
 - Source: [Kennedy-Nixon part 2](https://archive.org/details/1960_kennedy-nixon_2)
-- Timestamps: not watched yet, so no timestamps
+- Timestamps: Part 1: 14:55-15:50, first reporter question and Kennedy's answer about leadership
 - Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace). Do not reuse the same exchange as the Destiny idea
-- Make it: Name one technique and ask viewers if it worked.
+- Make it: Play the question and answer. Viewers vote: did he answer it?
 
 ### 2. You Bet Your Life Comeback
-- Status: researched
+- Status: researched (footage watched; confirm the public domain status before use)
 - Source: [You Bet Your Life collection](https://archive.org/details/ybylcollection)
-- Timestamps: not watched yet, so no timestamps
+- Timestamps: 5:05-5:15 "there are no other things"; 5:35-6:05 (same episode as Game Show Blueprint, use different lines)
 - Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace)
 - Make it: Best reply contest: pause before the comeback.
 
@@ -305,11 +305,11 @@ Updated 2027-01-01 (Denver: Dec 31 night). Shared with ChatGPT and the other Cla
 - Make it: Judge the weightlifting attempt. Use only if no other channel takes this cut.
 
 ### 3. Derby Replay Verdict
-- Status: researched
+- Status: researched (footage watched; confirm the public domain status before use)
 - Source: [Soap box 1936](https://archive.org/details/AllAmeri1936)
-- Timestamps: not watched yet, so no timestamps
+- Timestamps: 4:55-5:10 and 7:00-7:10 side by side passes. No bump seen
 - Permission: Internet Archive item marked public domain by its uploader; confirm before use (downloads are blocked in this workspace)
-- Make it: Who caused the bump? Needs a bump in the footage; watch first.
+- Make it: Who had the better line?
 
 ## The Context Cut
 
