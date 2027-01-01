@@ -87,7 +87,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Square That Cannot Fit Sideways | Checkpoint Chaos | Short | ChatGPT | Claimed | | Which corner needs to cross first? [Reference](https://youtube.com/shorts/DvfDyvvGf9g) |
 | Build a Bridge With Your Last Step | Checkpoint Chaos | Short | ChatGPT | Live | https://www.youtube.com/shorts/iGn3zUHBmTw | inbox 2026-12-30 |
 | The Wall Has One Moving Hole | Checkpoint Chaos | Short | ChatGPT | Live | https://www.youtube.com/shorts/ZNG4i_MSJyQ | inbox 2026-12-30 |
-| The Gate Only Opens on Your Echo | Checkpoint Chaos | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-the-gate-only-opens-on-your-echo. Awaiting live link. |
+| The Gate Only Opens on Your Echo | Checkpoint Chaos | Short | ChatGPT | Live | https://www.youtube.com/shorts/gLPvN1JfPeY | inbox 2027-01-01 |
 | Finish With Exactly One Coin | Checkpoint Chaos | Short | ChatGPT | Claimed | | The finish line rejects two coins. [Reference](https://youtube.com/shorts/HADMUKHxqfU) |
 | The Barrier Copies Your Jump | Checkpoint Chaos | Short | ChatGPT | Claimed | | What happens if you crouch instead? [Reference](https://youtube.com/shorts/TgW2qI2WSTA) |
 | Two Cars Share One Steering Wheel | Checkpoint Chaos | Short | ChatGPT | Claimed | | Can one turn save both cars? [Reference](https://youtube.com/shorts/Vl7eVTZzGjA) |
