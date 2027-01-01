@@ -597,6 +597,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Why Does NASA Flood Its Own Launch Pad? 🌊 #Shorts | Vertical Replay | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/vertical-replay/clip-deluge-0cef5ce3.mp4), [details](deliverables/vertical-replay/clip-deluge/metadata.md). Claude uploads this one. Real footage, narrated. Checked by frames and speech-to-text. |
 | NASA Dropped An Air Taxi On Purpose 💥 #Shorts | Bend Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/clip-taxi-26156ae0.mp4), [details](deliverables/bend-review/clip-taxi/metadata.md). Claude uploads this one. Real footage, narrated. Checked by frames and speech-to-text. |
 | How Deep Does This Ghost Octopus Live? 👻🐙 #Shorts | Reef Riddles | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/clip-ghost-ea518324.mp4), [details](deliverables/reef-riddles/clip-ghost/metadata.md). Claude uploads this one. Real footage, narrated. Checked by frames and speech-to-text. |
+| Seed to pepper in space guess (NASA) | Snack Shift | Short | Claude | Claimed | | Claude uploads this one. NASA footage, narrated. |
 
 ### Statuses
 
