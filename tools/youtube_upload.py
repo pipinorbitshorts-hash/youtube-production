@@ -264,6 +264,8 @@ def post_inbox(auth, handle, titles, today):
         return False
     listed = [norm(v["title"]) for v in json.loads((ROOT / "READY_TO_UPLOAD.json").read_text())["ready"]]
     for slug, d in items:
+        if f"inbox/{slug}" in HOLD:
+            continue
         path = ROOT / "inbox" / f"{slug}.mp4"
         data = path.read_bytes()
         title, text = str(d.get("title", "")).strip(), str(d.get("description", "")).strip()
