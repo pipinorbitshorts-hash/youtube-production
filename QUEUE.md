@@ -545,6 +545,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Sun Threw Something Toward Mars ☀️ #Shorts | Odd Scene Studio | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/nasa-fire-3579b784.mp4), [details](deliverables/odd-scene-studio/nasa-fire/metadata.md). Claude uploads this one. Real NASA footage, narrated. Checked by frames and speech-to-text. |
 | Something Took a Bite Out of the Sun 🌑 #Shorts | Odd Scene Studio | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/nasa-bite-8e45f018.mp4), [details](deliverables/odd-scene-studio/nasa-bite/metadata.md). Claude uploads this one. Real NASA footage, narrated. Checked by frames and speech-to-text. |
 | A Yo-Yo in Space Shows a Skater's Secret 🪀 #Shorts | Kitchen Physics | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/nasa-yoyo-ac9c9a8b.mp4), [details](deliverables/kitchen-physics/nasa-yoyo/metadata.md). Claude uploads this one. Real NASA footage, narrated. Checked by frames and speech-to-text. |
+| Stepping Feet Illusion Race (yellow and blue blocks) | Reaction Room Shorts | Short | Claude | Claimed | | Claude uploads this one. From research/2026-12-31. |
 
 ### Statuses
 
