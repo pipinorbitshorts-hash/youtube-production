@@ -634,6 +634,8 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | In This Town, the Bus Eats Your Change | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animated challenge. |
 | Who Drew the White Triangle? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animated challenge. |
 | Every Label Is Wrong. Open Just One Box | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animated challenge. |
+| Four Moving Sticks or One Hidden Shape? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animated challenge from batch five. |
+| In This Town, the Pond Disappears at Noon | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animated challenge from batch five. |
 
 ### Statuses
 
