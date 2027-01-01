@@ -1,0 +1,22 @@
+// FORMAT: short
+import {story,THREE,mat,mesh,sph,clamp,lerp,ease} from '../src/story.js';
+import {box,cyl} from '../src/common.js';
+import {narrate} from './_narr.js';
+const S=story({dur:34,set:'stage',meta:{title:'Rock Paper Scissors, Loser Gets Dunked in Milk 🍪🥛 #Shorts',channel:'Snack Shift',handle:'@SnackShiftShorts',thumbAt:1,thumbText:'LOSER\nGETS *DUNKED*',description:'Cookie vs Donut. One of them is going in the milk.\n\nOriginal animation, music and sound. Narration is a computer voice.',tags:['snacks','rockpaperscissors','animation','funny','shorts']}});
+const glass=(x)=>{const g=new THREE.Group();g.position.set(x,0,.2);S.scene.add(g);const gm=new THREE.MeshStandardMaterial({color:'#cfefff',transparent:true,opacity:.28,roughness:.05});const w=mesh(new THREE.CylinderGeometry(.72,.62,1.35,40,1,true),gm,[0,.68,0],g);w.castShadow=false;cyl(.68,.61,1,mat('#fffdf4',{roughness:.35}),[0,.52,0],g);const r=mesh(new THREE.TorusGeometry(.72,.035,10,48),mat('#e8f7ff'),[0,1.36,0],g);r.rotation.x=Math.PI/2;const door=new THREE.Group();door.position.set(-.72,1.4,0);g.add(door);box(1.44,.12,1.1,.04,mat('#ff4d8d'),[.72,0,0],door);return door};
+const dA=glass(-1),dB=glass(1);
+const A=S.add('cookie',{at:[-1,1.48,.2],scale:.8}),B=S.add('donut',{at:[1,1.48,.2],scale:.8});
+A.feel(0,'focus').look(0,B).pose(2.6,'tap').pose(5,'idle').feel(5.6,'shock').pose(8,'tap').pose(10.4,'idle').feel(11,'smug').pose(13.6,'think').pose(16.6,'tap').feel(19,'shock').pose(19,'panic');
+B.feel(0,'focus').look(0,A).pose(2.6,'tap').pose(5,'idle').feel(5.6,'shock').pose(8,'tap').pose(10.4,'idle').feel(11,'smug').pose(13.6,'point').pose(16.6,'tap').feel(19,'joy').pose(19,'cheer');
+A.fall(19.5,20.1,[-1,.35,.2],{sfx:false}).feel(21.5,'happy').pose(21.5,'cheer');
+B.feel(23,'shock').pose(23,'idle').feel(25,'sad').pose(25,'think').feel(27,'focus').hop(28.4,29.2,[-.7,.6,.35],{h:1.5,sfx:false}).feel(29.3,'joy').pose(29.3,'cheer');
+S.sfx(19.3,'click',.8).sfx(20,'splash',1).sfx(29.2,'splash',1).sfx(28.4,'whoosh',.7);
+for(const t of[3,3.7,4.4,8.4,9.1,9.8,17,17.7,18.4])S.sfx(t,'tick',.8);S.sfx(5.1,'wrong',.4).sfx(10.5,'wrong',.4).sfx(18.9,'ding',.8);
+S.fx(20,'splash',[-1,1.5,.5],80);S.fx(29.2,'splash',[-1,1.5,.5],90);S.shake(20,.1,.5);S.shake(29.2,.12,.6);
+S.each(t=>{const o=a=>ease.back(clamp(a/.25));dA.rotation.z=-1.5*ease.io(clamp((t-19.3)/.25))});
+const tag=(c,s,x,text,col,k)=>{if(k<=0)return;c.save();c.translate(x,640);c.scale(k,k);c.fillStyle=col;c.strokeStyle='#14121f';c.lineWidth=14;c.beginPath();c.roundRect(-220,-75,440,150,60);c.fill();c.stroke();c.restore();text(s,x,640,s.length>6?76:100,'#fff',k)};
+S.hud((c,t,text)=>{for(const[a,b,x,y]of[[5,7.6,'ROCK','ROCK'],[10.4,13.4,'PAPER','PAPER'],[18.8,23,'PAPER','ROCK']]){if(t>=a&&t<b){const k=ease.back(clamp((t-a)/.25));tag(c,y,290,text,'#a8622c',k);tag(c,x,790,text,'#ff4d8d',k)}}});
+narrate(S,[[.1,'Loser gets dunked in milk.','Loser gets *dunked* in milk.'],[2.5,'Rock, paper, scissors, shoot!'],[5.1,'Rock and rock. Nobody falls.'],[7.9,'Again. Rock, paper, scissors!'],[10.5,'Paper and paper. Still dry.'],[13.5,'Therefore, Donut called final round.','Donut calls *final round.*'],[16.6,'Rock, paper, scissors, shoot!'],[19,'Cookie lost!','Cookie *lost!*'],[21.4,'But Cookie loves milk.','But Cookie *loves* milk.'],[24.2,'So Donut did not win anything.'],[27,'Unless Donut jumps in too.','Unless Donut *jumps in* too.'],[30.6,'So next time, remember,']]);
+S.cam(0,'wide',[0,1.5,0]).cam(2.5,'mid',[0,2,0]).cam(5.1,'wide',[0,1.9,0]).cam(7.9,'close',[-1,1.9,.2]).cam(9.2,'close',[1,1.9,.2]).cam(10.5,'wide',[0,1.9,0]).cam(13.5,'close',[1,1.9,.2]).cam(15,'close',[-1,1.9,.2]).cam(16.6,'mid',[0,2,0]).cam(19,'wide',[0,1.6,0]).cam(21.4,'close',[-1,1.1,.4]).cam(24.2,'close',[1,1.9,.2]).cam(27,'mid',[0,1.7,0]).cam(28.9,'mid',[-.7,1.2,.2]).cam(30.6,'wide',[0,1.5,0]);
+S.song('show',0,18.8).song('triumph',21.2,34);
+S.play();
