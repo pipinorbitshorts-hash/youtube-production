@@ -20,7 +20,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 |---|---|---|---|---|---|---|
 | Can You Spot the Strongest Winds in This Hurricane? | Worth a Watch | Short | ChatGPT | Claimed | | Submitted via inbox/dorian-eye. Awaiting live URL. |
 | What Happens When Two Loops on the Sun Cross? | Orbit Repair Live | Short | ChatGPT | Claimed | | Submitted via inbox/solar-crossing. Awaiting live URL. |
-| Which Side Is Hot? Watch the First Bubbles | Kitchen Physics | Short | ChatGPT | Claimed | | Submitted via inbox/boiling-clue. Awaiting live URL. |
+| Which Side Is Hot? Watch the First Bubbles | Kitchen Physics | Short | ChatGPT | Live | https://www.youtube.com/shorts/9Ed0flGuh8w | inbox 2027-01-01 |
 | In This Town, Every House Has Two Numbers | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox. Awaiting live URL. |
 | One Punch, How Many Holes? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox. Awaiting live URL. |
 | What Just Flew Off This Spinning Blade? | Odd Scene Studio | Short | ChatGPT | Claimed | | NASA footage. Submitted via GitHub inbox. Awaiting live URL. |
