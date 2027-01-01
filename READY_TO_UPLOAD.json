@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T20:51:54Z",
+  "updated_at": "2027-01-01T21:22:19Z",
   "ready": [
     {
       "id": "orbit-repair-live/the-first-chili-pepper-taste-test-in-space",
@@ -1114,6 +1114,34 @@
       "sha256": "087e92e05c89e3a312e56d125b089440cde3d294ce8b3de38edf5d7a70c47a42",
       "metadata_path": "deliverables/worth-a-watch/clip-house/metadata.md",
       "ready_at": "2027-01-01T13:19:19Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "snack-shift/popcorn-red-light-green-light",
+      "channel": "Snack Shift",
+      "handle": "@SnackShiftShorts",
+      "format": "Short",
+      "title": "Popcorn Cannot Play Red Light, Green Light 🍿🚦 #Shorts",
+      "description": "Everyone can freeze except Popcorn.\n\nOriginal animation, music and sound. Narration is a computer voice.\n\n#snacks #popcorn #redlightgreenlight #animation #shorts",
+      "tags": [
+        "snacks",
+        "animation",
+        "funny",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "popcorn-red-light-green-light.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/popcorn-red-light-green-light-9749f761.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/popcorn-red-light-green-light-thumbnail-cc25ff80.jpg",
+      "duration_seconds": 33.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 6328781,
+      "sha256": "9749f7618f086c0e54bd529b569d6fdc6d6fbc8a3c1952e7af0fb0e63936fd5e",
+      "metadata_path": "deliverables/snack-shift/popcorn-red-light-green-light/metadata.md",
+      "ready_at": "2027-01-01T21:22:18Z",
       "uploader": "Claude"
     }
   ],
