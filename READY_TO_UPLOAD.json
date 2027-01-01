@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-01T08:35:21Z",
+  "updated_at": "2027-01-01T08:35:33Z",
   "ready": [
     {
       "id": "game-show-blueprint/bullseye",
@@ -1146,6 +1146,35 @@
       "sha256": "d08d9509aa70f5db5122fd91ee32c368aba162192f8349d1e2fac5d77a9cf4f3",
       "metadata_path": "deliverables/checkpoint-chaos/clip-land/metadata.md",
       "ready_at": "2027-01-01T08:35:21Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "the-minute-brief/clip-tag",
+      "channel": "The Minute Brief",
+      "handle": "@TheMinuteBriefShorts",
+      "format": "Short",
+      "title": "The Day A Spacecraft Tapped An Asteroid ☄️ #Shorts",
+      "description": "On October 20, 2020, NASA's OSIRIS-REx touched asteroid Bennu to collect a sample, which reached Earth in September 2023. Some shots are artist concept, as labeled.\n\nFootage: NASA Goddard. This video is not made or endorsed by NASA. Narration is a computer voice.",
+      "tags": [
+        "news",
+        "asteroid",
+        "nasa",
+        "space",
+        "science"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "tag.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/clip-tag-2364211f.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/the-minute-brief/clip-tag-thumbnail-ce642ea2.jpg",
+      "duration_seconds": 32.8,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 18480712,
+      "sha256": "2364211fad04decfb0dae8eaa6540aa020d1761f137e1b323ba0b84ceb37702b",
+      "metadata_path": "deliverables/the-minute-brief/clip-tag/metadata.md",
+      "ready_at": "2027-01-01T08:35:33Z",
       "uploader": "Claude"
     }
   ],
