@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-02T18:47:04Z",
+  "updated_at": "2027-01-02T18:47:20Z",
   "ready": [
     {
       "id": "orbit-repair-live/nasa-lift",
@@ -948,6 +948,38 @@
       "sha256": "066e4f6c78496606a420a60a1eacfc1799dc32b15b902acb68c5079bffa2766b",
       "metadata_path": "deliverables/reef-riddles/there-is-an-octopus-in-this-picture/metadata.md",
       "ready_at": "2027-01-02T18:47:04Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "reef-riddles/guess-which-turtle-wins",
+      "channel": "Reef Riddles",
+      "handle": "@ReefRiddlesShorts",
+      "format": "Short",
+      "title": "Pick Your Turtle NOW 🐢🏁 1, 2 or 3?",
+      "description": "Red is the fastest. Green has the lead. Blue is still asleep.\n\nWho did you pick? No changing your answer.\n\nOriginal 3D animation with original music. Narrated by a computer voice.\n\n#turtle #race #guessthewinner #funnyanimals #shorts",
+      "tags": [
+        "turtle race",
+        "guess the winner",
+        "pick one",
+        "turtle",
+        "snail",
+        "ocean",
+        "3d animation",
+        "reef riddles"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "guess-which-turtle-wins.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/guess-which-turtle-wins-9a129b27.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/guess-which-turtle-wins-thumbnail-7c337706.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 29032410,
+      "sha256": "9a129b274841e504c8872b282125579ad0f58f05cd7e3902dfdf006927d0276e",
+      "metadata_path": "deliverables/reef-riddles/guess-which-turtle-wins/metadata.md",
+      "ready_at": "2027-01-02T18:47:20Z",
       "uploader": "Claude"
     }
   ],
