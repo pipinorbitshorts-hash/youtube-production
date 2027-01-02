@@ -19,9 +19,9 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
 | Destiny Reads the Criticism and Asks Who Has the Votes | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Source clip destiny-vote-count |
-| Destiny Realizes He Gives Claude Better Instructions | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | January 1 VOD edit |
-| Hasan’s Four-Dollar Flex Lasted One Question | The Context Cut | Short | ChatGPT | Claimed | | January 1 VOD edit |
-| Ludwig Forgot His Promises. Chat Had the List | Game Show Blueprint | Short | ChatGPT | Claimed | | January 1 VOD edit |
+| Destiny Realizes He Gives Claude Better Instructions | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Submitted via inbox/destiny-feature-request. Awaiting live URL. |
+| Hasan’s Four-Dollar Flex Lasted One Question | The Context Cut | Short | ChatGPT | Claimed | | Submitted via inbox/hasan-four-dollars. Awaiting live URL. |
+| Ludwig Forgot His Promises. Chat Had the List | Game Show Blueprint | Short | ChatGPT | Claimed | | Submitted via inbox/ludwig-promise-list. Awaiting live URL. |
 | Can You Spot the Jellyfish’s Second Set of Tentacles? | Reef Riddles | Short | ChatGPT | Claimed | | Submitted via inbox/hidden-tentacles. Awaiting live URL. |
 | Is This a Jellyfish or a Swimming Sea Cucumber? | Reef Riddles | Short | ChatGPT | Claimed | | Submitted via inbox/yellow-swimmer. Awaiting live URL. |
 | Does This Dot Ever Move Backward? | Worth a Watch | Short | ChatGPT | Claimed | | Submitted via inbox/rolling-dot. Awaiting live URL. |
