@@ -18,8 +18,8 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
-| Can You Score 99 Points and Lose to 22? | Argument Clinic | Short | ChatGPT | Claimed | | Check the claim animation |
-| 30 Out, 60 Back. Why Is 45 Wrong? | Argument Clinic | Short | ChatGPT | Claimed | | Check the claim animation |
+| Can You Score 99 Points and Lose to 22? | Argument Clinic | Short | ChatGPT | Claimed | | Submitted via inbox/score-trap. Awaiting live URL. |
+| 30 Out, 60 Back. Why Is 45 Wrong? | Argument Clinic | Short | ChatGPT | Claimed | | Submitted via inbox/speed-trap. Awaiting live URL. |
 | Can Two 8-Inch Pans Hold One 12-Inch Cake? | Kitchen Physics | Short | ChatGPT | Claimed | | Submitted via inbox/batter-trap. Awaiting live URL. |
 | Pip Pulled One Loose Thread on Saturn | Pip in Orbit | Short | ChatGPT | Claimed | | Submitted via inbox/pip-thread. Awaiting live URL. |
 | Who Got the EU Council Chair on January 1? | The Minute Brief | Short | ChatGPT | Claimed | | Submitted via inbox/council-chair. Awaiting live URL. |
