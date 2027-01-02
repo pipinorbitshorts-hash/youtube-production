@@ -621,7 +621,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | I Sealed Your Answer Before You Picked | Reaction Room Shorts | Short | ChatGPT | Live | https://www.youtube.com/shorts/GtqlNRiqrAc | inbox 2027-01-01 |
 | How a Sneeze Survived on Paper | Worth a Watch | Short | ChatGPT | Claimed | | Submitted via inbox/ott-paper. Awaiting live link. |
 | Watch the Edges of This Dancing Dress | Worth a Watch | Short | ChatGPT | Claimed | | Submitted via inbox/silk-edges. Awaiting live link. |
-| What Twitch Shows After You Go Offline | Stream After Hours | Short | ChatGPT | Claimed | | Submitted via inbox/offline-recaps. Awaiting live link. |
+| What Twitch Shows After You Go Offline | Stream After Hours | Short | ChatGPT | Live | https://www.youtube.com/shorts/4p9ndttyHUA | inbox 2027-01-02 |
 | Why a 25-Person Raid Can Break a 50-Viewer Limit | Stream After Hours | Short | ChatGPT | Claimed | | Submitted via inbox/raid-cutoff. Awaiting live link. |
 | Why Destiny Wouldn’t Tell Everyone to Stream | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Submitted via inbox/one-slot. Awaiting live link. |
 | Destiny’s Two Tests Before a Debate | Destiny Debate Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/L8b_jkA9tnk | inbox 2027-01-01 |
