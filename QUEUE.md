@@ -37,7 +37,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Three Cuts. Can You Feed Seven People? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/seven-pieces. Awaiting live URL. |
 | Can You Leave Two Squares With Two Moves? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/two-squares. Awaiting live URL. |
 | Can You Flip All Three Cups in Pairs? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/flip-pairs. Awaiting live URL. |
-| Which Dot Is Moving in a Circle? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/01-dot-orbit. Awaiting live URL. |
+| Which Dot Is Moving in a Circle? | Reaction Room Shorts | Short | ChatGPT | Live | https://www.youtube.com/shorts/dY79c0SUXvc | inbox 2027-01-02 |
 | Destiny Reads the Criticism and Asks Who Has the Votes | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Source clip destiny-vote-count |
 | Destiny Realizes He Gives Claude Better Instructions | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Submitted via inbox/destiny-feature-request. Awaiting live URL. |
 | Hasan’s Four-Dollar Flex Lasted One Question | The Context Cut | Short | ChatGPT | Live | https://www.youtube.com/shorts/u-QRi6gG4dA | inbox 2027-01-02 |
