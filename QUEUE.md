@@ -18,7 +18,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
-| Will All 12 Dots Line Up at Zero? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original wave challenge |
+| Will All 12 Dots Line Up at Zero? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/zz-twelve-dots. Awaiting live URL. |
 | The Gumball That Paid to Escape | Snack Shift | Short | ChatGPT | Claimed | | Submitted via inbox/zz-gumball-shuffle. Awaiting live URL. |
 | Same Paper. Which Rice Can Holds More? | Kitchen Physics | Short | ChatGPT | Claimed | | Finished in ChatGPT Library as Rice-Cans.mp4. Sync and routing passed. Awaiting daily capacity, not submitted. Rolled paper cylinders with sealed bases. |
 | Can a Six-Meter Head Start Lose on One Bend? | Bend Review | Short | ChatGPT | Claimed | | Finished in ChatGPT Library as Six-Meter-Lead.mp4. Sync and routing passed. Awaiting daily capacity, not submitted. Equal speed half-circle race, lanes two meters apart. |
