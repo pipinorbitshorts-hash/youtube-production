@@ -18,8 +18,8 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
-| Can You Spot the Jellyfish’s Second Set of Tentacles? | Reef Riddles | Short | ChatGPT | Claimed | | NOAA Ocean Exploration |
-| Is This a Jellyfish or a Swimming Sea Cucumber? | Reef Riddles | Short | ChatGPT | Claimed | | NOAA Ocean Exploration |
+| Can You Spot the Jellyfish’s Second Set of Tentacles? | Reef Riddles | Short | ChatGPT | Claimed | | Submitted via inbox/hidden-tentacles. Awaiting live URL. |
+| Is This a Jellyfish or a Swimming Sea Cucumber? | Reef Riddles | Short | ChatGPT | Claimed | | Submitted via inbox/yellow-swimmer. Awaiting live URL. |
 | Does This Dot Ever Move Backward? | Worth a Watch | Short | ChatGPT | Claimed | | Submitted via inbox/rolling-dot. Awaiting live URL. |
 | Nine Out of Ten Said Yes. Who Got Asked? | Argument Clinic | Short | ChatGPT | Claimed | | Submitted via inbox/bike-poll. Awaiting live URL. |
 | In This Town, Clocks Have One Hand | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/bakery-clock. Awaiting live URL. |
