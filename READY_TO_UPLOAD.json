@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-02T18:48:59Z",
+  "updated_at": "2027-01-02T18:49:17Z",
   "ready": [
     {
       "id": "orbit-repair-live/nasa-lift",
@@ -1076,6 +1076,38 @@
       "sha256": "ba371f001a92cfe32897c4b5d3211f34a68315d25966021655b06837200e624b",
       "metadata_path": "deliverables/pocket-paws-cinema/dog-met-the-dog-in-the-mirror/metadata.md",
       "ready_at": "2027-01-02T18:48:59Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "pocket-paws-cinema/bee-picks-the-wrong-flower",
+      "channel": "Pocket Paws Cinema",
+      "handle": "@PocketPawsCinema",
+      "format": "Short",
+      "title": "This Bee Has Never Seen a Flower 🐝🧦",
+      "description": "First day on the job. A sock is not a flower. A hat is not a flower. A kitten is definitely not a flower.\n\nOriginal 3D animation with original music and sound effects. Narration is a computer voice.\n\n#bee #kitten #cuteanimals #animation #shorts",
+      "tags": [
+        "funny bee",
+        "cute bee",
+        "bee and cat",
+        "kitten",
+        "cute animals",
+        "3d animation",
+        "flower",
+        "pocket paws"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "bee-picks-the-wrong-flower.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/bee-picks-the-wrong-flower-ecf2dbe2.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pocket-paws-cinema/bee-picks-the-wrong-flower-thumbnail-d915c2c2.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 27587372,
+      "sha256": "ecf2dbe262277db3496215de7a05a61e43ecb65fc1683755e0ad1712e526ffac",
+      "metadata_path": "deliverables/pocket-paws-cinema/bee-picks-the-wrong-flower/metadata.md",
+      "ready_at": "2027-01-02T18:49:16Z",
       "uploader": "Claude"
     }
   ],
