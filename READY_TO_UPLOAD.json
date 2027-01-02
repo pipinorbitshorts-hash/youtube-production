@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-02T01:05:06Z",
+  "updated_at": "2027-01-02T01:05:15Z",
   "ready": [
     {
       "id": "orbit-repair-live/nasa-yoyo",
@@ -639,35 +639,6 @@
       "sha256": "2364211fad04decfb0dae8eaa6540aa020d1761f137e1b323ba0b84ceb37702b",
       "metadata_path": "deliverables/the-minute-brief/clip-tag/metadata.md",
       "ready_at": "2027-01-01T08:35:33Z",
-      "uploader": "Claude"
-    },
-    {
-      "id": "argument-clinic/clip-rect",
-      "channel": "Argument Clinic",
-      "handle": "@ArgumentClinicDebates",
-      "format": "Short",
-      "title": "Nixon Agreed With Kennedy First. Watch Why #Shorts",
-      "description": "Fan review of a debate move, using the first Kennedy-Nixon debate, 1960. Original audio with narration, shortened. Footage from a copy marked public domain on the Internet Archive. Narration is a computer voice.",
-      "tags": [
-        "debate",
-        "nixon",
-        "kennedy",
-        "1960",
-        "rhetoric"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "rect.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/destiny-debate-fan-review/clip-rect-e6f58921.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/destiny-debate-fan-review/clip-rect-thumbnail-56e00c18.jpg",
-      "duration_seconds": 34.5,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 16341371,
-      "sha256": "e6f58921789a7d37a8cf3c9fdb58c98f94f0b7949277a21278e6850746e4021a",
-      "metadata_path": "deliverables/destiny-debate-fan-review/clip-rect/metadata.md",
-      "ready_at": "2027-01-01T09:15:47Z",
       "uploader": "Claude"
     },
     {
@@ -10020,6 +9991,36 @@
       "ready_at": "2027-01-01T21:22:30Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/0WNxxBA6bjM"
+    },
+    {
+      "id": "argument-clinic/clip-rect",
+      "channel": "Argument Clinic",
+      "handle": "@ArgumentClinicDebates",
+      "format": "Short",
+      "title": "Nixon Agreed With Kennedy First. Watch Why #Shorts",
+      "description": "Fan review of a debate move, using the first Kennedy-Nixon debate, 1960. Original audio with narration, shortened. Footage from a copy marked public domain on the Internet Archive. Narration is a computer voice.",
+      "tags": [
+        "debate",
+        "nixon",
+        "kennedy",
+        "1960",
+        "rhetoric"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "rect.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/destiny-debate-fan-review/clip-rect-e6f58921.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/destiny-debate-fan-review/clip-rect-thumbnail-56e00c18.jpg",
+      "duration_seconds": 34.5,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 16341371,
+      "sha256": "e6f58921789a7d37a8cf3c9fdb58c98f94f0b7949277a21278e6850746e4021a",
+      "metadata_path": "deliverables/destiny-debate-fan-review/clip-rect/metadata.md",
+      "ready_at": "2027-01-01T09:15:47Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/WuPChT4JqtE"
     }
   ],
   "held": [
