@@ -148,7 +148,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Which Crate Lost a Row? | Vertical Replay | Short | ChatGPT | Claimed | | Watch the handles when they rotate. [Reference](https://youtube.com/shorts/2lJ-piZBcQc) |
 | Can Both Arrows Point North? | Vertical Replay | Short | ChatGPT | Claimed | | What if only the paper turns? [Reference](https://youtube.com/shorts/o14OT8UeTqg) |
 | One Skewer Never Moves | Vertical Replay | Short | ChatGPT | Claimed | | Which stripe stays under the fork? [Reference](https://youtube.com/shorts/szjMljK0eqk) |
-| Which Car Changed Lanes Inside the Tunnel? | Bend Review | Short | ChatGPT | Claimed | | Original animated traffic puzzle. Submitted via inbox. |
+| Which Car Changed Lanes Inside the Tunnel? | Bend Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/DX9uV30SYRc | inbox 2027-01-02 |
 | Is Your Car Rolling or Is the Van Moving? | Bend Review | Short | ChatGPT | Claimed | | Original animated traffic puzzle. Submitted via inbox. |
 | The Bike Hidden by the Number Board | Bend Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/xGYF1Vve9BU | inbox 2027-01-01 |
 | Who Crossed the Painted Line First? | Bend Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/CnOPqrkQgmE | inbox 2026-12-30 |
