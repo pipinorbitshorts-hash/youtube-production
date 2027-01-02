@@ -18,6 +18,14 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
+| Which Scoop Is Wearing a Disguise? | Snack Shift | Short | ChatGPT | Claimed | | Original animation |
+| The Bagel Failed Its Own Security Test | Snack Shift | Short | ChatGPT | Claimed | | Original animation |
+| Pickle Escaped Right Into a Sandwich | Snack Shift | Short | ChatGPT | Claimed | | Original animation |
+| The Tiny Fry Ordered a Bigger Ketchup | Snack Shift | Short | ChatGPT | Claimed | | Original animation |
+| Three Cuts. Can You Feed Seven People? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animation |
+| Can You Leave Two Squares With Two Moves? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animation |
+| Can You Flip All Three Cups in Pairs? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animation |
+| Which Dot Is Moving in a Circle? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animation |
 | Destiny Reads the Criticism and Asks Who Has the Votes | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Source clip destiny-vote-count |
 | Destiny Realizes He Gives Claude Better Instructions | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Submitted via inbox/destiny-feature-request. Awaiting live URL. |
 | Hasan’s Four-Dollar Flex Lasted One Question | The Context Cut | Short | ChatGPT | Claimed | | Submitted via inbox/hasan-four-dollars. Awaiting live URL. |
