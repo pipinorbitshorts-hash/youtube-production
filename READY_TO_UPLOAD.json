@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-02T18:46:44Z",
+  "updated_at": "2027-01-02T18:47:04Z",
   "ready": [
     {
       "id": "orbit-repair-live/nasa-lift",
@@ -916,6 +916,38 @@
       "sha256": "949eb5d2eb3df490ea28a115d542baae26a6ce3295453ad073bea25c088d419d",
       "metadata_path": "deliverables/bend-review/nasa-let-go-of-a-flying-taxi-shorts/metadata.md",
       "ready_at": "2027-01-02T18:46:44Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "reef-riddles/there-is-an-octopus-in-this-picture",
+      "channel": "Reef Riddles",
+      "handle": "@ReefRiddlesShorts",
+      "format": "Short",
+      "title": "There's An OCTOPUS In This Picture 🐙👀 Can You Find It?",
+      "description": "Three rounds of hide and seek with the best hider in the sea.\n\nBe honest: did you spot her in round three?\n\nOriginal 3D animation with original music. Narrated by a computer voice.\n\n#findit #hiddenobject #octopus #brainteaser #shorts",
+      "tags": [
+        "find the octopus",
+        "camouflage",
+        "hidden animal",
+        "hide and seek",
+        "brain teaser",
+        "eye test",
+        "3d animation",
+        "reef riddles"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "there-is-an-octopus-in-this-picture.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/there-is-an-octopus-in-this-picture-066e4f6c.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/there-is-an-octopus-in-this-picture-thumbnail-09d2d5ea.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 26548201,
+      "sha256": "066e4f6c78496606a420a60a1eacfc1799dc32b15b902acb68c5079bffa2766b",
+      "metadata_path": "deliverables/reef-riddles/there-is-an-octopus-in-this-picture/metadata.md",
+      "ready_at": "2027-01-02T18:47:04Z",
       "uploader": "Claude"
     }
   ],

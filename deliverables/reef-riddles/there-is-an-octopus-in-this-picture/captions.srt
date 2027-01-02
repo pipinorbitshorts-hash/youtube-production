@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:03,200
+There is an octopus in this picture
+
+2
+00:00:07,000 --> 00:00:09,200
+There!
+
+3
+00:00:09,900 --> 00:00:12,000
+She is hiding again
+
+4
+00:00:15,900 --> 00:00:18,600
+She was the coral!
+
+5
+00:00:19,400 --> 00:00:21,800
+This time there are none
+
+6
+00:00:26,000 --> 00:00:27,600
+…
+
+7
+00:00:27,700 --> 00:00:30,400
+She was the whole rock!
+
+8
+00:00:32,800 --> 00:00:35,000
+Wait. Where did she go?
