@@ -21,7 +21,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Same Paper. Which Rice Can Holds More? | Kitchen Physics | Short | ChatGPT | Claimed | | Finished in ChatGPT Library as Rice-Cans.mp4. Sync and routing passed. Awaiting daily capacity, not submitted. Rolled paper cylinders with sealed bases. |
 | Can a Six-Meter Head Start Lose on One Bend? | Bend Review | Short | ChatGPT | Claimed | | Finished in ChatGPT Library as Six-Meter-Lead.mp4. Sync and routing passed. Awaiting daily capacity, not submitted. Equal speed half-circle race, lanes two meters apart. |
 | Why This Lava Bubble Never Seems to Pop | Odd Scene Studio | Short | ChatGPT | Live | https://www.youtube.com/shorts/9vwcQQ9zvqg | inbox 2027-01-02 |
-| Four Ballots for One UN Security Council Seat | The Minute Brief | Short | ChatGPT | Claimed | | Submitted via inbox/four-ballots. Awaiting live URL. |
+| Four Ballots for One UN Security Council Seat | The Minute Brief | Short | ChatGPT | Live | https://www.youtube.com/shorts/Yg8KyW343z0 | inbox 2027-01-02 |
 | Did the Dart Pop the Balloon? Watch Frame 47 | Clip Court | Short | ChatGPT | Live | https://www.youtube.com/shorts/XpOthP6qZOw | inbox 2027-01-02 |
 | Who Opened the Vault? Check the Green Light | Clip Court | Short | ChatGPT | Claimed | | Submitted via inbox/vault-replay. Awaiting live URL. |
 | Can You Score 99 Points and Lose to 22? | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/qSXnJQs9_GE | inbox 2027-01-02 |
