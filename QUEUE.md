@@ -565,7 +565,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Which Gate Did the Comet Skip? | Vertical Replay | Short | ChatGPT | Live | https://www.youtube.com/shorts/wk7CkwWr33o | inbox 2027-01-01 |
 | Can You Find the Only 8 Before the Grid Spins? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original visual challenge. Submitted via inbox/hidden-eight. Awaiting live link. |
 | Which Symbol Flashed Twice in a Row? | Reaction Room Shorts | Short | ChatGPT | Live | https://www.youtube.com/shorts/HWt_2wuBjCY | inbox 2027-01-01 |
-| Why Soda Bubbles Keep Coming From One Spot | Kitchen Physics | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-why-soda-bubbles-keep-coming-from-on. Awaiting live link. |
+| Why Soda Bubbles Keep Coming From One Spot | Kitchen Physics | Short | ChatGPT | Live | https://www.youtube.com/shorts/xcrv2EogKRk | inbox 2027-01-02 |
 | Which Pizza Has More Crust for the Same Area? | Kitchen Physics | Short | ChatGPT | Live | https://www.youtube.com/shorts/SCGdJfzl7uA | inbox 2027-01-01 |
 | Destiny’s Feedback Loop About Universities | Destiny Debate Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/HqVFAtGrulc | inbox 2027-01-01 |
 | Destiny Thinks Your Feed Is Sorting You | Destiny Debate Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/JKOK-IiZd5E | inbox 2027-01-02 |
