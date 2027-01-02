@@ -30,7 +30,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Pulled One Loose Thread on Saturn | Pip in Orbit | Short | ChatGPT | Claimed | | Submitted via inbox/pip-thread. Awaiting live URL. |
 | Who Got the EU Council Chair on January 1? | The Minute Brief | Short | ChatGPT | Claimed | | Submitted via inbox/council-chair. Awaiting live URL. |
 | Which Table Needs the Longer Cloth? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/table-trick. Awaiting live URL. |
-| Which Scoop Is Wearing a Disguise? | Snack Shift | Short | ChatGPT | Claimed | | Submitted via inbox/01-scoop-spy. Awaiting live URL. |
+| Which Scoop Is Wearing a Disguise? | Snack Shift | Short | ChatGPT | Live | https://www.youtube.com/shorts/nTeq9Lt313w | inbox 2027-01-02 |
 | The Bagel Failed Its Own Security Test | Snack Shift | Short | ChatGPT | Claimed | | Submitted via inbox/bagel-gate. Awaiting live URL. |
 | Pickle Escaped Right Into a Sandwich | Snack Shift | Short | ChatGPT | Claimed | | Submitted via inbox/pickle-escape. Awaiting live URL. |
 | The Tiny Fry Ordered a Bigger Ketchup | Snack Shift | Short | ChatGPT | Claimed | | Submitted via inbox/fry-order. Awaiting live URL. |
