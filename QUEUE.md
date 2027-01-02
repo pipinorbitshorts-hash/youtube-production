@@ -674,7 +674,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | In This Town, the Pond Disappears at Noon | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animation. Submitted via inbox/town-noon-pond. Awaiting live URL. |
 | This Flower Is Actually an Animal 🌼 #Shorts | Odd Scene Studio | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/this-flower-is-actually-an-animal-shorts-6084a9ee.mp4), [details](deliverables/odd-scene-studio/this-flower-is-actually-an-animal-shorts/metadata.md) |
 | That Is Not a Piece of String 🧵 #Shorts | Odd Scene Studio | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/that-is-not-a-piece-of-string-shorts-143fa26f.mp4), [details](deliverables/odd-scene-studio/that-is-not-a-piece-of-string-shorts/metadata.md) |
-| What Is This Squishy Pink Ball? 🐙 #Shorts | Reef Riddles | Short | Claude | Claimed | | |
+| What Is This Squishy Pink Ball? 🐙 #Shorts | Reef Riddles | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/what-is-this-squishy-pink-ball-shorts-940d8616.mp4), [details](deliverables/reef-riddles/what-is-this-squishy-pink-ball-shorts/metadata.md) |
 
 ### Statuses
 

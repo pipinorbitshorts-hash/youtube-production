@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-02T18:46:09Z",
+  "updated_at": "2027-01-02T18:46:28Z",
   "ready": [
     {
       "id": "orbit-repair-live/nasa-lift",
@@ -858,6 +858,35 @@
       "sha256": "143fa26f28da69bdc0a5a4c24be48fd246bf5b76d47f940c21f9164d94e55e60",
       "metadata_path": "deliverables/odd-scene-studio/that-is-not-a-piece-of-string-shorts/metadata.md",
       "ready_at": "2027-01-02T18:46:09Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "reef-riddles/what-is-this-squishy-pink-ball-shorts",
+      "channel": "Reef Riddles",
+      "handle": "@ReefRiddlesShorts",
+      "format": "Short",
+      "title": "What Is This Squishy Pink Ball? 🐙 #Shorts",
+      "description": "Make your guess before we get closer. Filmed near Key West, about 1,200 meters down.\n\nFootage: NOAA Ocean Exploration (public domain). Narration is a computer voice.\n\n#shorts",
+      "tags": [
+        "octopus",
+        "dumbo octopus",
+        "ocean",
+        "riddle",
+        "deep sea"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "dumbo.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/what-is-this-squishy-pink-ball-shorts-940d8616.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/what-is-this-squishy-pink-ball-shorts-thumbnail-61b0a0fa.jpg",
+      "duration_seconds": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 28528430,
+      "sha256": "940d86162181d621384afb9e8f58008d8095affe83aa1814e9604190d9a06449",
+      "metadata_path": "deliverables/reef-riddles/what-is-this-squishy-pink-ball-shorts/metadata.md",
+      "ready_at": "2027-01-02T18:46:28Z",
       "uploader": "Claude"
     }
   ],
