@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-02T18:45:53Z",
+  "updated_at": "2027-01-02T18:46:09Z",
   "ready": [
     {
       "id": "orbit-repair-live/nasa-lift",
@@ -829,6 +829,35 @@
       "sha256": "6084a9ee944582d4f813b80ab89b26ec1a8dbe6f9819c1c9d2b1bc23601c08a4",
       "metadata_path": "deliverables/odd-scene-studio/this-flower-is-actually-an-animal-shorts/metadata.md",
       "ready_at": "2027-01-02T18:45:53Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "odd-scene-studio/that-is-not-a-piece-of-string-shorts",
+      "channel": "Odd Scene Studio",
+      "handle": "@OddSceneStudioShorts",
+      "format": "Short",
+      "title": "That Is Not a Piece of String 🧵 #Shorts",
+      "description": "A tangled thread drifting in the deep turns out to be alive, and it is not just one body.\n\nFootage: NOAA Ocean Exploration (public domain). Narration is a computer voice.\n\n#shorts",
+      "tags": [
+        "ocean",
+        "deep sea",
+        "siphonophore",
+        "mystery",
+        "nature"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "string.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/that-is-not-a-piece-of-string-shorts-143fa26f.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/that-is-not-a-piece-of-string-shorts-thumbnail-0415a9fa.jpg",
+      "duration_seconds": 31.6,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14478418,
+      "sha256": "143fa26f28da69bdc0a5a4c24be48fd246bf5b76d47f940c21f9164d94e55e60",
+      "metadata_path": "deliverables/odd-scene-studio/that-is-not-a-piece-of-string-shorts/metadata.md",
+      "ready_at": "2027-01-02T18:46:09Z",
       "uploader": "Claude"
     }
   ],
