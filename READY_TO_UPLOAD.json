@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-02T18:47:38Z",
+  "updated_at": "2027-01-02T18:47:54Z",
   "ready": [
     {
       "id": "orbit-repair-live/nasa-lift",
@@ -1012,6 +1012,38 @@
       "sha256": "371535c1cf5301130ad0e66fca71b7bf0220234da323d70453ccbbb3e628b178",
       "metadata_path": "deliverables/reef-riddles/which-two-fish-are-twins/metadata.md",
       "ready_at": "2027-01-02T18:47:38Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "reef-riddles/which-fish-is-bigger",
+      "channel": "Reef Riddles",
+      "handle": "@ReefRiddlesShorts",
+      "format": "Short",
+      "title": "Which Orange Fish Is BIGGER? 🐟 Your Eyes Are Lying",
+      "description": "Three fish, three tricks. The first two are classic size illusions. The third one just swam too close to the camera.\n\nOriginal 3D animation with original music. Narrated by a computer voice.\n\n#opticalillusion #fish #eyetest #brainteaser #shorts",
+      "tags": [
+        "optical illusion",
+        "size illusion",
+        "which is bigger",
+        "eye test",
+        "fish",
+        "brain teaser",
+        "3d animation",
+        "reef riddles"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "which-fish-is-bigger.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/which-fish-is-bigger-6bb9ae0d.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/which-fish-is-bigger-thumbnail-e77f803d.jpg",
+      "duration_seconds": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 25562195,
+      "sha256": "6bb9ae0d0ef16b2274caf96c5a6142ee372ca7d00cc5cb00849b4a6f8233d0b5",
+      "metadata_path": "deliverables/reef-riddles/which-fish-is-bigger/metadata.md",
+      "ready_at": "2027-01-02T18:47:54Z",
       "uploader": "Claude"
     }
   ],
