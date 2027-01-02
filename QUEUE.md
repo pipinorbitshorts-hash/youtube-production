@@ -378,7 +378,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The Penguin Goalie Lets Nothing In | Pocket Paws Cinema | Short | Claude | Claimed | | Snowball penalty shootout. |
 | How Many Snails Weigh One Turtle? | Reef Riddles | Short | Claude | Claimed | | Seesaw balance riddle. |
 | Only One Crab Tells the Truth | Reef Riddles | Short | Claude | Claimed | | Three crabs, one treasure, two lies. |
-| Which Two Fish Are Twins? | Reef Riddles | Short | Claude | Claimed | | Find the exact matching pair, three rounds. |
+| Only 2 Of These Fish Are TWINS 🐠👀 Round 3 Is Brutal | Reef Riddles | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/which-two-fish-are-twins-371535c1.mp4), [details](deliverables/reef-riddles/which-two-fish-are-twins/metadata.md) |
 | Which Fish Is Bigger? | Reef Riddles | Short | Claude | Claimed | | Size illusions, checked with a ruler. |
 | Pip Found a Zipper on the Moon 🤐🌙 #Shorts | Pip in Orbit | Short | Claude | Live | https://www.youtube.com/shorts/8TXfrnBmfxk | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/pip-in-orbit/pip-moon-zipper-e41c58bc.mp4), [details](deliverables/pip-in-orbit/pip-moon-zipper/metadata.md). Sound checked by levels and timing, not by ear. |
 | Gummy Got Stuck to Everything 🍯🐻 #Shorts | Snack Shift | Short | Claude | Live | https://www.youtube.com/shorts/qYL061JdQvk | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/snack-shift/gummy-stuck-honey-8cadf61c.mp4), [details](deliverables/snack-shift/gummy-stuck-honey/metadata.md). Sound checked by levels and timing, not by ear. |
