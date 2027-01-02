@@ -18,8 +18,8 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
-| Same Paper. Which Rice Can Holds More? | Kitchen Physics | Short | ChatGPT | Claimed | | Reserve for next opening. Rolled paper cylinders with sealed bases. |
-| Can a Six-Meter Head Start Lose on One Bend? | Bend Review | Short | ChatGPT | Claimed | | Reserve for next opening. Equal speed half-circle race, lanes two meters apart. |
+| Same Paper. Which Rice Can Holds More? | Kitchen Physics | Short | ChatGPT | Claimed | | Finished in ChatGPT Library as Rice-Cans.mp4. Sync and routing passed. Awaiting daily capacity, not submitted. Rolled paper cylinders with sealed bases. |
+| Can a Six-Meter Head Start Lose on One Bend? | Bend Review | Short | ChatGPT | Claimed | | Finished in ChatGPT Library as Six-Meter-Lead.mp4. Sync and routing passed. Awaiting daily capacity, not submitted. Equal speed half-circle race, lanes two meters apart. |
 | Why This Lava Bubble Never Seems to Pop | Odd Scene Studio | Short | ChatGPT | Claimed | | Submitted via inbox/lava-dome. Awaiting live URL. |
 | Four Ballots for One UN Security Council Seat | The Minute Brief | Short | ChatGPT | Claimed | | Submitted via inbox/four-ballots. Awaiting live URL. |
 | Did the Dart Pop the Balloon? Watch Frame 47 | Clip Court | Short | ChatGPT | Claimed | | Submitted via inbox/dart-replay. Awaiting live URL. |
