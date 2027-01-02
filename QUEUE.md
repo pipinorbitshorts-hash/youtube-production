@@ -552,7 +552,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Hasan Has One Answer When HR Is Chasing You | The Context Cut | Short | ChatGPT | Live | https://www.youtube.com/shorts/XFQMqD1TMfM | inbox 2027-01-02 |
 | Hasan Turns a Chat Accusation Back Into a Question | The Context Cut | Short | ChatGPT | Live | https://www.youtube.com/shorts/GPwNoDJBZDQ | inbox 2027-01-01 |
 | xQc’s Mouse Memory Test: Which Hat Was Missing? | xQc Game Tape Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/uv207PMYtWQ | inbox 2027-01-02 |
-| xQc Shows How to Make a Longer Level Feel Faster | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/xqc-level-pacing. Awaiting live link. |
+| xQc Shows How to Make a Longer Level Feel Faster | xQc Game Tape Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/3GtotdwSoWc | inbox 2027-01-02 |
 | xQc Hears a Warning at the Worst Possible Time | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/xqc-oil-alert. Awaiting live link. |
 | Ludwig’s 3v2 Goes Wrong. Did You See the Angle? | Game Show Blueprint | Short | ChatGPT | Live | https://www.youtube.com/shorts/cfOB__rNGgQ | inbox 2027-01-01 |
 | 1 Second Left: How Ludwig's Stream Almost Ended | Game Show Blueprint | Short | ChatGPT | Live | https://www.youtube.com/shorts/Ofv3VxjyVdk | inbox 2027-01-02 |
