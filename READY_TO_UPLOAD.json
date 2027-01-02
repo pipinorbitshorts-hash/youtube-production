@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-02T04:53:55Z",
+  "updated_at": "2027-01-02T18:45:53Z",
   "ready": [
     {
       "id": "orbit-repair-live/nasa-lift",
@@ -800,6 +800,35 @@
       "sha256": "5f20e9d70005e6af29c42a0392cdd7fd1221034a73ced35f4e66209f10316c17",
       "metadata_path": "deliverables/orbit-repair-live/clip-cover/metadata.md",
       "ready_at": "2027-01-01T13:18:50Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "odd-scene-studio/this-flower-is-actually-an-animal-shorts",
+      "channel": "Odd Scene Studio",
+      "handle": "@OddSceneStudioShorts",
+      "format": "Short",
+      "title": "This Flower Is Actually an Animal 🌼 #Shorts",
+      "description": "It looks like a dandelion, but it lives more than two kilometers under the Atlantic. Did you guess what it is?\n\nFootage: NOAA Ocean Exploration (public domain). Narration is a computer voice.\n\n#shorts",
+      "tags": [
+        "ocean",
+        "deep sea",
+        "siphonophore",
+        "mystery",
+        "nature"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "dandelion.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/this-flower-is-actually-an-animal-shorts-6084a9ee.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/this-flower-is-actually-an-animal-shorts-thumbnail-a7151c41.jpg",
+      "duration_seconds": 33.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 28346763,
+      "sha256": "6084a9ee944582d4f813b80ab89b26ec1a8dbe6f9819c1c9d2b1bc23601c08a4",
+      "metadata_path": "deliverables/odd-scene-studio/this-flower-is-actually-an-animal-shorts/metadata.md",
+      "ready_at": "2027-01-02T18:45:53Z",
       "uploader": "Claude"
     }
   ],

@@ -672,7 +672,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Every Label Is Wrong. Open Just One Box | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animation. Submitted via inbox/wrong-box-labels. Awaiting live URL. |
 | Four Moving Sticks or One Hidden Shape? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animation. Submitted via inbox/diamond-motion. Awaiting live URL. |
 | In This Town, the Pond Disappears at Noon | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animation. Submitted via inbox/town-noon-pond. Awaiting live URL. |
-| This Flower Is Actually an Animal 🌼 #Shorts | Odd Scene Studio | Short | Claude | Claimed | | |
+| This Flower Is Actually an Animal 🌼 #Shorts | Odd Scene Studio | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/this-flower-is-actually-an-animal-shorts-6084a9ee.mp4), [details](deliverables/odd-scene-studio/this-flower-is-actually-an-animal-shorts/metadata.md) |
 
 ### Statuses
 
