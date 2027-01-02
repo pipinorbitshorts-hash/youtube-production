@@ -24,7 +24,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Four Ballots for One UN Security Council Seat | The Minute Brief | Short | ChatGPT | Claimed | | Submitted via inbox/four-ballots. Awaiting live URL. |
 | Did the Dart Pop the Balloon? Watch Frame 47 | Clip Court | Short | ChatGPT | Claimed | | Submitted via inbox/dart-replay. Awaiting live URL. |
 | Who Opened the Vault? Check the Green Light | Clip Court | Short | ChatGPT | Claimed | | Submitted via inbox/vault-replay. Awaiting live URL. |
-| Can You Score 99 Points and Lose to 22? | Argument Clinic | Short | ChatGPT | Claimed | | Submitted via inbox/score-trap. Awaiting live URL. |
+| Can You Score 99 Points and Lose to 22? | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/qSXnJQs9_GE | inbox 2027-01-02 |
 | 30 Out, 60 Back. Why Is 45 Wrong? | Argument Clinic | Short | ChatGPT | Claimed | | Submitted via inbox/speed-trap. Awaiting live URL. |
 | Can Two 8-Inch Pans Hold One 12-Inch Cake? | Kitchen Physics | Short | ChatGPT | Live | https://www.youtube.com/shorts/2dc3M3uOAuo | inbox 2027-01-02 |
 | Pip Pulled One Loose Thread on Saturn | Pip in Orbit | Short | ChatGPT | Claimed | | Submitted via inbox/pip-thread. Awaiting live URL. |
