@@ -622,7 +622,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | How a Sneeze Survived on Paper | Worth a Watch | Short | ChatGPT | Live | https://www.youtube.com/shorts/4XTuWKwK5wE | inbox 2027-01-02 |
 | Watch the Edges of This Dancing Dress | Worth a Watch | Short | ChatGPT | Claimed | | Submitted via inbox/silk-edges. Awaiting live link. |
 | What Twitch Shows After You Go Offline | Stream After Hours | Short | ChatGPT | Live | https://www.youtube.com/shorts/4p9ndttyHUA | inbox 2027-01-02 |
-| Why a 25-Person Raid Can Break a 50-Viewer Limit | Stream After Hours | Short | ChatGPT | Claimed | | Submitted via inbox/raid-cutoff. Awaiting live link. |
+| Why a 25-Person Raid Can Break a 50-Viewer Limit | Stream After Hours | Short | ChatGPT | Live | https://www.youtube.com/shorts/i7iYiamZkg4 | inbox 2027-01-02 |
 | Why Destiny Wouldn’t Tell Everyone to Stream | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Submitted via inbox/one-slot. Awaiting live link. |
 | Destiny’s Two Tests Before a Debate | Destiny Debate Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/L8b_jkA9tnk | inbox 2027-01-01 |
 | Where Did This Octopus Go? 🐙 #Shorts | Reef Riddles | Short | Claude | Live | https://www.youtube.com/shorts/6mFusdY9eDU | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/clip-octo-707c940f.mp4), [details](deliverables/reef-riddles/clip-octo/metadata.md). Claude uploads this one. Narrated, NOAA footage. Checked by frames and speech-to-text. |
