@@ -18,6 +18,8 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
+| Does This Dot Ever Move Backward? | Worth a Watch | Short | ChatGPT | Claimed | | Original illustrated explanation |
+| Nine Out of Ten Said Yes. Who Got Asked? | Argument Clinic | Short | ChatGPT | Claimed | | Original illustrated explanation |
 | In This Town, Clocks Have One Hand | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/bakery-clock. Awaiting live URL. |
 | Which Wire Rings the Bell? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/bell-wire. Awaiting live URL. |
 | Can You Follow the Star Through Five Swaps? | Vertical Replay | Short | ChatGPT | Claimed | | Submitted via inbox/star-five-swaps. Awaiting live URL. |
