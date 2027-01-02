@@ -18,6 +18,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
+| Which Table Needs the Longer Cloth? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animated tracing |
 | Which Scoop Is Wearing a Disguise? | Snack Shift | Short | ChatGPT | Claimed | | Submitted via inbox/01-scoop-spy. Awaiting live URL. |
 | The Bagel Failed Its Own Security Test | Snack Shift | Short | ChatGPT | Claimed | | Submitted via inbox/bagel-gate. Awaiting live URL. |
 | Pickle Escaped Right Into a Sandwich | Snack Shift | Short | ChatGPT | Claimed | | Submitted via inbox/pickle-escape. Awaiting live URL. |
