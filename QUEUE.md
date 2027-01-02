@@ -49,7 +49,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | In This Town, Clocks Have One Hand | Reaction Room Shorts | Short | ChatGPT | Live | https://www.youtube.com/shorts/AfvFNLj8ijg | inbox 2027-01-02 |
 | Which Wire Rings the Bell? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/bell-wire. Awaiting live URL. |
 | How Many Cubes Have Paint on Exactly Two Sides? | Vertical Replay | Short | ChatGPT | Claimed | | Original animation cube-edge-paint. Submitted via inbox. |
-| One Tile Moved. Can You Spot the Broken Pattern? | Vertical Replay | Short | ChatGPT | Claimed | | Original animation broken-tile-replay. Submitted via inbox. |
+| One Tile Moved. Can You Spot the Broken Pattern? | Vertical Replay | Short | ChatGPT | Live | https://www.youtube.com/shorts/RiaJauOHkyk | inbox 2027-01-02 |
 | Can You Follow the Star Through Five Swaps? | Vertical Replay | Short | ChatGPT | Claimed | | Submitted via inbox/star-five-swaps. Awaiting live URL. |
 | Can You Spot the Strongest Winds in This Hurricane? | Worth a Watch | Short | ChatGPT | Claimed | | Submitted via inbox/dorian-eye. Awaiting live URL. |
 | What Happens When Two Loops on the Sun Cross? | Orbit Repair Live | Short | ChatGPT | Claimed | | Submitted via inbox/solar-crossing. Awaiting live URL. |
