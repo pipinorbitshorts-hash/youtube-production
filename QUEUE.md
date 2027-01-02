@@ -18,14 +18,14 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
-| Which Scoop Is Wearing a Disguise? | Snack Shift | Short | ChatGPT | Claimed | | Original animation |
-| The Bagel Failed Its Own Security Test | Snack Shift | Short | ChatGPT | Claimed | | Original animation |
-| Pickle Escaped Right Into a Sandwich | Snack Shift | Short | ChatGPT | Claimed | | Original animation |
-| The Tiny Fry Ordered a Bigger Ketchup | Snack Shift | Short | ChatGPT | Claimed | | Original animation |
-| Three Cuts. Can You Feed Seven People? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animation |
-| Can You Leave Two Squares With Two Moves? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animation |
-| Can You Flip All Three Cups in Pairs? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animation |
-| Which Dot Is Moving in a Circle? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animation |
+| Which Scoop Is Wearing a Disguise? | Snack Shift | Short | ChatGPT | Claimed | | Submitted via inbox/01-scoop-spy. Awaiting live URL. |
+| The Bagel Failed Its Own Security Test | Snack Shift | Short | ChatGPT | Claimed | | Submitted via inbox/bagel-gate. Awaiting live URL. |
+| Pickle Escaped Right Into a Sandwich | Snack Shift | Short | ChatGPT | Claimed | | Submitted via inbox/pickle-escape. Awaiting live URL. |
+| The Tiny Fry Ordered a Bigger Ketchup | Snack Shift | Short | ChatGPT | Claimed | | Submitted via inbox/fry-order. Awaiting live URL. |
+| Three Cuts. Can You Feed Seven People? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/seven-pieces. Awaiting live URL. |
+| Can You Leave Two Squares With Two Moves? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/two-squares. Awaiting live URL. |
+| Can You Flip All Three Cups in Pairs? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/flip-pairs. Awaiting live URL. |
+| Which Dot Is Moving in a Circle? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/01-dot-orbit. Awaiting live URL. |
 | Destiny Reads the Criticism and Asks Who Has the Votes | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Source clip destiny-vote-count |
 | Destiny Realizes He Gives Claude Better Instructions | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Submitted via inbox/destiny-feature-request. Awaiting live URL. |
 | Hasan’s Four-Dollar Flex Lasted One Question | The Context Cut | Short | ChatGPT | Claimed | | Submitted via inbox/hasan-four-dollars. Awaiting live URL. |
@@ -523,15 +523,15 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | One Gray or Two? Trust Your Eyes 👀 #Shorts | Reaction Room Shorts | Short | Claude | Live | https://www.youtube.com/shorts/V6WupyT1wCY | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/one-gray-or-two-trust-your-eyes-shorts-6c4e5fb1.mp4), [details](deliverables/reaction-room-shorts/one-gray-or-two-trust-your-eyes-shorts/metadata.md). Claude uploads this one. Original animation and narration. Checked by stills and sound levels, not by ear |
 | In This Town, Nobody Is Allowed to Blink 👀 huss huss #Shorts | Reaction Room Shorts | Short | Claude | Live | https://www.youtube.com/shorts/V84GcIfg0-k | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/in-this-town-nobody-is-allowed-to-blink-huss-huss-shorts-d3eb5ebe.mp4), [details](deliverables/reaction-room-shorts/in-this-town-nobody-is-allowed-to-blink-huss-huss-shorts/metadata.md). Claude uploads this one. Original animation and narration. Checked by stills and sound levels, not by ear |
 | In This Town, Everybody Has to Whisper 🎈 huss huss #Shorts | Reaction Room Shorts | Short | Claude | Live | https://www.youtube.com/shorts/-F0yBtI7cd8 | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reaction-room-shorts/in-this-town-everybody-has-to-whisper-huss-huss-shorts-51a576e8.mp4), [details](deliverables/reaction-room-shorts/in-this-town-everybody-has-to-whisper-huss-huss-shorts/metadata.md). Claude uploads this one. Original animation and narration. Narration checked with speech-to-text |
-| Cookie Failed the Barcode Scanner | Snack Shift | Short | ChatGPT | Claimed | | Every snack beeps except Cookie. Three passes later the scanner beeps from inside his mouth. He ate the label. |
+| Cookie Failed the Barcode Scanner | Snack Shift | Short | ChatGPT | Claimed | | Submitted via inbox/cookie-beep. Awaiting live URL. |
 | The Receipt That Would Not Stop Growing | Snack Shift | Short | ChatGPT | Claimed | | A receipt chases Donut down the aisle. He finally reads the last line. One donut, eight thousand sprinkles, individually priced. |
 | Toast Tries to Hide a Bite Mark | Snack Shift | Short | ChatGPT | Claimed | | Toast cuts a disguise out of cheese. The teeth marks match the smile in his new disguise. |
 | Gummy Bears Run a Car Wash | Snack Shift | Short | ChatGPT | Claimed | | One gummy drives in sticky and comes out spotless. All the soap bubbles are now stuck to the crew. |
 | A Single Pea Stops the Escalator | Snack Shift | Short | ChatGPT | Claimed | | The steps carry every snack up except Pea. He rolls in place until a waffle gives him a square to sit in. |
-| Pip Found a Parking Meter on an Asteroid | Pip in Orbit | Short | ChatGPT | Claimed | | A countdown starts when Pip parks. At zero the whole asteroid rolls into a garage, leaving his ship floating outside. |
-| Pip Hears a Doorbell Outside the Ship | Pip in Orbit | Short | ChatGPT | Claimed | | Pip opens three empty hatches. A tiny visitor has been ringing from inside the doorbell. |
-| Pip Tries to Return a Shooting Star | Pip in Orbit | Short | ChatGPT | Claimed | | Pip mails a fallen star home. It races back faster each time. The address sticker is stuck to his glove. |
-| Pip Follows a Trail of Spare Buttons | Pip in Orbit | Short | ChatGPT | Claimed | | Every button matches his control panel. The trail leads to a baby robot building its first smile. |
+| Pip Found a Parking Meter on an Asteroid | Pip in Orbit | Short | ChatGPT | Claimed | | Submitted via inbox/pip-meter. Awaiting live URL. |
+| Pip Hears a Doorbell Outside the Ship | Pip in Orbit | Short | ChatGPT | Claimed | | Submitted via inbox/01-pip-bell. Awaiting live URL. |
+| Pip Tries to Return a Shooting Star | Pip in Orbit | Short | ChatGPT | Claimed | | Submitted via inbox/pip-return. Awaiting live URL. |
+| Pip Follows a Trail of Spare Buttons | Pip in Orbit | Short | ChatGPT | Claimed | | Submitted via inbox/pip-buttons. Awaiting live URL. |
 | Pip Invented a Countdown That Goes Up | Pip in Orbit | Short | ChatGPT | Claimed | | Pip watches the launch display climb past ten. He turns the display right side up and discovers the rocket is already landing. |
 | Hasan’s Answer to a Worried Mom Is an Invitation | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/endAr7KmsOQ | inbox 2026-12-31 |
 | Hasan Spots a Public TV Twist in His Merch Story | Clip Court | Short | ChatGPT | Live | https://www.youtube.com/shorts/m8zXNT2t3p4 | inbox 2026-12-31 |
