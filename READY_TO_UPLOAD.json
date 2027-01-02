@@ -1,36 +1,7 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-02T02:54:01Z",
+  "updated_at": "2027-01-02T04:53:55Z",
   "ready": [
-    {
-      "id": "orbit-repair-live/never-let-space-water-near-your-face",
-      "channel": "Orbit Repair Live",
-      "handle": "@OrbitRepairLive",
-      "format": "Short",
-      "title": "Never Let Space Water Near Your Face 💧",
-      "description": "What happens when a ball of water gets too close to an astronaut's face? Up in orbit, surface tension holds water together, and it clings to whatever it touches.\n\nFootage: NASA. This video is not made or endorsed by NASA.\nNarration is a synthetic voice.\n\n#space #science #shorts",
-      "tags": [
-        "space",
-        "science",
-        "water",
-        "astronaut",
-        "NASA"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "short.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/never-let-space-water-near-your-face-e80cc8ff.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/never-let-space-water-near-your-face-thumbnail-0656d786.jpg",
-      "duration_seconds": 27.9,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 16605368,
-      "sha256": "e80cc8ff50e81ef4c523eac973ecf673abce2dc8b652ee5ed7fd2a77870d45f4",
-      "metadata_path": "deliverables/kitchen-physics/never-let-space-water-near-your-face/metadata.md#corrected",
-      "ready_at": "2026-12-30T10:47:37Z",
-      "uploader": "Claude"
-    },
     {
       "id": "orbit-repair-live/nasa-lift",
       "channel": "Orbit Repair Live",
@@ -10024,6 +9995,36 @@
       "ready_at": "2026-12-30T23:10:26Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/aPz18Ka8Tuw"
+    },
+    {
+      "id": "orbit-repair-live/never-let-space-water-near-your-face",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
+      "format": "Short",
+      "title": "Never Let Space Water Near Your Face 💧",
+      "description": "What happens when a ball of water gets too close to an astronaut's face? Up in orbit, surface tension holds water together, and it clings to whatever it touches.\n\nFootage: NASA. This video is not made or endorsed by NASA.\nNarration is a synthetic voice.\n\n#space #science #shorts",
+      "tags": [
+        "space",
+        "science",
+        "water",
+        "astronaut",
+        "NASA"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "short.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/never-let-space-water-near-your-face-e80cc8ff.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/never-let-space-water-near-your-face-thumbnail-0656d786.jpg",
+      "duration_seconds": 27.9,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 16605368,
+      "sha256": "e80cc8ff50e81ef4c523eac973ecf673abce2dc8b652ee5ed7fd2a77870d45f4",
+      "metadata_path": "deliverables/kitchen-physics/never-let-space-water-near-your-face/metadata.md#corrected",
+      "ready_at": "2026-12-30T10:47:37Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/JaG3nGeIFDc"
     }
   ],
   "held": [

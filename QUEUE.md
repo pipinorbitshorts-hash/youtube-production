@@ -619,7 +619,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | The First Chili Pepper Taste Test In Space 🌶️ | Orbit Repair Live | Short | Claude | Live | https://www.youtube.com/shorts/OO6zeTsvmI8 | Corrected copy of the one on Snack Shift. Held until that one is removed. |
 | A Yo-Yo in Space Shows a Skater's Secret 🪀 #Shorts | Orbit Repair Live | Short | Claude | Live | https://www.youtube.com/shorts/DhCjnVAwdNg | Corrected copy of the one on Kitchen Physics. Held until that one is removed. |
 | This Is What Fire Does in Space 🔥 | Orbit Repair Live | Short | Claude | Live | https://www.youtube.com/shorts/aPz18Ka8Tuw | Corrected copy of the one on Kitchen Physics. Held until that one is removed. |
-| Never Let Space Water Near Your Face 💧 | Orbit Repair Live | Short | Claude | Ready to upload | | Corrected copy of the one on Kitchen Physics. Held until that one is removed. |
+| Never Let Space Water Near Your Face 💧 | Orbit Repair Live | Short | Claude | Live | https://www.youtube.com/shorts/JaG3nGeIFDc | Corrected copy of the one on Kitchen Physics. Held until that one is removed. |
 | Court Of Space: Was That A Legal Lift? 🏋️ #Shorts | Orbit Repair Live | Short | Claude | Ready to upload | | Corrected copy of the one on Clip Court. Held until that one is removed. |
 | Do All The Parachutes Open? Call It 🪂 #Shorts | Orbit Repair Live | Short | Claude | Ready to upload | | Corrected copy of the one on Vertical Replay. Held until that one is removed. |
 | Astronaut Moon Training Has LEVELS 🌕 #Shorts | Orbit Repair Live | Short | Claude | Ready to upload | | Corrected copy of the one on Checkpoint Chaos. Held until that one is removed. |
