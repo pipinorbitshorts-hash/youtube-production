@@ -1,6 +1,6 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-02T18:46:28Z",
+  "updated_at": "2027-01-02T18:46:44Z",
   "ready": [
     {
       "id": "orbit-repair-live/nasa-lift",
@@ -887,6 +887,35 @@
       "sha256": "940d86162181d621384afb9e8f58008d8095affe83aa1814e9604190d9a06449",
       "metadata_path": "deliverables/reef-riddles/what-is-this-squishy-pink-ball-shorts/metadata.md",
       "ready_at": "2027-01-02T18:46:28Z",
+      "uploader": "Claude"
+    },
+    {
+      "id": "bend-review/nasa-let-go-of-a-flying-taxi-shorts",
+      "channel": "Bend Review",
+      "handle": "@BendReviewDashcam",
+      "format": "Short",
+      "title": "NASA Let Go of a Flying Taxi 💥 #Shorts",
+      "description": "A 2022 full-scale crash test of an electric vertical takeoff concept at NASA Langley. Dummies only.\n\nFootage: NASA. Narration is a computer voice.\n\n#shorts",
+      "tags": [
+        "crash test",
+        "nasa",
+        "evtol",
+        "air taxi",
+        "engineering"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "drop.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/nasa-let-go-of-a-flying-taxi-shorts-949eb5d2.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/nasa-let-go-of-a-flying-taxi-shorts-thumbnail-b5f21276.jpg",
+      "duration_seconds": 31.0,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 14045267,
+      "sha256": "949eb5d2eb3df490ea28a115d542baae26a6ce3295453ad073bea25c088d419d",
+      "metadata_path": "deliverables/bend-review/nasa-let-go-of-a-flying-taxi-shorts/metadata.md",
+      "ready_at": "2027-01-02T18:46:44Z",
       "uploader": "Claude"
     }
   ],

@@ -675,7 +675,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | This Flower Is Actually an Animal 🌼 #Shorts | Odd Scene Studio | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/this-flower-is-actually-an-animal-shorts-6084a9ee.mp4), [details](deliverables/odd-scene-studio/this-flower-is-actually-an-animal-shorts/metadata.md) |
 | That Is Not a Piece of String 🧵 #Shorts | Odd Scene Studio | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/odd-scene-studio/that-is-not-a-piece-of-string-shorts-143fa26f.mp4), [details](deliverables/odd-scene-studio/that-is-not-a-piece-of-string-shorts/metadata.md) |
 | What Is This Squishy Pink Ball? 🐙 #Shorts | Reef Riddles | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/reef-riddles/what-is-this-squishy-pink-ball-shorts-940d8616.mp4), [details](deliverables/reef-riddles/what-is-this-squishy-pink-ball-shorts/metadata.md) |
-| NASA Let Go of a Flying Taxi 💥 #Shorts | Bend Review | Short | Claude | Claimed | | |
+| NASA Let Go of a Flying Taxi 💥 #Shorts | Bend Review | Short | Claude | Ready to upload | | [MP4](https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/bend-review/nasa-let-go-of-a-flying-taxi-shorts-949eb5d2.mp4), [details](deliverables/bend-review/nasa-let-go-of-a-flying-taxi-shorts/metadata.md) |
 
 ### Statuses
 
