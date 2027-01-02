@@ -18,6 +18,8 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
+| Why This Lava Bubble Never Seems to Pop | Odd Scene Studio | Short | ChatGPT | Claimed | | USGS dome fountain from beneath a lava lake. |
+| Four Ballots for One UN Security Council Seat | The Minute Brief | Short | ChatGPT | Claimed | | January 2027 new member and fourth round vote. |
 | Did the Dart Pop the Balloon? Watch Frame 47 | Clip Court | Short | ChatGPT | Claimed | | Submitted via inbox/dart-replay. Awaiting live URL. |
 | Who Opened the Vault? Check the Green Light | Clip Court | Short | ChatGPT | Claimed | | Submitted via inbox/vault-replay. Awaiting live URL. |
 | Can You Score 99 Points and Lose to 22? | Argument Clinic | Short | ChatGPT | Claimed | | Submitted via inbox/score-trap. Awaiting live URL. |
