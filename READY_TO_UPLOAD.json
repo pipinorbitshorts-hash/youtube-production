@@ -1,37 +1,7 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-02T01:05:28Z",
+  "updated_at": "2027-01-02T02:54:01Z",
   "ready": [
-    {
-      "id": "orbit-repair-live/this-is-what-fire-does-in-space",
-      "channel": "Orbit Repair Live",
-      "handle": "@OrbitRepairLive",
-      "format": "Short",
-      "title": "This Is What Fire Does in Space 🔥",
-      "description": "Without an up or a down, fire does not make its usual pointed flame. Real NASA footage: a flame that spins itself out, and fire crawling across material inside an empty cargo spacecraft.\n\nSources and footage (NASA):\nhttps://images.nasa.gov/details/SoFIE-GEL\nhttps://images.nasa.gov/details/GRC-2021-CN-00008\nNASA does not endorse this video. Music and narration are ours.\n\n#space #fire #science #nasa",
-      "tags": [
-        "space",
-        "fire",
-        "nasa",
-        "science",
-        "microgravity",
-        "shorts"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "fire_final.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/this-is-what-fire-does-in-space-7ca9fbfe.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/this-is-what-fire-does-in-space-thumbnail-079b74ce.jpg",
-      "duration_seconds": 37,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 21983767,
-      "sha256": "7ca9fbfe8948992365943cc88ead18b803af07c90f3cd33fb7fc0df226030945",
-      "metadata_path": "deliverables/kitchen-physics/this-is-what-fire-does-in-space/metadata.md#corrected",
-      "ready_at": "2026-12-30T23:10:26Z",
-      "uploader": "Claude"
-    },
     {
       "id": "orbit-repair-live/never-let-space-water-near-your-face",
       "channel": "Orbit Repair Live",
@@ -10023,6 +9993,37 @@
       "ready_at": "2027-01-01T07:08:44Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/DhCjnVAwdNg"
+    },
+    {
+      "id": "orbit-repair-live/this-is-what-fire-does-in-space",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
+      "format": "Short",
+      "title": "This Is What Fire Does in Space 🔥",
+      "description": "Without an up or a down, fire does not make its usual pointed flame. Real NASA footage: a flame that spins itself out, and fire crawling across material inside an empty cargo spacecraft.\n\nSources and footage (NASA):\nhttps://images.nasa.gov/details/SoFIE-GEL\nhttps://images.nasa.gov/details/GRC-2021-CN-00008\nNASA does not endorse this video. Music and narration are ours.\n\n#space #fire #science #nasa",
+      "tags": [
+        "space",
+        "fire",
+        "nasa",
+        "science",
+        "microgravity",
+        "shorts"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "fire_final.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/this-is-what-fire-does-in-space-7ca9fbfe.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/this-is-what-fire-does-in-space-thumbnail-079b74ce.jpg",
+      "duration_seconds": 37,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 21983767,
+      "sha256": "7ca9fbfe8948992365943cc88ead18b803af07c90f3cd33fb7fc0df226030945",
+      "metadata_path": "deliverables/kitchen-physics/this-is-what-fire-does-in-space/metadata.md#corrected",
+      "ready_at": "2026-12-30T23:10:26Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/aPz18Ka8Tuw"
     }
   ],
   "held": [
