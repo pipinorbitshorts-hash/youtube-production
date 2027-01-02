@@ -555,7 +555,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | xQc Shows How to Make a Longer Level Feel Faster | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/xqc-level-pacing. Awaiting live link. |
 | xQc Hears a Warning at the Worst Possible Time | xQc Game Tape Fan Review | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/xqc-oil-alert. Awaiting live link. |
 | Ludwig’s 3v2 Goes Wrong. Did You See the Angle? | Game Show Blueprint | Short | ChatGPT | Live | https://www.youtube.com/shorts/cfOB__rNGgQ | inbox 2027-01-01 |
-| 1 Second Left: How Ludwig's Stream Almost Ended | Game Show Blueprint | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/ludwig-last-second. Awaiting live link. |
+| 1 Second Left: How Ludwig's Stream Almost Ended | Game Show Blueprint | Short | ChatGPT | Live | https://www.youtube.com/shorts/Ofv3VxjyVdk | inbox 2027-01-02 |
 | Hasan’s Answer to a Worried Mom Is an Invitation | The Context Cut | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/hasan-parent-invite. Awaiting live link. |
 | Hasan Spots a Public TV Twist in His Merch Story | The Context Cut | Short | ChatGPT | Claimed | | Corrected channel. Submitted via inbox/hasan-tv-design. Awaiting live link. |
 | Hasan Makes Chat Guess Before He Shows the Answer | The Context Cut | Short | ChatGPT | Live | https://www.youtube.com/shorts/v4qdQe8fcP4 | inbox 2027-01-01 |
