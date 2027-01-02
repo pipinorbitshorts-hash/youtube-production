@@ -541,7 +541,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Gummy Bears Run a Car Wash | Snack Shift | Short | ChatGPT | Claimed | | One gummy drives in sticky and comes out spotless. All the soap bubbles are now stuck to the crew. |
 | A Single Pea Stops the Escalator | Snack Shift | Short | ChatGPT | Claimed | | The steps carry every snack up except Pea. He rolls in place until a waffle gives him a square to sit in. |
 | Pip Found a Parking Meter on an Asteroid | Pip in Orbit | Short | ChatGPT | Claimed | | Submitted via inbox/pip-meter. Awaiting live URL. |
-| Pip Hears a Doorbell Outside the Ship | Pip in Orbit | Short | ChatGPT | Claimed | | Submitted via inbox/01-pip-bell. Awaiting live URL. |
+| Pip Hears a Doorbell Outside the Ship | Pip in Orbit | Short | ChatGPT | Live | https://www.youtube.com/shorts/-GB2RTyZqzY | inbox 2027-01-02 |
 | Pip Tries to Return a Shooting Star | Pip in Orbit | Short | ChatGPT | Claimed | | Submitted via inbox/pip-return. Awaiting live URL. |
 | Pip Follows a Trail of Spare Buttons | Pip in Orbit | Short | ChatGPT | Claimed | | Submitted via inbox/pip-buttons. Awaiting live URL. |
 | Pip Invented a Countdown That Goes Up | Pip in Orbit | Short | ChatGPT | Claimed | | Pip watches the launch display climb past ten. He turns the display right side up and discovers the rocket is already landing. |
