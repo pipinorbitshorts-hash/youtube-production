@@ -568,7 +568,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Why Soda Bubbles Keep Coming From One Spot | Kitchen Physics | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-why-soda-bubbles-keep-coming-from-on. Awaiting live link. |
 | Which Pizza Has More Crust for the Same Area? | Kitchen Physics | Short | ChatGPT | Live | https://www.youtube.com/shorts/SCGdJfzl7uA | inbox 2027-01-01 |
 | Destiny’s Feedback Loop About Universities | Destiny Debate Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/HqVFAtGrulc | inbox 2027-01-01 |
-| Destiny Thinks Your Feed Is Sorting You | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Original Short. Submitted via inbox/dec31-destiny-thinks-your-feed-is-sorting. Awaiting live link. |
+| Destiny Thinks Your Feed Is Sorting You | Destiny Debate Fan Review | Short | ChatGPT | Live | https://www.youtube.com/shorts/JKOK-IiZd5E | inbox 2027-01-02 |
 | Who Can Rewind a Live Twitch Stream? | Stream After Hours | Short | ChatGPT | Live | https://www.youtube.com/shorts/TFZyookD19o | inbox 2027-01-01 |
 | One YouTube Live Stream, Two Different Frames | Stream After Hours | Short | ChatGPT | Live | https://www.youtube.com/shorts/JJK73b06994 | inbox 2027-01-01 |
 | The Discount That Does Not Cancel Out | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/t3ura1dM560 | inbox 2027-01-01 |
