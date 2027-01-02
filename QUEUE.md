@@ -46,7 +46,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Is This a Jellyfish or a Swimming Sea Cucumber? | Reef Riddles | Short | ChatGPT | Claimed | | Submitted via inbox/yellow-swimmer. Awaiting live URL. |
 | Does This Dot Ever Move Backward? | Worth a Watch | Short | ChatGPT | Claimed | | Submitted via inbox/rolling-dot. Awaiting live URL. |
 | Nine Out of Ten Said Yes. Who Got Asked? | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/gsgWdht8O-c | inbox 2027-01-02 |
-| In This Town, Clocks Have One Hand | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/bakery-clock. Awaiting live URL. |
+| In This Town, Clocks Have One Hand | Reaction Room Shorts | Short | ChatGPT | Live | https://www.youtube.com/shorts/AfvFNLj8ijg | inbox 2027-01-02 |
 | Which Wire Rings the Bell? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/bell-wire. Awaiting live URL. |
 | How Many Cubes Have Paint on Exactly Two Sides? | Vertical Replay | Short | ChatGPT | Claimed | | Original animation cube-edge-paint. Submitted via inbox. |
 | One Tile Moved. Can You Spot the Broken Pattern? | Vertical Replay | Short | ChatGPT | Claimed | | Original animation broken-tile-replay. Submitted via inbox. |
