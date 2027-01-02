@@ -630,12 +630,12 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Would You Stay for a Movie You Hate? | Argument Clinic | Short | ChatGPT | Claimed | | Original animation. Submitted via inbox/ticket-trap. Awaiting live URL. |
 | Which Domino Never Got Touched? | Clip Court | Short | ChatGPT | Claimed | | Original animation. Submitted via inbox/domino-evidence. Awaiting live URL. |
 | Did the Red Box Really Move Backward? | Clip Court | Short | ChatGPT | Claimed | | Original animation. Submitted via inbox/box-reference. Awaiting live URL. |
-| How Many Mittens Guarantee a Match? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animated challenge. |
-| In This Town, the Bus Eats Your Change | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animated challenge. |
-| Who Drew the White Triangle? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animated challenge. |
-| Every Label Is Wrong. Open Just One Box | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animated challenge. |
-| Four Moving Sticks or One Hidden Shape? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animated challenge from batch five. |
-| In This Town, the Pond Disappears at Noon | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animated challenge from batch five. |
+| How Many Mittens Guarantee a Match? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animation. Submitted via inbox/mitten-guarantee. Awaiting live URL. |
+| In This Town, the Bus Eats Your Change | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animation. Submitted via inbox/town-exact-fare. Awaiting live URL. |
+| Who Drew the White Triangle? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animation. Submitted via inbox/triangle-cutouts. Awaiting live URL. |
+| Every Label Is Wrong. Open Just One Box | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animation. Submitted via inbox/wrong-box-labels. Awaiting live URL. |
+| Four Moving Sticks or One Hidden Shape? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animation. Submitted via inbox/diamond-motion. Awaiting live URL. |
+| In This Town, the Pond Disappears at Noon | Reaction Room Shorts | Short | ChatGPT | Claimed | | Original animation. Submitted via inbox/town-noon-pond. Awaiting live URL. |
 
 ### Statuses
 
