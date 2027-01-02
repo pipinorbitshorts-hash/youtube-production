@@ -81,7 +81,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | xQc Shows How to Make a Longer Level Feel Faster | Checkpoint Chaos | Short | ChatGPT | Live | https://www.youtube.com/shorts/qzx3xPRiuz8 | inbox 2026-12-31 |
 | xQc Hears a Warning at the Worst Possible Time | Reaction Room Shorts | Short | ChatGPT | Live | https://www.youtube.com/shorts/EJCa7ffUC4Y | inbox 2026-12-31 |
 | Ludwig’s 3v2 Goes Wrong. Did You See the Angle? | Clip Court | Short | ChatGPT | Live | https://www.youtube.com/shorts/0UHtRNdcLcY | inbox 2026-12-31 |
-| Ludwig’s Merch Pitch Gets Interrupted by an Expense Claim | Game Show Blueprint | Short | ChatGPT | Claimed | | https://clips.twitch.tv/IgnorantBrightZucchiniFloof-76gCXeASEZQrFmMF. Submitted via inbox/ludwig-merch-interrupted. Awaiting live link. |
+| Ludwig’s Merch Pitch Gets Interrupted by an Expense Claim | Game Show Blueprint | Short | ChatGPT | Live | https://www.youtube.com/shorts/mddB92rDos8 | inbox 2027-01-02 |
 | Twitch Chat Landed a Plane Where There Was No Runway | Checkpoint Chaos | Short | ChatGPT | Live | https://www.youtube.com/shorts/x7n046ls1is | inbox 2027-01-01 |
 | If Chat Counts to Five, DougDoug Explodes | Checkpoint Chaos | Short | ChatGPT | Live | https://www.youtube.com/shorts/C-wfttdk5ck | inbox 2026-12-31 |
 | Why Ludwig Picked High Noon Over Two Other Movies | Game Show Blueprint | Short | ChatGPT | Live | https://www.youtube.com/shorts/NyfZNGTEPWI | inbox 2027-01-01 |
