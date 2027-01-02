@@ -28,7 +28,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | 30 Out, 60 Back. Why Is 45 Wrong? | Argument Clinic | Short | ChatGPT | Claimed | | Submitted via inbox/speed-trap. Awaiting live URL. |
 | Can Two 8-Inch Pans Hold One 12-Inch Cake? | Kitchen Physics | Short | ChatGPT | Live | https://www.youtube.com/shorts/2dc3M3uOAuo | inbox 2027-01-02 |
 | Pip Pulled One Loose Thread on Saturn | Pip in Orbit | Short | ChatGPT | Claimed | | Submitted via inbox/pip-thread. Awaiting live URL. |
-| Who Got the EU Council Chair on January 1? | The Minute Brief | Short | ChatGPT | Claimed | | Submitted via inbox/council-chair. Awaiting live URL. |
+| Who Got the EU Council Chair on January 1? | The Minute Brief | Short | ChatGPT | Live | https://www.youtube.com/shorts/WwTm0lhCfDI | inbox 2027-01-02 |
 | Which Table Needs the Longer Cloth? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/table-trick. Awaiting live URL. |
 | Which Scoop Is Wearing a Disguise? | Snack Shift | Short | ChatGPT | Live | https://www.youtube.com/shorts/nTeq9Lt313w | inbox 2027-01-02 |
 | The Bagel Failed Its Own Security Test | Snack Shift | Short | ChatGPT | Claimed | | Submitted via inbox/bagel-gate. Awaiting live URL. |
