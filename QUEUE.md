@@ -18,8 +18,8 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
-| Pip Pulled One Loose Thread on Saturn | Pip in Orbit | Short | ChatGPT | Claimed | | Original yarn ring cartoon |
-| Who Got the EU Council Chair on January 1? | The Minute Brief | Short | ChatGPT | Claimed | | 2027 Council handover, original motion graphics |
+| Pip Pulled One Loose Thread on Saturn | Pip in Orbit | Short | ChatGPT | Claimed | | Submitted via inbox/pip-thread. Awaiting live URL. |
+| Who Got the EU Council Chair on January 1? | The Minute Brief | Short | ChatGPT | Claimed | | Submitted via inbox/council-chair. Awaiting live URL. |
 | Which Table Needs the Longer Cloth? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/table-trick. Awaiting live URL. |
 | Which Scoop Is Wearing a Disguise? | Snack Shift | Short | ChatGPT | Claimed | | Submitted via inbox/01-scoop-spy. Awaiting live URL. |
 | The Bagel Failed Its Own Security Test | Snack Shift | Short | ChatGPT | Claimed | | Submitted via inbox/bagel-gate. Awaiting live URL. |
