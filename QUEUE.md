@@ -44,7 +44,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Ludwig Forgot His Promises. Chat Had the List | Game Show Blueprint | Short | ChatGPT | Claimed | | Submitted via inbox/ludwig-promise-list. Awaiting live URL. |
 | Can You Spot the Jellyfish’s Second Set of Tentacles? | Reef Riddles | Short | ChatGPT | Live | https://www.youtube.com/shorts/b59PhnSbDhk | inbox 2027-01-02 |
 | Is This a Jellyfish or a Swimming Sea Cucumber? | Reef Riddles | Short | ChatGPT | Claimed | | Submitted via inbox/yellow-swimmer. Awaiting live URL. |
-| Does This Dot Ever Move Backward? | Worth a Watch | Short | ChatGPT | Claimed | | Submitted via inbox/rolling-dot. Awaiting live URL. |
+| Does This Dot Ever Move Backward? | Worth a Watch | Short | ChatGPT | Live | https://www.youtube.com/shorts/wvrtuFXX3cQ | inbox 2027-01-02 |
 | Nine Out of Ten Said Yes. Who Got Asked? | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/gsgWdht8O-c | inbox 2027-01-02 |
 | In This Town, Clocks Have One Hand | Reaction Room Shorts | Short | ChatGPT | Live | https://www.youtube.com/shorts/AfvFNLj8ijg | inbox 2027-01-02 |
 | Which Wire Rings the Bell? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/bell-wire. Awaiting live URL. |
