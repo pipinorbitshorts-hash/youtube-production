@@ -52,7 +52,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | One Tile Moved. Can You Spot the Broken Pattern? | Vertical Replay | Short | ChatGPT | Live | https://www.youtube.com/shorts/RiaJauOHkyk | inbox 2027-01-02 |
 | Can You Follow the Star Through Five Swaps? | Vertical Replay | Short | ChatGPT | Claimed | | Submitted via inbox/star-five-swaps. Awaiting live URL. |
 | Can You Spot the Strongest Winds in This Hurricane? | Worth a Watch | Short | ChatGPT | Claimed | | Submitted via inbox/dorian-eye. Awaiting live URL. |
-| What Happens When Two Loops on the Sun Cross? | Orbit Repair Live | Short | ChatGPT | Claimed | | Submitted via inbox/solar-crossing. Awaiting live URL. |
+| What Happens When Two Loops on the Sun Cross? | Orbit Repair Live | Short | ChatGPT | Live | https://www.youtube.com/shorts/pbPn4Rh-NuE | inbox 2027-01-02 |
 | Which Side Is Hot? Watch the First Bubbles | Kitchen Physics | Short | ChatGPT | Live | https://www.youtube.com/shorts/9Ed0flGuh8w | inbox 2027-01-01 |
 | In This Town, Every House Has Two Numbers | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox. Awaiting live URL. |
 | One Punch, How Many Holes? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox. Awaiting live URL. |
