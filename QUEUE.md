@@ -18,6 +18,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 
 | Video | Channel | Format | Owner | Status | Live link | Notes |
 |---|---|---|---|---|---|---|
+| Destiny Reads the Criticism and Asks Who Has the Votes | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | Source clip destiny-vote-count |
 | Destiny Realizes He Gives Claude Better Instructions | Destiny Debate Fan Review | Short | ChatGPT | Claimed | | January 1 VOD edit |
 | Hasan’s Four-Dollar Flex Lasted One Question | The Context Cut | Short | ChatGPT | Claimed | | January 1 VOD edit |
 | Ludwig Forgot His Promises. Chat Had the List | Game Show Blueprint | Short | ChatGPT | Claimed | | January 1 VOD edit |
