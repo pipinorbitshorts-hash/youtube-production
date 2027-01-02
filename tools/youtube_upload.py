@@ -24,8 +24,9 @@ MAX_PER_RUN = 5
 # To slow one down, add it here, e.g. {"@snackshiftshorts": 3}. 0 stops it.
 PER_DAY = {}
 # Videos ChatGPT drops into inbox/ (see HANDOFF.md) never go to these channels.
-NO_INBOX = {"@pipinorbiit", "@snackshiftshorts", "@pocketpawscinema", "@financestreamdesk"}
+NO_INBOX = {"@pocketpawscinema", "@financestreamdesk"}
 INBOX_PER_DAY = 2
+INBOX_DAILY_OVERRIDES = {"@pipinorbiit": 5, "@snackshiftshorts": 5, "@reactionroomshortstv": 5}
 # An inbox video whose title names one of these only goes to these channels.
 CREATORS = {"ludwig": {"@ludwigformatfanreview", "@streamafterhoursrecaps"}, "xqc": {"@xqcgametapefanreview"},
             "hasan": {"@hasanmediafanreview"}, "destiny": {"@destinydebatefanreview"}}
@@ -260,7 +261,7 @@ def post_inbox(auth, handle, titles, today):
     if not name or q.channels[name]["paused"]:
         return False
     used = sum(r["Owner"] == "ChatGPT" and r["Channel"] == name and f"inbox {today}" in r["Notes"] for r in q.rows)
-    if used + sum(1 for h in POSTED_INBOX if h == handle) >= INBOX_PER_DAY:
+    if used + sum(1 for h in POSTED_INBOX if h == handle) >= INBOX_DAILY_OVERRIDES.get(handle, INBOX_PER_DAY):
         return False
     listed = [norm(v["title"]) for v in json.loads((ROOT / "READY_TO_UPLOAD.json").read_text())["ready"]]
     for slug, d in items:
