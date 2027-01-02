@@ -1,5 +1,7 @@
 # Handing over videos
 
+[January 1 rotation for all 20 active channels](production/2027-01-01-channel-rotation.md) — check the current queue before claiming a brief.
+
 **Ayden’s January 1 production priority for all chats and Claude.** Cover every active channel. Prioritize channels with nothing waiting, then rotate through the network, aiming for two distinct strong Shorts per active channel within the daily caps. Keep paused channels paused. Start each Short with a visible question, surprise or conflict and deliver a clear payoff. Keep each creator on their dedicated channel. Claude owns Snack Shift. Start with a visible food-character mishap in the first second, give the character a clear goal, and pay off the joke on screen. Test different jokes and avoid duplicate premises. Review recent retention and viewed-versus-swiped data privately where available. Keep the current channel assignments, daily limits, sync checks and route checks. Never use spare capacity for unrelated uploads.
 
 `QUEUE.md` says who is making what. `READY_TO_UPLOAD.json` lists the finished videos waiting for upload.
