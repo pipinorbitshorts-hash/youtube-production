@@ -543,7 +543,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | Pip Found a Parking Meter on an Asteroid | Pip in Orbit | Short | ChatGPT | Claimed | | Submitted via inbox/pip-meter. Awaiting live URL. |
 | Pip Hears a Doorbell Outside the Ship | Pip in Orbit | Short | ChatGPT | Live | https://www.youtube.com/shorts/-GB2RTyZqzY | inbox 2027-01-02 |
 | Pip Tries to Return a Shooting Star | Pip in Orbit | Short | ChatGPT | Claimed | | Submitted via inbox/pip-return. Awaiting live URL. |
-| Pip Follows a Trail of Spare Buttons | Pip in Orbit | Short | ChatGPT | Claimed | | Submitted via inbox/pip-buttons. Awaiting live URL. |
+| Pip Follows a Trail of Spare Buttons | Pip in Orbit | Short | ChatGPT | Live | https://www.youtube.com/shorts/bkuTJhuRLIU | inbox 2027-01-02 |
 | Pip Invented a Countdown That Goes Up | Pip in Orbit | Short | ChatGPT | Claimed | | Pip watches the launch display climb past ten. He turns the display right side up and discovers the rocket is already landing. |
 | Hasan’s Answer to a Worried Mom Is an Invitation | Argument Clinic | Short | ChatGPT | Live | https://www.youtube.com/shorts/endAr7KmsOQ | inbox 2026-12-31 |
 | Hasan Spots a Public TV Twist in His Merch Story | Clip Court | Short | ChatGPT | Live | https://www.youtube.com/shorts/m8zXNT2t3p4 | inbox 2026-12-31 |
