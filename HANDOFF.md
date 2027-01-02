@@ -1,10 +1,10 @@
 # Handing over videos
 
-[January 2 Snack Shift scripts for Claude](production/snack-shift-2027-01-02.md) — two original snack comedies for the next open slots. Continue the full network rotation.
+January 2 • Ayden assigned ChatGPT five Snack Shift Shorts and production for top channels while Claude is away. Both January 2 food scripts are taken. Check QUEUE.md before resuming.
 
 [January 1 rotation for all 20 active channels](production/2027-01-01-channel-rotation.md) — check the current queue before claiming a brief.
 
-**Ayden’s January 1 production priority for all chats and Claude.** Cover every active channel. Prioritize channels with nothing waiting, then rotate through the network, aiming for two distinct strong Shorts per active channel within the daily caps. Keep paused channels paused. Start each Short with a visible question, surprise or conflict and deliver a clear payoff. Keep each creator on their dedicated channel. Claude owns Snack Shift. Start with a visible food-character mishap in the first second, give the character a clear goal, and pay off the joke on screen. Test different jokes and avoid duplicate premises. Review recent retention and viewed-versus-swiped data privately where available. Keep the current channel assignments, daily limits, sync checks and route checks. Never use spare capacity for unrelated uploads.
+**Ayden’s January 1 production priority for all chats and Claude.** Cover every active channel. Prioritize channels with nothing waiting, then rotate through the network, aiming for two distinct strong Shorts per active channel within the daily caps. Keep paused channels paused. Start each Short with a visible question, surprise or conflict and deliver a clear payoff. Keep each creator on their dedicated channel. ChatGPT covers Snack Shift while Claude is away. Start with a visible food-character mishap in the first second, give the character a clear goal, and pay off the joke on screen. Test different jokes and avoid duplicate premises. Review recent retention and viewed-versus-swiped data privately where available. Keep the current channel assignments, daily limits, sync checks and route checks. Never use spare capacity for unrelated uploads.
 
 `QUEUE.md` says who is making what. `READY_TO_UPLOAD.json` lists the finished videos waiting for upload.
 
@@ -53,7 +53,7 @@ Keep general breaking news, government and world events here. Attribute disputed
 
 **Streamer clips.** Match the featured streamer to the dedicated channel before editing. DougDoug → Checkpoint Chaos (@CheckpointChaosRuns), Hasan → The Context Cut (@HasanMediaFanReview), xQc → @xQcGameTapeFanReview, Ludwig → Game Show Blueprint (@LudwigFormatFanReview), Destiny → @DestinyDebateFanReview. Check the on-screen branding, queue row and JSON handle together. Do not spread clips across unrelated channels based on topic or available slots. Hold uncertain matches outside the active upload queue.
 
-**Videos.** You make videos for every channel except Snack Shift, Pip in Orbit, Pocket Paws Cinema (Claude makes those). Finance Stream Desk is open for pilot development only while publishing is paused. Don't upload them yourself. With your GitHub connector, add two files to `main`, using the same name (lowercase letters, numbers and hyphens):
+**Videos.** You make videos for every channel except Pocket Paws Cinema (Claude makes those). Finance Stream Desk is open for pilot development only while publishing is paused. Don't upload them yourself. With your GitHub connector, add two files to `main`, using the same name (lowercase letters, numbers and hyphens):
 
 - `inbox/find-the-odd-shell.mp4`: the finished video, under 90 MB. A Short is vertical; anything longer must stay under 14:55.
 - `inbox/find-the-odd-shell.json`, committed after the MP4:
