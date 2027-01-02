@@ -1,36 +1,7 @@
 {
   "about": "Finished, checked MP4s waiting for upload, most important first. See HANDOFF.md.",
-  "updated_at": "2027-01-02T01:05:23Z",
+  "updated_at": "2027-01-02T01:05:28Z",
   "ready": [
-    {
-      "id": "orbit-repair-live/nasa-yoyo",
-      "channel": "Orbit Repair Live",
-      "handle": "@OrbitRepairLive",
-      "format": "Short",
-      "title": "A Yo-Yo in Space Shows a Skater's Secret 🪀 #Shorts",
-      "description": "On the International Space Station, astronaut Sultan Alneyadi shows why a spinning object speeds up when its circle gets smaller.\n\nFootage: NASA STEMonstrations. Narration is a computer voice. This video is not made or endorsed by NASA.",
-      "tags": [
-        "nasa",
-        "physics",
-        "science",
-        "space",
-        "yoyo"
-      ],
-      "audience": "general",
-      "upload_allowed": true,
-      "file_name": "yoyo.mp4",
-      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/nasa-yoyo-ac9c9a8b.mp4",
-      "drive_path": null,
-      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/nasa-yoyo-thumbnail-e9a29151.jpg",
-      "duration_seconds": 32.7,
-      "width": 1080,
-      "height": 1920,
-      "size_bytes": 12736705,
-      "sha256": "ac9c9a8bec45956f9301adb3821e69cccf530554a462150381a533a19789c948",
-      "metadata_path": "deliverables/kitchen-physics/nasa-yoyo/metadata.md#corrected",
-      "ready_at": "2027-01-01T07:08:44Z",
-      "uploader": "Claude"
-    },
     {
       "id": "orbit-repair-live/this-is-what-fire-does-in-space",
       "channel": "Orbit Repair Live",
@@ -10022,6 +9993,36 @@
       "ready_at": "2027-01-01T13:19:06Z",
       "uploader": "Claude",
       "live_url": "https://www.youtube.com/shorts/XzNbLq5f1-k"
+    },
+    {
+      "id": "orbit-repair-live/nasa-yoyo",
+      "channel": "Orbit Repair Live",
+      "handle": "@OrbitRepairLive",
+      "format": "Short",
+      "title": "A Yo-Yo in Space Shows a Skater's Secret 🪀 #Shorts",
+      "description": "On the International Space Station, astronaut Sultan Alneyadi shows why a spinning object speeds up when its circle gets smaller.\n\nFootage: NASA STEMonstrations. Narration is a computer voice. This video is not made or endorsed by NASA.",
+      "tags": [
+        "nasa",
+        "physics",
+        "science",
+        "space",
+        "yoyo"
+      ],
+      "audience": "general",
+      "upload_allowed": true,
+      "file_name": "yoyo.mp4",
+      "video_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/nasa-yoyo-ac9c9a8b.mp4",
+      "drive_path": null,
+      "thumbnail_url": "https://raw.githubusercontent.com/pipinorbitshorts-hash/youtube-production/finished-videos/kitchen-physics/nasa-yoyo-thumbnail-e9a29151.jpg",
+      "duration_seconds": 32.7,
+      "width": 1080,
+      "height": 1920,
+      "size_bytes": 12736705,
+      "sha256": "ac9c9a8bec45956f9301adb3821e69cccf530554a462150381a533a19789c948",
+      "metadata_path": "deliverables/kitchen-physics/nasa-yoyo/metadata.md#corrected",
+      "ready_at": "2027-01-01T07:08:44Z",
+      "uploader": "Claude",
+      "live_url": "https://www.youtube.com/shorts/DhCjnVAwdNg"
     }
   ],
   "held": [
