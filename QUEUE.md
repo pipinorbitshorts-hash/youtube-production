@@ -619,7 +619,7 @@ Only change rows you own, unless Ayden or the owner hands one to you. To hand a 
 | How Many Squares Are in This Waffle? | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/waffle-fourteen. Awaiting live link. |
 | In This Town, the Train Never Leaves | Reaction Room Shorts | Short | ChatGPT | Claimed | | Submitted via inbox/town-forest-roll. Awaiting live link. |
 | I Sealed Your Answer Before You Picked | Reaction Room Shorts | Short | ChatGPT | Live | https://www.youtube.com/shorts/GtqlNRiqrAc | inbox 2027-01-01 |
-| How a Sneeze Survived on Paper | Worth a Watch | Short | ChatGPT | Claimed | | Submitted via inbox/ott-paper. Awaiting live link. |
+| How a Sneeze Survived on Paper | Worth a Watch | Short | ChatGPT | Live | https://www.youtube.com/shorts/4XTuWKwK5wE | inbox 2027-01-02 |
 | Watch the Edges of This Dancing Dress | Worth a Watch | Short | ChatGPT | Claimed | | Submitted via inbox/silk-edges. Awaiting live link. |
 | What Twitch Shows After You Go Offline | Stream After Hours | Short | ChatGPT | Live | https://www.youtube.com/shorts/4p9ndttyHUA | inbox 2027-01-02 |
 | Why a 25-Person Raid Can Break a 50-Viewer Limit | Stream After Hours | Short | ChatGPT | Claimed | | Submitted via inbox/raid-cutoff. Awaiting live link. |
